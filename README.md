@@ -1,77 +1,15 @@
-## Dữ liệu TV1 V4
+# DS300 · Bàn giao V4
 
-Dữ liệu ZingMP3, mã đọc, báo cáo và kiểm tra nằm trong [tv1_data_v4](tv1_data_v4/README.md). Xem [kết quả](tv1_data_v4/reports/EDA.md).
+Đọc reports/EDA.md để xem mục tiêu, mẫu số và giới hạn. Bản V4 giữ danh mục, vector và test V2, bổ sung playlist thật và chia tập bằng mã playlist.
 
-# Music Recommendation Data Pipeline
+Cài numpy và scipy. Chạy python -B validate.py, python -B validate_warm.py và python -B load_v2.py. TV2 dùng load_catalog(), load_split() cho Full, load_split('selected') cho K-core, load_split('warm') cho Warm. Hàng vector và cột ma trận theo song_id. Chỉ huấn luyện trên train. TV3 dùng page_url và masks của vector. Kết quả test là chẩn đoán do cách chọn nguồn có sử dụng thống kê tổng hợp V2.
 
-Các script này thu thập thông tin playlist Spotify, tìm lời bài hát trên Zing MP3 và trích xuất đặc trưng âm thanh để phục vụ dự án gợi ý nhạc.
+## Vector trên Git
 
-## Các tệp
+Vector được chia thành các tệp `*.000.npy` đến `*.002.npy` để dùng Git thông thường. `load_v2.py` đọc các phần theo đúng thứ tự và hỗ trợ truy cập theo hàng. Dùng `vectors["emotion"][song_id]` hoặc lát cắt. Chạy `python -B validate.py` và `python -B validate_warm.py` sau khi clone.
 
-- `run.py`: tìm playlist V-Pop bằng Spotify API, dùng Playwright thu thập thông tin playlist và track; lưu CSV trong thư mục `data/`.
-- `crawl.py`: các hàm đọc nội dung playlist Spotify được `run.py` sử dụng.
-- `mp3.py`: ghép track Spotify với bài hát trên Zing MP3 và lấy lời bài hát; mặc định lưu `dataMP/zingmp3_lyrics.csv`.
-- `clean.py`: loại các bản ghi không có lời từ CSV và JSONL trong `dataMP/`, tạo các tệp hậu tố `_clean`.
-- `test.py`: tải audio Zing MP3 và tính tempo, chroma, MFCC, spectral centroid và zero-crossing rate; lưu kết quả vào `SongFeatures.csv`.
+Thư mục source lưu bản chụp nguồn và mã xử lý. Việc dựng lại cần dữ liệu V2 trong workspace theo cấu trúc của mã nguồn.
 
-## Yêu cầu
+## Tài liệu nhóm
 
-- Python 3.10 trở lên.
-- Có kết nối Internet và quyền truy cập Spotify API, Zing MP3 API.
-- Cài các thư viện Python cần thiết:
-
-  ```bash
-  python -m pip install pandas spotipy playwright beautifulsoup4 zingmp3-api librosa numpy requests audioread
-  python -m playwright install chromium
-  ```
-
-`librosa` cần các dependency âm thanh phù hợp với hệ điều hành. `test.py` tải audio và có thể cần nhiều dung lượng ổ đĩa.
-
-## Cấu hình Spotify
-
-Tạo tệp `.env` cạnh `run.py` và khai báo thông tin ứng dụng Spotify:
-
-```dotenv
-SPOTIFY_CLIENT_ID=your_client_id
-SPOTIFY_CLIENT_SECRET=your_client_secret
-```
-
-Không đưa `.env` hoặc thông tin xác thực lên GitHub.
-
-## Chạy pipeline
-
-Chạy các lệnh từ thư mục chứa các script:
-
-1. Tìm playlist và thu thập track:
-
-   ```bash
-   python run.py
-   ```
-
-   Kết quả được lưu tại `data/spotify_test_2_playlist_metadata.csv` và `data/spotify_test_2_playlist_tracks.csv`. Script có thể xử lý tối đa 1.000 playlist theo cấu hình trong mã.
-
-2. Tìm lời bài hát. Truyền CSV vừa tạo làm đầu vào vì đường dẫn mặc định của `mp3.py` là `musicrecommend/data/spotify_test_2_playlist_tracks.csv`:
-
-   ```bash
-   python mp3.py --input data/spotify_test_2_playlist_tracks.csv --limit 10
-   ```
-
-   Bỏ `--limit 10` để xử lý tất cả track còn lại. Có thể đặt `--output` để đổi tệp CSV đầu ra.
-
-3. Làm sạch dữ liệu lời bài hát:
-
-   ```bash
-   python clean.py --data-dir dataMP
-   ```
-
-   Thư mục cần có `zingmp3_lyrics.csv` và `zingmp3_lyrics.jsonl`; kết quả là `zingmp3_lyrics_clean.csv` và `zingmp3_lyrics_clean.jsonl`.
-
-4. Tải audio và trích xuất đặc trưng:
-
-   ```bash
-   python test.py --limit 10
-   ```
-
-   Bỏ `--limit 10` để xử lý toàn bộ bài hát đang chờ. Audio được lưu trong `audio/`; chương trình có thể tiếp tục từ kết quả đã hoàn thành khi chạy lại. Có thể đặt `--min-free-gb 0` để tắt ngưỡng dung lượng trống tối thiểu.
-
-Các bước thu thập phụ thuộc vào dịch vụ bên ngoài và giới hạn truy cập của chúng. Nên chạy với giới hạn nhỏ trước; chỉ xử lý dữ liệu mà bạn có quyền sử dụng.
+Xem [bàn giao](HANDOFF.md), [kế hoạch](projectplan.md) và [báo cáo dữ liệu](reports/EDA.md).
