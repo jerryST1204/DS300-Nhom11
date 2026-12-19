@@ -1,12 +1,14 @@
-"""Run python -B validate.py in the extracted handoff."""
+"""Run python -B scripts/validate.py from the project root."""
 
 import csv
 import hashlib
 import json
+import sys
 from pathlib import Path
 
 import numpy as np
 from scipy.sparse import load_npz
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from load_v2 import load_vectors
 
 
@@ -91,4 +93,4 @@ def check(root):
 
 
 if __name__ == "__main__":
-    check(Path(__file__).resolve().parent)
+    check(Path(__file__).resolve().parents[1])

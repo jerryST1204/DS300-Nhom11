@@ -6,7 +6,7 @@ Danh mục 30.633 bài, 3.799 playlist và 90.071 cặp. Singleton 47,92% trên 
 
 ## TV2
 
-Cài `python -m pip install -r requirements.txt`. Chạy `python -B validate.py` và `python -B validate_warm.py`. Dùng `load_catalog()` và `load_split()` trong `load_v2.py`. Full là tập đánh giá chính. `load_split('warm')` dành cho lọc cộng tác trên bài có ít nhất hai playlist train. Báo cáo độ phủ khi dùng Warm. Chỉ huấn luyện trên train.
+Cài `python -m pip install -r requirements.txt`. Chạy `python -B scripts/validate.py` và `python -B scripts/validate_warm.py`. Dùng `load_catalog()` và `load_split()` trong `load_v2.py`. Full là tập đánh giá chính. `load_split('warm')` dành cho lọc cộng tác trên bài có ít nhất hai playlist train. Báo cáo độ phủ khi dùng Warm. Chỉ huấn luyện trên train.
 
 ## TV3
 

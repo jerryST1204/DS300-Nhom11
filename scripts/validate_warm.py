@@ -28,4 +28,4 @@ def check(root):
  active_ids={ids[i] for i in active}
  assert all(i in active_ids for q in qw for i in q['target_ids'])
  print(f'PASS: Warm support >=2; test target coverage {kept}/{targets}')
-if __name__=='__main__':check(Path(__file__).resolve().parent)
+if __name__=='__main__':check(Path(__file__).resolve().parents[1])
