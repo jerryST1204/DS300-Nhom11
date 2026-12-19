@@ -1,0 +1,4 @@
+{
+  "k": 2,
+  "criterion": "fixed validation Recall@100, weighted playlist overlap"
+}

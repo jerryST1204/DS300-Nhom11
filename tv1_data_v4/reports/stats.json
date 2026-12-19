@@ -1,0 +1,158 @@
+{
+  "raw": 7757,
+  "raw_pairs": 132043,
+  "new_ids_outside_catalog": 87046,
+  "added": 1797,
+  "excluded": {
+    "under_3_catalog_tracks": 4720,
+    "under_5_source_tracks": 1222,
+    "near_duplicate": 18
+  },
+  "playlists": 3799,
+  "catalog": 30633,
+  "interactive": 28665,
+  "pairs": 90071,
+  "singletons": 13735,
+  "cold": {
+    "unseen": 1429,
+    "total": 5054
+  },
+  "fresh_cold": {
+    "unseen": 44,
+    "total": 2394
+  },
+  "all_test_cold": {
+    "unseen": 1473,
+    "total": 7448
+  },
+  "v2_singletons_repeated": 5068,
+  "metrics": [
+    {
+      "k": 0,
+      "train": {
+        "playlists": 3020,
+        "pairs": 72784,
+        "items": 25454,
+        "density": 0.0007867548804118313
+      },
+      "val": {
+        "playlists": 380,
+        "pairs": 8642,
+        "items": 6594,
+        "density": 0.0007424054210543497
+      },
+      "test": {
+        "playlists": 399,
+        "pairs": 8645,
+        "items": 6377,
+        "density": 0.0007072982295781238
+      },
+      "validation_recall100": 0.30927669642572153,
+      "query_counts": {
+        "test": 367,
+        "val": 354
+      },
+      "items_train": 25454
+    },
+    {
+      "k": 2,
+      "train": {
+        "playlists": 2931,
+        "pairs": 59592,
+        "items": 12307,
+        "density": 0.0016520376558796582
+      },
+      "val": {
+        "playlists": 349,
+        "pairs": 5406,
+        "items": 3534,
+        "density": 0.0012586309699118283
+      },
+      "test": {
+        "playlists": 365,
+        "pairs": 5694,
+        "items": 3609,
+        "density": 0.0012675713008856748
+      },
+      "validation_recall100": 0.23571504853997696,
+      "query_counts": {
+        "test": 278,
+        "val": 262
+      },
+      "items_train": 12307
+    },
+    {
+      "k": 3,
+      "train": {
+        "playlists": 2345,
+        "pairs": 48066,
+        "items": 6841,
+        "density": 0.002996232735709595
+      },
+      "val": {
+        "playlists": 298,
+        "pairs": 4468,
+        "items": 2711,
+        "density": 0.0021916808347615885
+      },
+      "test": {
+        "playlists": 337,
+        "pairs": 4770,
+        "items": 2819,
+        "density": 0.0020690400044764135
+      },
+      "validation_recall100": 0.18395779388887423,
+      "query_counts": {
+        "test": 230,
+        "val": 210
+      },
+      "items_train": 6841
+    },
+    {
+      "k": 5,
+      "train": {
+        "playlists": 1476,
+        "pairs": 33342,
+        "items": 3019,
+        "density": 0.007482421627793621
+      },
+      "val": {
+        "playlists": 223,
+        "pairs": 3245,
+        "items": 1728,
+        "density": 0.004819996524255203
+      },
+      "test": {
+        "playlists": 260,
+        "pairs": 3495,
+        "items": 1797,
+        "density": 0.00445256962315591
+      },
+      "validation_recall100": 0.13282909670161394,
+      "query_counts": {
+        "val": 150,
+        "test": 176
+      },
+      "items_train": 3019
+    }
+  ],
+  "selected": 2,
+  "warm": {
+    "items": 12336,
+    "min_train_support": 2,
+    "singleton_fraction": 0,
+    "cold_fraction": 0,
+    "original_targets": {
+      "test": 7448,
+      "val": 7502
+    },
+    "retained_targets_in_usable_queries": {
+      "test": 4752,
+      "val": 4527
+    },
+    "queries": {
+      "test": 278,
+      "val": 262
+    }
+  }
+}

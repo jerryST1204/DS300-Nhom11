@@ -1,3 +1,7 @@
+## Dữ liệu TV1 V4
+
+Dữ liệu ZingMP3, mã đọc, báo cáo và kiểm tra nằm trong [tv1_data_v4](tv1_data_v4/README.md). Xem [kết quả](tv1_data_v4/reports/EDA.md).
+
 # Music Recommendation Data Pipeline
 
 Các script này thu thập thông tin playlist Spotify, tìm lời bài hát trên Zing MP3 và trích xuất đặc trưng âm thanh để phục vụ dự án gợi ý nhạc.
