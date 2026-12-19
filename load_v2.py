@@ -75,9 +75,9 @@ def load_split(k=0):
     root = BASE / "splits"
     if k == "selected":
         k = read(root / "kcore/selected.json")["k"]
-    if k not in (0, 2, 3, 5, "warm"):
+    if k not in (0, 2, 3, 5, "warm", "holdout"):
         raise ValueError(k)
-    folder = root / ("full" if k == 0 else "warm" if k == "warm" else f"kcore/k{k}")
+    folder = root / ("full" if k == 0 else k if isinstance(k, str) else f"kcore/k{k}")
     mapping = read(folder / "playlist_ids.json")
     with (folder / "queries.jsonl").open(encoding="utf8") as f:
         queries = list(map(json.loads, f))
