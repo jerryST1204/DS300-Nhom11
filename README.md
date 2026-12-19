@@ -13,3 +13,7 @@ Thư mục source lưu bản chụp nguồn và mã xử lý. Việc dựng lạ
 ## Tài liệu nhóm
 
 Xem [bàn giao](HANDOFF.md), [kế hoạch](projectplan.md) và [báo cáo dữ liệu](reports/EDA.md).
+
+## CSV trong Excel
+
+Các CSV chính dùng UTF-8. Để Excel nhận đúng dấu tiếng Việt khi mở trực tiếp, chạy `python -B export_excel_csv.py`. Bản sao có UTF-8 BOM được tạo trong `exports/excel_csv/`, giữ nguyên nội dung ô. Các bản sao này được bỏ qua khi commit. Trong VS Code, mở CSV gốc với mã hóa UTF-8.
