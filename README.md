@@ -1,4 +1,8 @@
-# DS300 · Bàn giao V4
+# DS300 · Bàn giao dữ liệu V5
+
+V5 bổ sung train, rà ngôn ngữ và vector lời trên nền V4. Xem [kết quả và giới hạn](reports/V5.md) và [hướng dẫn bàn giao](HANDOFF.md). Chạy `python -B scripts/validate_v5.py`. Đọc dữ liệu bằng `load_v5.py`.
+
+## Dữ liệu nền V4
 
 Đọc reports/EDA.md để xem mục tiêu, mẫu số và giới hạn. Bản V4 giữ danh mục, vector và test V2, bổ sung playlist thật và chia tập bằng mã playlist.
 

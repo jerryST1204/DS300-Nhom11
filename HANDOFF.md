@@ -1,5 +1,11 @@
 # Bàn giao TV1
 
+## Bổ sung V5
+
+Đọc [kết quả V5](reports/V5.md). Train Full V5 có thêm 290 playlist. Test mới chỉ có một truy vấn một bài đầu vào, chưa đủ để đánh giá mô hình. Giữ giới hạn này khi báo cáo.
+
+TV2 dùng `load_v5()` trong `load_v5.py` để đọc train và test bổ sung. Validation vẫn lấy từ V4. `load_lyrics()` trả mã bài và vector lời BGE-M3 1.024 chiều cho 341 bài. Chạy `python -B scripts/validate_v5.py` để kiểm tra.
+
 ## Dữ liệu hiện hành
 
 Danh mục 30.633 bài, 3.799 playlist và 90.071 cặp. Singleton 47,92% trên 28.665 bài có tương tác. Cold-start 28,27% trên cùng 5.054 lượt đích test V2. Phạm vi và giới hạn chọn nguồn được ghi trong [báo cáo](reports/EDA.md).

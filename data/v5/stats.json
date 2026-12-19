@@ -1,0 +1,30 @@
+{
+  "train_raw": 303,
+  "reused_candidates": 288,
+  "train_added": 290,
+  "train_rejected": {
+    "too_few_tracks": 9,
+    "near_duplicate": 4
+  },
+  "test_raw": 3,
+  "test_accepted": 1,
+  "test_rejected": {
+    "too_few_tracks": 2
+  },
+  "train_singleton_before": 13118,
+  "train_items_before": 25454,
+  "train_singleton_after": 12692,
+  "train_items_after": 25454,
+  "test_targets": 1,
+  "test_cold": 0,
+  "test_main_queries": 0,
+  "test_single_seed_queries": 1,
+  "test_cold_fraction": 0.0,
+  "test_unmapped": 3,
+  "lyrics_reviewed": 600,
+  "lyrics_vectors": 341,
+  "language_status": {
+    "uncertain": 259,
+    "supported_heuristic": 341
+  }
+}
