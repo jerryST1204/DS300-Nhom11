@@ -70,3 +70,16 @@ class TestConversation(unittest.TestCase):
         self.assertFalse(r["hard_constraints"])
         self.assertEqual(self.c.turn("Em Gái Mưa")["status"], "confirm")
         self.assertEqual(self.c.turn("chọn 1")["status"], "ready")
+
+    def test_mood_disclosure_then_context(self):
+        r = self.c.turn("Hôm nay tôi thấy vui")
+        self.assertEqual(r["status"], "clarify")
+        r = self.c.turn("nhạc V-Pop")
+        self.assertEqual(r["status"], "confirm")
+        self.assertIn("happy", r["soft_preferences"]["mood"])
+
+    def test_exclude_artist(self):
+        self.c.turn("Z6ZZACB6")
+        r = self.c.turn("Loại bài của Mỹ Tâm")
+        self.assertIn("Mỹ Tâm", r["hard_constraints"]["exclude_artists"])
+        self.assertNotIn("artists", r["hard_constraints"])

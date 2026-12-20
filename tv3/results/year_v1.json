@@ -1,0 +1,69 @@
+{
+  "seed": "Z6ZZACB6",
+  "pool_years": {
+    "ZOWAFOA8": 2020,
+    "Z7BF70E7": 2024,
+    "Z7UZO6IA": 2024,
+    "ZW9ABCWA": 2018,
+    "Z6ZZAI6D": 2022,
+    "Z6WB6CWZ": 2022,
+    "Z79AAO80": 2024,
+    "ZW9ABCW6": 2018,
+    "Z6UFF7EC": 2022,
+    "ZW78E6A9": 2017,
+    "Z7ACFBEU": 2024,
+    "Z9WBA776": 2026,
+    "ZZCIUOOO": 2022,
+    "ZZI76DZ7": 2022,
+    "Z7E6ECUZ": 2024,
+    "ZW9ABCW8": 2018,
+    "Z6ZZAWI9": 2022,
+    "ZOU7OB7I": 2020,
+    "Z90CC6CB": 2026,
+    "ZZDUD9FA": 2022
+  },
+  "probes": [
+    {
+      "query": "ưu tiên sau 2022",
+      "mode": "M8",
+      "fallback": null,
+      "total_ms": 5140.54,
+      "final_ids": [
+        "Z7BF70E7",
+        "ZOWAFOA8",
+        "Z7ACFBEU",
+        "ZZI76DZ7",
+        "ZW9ABCW8",
+        "Z6ZZAWI9",
+        "ZOU7OB7I",
+        "Z90CC6CB",
+        "ZZDUD9FA",
+        "ZW9ABCWA"
+      ],
+      "eligible": 7,
+      "m7_hits": 3,
+      "final_hits": 3
+    },
+    {
+      "query": "ưu tiên trước 2023",
+      "mode": "M7",
+      "fallback": "duplicate_id",
+      "total_ms": 12940.49,
+      "final_ids": [
+        "ZOWAFOA8",
+        "Z7BF70E7",
+        "Z7UZO6IA",
+        "ZW9ABCWA",
+        "Z6ZZAI6D",
+        "Z6WB6CWZ",
+        "Z79AAO80",
+        "ZW9ABCW6",
+        "Z6UFF7EC",
+        "ZW78E6A9"
+      ],
+      "eligible": 13,
+      "m7_hits": 7,
+      "final_hits": 7
+    }
+  ]
+}

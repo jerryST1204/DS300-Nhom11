@@ -2,6 +2,8 @@
 
 Sản phẩm là một module Python nhận câu tiếng Việt, trạng thái phiên và các mã bài mẫu tùy chọn. Kết quả gồm tối đa 10 bài hợp lệ, lý do, thứ hạng M6 và TV3, chế độ thực thi và trạng thái mới. Nếu chưa đủ thông tin, trả câu hỏi làm rõ và các lựa chọn có thật trong danh mục.
 
+Đã hoàn thành 8 phase triển khai. Xem [kết quả và giới hạn](tv3/results/README.md) cùng [cách gọi mô hình](tv3/README.md). Các mốc phút dưới đây là dự kiến ban đầu. Chưa có đánh giá của người nghe.
+
 ## 1. Kiểm tra đầu vào · 30 phút
 
 - [x] Làm trên nhánh riêng từ origin/tv2-models (mốc dd6bf90). Giữ nguyên V6, trọng số, cấu hình và Test TV2. Đọc tv2/docs/handoff_tv3.md.
@@ -46,26 +48,26 @@ Mỗi phiên tạo một Conversation(finder), dùng chung SeedFinder. Gọi tur
 
 ## 5. Lấy và lọc ứng viên
 
-- [ ] Khởi tạo MusicRecommender() một lần. Gọi suggest(seed_ids, top_k=100, explain=True). Giữ rank M6, reason, evidence và version_label. Không sắp lại theo điểm MMR.
-- [ ] Loại bài mẫu, trùng, bị chặn, đã xuất hiện khi yêu cầu thêm và bài không xác minh được điều kiện bắt buộc. Nếu thiếu 10 bài, trả ít hơn và đề nghị nới điều kiện.
+- [x] Khởi tạo MusicRecommender() một lần. Gọi suggest(seed_ids, top_k=100, explain=True). Giữ rank M6, reason, evidence và version_label. Không sắp lại theo điểm MMR.
+- [x] Loại bài mẫu, trùng, bị chặn, đã xuất hiện khi yêu cầu thêm và bài không xác minh được điều kiện bắt buộc. Nếu thiếu 10 bài, trả ít hơn và đề nghị nới điều kiện.
 
 ## 6. Xếp hạng lại bằng LLM có ràng buộc · 90 phút
 
-- [ ] Chọn tối đa 20 bài đầu sau lọc. Chỉ gửi yêu cầu liên quan và metadata cần thiết. LLM trả thứ tự ID dạng JSON. Kiểm tra đúng kiểu, đủ ID, không trùng, không ngoài danh sách.
-- [ ] Lấy Top 10, gắn lại metadata từ catalog. Giải thích riêng bằng chứng M6 và điều kiện khớp ở TV3. Không suy diễn cảm xúc hoặc lý do thiếu căn cứ.
-- [ ] Nếu quá hạn, lỗi kết nối, sai cấu trúc hay sai ID, dùng thứ tự M6 sau lọc. Ghi nguyên nhân và chế độ. Kiểm thử bằng phản hồi giả tách biệt với lượt gọi thật.
+- [x] Chọn tối đa 20 bài đầu sau lọc. Chỉ gửi yêu cầu liên quan và metadata cần thiết. LLM trả thứ tự ID dạng JSON. Kiểm tra đúng kiểu, đủ ID, không trùng, không ngoài danh sách.
+- [x] Lấy Top 10, gắn lại metadata từ catalog. Giải thích riêng bằng chứng M6 và điều kiện khớp ở TV3. Không suy diễn cảm xúc hoặc lý do thiếu căn cứ.
+- [x] Nếu quá hạn, lỗi kết nối, sai cấu trúc hay sai ID, dùng thứ tự M6 sau lọc. Ghi nguyên nhân và chế độ. Kiểm thử bằng phản hồi giả tách biệt với lượt gọi thật.
 
 ## 7. Giải thích
 
-- [ ] Đối chiếu bằng chứng M6 và điều kiện TV3, giữ hai thứ hạng và chuẩn hóa JSON.
+- [x] Đối chiếu bằng chứng M6 và điều kiện TV3, giữ hai thứ hạng và chuẩn hóa JSON.
 
 ## 8. Đánh giá và chốt mô hình · 90–120 phút
 
-- [ ] Mỗi nhóm 5 tình huống gồm tên bài, không dấu hoặc trùng tên, không có bài mẫu, nhiều lượt, phủ định hoặc mâu thuẫn, lỗi hoặc ngoài danh mục. Đặt trước điều kiện mong đợi, trường hợp cần hỏi lại và trường hợp hợp lệ khi trả rỗng.
-- [ ] So sánh M6 gốc, M6 sau lọc và M6 sau lọc có LLM với cùng seed và tập ứng viên ban đầu. Đánh giá riêng bước tìm seed. Để đo riêng tác động LLM, so sánh trên cùng danh sách tối đa 20 bài sau lọc.
-- [ ] Đo tỷ lệ thỏa điều kiện, ID hợp lệ, trùng, bài bị cấm, số bài trả về, hỏi lại đúng, kết quả rỗng, tỷ lệ dự phòng và độ trễ p50/p95. Tách lượt có LLM thật. Không tính trả rỗng là thỏa điều kiện. Đánh giá sở thích mềm cần người chấm, chưa chấm thì chưa kết luận LLM tốt hơn.
-- [ ] Lưu cấu hình, phiên bản mô hình, câu lệnh tái chạy, kết quả từng ca và tổng hợp trong tv3/results/. Giữ kết quả trước và sau sửa. Không dùng Recall@100 của TV2 làm kết quả TV3.
-- [ ] Điều kiện chốt đầu ra TV3 gồm 0 ID bịa, 0 bài trùng trong một lượt, 0 bài bị cấm, phiên độc lập và xử lý được lỗi LLM. Chỉ đánh dấu hoàn tất phần LLM khi có lượt gọi thật được kiểm chứng.
+- [x] Mỗi nhóm 5 tình huống gồm tên bài, không dấu hoặc trùng tên, không có bài mẫu, nhiều lượt, phủ định hoặc mâu thuẫn, lỗi hoặc ngoài danh mục. Đặt trước điều kiện mong đợi, trường hợp cần hỏi lại và trường hợp hợp lệ khi trả rỗng.
+- [x] So sánh M6 gốc, M6 sau lọc và M6 sau lọc có LLM với cùng seed và tập ứng viên ban đầu. Đánh giá riêng bước tìm seed. Để đo riêng tác động LLM, so sánh trên cùng danh sách tối đa 20 bài sau lọc.
+- [x] Đo tỷ lệ thỏa điều kiện, ID hợp lệ, trùng, bài bị cấm, số bài trả về, hỏi lại đúng, kết quả rỗng, tỷ lệ dự phòng và độ trễ p50/p95. Tách lượt có LLM thật. Không tính trả rỗng là thỏa điều kiện. Đánh giá sở thích mềm cần người chấm, chưa chấm thì chưa kết luận LLM tốt hơn.
+- [x] Lưu cấu hình, phiên bản mô hình, câu lệnh tái chạy, kết quả từng ca và tổng hợp trong tv3/results/. Giữ kết quả trước và sau sửa. Không dùng Recall@100 của TV2 làm kết quả TV3.
+- [x] Điều kiện chốt đầu ra TV3 gồm 0 ID bịa, 0 bài trùng trong một lượt, 0 bài bị cấm, phiên độc lập và xử lý được lỗi LLM. Chỉ đánh dấu hoàn tất phần LLM khi có lượt gọi thật được kiểm chứng.
 
 ## Kiểm tra nền từ gốc nhánh TV2
 
