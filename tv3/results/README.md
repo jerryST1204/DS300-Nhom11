@@ -41,3 +41,23 @@ Trong bộ 30 ca, không có lượt gọi Qwen nào có sở thích mềm. [Ki�
 - Ưu tiên trước 2023 có 13 bài phù hợp. Qwen trả ID lặp nên hệ thống giữ M7 với 7 bài phù hợp.
 
 Chưa có bằng chứng M8 cải thiện mức liên quan. Nên chọn M7 khi ưu tiên độ trễ và duy trì M8 làm cấu hình thực nghiệm. Chưa có người chấm, chưa có đánh giá độc lập ngoài bộ hồi quy. Không áp dụng Recall@100 của TV2 cho kết quả TV3.
+
+## Kiểm tra relevance trên playlist Validation
+
+**Chưa có bằng chứng Qwen2.5:3B cải thiện NDCG@10 so với M7.** [Tiêu chí chốt trước](relevance_plan.md) ở commit 709de92. [Thứ tự thực tế](relevance_v1.jsonl) và [điểm theo playlist](relevance_v1_scores.json) cho phép kiểm tra lại.
+
+Thử nghiệm lấy 30 trong 341 playlist Full Validation với seed ngẫu nhiên 3008. Ba bài đầu vào xác định cùng 20 ứng viên cho từng phương pháp. Mô phỏng ưu tiên nghệ sĩ đầu tiên của bài mẫu thứ nhất. Dùng toàn bộ bài bị ẩn làm đáp án, kể cả khi không xuất hiện trong 20 ứng viên. Có 3 playlist không có đáp án trong nhóm và 22 playlist có ít nhất một ứng viên cùng nghệ sĩ. Qwen nhận metadata ứng viên và tên nghệ sĩ ưu tiên, không nhận danh sách đáp án hoặc trực tiếp ba bài mẫu. Quy tắc đối chứng ưu tiên bài có nghệ sĩ đó và giữ thứ tự M7 trong mỗi nhóm.
+
+| Cấu hình | NDCG@10 | Recall@10 | HR@10 | Số bài cùng nghệ sĩ trong Top 10 |
+|---|---:|---:|---:|---:|
+| M7 | 0,3664 | 30,32% | 80,00% | 3,67 |
+| M8 có dự phòng | 0,3294 | 25,76% | 83,33% | 3,73 |
+| Quy tắc ưu tiên nghệ sĩ | 0,4115 | 31,80% | 80,00% | 4,47 |
+
+M8 thắng 6, hòa 17, thua 7 theo NDCG@10. Chênh lệch trung bình M8 trừ M7 là −0,0370, khoảng bootstrap ghép cặp 95% [−0,0861, +0,0054] sau 10.000 lần lấy mẫu. Chưa đủ bằng chứng cho cả cải thiện lẫn suy giảm. HR@10 tăng từ 24 lên 25 playlist có ít nhất một đáp án, chưa đủ để kết luận chất lượng xếp hạng tăng.
+
+6/30 lần Qwen trả ID trùng, sử dụng lại M7. Độ trễ bước xếp hạng P50 là 14,59 giây và P95 là 25,55 giây. Hai phân tích bổ sung đều giữ nguyên chiều chênh lệch NDCG. Chỉ xét 24 lượt trả hoán vị hợp lệ cho −0,0463. Loại 2 playlist có nhãn chung “Nhiều nghệ sĩ” cho −0,0397.
+
+Kết quả chỉ áp dụng cho cấu hình này và yêu cầu mô phỏng. Validation từng được dùng chọn tham số TV2. Đáp án playlist đo mức phù hợp với các bài đồng xuất hiện. Muốn đánh giá người nghe, cần chấm mù các danh sách cùng truy vấn với thứ tự hiển thị ngẫu nhiên. Giữ M7 làm mốc và M8 ở mức thử nghiệm.
+
+Tính lại điểm từ bản lưu bằng `python -X utf8 -B -m tv3.score_relevance relevance_v1`. Để gọi lại Ollama, chạy `python -X utf8 -B -m tv3.relevance relevance_repeat` rồi chấm tên `relevance_repeat`.

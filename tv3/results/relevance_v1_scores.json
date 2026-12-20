@@ -1,0 +1,1012 @@
+{
+  "overall": {
+    "n": 30,
+    "ndcg10": {
+      "m7": 0.366433633508859,
+      "m8": 0.3294146101641185,
+      "artist_first": 0.4115157637590335,
+      "m8_minus_m7": {
+        "mean": -0.037019023344740457,
+        "ci95": [
+          -0.08612813463151837,
+          0.005424526445737137
+        ],
+        "wins": 6,
+        "ties": 17,
+        "losses": 7
+      },
+      "m8_minus_rule": {
+        "mean": -0.08210115359491495,
+        "ci95": [
+          -0.18449362147647533,
+          0.0024324766167152546
+        ],
+        "wins": 7,
+        "ties": 14,
+        "losses": 9
+      }
+    },
+    "recall10": {
+      "m7": 0.30317091507536814,
+      "m8": 0.2576107380659394,
+      "artist_first": 0.3180157578656132,
+      "m8_minus_m7": {
+        "mean": -0.0455601770094288,
+        "ci95": [
+          -0.13726053639846741,
+          0.027770100097076346
+        ],
+        "wins": 4,
+        "ties": 21,
+        "losses": 5
+      },
+      "m8_minus_rule": {
+        "mean": -0.060405019799673894,
+        "ci95": [
+          -0.15614983694386209,
+          0.01983053808525506
+        ],
+        "wins": 4,
+        "ties": 21,
+        "losses": 5
+      }
+    },
+    "hit10": {
+      "m7": 0.8,
+      "m8": 0.8333333333333334,
+      "artist_first": 0.8,
+      "m8_minus_m7": {
+        "mean": 0.03333333333333333,
+        "ci95": [
+          -0.1,
+          0.16666666666666666
+        ],
+        "wins": 3,
+        "ties": 25,
+        "losses": 2
+      },
+      "m8_minus_rule": {
+        "mean": 0.03333333333333333,
+        "ci95": [
+          -0.1,
+          0.16666666666666666
+        ],
+        "wins": 3,
+        "ties": 25,
+        "losses": 2
+      }
+    },
+    "artist_hits": {
+      "m7": 3.6666666666666665,
+      "m8": 3.7333333333333334,
+      "artist_first": 4.466666666666667,
+      "m8_minus_m7": {
+        "mean": 0.06666666666666667,
+        "ci95": [
+          -0.3333333333333333,
+          0.4666666666666667
+        ],
+        "wins": 4,
+        "ties": 23,
+        "losses": 3
+      },
+      "m8_minus_rule": {
+        "mean": -0.7333333333333333,
+        "ci95": [
+          -1.1666666666666667,
+          -0.36666666666666664
+        ],
+        "wins": 0,
+        "ties": 18,
+        "losses": 12
+      }
+    }
+  },
+  "no_generic_artist": {
+    "n": 28,
+    "ndcg10": {
+      "m7": 0.3777668866987161,
+      "m8": 0.33810364740077997,
+      "artist_first": 0.4260691691096174,
+      "m8_minus_m7": {
+        "mean": -0.03966323929793619,
+        "ci95": [
+          -0.09251515815994067,
+          0.006829881040444304
+        ],
+        "wins": 6,
+        "ties": 15,
+        "losses": 7
+      },
+      "m8_minus_rule": {
+        "mean": -0.08796552170883742,
+        "ci95": [
+          -0.1983235037884888,
+          0.0008574238741531921
+        ],
+        "wins": 7,
+        "ties": 12,
+        "losses": 9
+      }
+    },
+    "recall10": {
+      "m7": 0.28464740900932306,
+      "m8": 0.23583293364207794,
+      "artist_first": 0.30055259771315707,
+      "m8_minus_m7": {
+        "mean": -0.04881447536724514,
+        "ci95": [
+          -0.1479591836734694,
+          0.031111418624053366
+        ],
+        "wins": 4,
+        "ties": 19,
+        "losses": 5
+      },
+      "m8_minus_rule": {
+        "mean": -0.06471966407107917,
+        "ci95": [
+          -0.17055224867724866,
+          0.021273405523110685
+        ],
+        "wins": 4,
+        "ties": 19,
+        "losses": 5
+      }
+    },
+    "hit10": {
+      "m7": 0.7857142857142857,
+      "m8": 0.8214285714285714,
+      "artist_first": 0.7857142857142857,
+      "m8_minus_m7": {
+        "mean": 0.03571428571428571,
+        "ci95": [
+          -0.10714285714285714,
+          0.17857142857142858
+        ],
+        "wins": 3,
+        "ties": 23,
+        "losses": 2
+      },
+      "m8_minus_rule": {
+        "mean": 0.03571428571428571,
+        "ci95": [
+          -0.10714285714285714,
+          0.17857142857142858
+        ],
+        "wins": 3,
+        "ties": 23,
+        "losses": 2
+      }
+    },
+    "artist_hits": {
+      "m7": 3.892857142857143,
+      "m8": 3.9642857142857144,
+      "artist_first": 4.75,
+      "m8_minus_m7": {
+        "mean": 0.07142857142857142,
+        "ci95": [
+          -0.32142857142857145,
+          0.5357142857142857
+        ],
+        "wins": 4,
+        "ties": 21,
+        "losses": 3
+      },
+      "m8_minus_rule": {
+        "mean": -0.7857142857142857,
+        "ci95": [
+          -1.2142857142857142,
+          -0.39285714285714285
+        ],
+        "wins": 0,
+        "ties": 16,
+        "losses": 12
+      }
+    }
+  },
+  "accepted_only": {
+    "n": 24,
+    "ndcg10": {
+      "m7": 0.3672943203632773,
+      "m8": 0.32102054118235174,
+      "artist_first": 0.4191543296439084,
+      "m8_minus_m7": {
+        "mean": -0.04627377918092556,
+        "ci95": [
+          -0.10689750511632859,
+          0.0074857948140715615
+        ],
+        "wins": 6,
+        "ties": 11,
+        "losses": 7
+      },
+      "m8_minus_rule": {
+        "mean": -0.0981337884615567,
+        "ci95": [
+          -0.22452769404689912,
+          0.0026247867765613157
+        ],
+        "wins": 6,
+        "ties": 10,
+        "losses": 8
+      }
+    },
+    "recall10": {
+      "m7": 0.33887897042282283,
+      "m8": 0.2819287491610368,
+      "artist_first": 0.3551202090958143,
+      "m8_minus_m7": {
+        "mean": -0.056950221261786,
+        "ci95": [
+          -0.16869868637110016,
+          0.03749402551223263
+        ],
+        "wins": 4,
+        "ties": 15,
+        "losses": 5
+      },
+      "m8_minus_rule": {
+        "mean": -0.07319145993477755,
+        "ci95": [
+          -0.19203317901234565,
+          0.02557601946482644
+        ],
+        "wins": 4,
+        "ties": 16,
+        "losses": 4
+      }
+    },
+    "hit10": {
+      "m7": 0.75,
+      "m8": 0.7916666666666666,
+      "artist_first": 0.75,
+      "m8_minus_m7": {
+        "mean": 0.041666666666666664,
+        "ci95": [
+          -0.125,
+          0.20833333333333334
+        ],
+        "wins": 3,
+        "ties": 19,
+        "losses": 2
+      },
+      "m8_minus_rule": {
+        "mean": 0.041666666666666664,
+        "ci95": [
+          -0.125,
+          0.20833333333333334
+        ],
+        "wins": 3,
+        "ties": 19,
+        "losses": 2
+      }
+    },
+    "artist_hits": {
+      "m7": 4.0,
+      "m8": 4.083333333333333,
+      "artist_first": 4.75,
+      "m8_minus_m7": {
+        "mean": 0.08333333333333333,
+        "ci95": [
+          -0.375,
+          0.5833333333333334
+        ],
+        "wins": 4,
+        "ties": 17,
+        "losses": 3
+      },
+      "m8_minus_rule": {
+        "mean": -0.6666666666666666,
+        "ci95": [
+          -1.125,
+          -0.2916666666666667
+        ],
+        "wins": 0,
+        "ties": 15,
+        "losses": 9
+      }
+    }
+  },
+  "fallbacks": {
+    "duplicate_id": 6
+  },
+  "ms_p50_p95": [
+    14587.220000000001,
+    25547.2905
+  ],
+  "no_target_in_pool": 3,
+  "same_artist_available": 22,
+  "playlists": [
+    {
+      "playlist_id": "U6hZ96Llz4Fr",
+      "target_count": 18,
+      "target_in_pool": 5,
+      "m7": {
+        "ndcg10": 0.5321408435198608,
+        "recall10": 0.2222222222222222,
+        "hit10": 1.0,
+        "artist_hits": 4
+      },
+      "artist_first": {
+        "ndcg10": 0.6489315753318465,
+        "recall10": 0.2777777777777778,
+        "hit10": 1.0,
+        "artist_hits": 7
+      },
+      "m8": {
+        "ndcg10": 0.5321408435198608,
+        "recall10": 0.2222222222222222,
+        "hit10": 1.0,
+        "artist_hits": 4
+      }
+    },
+    {
+      "playlist_id": "neMeKbS2tiWL",
+      "target_count": 21,
+      "target_in_pool": 5,
+      "m7": {
+        "ndcg10": 0.5224955967919311,
+        "recall10": 0.19047619047619047,
+        "hit10": 1.0,
+        "artist_hits": 8
+      },
+      "artist_first": {
+        "ndcg10": 0.5224955967919311,
+        "recall10": 0.19047619047619047,
+        "hit10": 1.0,
+        "artist_hits": 10
+      },
+      "m8": {
+        "ndcg10": 0.5224955967919311,
+        "recall10": 0.19047619047619047,
+        "hit10": 1.0,
+        "artist_hits": 8
+      }
+    },
+    {
+      "playlist_id": "3e0PqjgsKy2P",
+      "target_count": 47,
+      "target_in_pool": 16,
+      "m7": {
+        "ndcg10": 0.5774250016294136,
+        "recall10": 0.14893617021276595,
+        "hit10": 1.0,
+        "artist_hits": 10
+      },
+      "artist_first": {
+        "ndcg10": 0.5774250016294136,
+        "recall10": 0.14893617021276595,
+        "hit10": 1.0,
+        "artist_hits": 10
+      },
+      "m8": {
+        "ndcg10": 0.5774250016294136,
+        "recall10": 0.14893617021276595,
+        "hit10": 1.0,
+        "artist_hits": 10
+      }
+    },
+    {
+      "playlist_id": "HqW9CqNuynqT",
+      "target_count": 2,
+      "target_in_pool": 1,
+      "m7": {
+        "ndcg10": 0.0,
+        "recall10": 0.0,
+        "hit10": 0.0,
+        "artist_hits": 3
+      },
+      "artist_first": {
+        "ndcg10": 0.0,
+        "recall10": 0.0,
+        "hit10": 0.0,
+        "artist_hits": 3
+      },
+      "m8": {
+        "ndcg10": 0.18457569677956817,
+        "recall10": 0.5,
+        "hit10": 1.0,
+        "artist_hits": 3
+      }
+    },
+    {
+      "playlist_id": "ibAMpLkrVT9v",
+      "target_count": 29,
+      "target_in_pool": 5,
+      "m7": {
+        "ndcg10": 0.18340980524840012,
+        "recall10": 0.06896551724137931,
+        "hit10": 1.0,
+        "artist_hits": 6
+      },
+      "artist_first": {
+        "ndcg10": 0.06943122193677727,
+        "recall10": 0.034482758620689655,
+        "hit10": 1.0,
+        "artist_hits": 7
+      },
+      "m8": {
+        "ndcg10": 0.06943122193677727,
+        "recall10": 0.034482758620689655,
+        "hit10": 1.0,
+        "artist_hits": 6
+      }
+    },
+    {
+      "playlist_id": "9UAQuNjWl2bK",
+      "target_count": 15,
+      "target_in_pool": 13,
+      "m7": {
+        "ndcg10": 1.0,
+        "recall10": 0.6666666666666666,
+        "hit10": 1.0,
+        "artist_hits": 10
+      },
+      "artist_first": {
+        "ndcg10": 1.0,
+        "recall10": 0.6666666666666666,
+        "hit10": 1.0,
+        "artist_hits": 10
+      },
+      "m8": {
+        "ndcg10": 1.0,
+        "recall10": 0.6666666666666666,
+        "hit10": 1.0,
+        "artist_hits": 10
+      }
+    },
+    {
+      "playlist_id": "7jMhWXBz4iu",
+      "target_count": 12,
+      "target_in_pool": 0,
+      "m7": {
+        "ndcg10": 0.0,
+        "recall10": 0.0,
+        "hit10": 0.0,
+        "artist_hits": 0
+      },
+      "artist_first": {
+        "ndcg10": 0.0,
+        "recall10": 0.0,
+        "hit10": 0.0,
+        "artist_hits": 0
+      },
+      "m8": {
+        "ndcg10": 0.0,
+        "recall10": 0.0,
+        "hit10": 0.0,
+        "artist_hits": 0
+      }
+    },
+    {
+      "playlist_id": "uebITpNyVPAa",
+      "target_count": 8,
+      "target_in_pool": 1,
+      "m7": {
+        "ndcg10": 0.12647135138382856,
+        "recall10": 0.125,
+        "hit10": 1.0,
+        "artist_hits": 0
+      },
+      "artist_first": {
+        "ndcg10": 0.12647135138382856,
+        "recall10": 0.125,
+        "hit10": 1.0,
+        "artist_hits": 0
+      },
+      "m8": {
+        "ndcg10": 0.12647135138382856,
+        "recall10": 0.125,
+        "hit10": 1.0,
+        "artist_hits": 0
+      }
+    },
+    {
+      "playlist_id": "ctY2cZs1ePTM",
+      "target_count": 6,
+      "target_in_pool": 5,
+      "m7": {
+        "ndcg10": 0.4725458388387121,
+        "recall10": 0.5,
+        "hit10": 1.0,
+        "artist_hits": 10
+      },
+      "artist_first": {
+        "ndcg10": 0.4725458388387121,
+        "recall10": 0.5,
+        "hit10": 1.0,
+        "artist_hits": 10
+      },
+      "m8": {
+        "ndcg10": 0.5842273861585909,
+        "recall10": 0.5,
+        "hit10": 1.0,
+        "artist_hits": 10
+      }
+    },
+    {
+      "playlist_id": "9SdoUTn8Ke7d",
+      "target_count": 5,
+      "target_in_pool": 5,
+      "m7": {
+        "ndcg10": 0.9068250379649666,
+        "recall10": 1.0,
+        "hit10": 1.0,
+        "artist_hits": 7
+      },
+      "artist_first": {
+        "ndcg10": 1.0,
+        "recall10": 1.0,
+        "hit10": 1.0,
+        "artist_hits": 7
+      },
+      "m8": {
+        "ndcg10": 0.9068250379649666,
+        "recall10": 1.0,
+        "hit10": 1.0,
+        "artist_hits": 7
+      }
+    },
+    {
+      "playlist_id": "9AtFaKgIJte1",
+      "target_count": 17,
+      "target_in_pool": 6,
+      "m7": {
+        "ndcg10": 0.6871952210980248,
+        "recall10": 0.35294117647058826,
+        "hit10": 1.0,
+        "artist_hits": 0
+      },
+      "artist_first": {
+        "ndcg10": 0.6871952210980248,
+        "recall10": 0.35294117647058826,
+        "hit10": 1.0,
+        "artist_hits": 0
+      },
+      "m8": {
+        "ndcg10": 0.6871952210980248,
+        "recall10": 0.35294117647058826,
+        "hit10": 1.0,
+        "artist_hits": 0
+      }
+    },
+    {
+      "playlist_id": "YVfL9FcZkxSj",
+      "target_count": 1,
+      "target_in_pool": 1,
+      "m7": {
+        "ndcg10": 0.3010299956639812,
+        "recall10": 1.0,
+        "hit10": 1.0,
+        "artist_hits": 1
+      },
+      "artist_first": {
+        "ndcg10": 1.0,
+        "recall10": 1.0,
+        "hit10": 1.0,
+        "artist_hits": 1
+      },
+      "m8": {
+        "ndcg10": 0.0,
+        "recall10": 0.0,
+        "hit10": 0.0,
+        "artist_hits": 0
+      }
+    },
+    {
+      "playlist_id": "GkACYCJiMX0T",
+      "target_count": 24,
+      "target_in_pool": 4,
+      "m7": {
+        "ndcg10": 0.3479118113640809,
+        "recall10": 0.16666666666666666,
+        "hit10": 1.0,
+        "artist_hits": 3
+      },
+      "artist_first": {
+        "ndcg10": 0.07336392209936005,
+        "recall10": 0.041666666666666664,
+        "hit10": 1.0,
+        "artist_hits": 6
+      },
+      "m8": {
+        "ndcg10": 0.13886244387355454,
+        "recall10": 0.041666666666666664,
+        "hit10": 1.0,
+        "artist_hits": 5
+      }
+    },
+    {
+      "playlist_id": "wajetx1631wY",
+      "target_count": 1,
+      "target_in_pool": 0,
+      "m7": {
+        "ndcg10": 0.0,
+        "recall10": 0.0,
+        "hit10": 0.0,
+        "artist_hits": 4
+      },
+      "artist_first": {
+        "ndcg10": 0.0,
+        "recall10": 0.0,
+        "hit10": 0.0,
+        "artist_hits": 4
+      },
+      "m8": {
+        "ndcg10": 0.0,
+        "recall10": 0.0,
+        "hit10": 0.0,
+        "artist_hits": 1
+      }
+    },
+    {
+      "playlist_id": "r4nKKXykyzdT",
+      "target_count": 48,
+      "target_in_pool": 2,
+      "m7": {
+        "ndcg10": 0.06362078819895171,
+        "recall10": 0.020833333333333332,
+        "hit10": 1.0,
+        "artist_hits": 6
+      },
+      "artist_first": {
+        "ndcg10": 0.0,
+        "recall10": 0.0,
+        "hit10": 0.0,
+        "artist_hits": 8
+      },
+      "m8": {
+        "ndcg10": 0.07336392209936005,
+        "recall10": 0.020833333333333332,
+        "hit10": 1.0,
+        "artist_hits": 6
+      }
+    },
+    {
+      "playlist_id": "m1JmwbvArhdZ",
+      "target_count": 6,
+      "target_in_pool": 5,
+      "m7": {
+        "ndcg10": 0.870608685426993,
+        "recall10": 0.8333333333333334,
+        "hit10": 1.0,
+        "artist_hits": 1
+      },
+      "artist_first": {
+        "ndcg10": 0.7923823825200125,
+        "recall10": 0.8333333333333334,
+        "hit10": 1.0,
+        "artist_hits": 2
+      },
+      "m8": {
+        "ndcg10": 0.39868756579774095,
+        "recall10": 0.5,
+        "hit10": 1.0,
+        "artist_hits": 2
+      }
+    },
+    {
+      "playlist_id": "idkNmHHtB14k",
+      "target_count": 50,
+      "target_in_pool": 2,
+      "m7": {
+        "ndcg10": 0.06362078819895171,
+        "recall10": 0.02,
+        "hit10": 1.0,
+        "artist_hits": 0
+      },
+      "artist_first": {
+        "ndcg10": 0.06362078819895171,
+        "recall10": 0.02,
+        "hit10": 1.0,
+        "artist_hits": 0
+      },
+      "m8": {
+        "ndcg10": 0.06362078819895171,
+        "recall10": 0.02,
+        "hit10": 1.0,
+        "artist_hits": 0
+      }
+    },
+    {
+      "playlist_id": "CmXE6RQvjGih",
+      "target_count": 33,
+      "target_in_pool": 7,
+      "m7": {
+        "ndcg10": 0.5033242827953464,
+        "recall10": 0.12121212121212122,
+        "hit10": 1.0,
+        "artist_hits": 0
+      },
+      "artist_first": {
+        "ndcg10": 0.5033242827953464,
+        "recall10": 0.12121212121212122,
+        "hit10": 1.0,
+        "artist_hits": 0
+      },
+      "m8": {
+        "ndcg10": 0.39356081945565896,
+        "recall10": 0.12121212121212122,
+        "hit10": 1.0,
+        "artist_hits": 0
+      }
+    },
+    {
+      "playlist_id": "9ICxxh7wbirg",
+      "target_count": 29,
+      "target_in_pool": 11,
+      "m7": {
+        "ndcg10": 0.2940945979596688,
+        "recall10": 0.13793103448275862,
+        "hit10": 1.0,
+        "artist_hits": 0
+      },
+      "artist_first": {
+        "ndcg10": 0.2940945979596688,
+        "recall10": 0.13793103448275862,
+        "hit10": 1.0,
+        "artist_hits": 0
+      },
+      "m8": {
+        "ndcg10": 0.2940945979596688,
+        "recall10": 0.13793103448275862,
+        "hit10": 1.0,
+        "artist_hits": 0
+      }
+    },
+    {
+      "playlist_id": "uQJlPfdxJAHk",
+      "target_count": 3,
+      "target_in_pool": 2,
+      "m7": {
+        "ndcg10": 0.1480409554829326,
+        "recall10": 0.3333333333333333,
+        "hit10": 1.0,
+        "artist_hits": 1
+      },
+      "artist_first": {
+        "ndcg10": 0.7653606369886217,
+        "recall10": 0.6666666666666666,
+        "hit10": 1.0,
+        "artist_hits": 2
+      },
+      "m8": {
+        "ndcg10": 0.1480409554829326,
+        "recall10": 0.3333333333333333,
+        "hit10": 1.0,
+        "artist_hits": 1
+      }
+    },
+    {
+      "playlist_id": "tgNxFJo28U1B",
+      "target_count": 12,
+      "target_in_pool": 11,
+      "m7": {
+        "ndcg10": 0.857980942822373,
+        "recall10": 0.6666666666666666,
+        "hit10": 1.0,
+        "artist_hits": 8
+      },
+      "artist_first": {
+        "ndcg10": 0.9363792118010483,
+        "recall10": 0.75,
+        "hit10": 1.0,
+        "artist_hits": 10
+      },
+      "m8": {
+        "ndcg10": 0.933745776545611,
+        "recall10": 0.75,
+        "hit10": 1.0,
+        "artist_hits": 9
+      }
+    },
+    {
+      "playlist_id": "7GSMFMUuuCCC",
+      "target_count": 42,
+      "target_in_pool": 1,
+      "m7": {
+        "ndcg10": 0.0,
+        "recall10": 0.0,
+        "hit10": 0.0,
+        "artist_hits": 4
+      },
+      "artist_first": {
+        "ndcg10": 0.07336392209936005,
+        "recall10": 0.023809523809523808,
+        "hit10": 1.0,
+        "artist_hits": 8
+      },
+      "m8": {
+        "ndcg10": 0.06943122193677727,
+        "recall10": 0.023809523809523808,
+        "hit10": 1.0,
+        "artist_hits": 8
+      }
+    },
+    {
+      "playlist_id": "e4I75PBMdTse",
+      "target_count": 1,
+      "target_in_pool": 1,
+      "m7": {
+        "ndcg10": 0.2890648263178879,
+        "recall10": 1.0,
+        "hit10": 1.0,
+        "artist_hits": 1
+      },
+      "artist_first": {
+        "ndcg10": 0.2890648263178879,
+        "recall10": 1.0,
+        "hit10": 1.0,
+        "artist_hits": 1
+      },
+      "m8": {
+        "ndcg10": 0.2890648263178879,
+        "recall10": 1.0,
+        "hit10": 1.0,
+        "artist_hits": 1
+      }
+    },
+    {
+      "playlist_id": "JC5CPL5opndn",
+      "target_count": 26,
+      "target_in_pool": 3,
+      "m7": {
+        "ndcg10": 0.07839826897867533,
+        "recall10": 0.038461538461538464,
+        "hit10": 1.0,
+        "artist_hits": 2
+      },
+      "artist_first": {
+        "ndcg10": 0.06943122193677727,
+        "recall10": 0.038461538461538464,
+        "hit10": 1.0,
+        "artist_hits": 3
+      },
+      "m8": {
+        "ndcg10": 0.07839826897867533,
+        "recall10": 0.038461538461538464,
+        "hit10": 1.0,
+        "artist_hits": 2
+      }
+    },
+    {
+      "playlist_id": "nRd3kylIOPFM",
+      "target_count": 27,
+      "target_in_pool": 5,
+      "m7": {
+        "ndcg10": 0.4936790360674166,
+        "recall10": 0.14814814814814814,
+        "hit10": 1.0,
+        "artist_hits": 6
+      },
+      "artist_first": {
+        "ndcg10": 0.23992089480238082,
+        "recall10": 0.1111111111111111,
+        "hit10": 1.0,
+        "artist_hits": 8
+      },
+      "m8": {
+        "ndcg10": 0.3683756341388872,
+        "recall10": 0.14814814814814814,
+        "hit10": 1.0,
+        "artist_hits": 6
+      }
+    },
+    {
+      "playlist_id": "qJZv2zZjrzQR",
+      "target_count": 6,
+      "target_in_pool": 4,
+      "m7": {
+        "ndcg10": 0.2943419908374364,
+        "recall10": 0.5,
+        "hit10": 1.0,
+        "artist_hits": 3
+      },
+      "artist_first": {
+        "ndcg10": 0.7618870795651186,
+        "recall10": 0.6666666666666666,
+        "hit10": 1.0,
+        "artist_hits": 5
+      },
+      "m8": {
+        "ndcg10": 0.0,
+        "recall10": 0.0,
+        "hit10": 0.0,
+        "artist_hits": 1
+      }
+    },
+    {
+      "playlist_id": "wioaHl4fopm",
+      "target_count": 15,
+      "target_in_pool": 15,
+      "m7": {
+        "ndcg10": 1.0,
+        "recall10": 0.6666666666666666,
+        "hit10": 1.0,
+        "artist_hits": 10
+      },
+      "artist_first": {
+        "ndcg10": 1.0,
+        "recall10": 0.6666666666666666,
+        "hit10": 1.0,
+        "artist_hits": 10
+      },
+      "m8": {
+        "ndcg10": 1.0,
+        "recall10": 0.6666666666666666,
+        "hit10": 1.0,
+        "artist_hits": 10
+      }
+    },
+    {
+      "playlist_id": "Z3nXw1ZGnx8m",
+      "target_count": 24,
+      "target_in_pool": 6,
+      "m7": {
+        "ndcg10": 0.3787833386759354,
+        "recall10": 0.16666666666666666,
+        "hit10": 1.0,
+        "artist_hits": 2
+      },
+      "artist_first": {
+        "ndcg10": 0.3787833386759354,
+        "recall10": 0.16666666666666666,
+        "hit10": 1.0,
+        "artist_hits": 2
+      },
+      "m8": {
+        "ndcg10": 0.3787833386759354,
+        "recall10": 0.16666666666666666,
+        "hit10": 1.0,
+        "artist_hits": 2
+      }
+    },
+    {
+      "playlist_id": "KhvogYAX28Qu",
+      "target_count": 53,
+      "target_in_pool": 1,
+      "m7": {
+        "ndcg10": 0.0,
+        "recall10": 0.0,
+        "hit10": 0.0,
+        "artist_hits": 0
+      },
+      "artist_first": {
+        "ndcg10": 0.0,
+        "recall10": 0.0,
+        "hit10": 0.0,
+        "artist_hits": 0
+      },
+      "m8": {
+        "ndcg10": 0.06362078819895171,
+        "recall10": 0.018867924528301886,
+        "hit10": 1.0,
+        "artist_hits": 0
+      }
+    },
+    {
+      "playlist_id": "cgdWOjOO2E0d",
+      "target_count": 1,
+      "target_in_pool": 0,
+      "m7": {
+        "ndcg10": 0.0,
+        "recall10": 0.0,
+        "hit10": 0.0,
+        "artist_hits": 0
+      },
+      "artist_first": {
+        "ndcg10": 0.0,
+        "recall10": 0.0,
+        "hit10": 0.0,
+        "artist_hits": 0
+      },
+      "m8": {
+        "ndcg10": 0.0,
+        "recall10": 0.0,
+        "hit10": 0.0,
+        "artist_hits": 0
+      }
+    }
+  ]
+}
