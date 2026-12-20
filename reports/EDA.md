@@ -34,7 +34,7 @@ Vector 1.024 chiều gồm emotion cho 30.633 bài, summary cho 2.193 bài và B
 
 Đối chiếu 100 sitemap playlist chính thức của Zing với 12.252 mã trong bản chụp trước. Trong 12.262 liên kết hiện tại có 23 mã mới. Đã đọc cả trang web và di động. Sau ánh xạ vào danh mục V6, 21 playlist khớp 0 bài, meChill khớp 1 và HepiHepi khớp 3. Không có playlist đủ 3 bài đầu vào và ít nhất 1 đáp án. Chưa thể đo cold-start hoặc độ đa dạng trên test độc lập. Giữ nguyên 158 truy vấn nội bộ.
 
-Xem [kết quả từng playlist](../source/external/audit.jsonl). Chạy `python -B scripts/external.py` để kiểm tra lại bản chụp. Thêm `--refresh` để kiểm tra mã mới so với bản chụp đã lưu. Kết quả tạm trong `.work/`. Mã được đối chiếu với bản chụp cũ và nguồn đã dùng. Kiểm tra Jaccard trên bài đã ánh xạ với cả ba tập và các playlist mới được giữ, loại từ 0,9. Chỉ dùng các trang công khai. Tập rỗng chưa đủ điều kiện đánh giá.
+Xem [kết quả từng playlist](../source/external/audit.jsonl). Chạy `python -B scripts/collection/external.py` để kiểm tra lại bản chụp. Thêm `--refresh` để kiểm tra mã mới so với bản chụp đã lưu. Kết quả tạm trong `.work/`. Mã được đối chiếu với bản chụp cũ và nguồn đã dùng. Kiểm tra Jaccard trên bài đã ánh xạ với cả ba tập và các playlist mới được giữ, loại từ 0,9. Chỉ dùng các trang công khai. Tập rỗng chưa đủ điều kiện đánh giá.
 
 ## Rà soát bổ sung trên V6
 
@@ -46,14 +46,14 @@ Chạy `python -B scripts/audit.py`. Thêm `--huan` khi máy có commit 6ec3503 
 - **Độ đa dạng.** 63/158 playlist test có tên bắt đầu bằng “Những Bài Hát Hay Nhất Của”. 2.876 lượt đích gồm 2.158 bài và 1.111 tên nghệ sĩ sau khi tách dấu phẩy, bỏ khoảng trắng, chuẩn hóa hoa thường và loại tên tập thể chung. Có 799 lượt đích trùng ít nhất một nghệ sĩ với đầu vào. 129/158 truy vấn thiếu vector lời ở cả ba bài đầu vào.
 ## Metadata sau đối chiếu
 
-- Khôi phục 8.129/8.132 thời lượng theo mã Zing, gồm [2.307 từ playlist](duration_candidates.csv) và 5.822 từ trang bài hát. Còn ZW7WD60Z và Z8DU7BWO chuyển hướng về trang chủ, Z67OZ60D trả thời lượng bằng 0. Cả ba để trống thời lượng và hai liên kết hỏng đã được bỏ.
+- Khôi phục 8.129/8.132 thời lượng theo mã Zing, gồm [2.307 từ playlist](review/duration_candidates.csv) và 5.822 từ trang bài hát. Còn ZW7WD60Z và Z8DU7BWO chuyển hướng về trang chủ, Z67OZ60D trả thời lượng bằng 0. Cả ba để trống thời lượng và hai liên kết hỏng đã được bỏ.
 - Dựng 1.739 URL YouTube bằng ID video khớp tiêu đề và mã kênh trong Dataset/data/raw_metadata.csv của Huấn tại 6ec3503. Chưa kiểm tra khả năng phát từng video. 229 bản thu cục bộ không có URL xác thực.
-- [38 bài thiếu nghệ sĩ](artist_review.csv) giữ trống tên. 36 gợi ý lấy từ matched_artist khi tên bài trùng sau chuẩn hóa trong tracks_with_lyrics_cleaned.csv của Huấn. Chưa xác minh người thể hiện bản thu.
-- [173 nhóm cùng tên và nghệ sĩ](duplicate_review.csv) gồm 353 mã bài. 104 nhóm chênh tối đa 2 giây, 69 nhóm chênh nhiều hơn. Giữ từng ID vì thời lượng chưa xác định được hai bản ghi có cùng âm thanh hay không.
+- [38 bài thiếu nghệ sĩ](review/artist_review.csv) giữ trống tên. 36 gợi ý lấy từ matched_artist khi tên bài trùng sau chuẩn hóa trong tracks_with_lyrics_cleaned.csv của Huấn. Chưa xác minh người thể hiện bản thu.
+- [173 nhóm cùng tên và nghệ sĩ](review/duplicate_review.csv) gồm 353 mã bài. 104 nhóm chênh tối đa 2 giây, 69 nhóm chênh nhiều hơn. Giữ từng ID vì thời lượng chưa xác định được hai bản ghi có cùng âm thanh hay không.
 
 ## Đặc trưng âm thanh
 
-File có 7.965 dòng, 7.927 thành công và 38 lỗi. Đối chiếu mã trang chuẩn của Zing với danh mục và bảng bí danh. Giữ 4.880 bài (15,93%). Loại 3.027 bài ngoài danh mục, 11 mã chưa xác định được, 8 bản chênh thời lượng trên 3 giây và 1 bản khác tiêu đề. Xem [các dòng bị loại](audio_excluded.csv).
+File có 7.965 dòng, 7.927 thành công và 38 lỗi. Đối chiếu mã trang chuẩn của Zing với danh mục và bảng bí danh. Giữ 4.880 bài (15,93%). Loại 3.027 bài ngoài danh mục, 11 mã chưa xác định được, 8 bản chênh thời lượng trên 3 giây và 1 bản khác tiêu đề. Xem [các dòng bị loại](review/audio_excluded.csv).
 
 Dữ liệu 22.050 Hz gồm tempo, 12 chroma, 13 MFCC, spectral centroid và zero crossing rate. Ước lượng trung bình và độ lệch chuẩn trên 4.659 bài có audio và tương tác train Full. Chuẩn hóa từng cột, sau đó chuẩn hóa L2 từng hàng. Bài thiếu dùng mask False.
 
@@ -62,10 +62,10 @@ Dữ liệu 22.050 Hz gồm tempo, 12 chroma, 13 MFCC, spectral centroid và zer
 | Validation | 184/341 | 312/1.023 | 2.785/7.349 |
 | Test | 109/158 | 200/474 | 1.554/2.876 |
 
-Dùng scripts/build.py để dựng lại từ source/audio.csv và data/processed/audio_ids.csv. Bản nguồn rút gọn chỉ giữ mã Zing, thông tin kỹ thuật và đặc trưng cho các bài khớp. Muốn nhập lại từ CSV gốc, chạy scripts/resolve_audio.py rồi scripts/import_audio.py với đường dẫn CSV làm đối số từ thư mục gốc, sau đó dựng và kiểm tra lại. Kết quả tra cứu trực tuyến có thể thay đổi.
+Dùng scripts/build.py để dựng lại từ source/audio.csv và data/processed/audio_ids.csv. Bản nguồn rút gọn chỉ giữ mã Zing, thông tin kỹ thuật và đặc trưng cho các bài khớp. Muốn nhập lại từ CSV gốc, chạy scripts/collection/resolve_audio.py rồi scripts/collection/import_audio.py với đường dẫn CSV làm đối số từ thư mục gốc, sau đó dựng và kiểm tra lại. Kết quả tra cứu trực tuyến có thể thay đổi.
 
 ## Thử nghiệm metadata theo bài hát
 
-Chuẩn hóa 2.748 dòng nghệ sĩ thay đổi cách viết, giữ nguyên cột gốc và 38 bài thiếu tên. Lấy 200 bài Zing ngẫu nhiên với seed 42 trong 28.663 bài có URL Zing. Sau kiểm tra ID và bỏ nhãn quốc gia Việt Nam, có 177 bài có nhãn thể loại hoặc chủ đề và 186 bài có năm công bố. Thêm 229 nhãn thể loại theo thư mục Huấn, tổng cộng 406 bài có genre. Chạy `python -B scripts/sample_metadata.py --apply` để áp dụng lại bản chụp source/metadata_sample.jsonl rồi chạy build và validate.
+Chuẩn hóa 2.748 dòng nghệ sĩ thay đổi cách viết, giữ nguyên cột gốc và 38 bài thiếu tên. Lấy 200 bài Zing ngẫu nhiên với seed 42 trong 28.663 bài có URL Zing. Sau kiểm tra ID và bỏ nhãn quốc gia Việt Nam, có 177 bài có nhãn thể loại hoặc chủ đề và 186 bài có năm công bố. Thêm 229 nhãn thể loại theo thư mục Huấn, tổng cộng 406 bài có genre. Chạy `python -B scripts/collection/metadata.py --apply` để áp dụng lại bản chụp source/metadata_sample.jsonl rồi chạy build và validate.
 
 Với phép kiểm tra Emotion trên 176 playlist validation, bootstrap 10.000 lần theo playlist cho khoảng 95% của chênh lệch cosine là [0,0087, 0,0250]. Khoảng này chỉ phản ánh mẫu cặp bài đã chọn, chưa xác minh cảm xúc bằng nhãn độc lập.

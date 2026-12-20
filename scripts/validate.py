@@ -104,9 +104,9 @@ def check(root):
     for group in groups_by_name.values():
         expected = group[0]["track_id"] if len(group) > 1 else ""
         assert all(r["duplicate_group"] == expected for r in group)
-    with (root / "reports/artist_review.csv").open(encoding="utf8", newline="") as f:
+    with (root / "reports/review/artist_review.csv").open(encoding="utf8", newline="") as f:
         assert {r["track_id"] for r in csv.DictReader(f)} == {r["track_id"] for r in tracks if not r["artist"]}
-    with (root / "reports/duplicate_review.csv").open(encoding="utf8", newline="") as f:
+    with (root / "reports/review/duplicate_review.csv").open(encoding="utf8", newline="") as f:
         assert {r["track_id"] for r in csv.DictReader(f)} == {r["track_id"] for r in tracks if r["duplicate_group"]}
     assert len(set(demo)) == len(demo) > 0 and sum(
         tracks[ix[i]]["language"] == "en" for i in demo
@@ -196,7 +196,7 @@ def check(root):
             assert a | b == (full & active if k else full)
     audit = list(
         csv.DictReader(
-            (root / "reports/review_191.csv").read_text(encoding="utf8").splitlines()
+            (root / "reports/review/review_191.csv").read_text(encoding="utf8").splitlines()
         )
     )
     assert len(audit) == len({t["track_id"] for t in audit}) == 191

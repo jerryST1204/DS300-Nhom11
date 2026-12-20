@@ -28,7 +28,7 @@ def fetch(row):
 if __name__ == "__main__":
     path = WORK / "durations.jsonl"
     done = {r["track_id"] for r in lines(path) if r["seconds"]}
-    with (ROOT / "reports/duration_candidates.csv").open(encoding="utf8") as f:
+    with (ROOT / "reports/review/duration_candidates.csv").open(encoding="utf8") as f:
         done.update(r["track_id"] for r in csv.DictReader(f))
     with (ROOT / "data/processed/tracks.csv").open(encoding="utf8") as f:
         todo = [r for r in csv.DictReader(f) if r["duration"] in ("", "0") and r["page_url"] and r["track_id"] not in done]

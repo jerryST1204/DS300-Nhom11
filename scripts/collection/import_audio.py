@@ -1,7 +1,7 @@
 import csv,json,sys,unicodedata
 from collections import Counter,defaultdict
 from pathlib import Path
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 from load_data import BASE,AUDIO_COLUMNS
 import numpy as np
 
@@ -47,4 +47,4 @@ ok=[r for r in rows if r["reason"]=="matched"]
 print(Counter(r["reason"] for r in rows))
 write(BASE/"processed/audio_ids.csv",["zing_song_id","canonical_id","track_id"],ok)
 write("source/audio.csv",["zing_song_id","status","duration_seconds","sample_rate",*AUDIO_COLUMNS],ok)
-write("reports/audio_excluded.csv",["zing_song_id","canonical_id","track_id","zing_title","reason"],[r for r in rows if r["reason"]!="matched"])
+write("reports/review/audio_excluded.csv",["zing_song_id","canonical_id","track_id","zing_title","reason"],[r for r in rows if r["reason"]!="matched"])

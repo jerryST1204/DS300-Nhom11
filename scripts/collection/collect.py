@@ -18,7 +18,7 @@ from urllib.robotparser import RobotFileParser
 
 import requests
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 WORK = ROOT / ".work"
 WORK.mkdir(exist_ok=True)
 LOCK = threading.Lock()

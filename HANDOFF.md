@@ -9,7 +9,7 @@
 Dùng Python 3.11 trở lên. Nếu đã có bản V6, vào thư mục dự án và chạy từ dòng cài thư viện. Khi clone mới, dùng các lệnh sau.
 
 ```sh
-git clone --branch tv1-data-v4 https://github.com/jerryST1204/DS300-Nhom11.git
+git clone --branch tv1-data https://github.com/jerryST1204/DS300-Nhom11.git
 cd DS300-Nhom11
 python -m pip install -r requirements.txt
 python -B scripts/validate.py
@@ -29,7 +29,7 @@ Kiểm tra hai dòng PASS và kích thước train Full `(3285, 30633)`. Lưu m�
 
 TV1 giữ nguyên `track_id`, `song_id`, thứ tự 30.633 bài, ma trận tương tác, các tập chia, truy vấn, embedding hiện có và giao diện `load_data.py`. Bản bàn giao ban đầu có 406 bài có thể loại và 186 bài có năm công bố. Mood chưa có trong dữ liệu bàn giao.
 
-**Khi TV1 thông báo đã cập nhật**, lưu các thay đổi đang làm trên nhánh riêng rồi chạy `git fetch origin`, xem `git diff HEAD...origin/tv1-data-v4 --stat` và dùng `git merge origin/tv1-data-v4` để nhận bản cập nhật. Chạy lại kiểm tra, ghi mã commit mới. Mô hình chỉ dùng ma trận tương tác có thể giữ nguyên khi tập chia không đổi. Mô hình dùng trường vừa cập nhật cần dựng lại đặc trưng và đánh giá lại trên validation trước khi chốt.
+**Khi TV1 thông báo đã cập nhật**, lưu các thay đổi đang làm trên nhánh riêng rồi chạy `git fetch origin`, xem `git diff HEAD...origin/tv1-data --stat` và dùng `git merge origin/tv1-data` để nhận bản cập nhật. Chạy lại kiểm tra, ghi mã commit mới. Mô hình chỉ dùng ma trận tương tác có thể giữ nguyên khi tập chia không đổi. Mô hình dùng trường vừa cập nhật cần dựng lại đặc trưng và đánh giá lại trên validation trước khi chốt.
 
 ## 3. Lộ trình đề xuất cho TV2
 
