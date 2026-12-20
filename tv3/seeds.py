@@ -80,7 +80,7 @@ class SeedFinder:
             return q
         if q["titles"] or q["intent"] not in ("recommend", "clarify") or q["conflicts"]:
             return q
-        if q["soft_preferences"] or q["hard_constraints"] or q["similar_artists"]:
+        if q["hard_constraints"] or q["similar_artists"] or q["soft_preferences"].get("context"):
             return q
         key = words(raw)
         # A title and artist written without "của" may share words with genres.

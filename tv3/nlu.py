@@ -35,7 +35,7 @@ YEAR = r"(?:19|20)\d{2}"
 TOKEN = re.compile(
     rf"\b(?:(?:tu )?(?:nam )?{YEAR} (?:den|toi) (?:nam )?{YEAR}|"
     rf"(?:sau|truoc|tu|den|nam) (?:nam )?{YEAR}(?: tro (?:di|ve truoc))?|"
-    r"khong chi|khong phai|khong loi|khong muon nghe|khong thich|khong|dung|loai tru|loai bo|bo qua|bo|tranh|"
+    r"khong chi|khong phai|khong loi|khong muon nghe|khong thich|khong|dung|loai tru|loai bo|loai bai|loai ca si|loai nghe si|bo qua|bo|tranh|"
     r"uu tien|ngoai tru|neu co the|bat buoc|chi|nhung|thay bang|giong|tuong tu|"
     r"artisttoken\d+|" + "|".join(sorted(ALIASES, key=len, reverse=True)) + r")\b|[,;!?]"
 )

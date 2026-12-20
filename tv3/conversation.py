@@ -100,6 +100,10 @@ class Conversation:
         explicit = q.get("seed_id") or q["titles"]
         if not explicit and q["intent"] == "clarify":
             return self.output("clarify", "Bạn có thể nói rõ tên bài hoặc nghệ sĩ không?")
+        if (not explicit and not self.seeds and not hard and not similar
+                and set(soft) == {"mood"} and not re.search(r"\b(nhac|nghe|bai|goi y)\b", key)):
+            self.soft = soft
+            return self.output("clarify", "Bạn muốn nghe thể loại hoặc nghệ sĩ nào?")
         if q["intent"] == "more" and not self.seeds:
             if self.pending:
                 return self.output("confirm", "Bạn chọn bài mẫu nào?")
