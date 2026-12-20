@@ -120,6 +120,22 @@ def check(root):
             assert np.allclose(norms, masks[name][j : j + 512].astype(float), atol=1e-5)
     catalog, aligned, available = load_catalog()
     lookup = song_index(catalog)
+    from sklearn.preprocessing import StandardScaler, normalize
+    from load_data import load_audio
+    raw, mask = load_audio(root / "source/audio.csv", lookup, len(ids))
+    train = load_npz(base / "splits/full/train.npz")
+    scaler = StandardScaler().fit(raw[mask & (train.getnnz(0) > 0)].astype(float))
+    expected_audio = normalize(scaler.transform(raw[mask].astype(float)))
+    assert aligned["audio"].shape == (len(ids), 28)
+    assert np.array_equal(mask, available["audio"])
+    assert not aligned["audio"][~mask].any()
+    assert np.allclose(aligned["audio"][mask], expected_audio, atol=1e-6)
+    with (p / "audio_ids.csv").open(encoding="utf8", newline="") as f:
+        audio_rows = list(csv.DictReader(f))
+    assert len(audio_rows) == mask.sum()
+    for row in audio_rows:
+        i = ix[row["track_id"]]
+        assert mask[i] and lookup[row["zing_song_id"]] == lookup[row["canonical_id"]] == i
     assert catalog == tracks
     with (p / "id_map.csv").open(encoding="utf8", newline="") as f:
         for i, (row, track) in enumerate(zip(csv.DictReader(f), tracks, strict=True)):

@@ -39,6 +39,6 @@ Thời lượng tính bằng giây. Ô trống là thiếu thông tin. Xem durat
 
 Mỗi dòng trong `data/processed/id_map.csv` ứng với một song_id. Hàm `song_index(tracks)` nhận mã chính, mã Huấn và mã Zing cũ trong aliases.csv. Giữ nguyên phân biệt chữ hoa và chữ thường. Dùng cùng chỉ số i cho tracks[i], vectors[k][i], masks[k][i] và cột train[:, i]. Giá trị mask False biểu thị thiếu đặc trưng. Không dùng hàng 0 như dữ liệu thật.
 
-Khi có file của Huấn, gọi `load_catalog(audio_csv="SongFeatures.csv")`. Chỉ nạp hàng success có mã khớp. Kiểm tra `masks["audio"].sum()` để biết độ phủ. Thứ tự 28 cột nằm trong AUDIO_COLUMNS. Đây là giá trị thô, chỉ học chuẩn hóa từ bài có âm thanh trong train. Hiện chưa có file âm thanh này trong Git.
+Gọi `load_catalog()` để nhận `vectors["audio"]` kích thước 30.633 × 28. Chỉ dùng hàng i khi `masks["audio"][i]` là True. Các cột theo AUDIO_COLUMNS đã chuẩn hóa theo train Full rồi chuẩn hóa L2. Khi không có audio ở đầu vào hoặc ứng viên, bỏ thành phần này và chuẩn hóa lại trọng số các thành phần còn dùng được. Giữ đủ 158 truy vấn test. Tham số audio_csv chỉ dành cho đọc giá trị thô theo mã đã biết, không dùng thay cho bản đã chuẩn hóa khi thực nghiệm.
 
 237 bài có cả hai mã. 1.968 bài riêng của Huấn vẫn có thể được gợi ý bằng nội dung, chưa có tương tác train. Không ghép thêm theo tên bài hoặc tự tạo lượt nghe.

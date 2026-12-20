@@ -72,6 +72,11 @@ def song_index(tracks):
             key, i = row["original_id"], lookup[row["canonical_id"]]
             if lookup.setdefault(key, i) != i:
                 raise ValueError(f"Ambiguous alias {key}")
+    with (BASE / "processed/audio_ids.csv").open(encoding="utf8", newline="") as f:
+        for row in csv.DictReader(f):
+            key, i = row["zing_song_id"], lookup[row["track_id"]]
+            if lookup.setdefault(key, i) != i:
+                raise ValueError(f"Ambiguous audio ID {key}")
     return lookup
 
 
@@ -123,7 +128,10 @@ def load_catalog(audio_csv=None):
     vectors["lyrics"][rows] = lyrics
     masks["lyrics"] = np.zeros(len(tracks), dtype=bool)
     masks["lyrics"][rows] = True
-    if audio_csv is not None:
+    if audio_csv is None:
+        vectors["audio"] = np.load(root / "audio.npy", mmap_mode="r")
+        masks["audio"] = np.load(root / "audio_mask.npy")
+    else:
         vectors["audio"], masks["audio"] = load_audio(audio_csv, lookup, len(tracks))
     return tracks, vectors, masks
 

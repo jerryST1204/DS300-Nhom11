@@ -3,6 +3,7 @@ import csv
 import hashlib
 import json
 import random
+import sys
 from pathlib import Path
 
 import numpy as np
@@ -10,6 +11,8 @@ from scipy.sparse import csr_matrix, save_npz
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
+sys.path.insert(0, str(ROOT))
+from load_data import load_audio, song_index
 
 
 def dump(path, value):
@@ -95,6 +98,19 @@ def main():
         stats[name] = counts
     dump(DATA / "splits/kcore/selected.json", {"k": 2, "criterion": "Preset least restrictive core"})
     dump(ROOT / "reports/stats.json", stats)
+    audio, mask = load_audio(ROOT / "source/audio.csv", song_index(tracks), len(ids))
+    fit = audio[mask & (train.getnnz(0) > 0)].astype(np.float64)
+    if not len(fit):
+        raise ValueError("No train audio")
+    scale = fit.std(axis=0)
+    scale[scale == 0] = 1
+    scaled = (audio[mask] - fit.mean(axis=0)) / scale
+    norms = np.linalg.norm(scaled, axis=1, keepdims=True)
+    if not np.all(norms > 0):
+        raise ValueError("Invalid standardized audio")
+    audio[mask] = scaled / norms
+    np.save(DATA / "embeddings/audio.npy", audio)
+    np.save(DATA / "embeddings/audio_mask.npy", mask)
     hashes = {}
     for p in sorted(DATA.rglob("*")):
         if p.is_file() and p != DATA / "manifest.json":

@@ -2,6 +2,8 @@
   "version": 6,
   "catalog": 30633,
   "sha256": {
+    "data/embeddings/audio.npy": "6210e80d0912a08d16cbd43845dfbfadc2a224c2734bbcb295ee9bd8ed3e9399",
+    "data/embeddings/audio_mask.npy": "6bd2fc60a096b098a1d5a27c80947206f7600c126eadfd42cfc70a886f8406f1",
     "data/embeddings/emotion.000.npy": "364a906cbae6ae80c656c2bc700984bd4dd5bd4191bc9f51399a5b8166c85516",
     "data/embeddings/emotion.001.npy": "d96418402d59f30173ca6bfc4a51f8558136970f9d11aef7352ec8ae9181c9c5",
     "data/embeddings/emotion.002.npy": "782d9442511e381b94779a027412d4d38bb89aa7ce5d9eceb98aacac121f192c",
@@ -12,6 +14,7 @@
     "data/embeddings/summary.001.npy": "21bc16adc2606884034ae44c4365269ef19b728b6edce80f637a3e901012e4ed",
     "data/embeddings/summary.002.npy": "bc77c1946fb626efb05696093abb864b04817f7ee2c7c0d8beeae24bab21215b",
     "data/processed/aliases.csv": "5a67a559613dbbe7ed25b3426e39055427f202d54d603bd84643a6f6013d85b9",
+    "data/processed/audio_ids.csv": "4847699a7b83759cb6e6e505000fbb7c0e2300a5981bd58731613cd29ff6ede9",
     "data/processed/demo_90_10.json": "4a3210e54a05d56de25980d8a51b3ed3bfb0967c3f93841ed995cd75cb96a70a",
     "data/processed/demo_tracks.csv": "4eacc4f2a2a260bba82ea50060aed8152cffef4a0a6b5252ab5b291b083381fb",
     "data/processed/id_map.csv": "d6ad865e4248da957d706f26883364e7811176948e7b1460006eca6cefaf93f6",

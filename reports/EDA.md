@@ -42,7 +42,7 @@ Chạy `python -B scripts/audit.py`. Thêm `--huan` khi máy có commit 6ec3503 
 
 - **Emotion.** Có 30.463 vector phân biệt trên 30.633 bài. Trong 2.205 mã đối chiếu được với Huấn, 2.193 vector Summary khác 0 khớp bản gốc. Không vector Emotion nào trong mẫu khớp từng phần tử với bản gốc ở dung sai kiểm tra, dù cosine trung vị đạt 0,973. Chưa xác định được chính xác quy trình tạo Emotion V6. Mã nguồn Huấn dùng cả tiêu đề, nghệ sĩ, thể loại và phần cảm xúc nếu có.
 - **Kiểm tra trên validation.** Với 176 playlist có cặp bài khác nghệ sĩ, chọn một cặp mỗi playlist bằng seed 42. Cosine Emotion trung bình đạt 0,5804 trong cùng playlist và 0,5635 khi ghép bài đầu với bài Zing ngoài playlist khác nghệ sĩ. Chênh lệch 0,0169 chỉ mô tả đồng xuất hiện, chưa xác nhận độ chính xác cảm xúc.
-- **Âm thanh.** Chưa tìm thấy SongFeatures.csv hoặc bảng đủ 28 cột âm thanh trong các CSV cục bộ đã rà và nhánh Huấn. Chưa xác nhận khả năng ghép ID. Không tính Emotion là đặc trưng trích từ tín hiệu âm thanh.
+- **Âm thanh.** Đã tích hợp 28 đặc trưng tín hiệu từ SongFeatures.csv. Xem thống kê bên dưới.
 - **Độ đa dạng.** 63/158 playlist test có tên bắt đầu bằng “Những Bài Hát Hay Nhất Của”. 2.876 lượt đích gồm 2.158 bài và 1.111 tên nghệ sĩ sau khi tách dấu phẩy, bỏ khoảng trắng, chuẩn hóa hoa thường và loại tên tập thể chung. Có 799 lượt đích trùng ít nhất một nghệ sĩ với đầu vào. 129/158 truy vấn thiếu vector lời ở cả ba bài đầu vào.
 ## Metadata sau đối chiếu
 
@@ -50,3 +50,16 @@ Chạy `python -B scripts/audit.py`. Thêm `--huan` khi máy có commit 6ec3503 
 - Dựng 1.739 URL YouTube bằng ID video khớp tiêu đề và mã kênh trong Dataset/data/raw_metadata.csv của Huấn tại 6ec3503. Chưa kiểm tra khả năng phát từng video. 229 bản thu cục bộ không có URL xác thực.
 - [38 bài thiếu nghệ sĩ](artist_review.csv) giữ trống tên. 36 gợi ý lấy từ matched_artist khi tên bài trùng sau chuẩn hóa trong tracks_with_lyrics_cleaned.csv của Huấn. Chưa xác minh người thể hiện bản thu.
 - [173 nhóm cùng tên và nghệ sĩ](duplicate_review.csv) gồm 353 mã bài. 104 nhóm chênh tối đa 2 giây, 69 nhóm chênh nhiều hơn. Giữ từng ID vì thời lượng chưa xác định được hai bản ghi có cùng âm thanh hay không.
+
+## Đặc trưng âm thanh
+
+File có 7.965 dòng, 7.927 thành công và 38 lỗi. Đối chiếu mã trang chuẩn của Zing với danh mục và bảng bí danh. Giữ 4.880 bài (15,93%). Loại 3.027 bài ngoài danh mục, 11 mã chưa xác định được, 8 bản chênh thời lượng trên 3 giây và 1 bản khác tiêu đề. Xem [các dòng bị loại](audio_excluded.csv).
+
+Dữ liệu 22.050 Hz gồm tempo, 12 chroma, 13 MFCC, spectral centroid và zero crossing rate. Ước lượng trung bình và độ lệch chuẩn trên 4.659 bài có audio và tương tác train Full. Chuẩn hóa từng cột, sau đó chuẩn hóa L2 từng hàng. Bài thiếu dùng mask False.
+
+| Tập | Truy vấn có audio đầu vào | Lượt đầu vào có audio | Lượt đáp án có audio |
+|---|---:|---:|---:|
+| Validation | 184/341 | 312/1.023 | 2.785/7.349 |
+| Test | 109/158 | 200/474 | 1.554/2.876 |
+
+Dùng scripts/build.py để dựng lại từ source/audio.csv và data/processed/audio_ids.csv. Bản nguồn rút gọn chỉ giữ mã Zing, thông tin kỹ thuật và đặc trưng cho các bài khớp. Muốn nhập lại từ CSV gốc, chạy scripts/resolve_audio.py rồi scripts/import_audio.py với đường dẫn CSV làm đối số từ thư mục gốc, sau đó dựng và kiểm tra lại. Kết quả tra cứu trực tuyến có thể thay đổi.
