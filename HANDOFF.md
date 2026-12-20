@@ -1,23 +1,26 @@
-# Bàn giao TV1
+# Bàn giao TV1 · V6
 
-## Bổ sung V5
+Dùng duy nhất `load_data.py`. Huấn luyện lại từ đầu vì các playlist đã được chia lại. Không ghép ma trận hay mô hình đã huấn luyện từ phiên bản trước.
 
-Đọc [kết quả V5](reports/V5.md). Train Full V5 có thêm 290 playlist. Test mới chỉ có một truy vấn một bài đầu vào, chưa đủ để đánh giá mô hình. Giữ giới hạn này khi báo cáo.
+```python
+from load_data import load_catalog, load_split, load_lyrics
 
-TV2 dùng `load_v5()` trong `load_v5.py` để đọc train và test bổ sung. Validation vẫn lấy từ V4. `load_lyrics()` trả mã bài và vector lời BGE-M3 1.024 chiều cho 341 bài. Chạy `python -B scripts/validate_v5.py` để kiểm tra.
+tracks, vectors, masks = load_catalog()
+matrices, playlist_ids, queries = load_split()
+train = matrices["train"]
+validation = [q for q in queries if q["split"] == "val"]
+test = [q for q in queries if q["split"] == "test"]
+song_id = {r["track_id"]: i for i, r in enumerate(tracks)}
+lyric_ids, lyrics = load_lyrics()
+lyric_row = {t: j for j, t in enumerate(lyric_ids)}
+```
 
-## Dữ liệu hiện hành
+Mỗi hàng ma trận tương ứng một mã trong `playlist_ids[split]`. Cột theo `song_id`. Mỗi ô 1 biểu thị bài có mặt trong playlist. Chỉ dùng train để tính độ phổ biến, đồng xuất hiện và học mô hình. Chọn tham số trên validation rồi khóa trước khi đánh giá test.
 
-Danh mục 30.633 bài, 3.799 playlist và 90.071 cặp. Singleton 47,92% trên 28.665 bài có tương tác. Cold-start 28,27% trên cùng 5.054 lượt đích test V2. Phạm vi và giới hạn chọn nguồn được ghi trong [báo cáo](reports/EDA.md).
+Với mỗi truy vấn, đưa `seed_ids` vào mô hình, loại `excluded_ids` khỏi danh sách gợi ý rồi so với `target_ids`. Các mã trên đều là chuỗi `track_id`. Ma trận val và test chứa cả đáp án. Không dùng toàn bộ hàng làm đầu vào.
 
-## TV2
+Full dùng chung để so sánh các mô hình. `load_split("warm")` và `load_split(2)`, `load_split(3)`, `load_split(5)` dùng cho phân tích bổ sung. `"selected"` trỏ tới k=2 đặt trước. Báo cáo số truy vấn và số lượt đích giữ được theo [EDA](reports/EDA.md).
 
-Cài `python -m pip install -r requirements.txt`. Chạy `python -B scripts/validate.py` và `python -B scripts/validate_warm.py`. Dùng `load_catalog()` và `load_split()` trong `load_v2.py`. Full là tập đánh giá chính. `load_split('warm')` dành cho lọc cộng tác trên bài có ít nhất hai playlist train. Báo cáo độ phủ khi dùng Warm. Chỉ huấn luyện trên train.
+Tra `vectors["emotion"][i]` và `vectors["summary"][i]` bằng chỉ số bài i sau khi kiểm tra mask tương ứng. Với lời bài hát dùng `lyrics[lyric_row[t]]` khi mã bài t có trong từ điển. `masks["lyrics"]` theo thứ tự danh mục. Bài thiếu vector cần dùng đặc trưng khác. Các loại vector có cùng số chiều nhưng chưa được căn chỉnh để so trực tiếp.
 
-## TV3
-
-Dùng `data/processed/tracks.csv` để tra thông tin và `page_url` khi có. Vector và cột ma trận theo `song_id`. Kiểm tra masks trước khi dùng vector summary. Dùng kết quả TV2 cho demo.
-
-## Giới hạn
-
-Playlist là ngữ cảnh biên tập. Nhãn ngôn ngữ có phần suy đoán. Cách chọn nguồn ban đầu dùng thống kê tổng hợp V2, nên kết quả test mang tính chẩn đoán.
+Thông tin hiển thị lấy từ tracks và page_url nếu có. Dùng demo_90_10.json cho danh sách demo. Khi cần nhãn đã rà, nối language_review.csv theo track_id và đọc review_language. Bài ngoài bảng chưa qua đợt rà này.

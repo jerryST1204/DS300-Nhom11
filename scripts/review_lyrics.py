@@ -11,7 +11,7 @@ import requests
 from bs4 import BeautifulSoup
 from scipy.sparse import load_npz
 
-from collect_v5 import ROOT, WORK, get, write_lines
+from collect import ROOT, WORK, get, write_lines
 
 VI = re.compile("[ăâđêôơưàáảãạấầẩẫậắằẳẵặèéẻẽẹếềểễệìíỉĩịòóỏõọốồổỗộớờởỡợùúủũụứừửữựỳýỷỹỵ]", re.I)
 EN = set("the and you your i my we me to of in is are was with for that this love when if will would but it not be on".split())
@@ -88,7 +88,7 @@ def main():
             text = ""
         if row["words"] >= 40:
             batch.append((row, text[:6000]))
-            if len(batch) >= 16:
+            if len(batch) >= 4:
                 flush()
         else:
             with evidence_path.open("a", encoding="utf8") as f:

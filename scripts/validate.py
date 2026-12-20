@@ -9,7 +9,46 @@ from pathlib import Path
 import numpy as np
 from scipy.sparse import load_npz
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from load_v2 import load_vectors
+from load_data import load_vectors, load_split, load_lyrics
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def check_holdout(ids):
+    matrices, mapping, queries = load_split()
+    source = ROOT / "source/holdout"
+    plan = json.loads((source / "plan.json").read_text())
+    reserved = {Path(u).stem for u in plan["test_urls"]}
+    assert reserved == set(json.loads((source / "test_done.json").read_text()))
+    raw = [json.loads(s) for s in (source / "test.jsonl").read_text(encoding="utf8").splitlines()]
+    reserved.update(r["playlist_id"] for r in raw)
+    assert not reserved.intersection(mapping["train"] + mapping["val"])
+    assert set(mapping["test"]) <= {r["playlist_id"] for r in raw}
+    groups = {}
+    for split, labels in mapping.items():
+        mat = matrices[split]
+        assert mat.shape == (len(labels), len(ids)) and (mat.data == 1).all()
+        for i, pid in enumerate(labels):
+            assert pid not in groups
+            songs = {ids[j] for j in mat[i].indices}
+            assert len(songs) >= (2 if split == "train" else 4)
+            for other in groups.values():
+                overlap = len(songs & other)
+                assert overlap < .9 * (len(songs) + len(other) - overlap)
+            groups[pid] = songs
+    assert sorted(q["playlist_id"] for q in queries) == sorted(mapping["val"] + mapping["test"])
+    for q in queries:
+        assert q["playlist_id"] in mapping[q["split"]]
+        seeds, targets = set(q["seed_ids"]), set(q["target_ids"])
+        assert len(seeds) == 3 and targets and not seeds & targets
+        assert seeds == set(q["excluded_ids"])
+        assert seeds | targets == groups[q["playlist_id"]]
+    stats = json.loads((ROOT / "reports/stats.json").read_text())["full"]
+    support = matrices["train"].getnnz(axis=0)
+    warm = {ids[j] for j in np.flatnonzero(support)}
+    targets = [i for q in queries if q["split"] == "test" for i in q["target_ids"]]
+    assert stats["targets"] == len(targets) and stats["cold"] == sum(i not in warm for i in targets)
+    assert stats["singleton"] == (support == 1).sum() and stats["items"] == len(warm)
+    print("PASS: internal holdout", stats)
 
 
 def check(root):
@@ -44,15 +83,27 @@ def check(root):
         for j in range(0, len(ids), 512):
             norms = np.linalg.norm(a[j : j + 512], axis=1)
             assert np.allclose(norms, masks[name][j : j + 512].astype(float), atol=1e-5)
+    check_holdout(ids)
+    lyric_ids, vectors = load_lyrics()
+    reviews = list(csv.DictReader((p / "language_review.csv").open(encoding="utf8", newline="")))
+    planned = read(root / "source/lyrics_plan.json") + read(root / "source/lyrics_extended.json")
+    assert sorted(r["track_id"] for r in reviews) == sorted(planned)
+    assert len(set(planned)) == len(planned) and set(planned) <= ix.keys()
+    assert sorted(r["track_id"] for r in reviews if r["has_vector"] == "True") == lyric_ids
+    assert vectors.shape == (len(lyric_ids), 1024)
+    assert np.allclose(np.linalg.norm(vectors, axis=1), 1, atol=1e-4)
+    for r in reviews:
+        assert r["old_language"] == tracks[ix[r["track_id"]]]["language"]
+        assert r["review_language"] == (r["proposed"] if r["proposed"] == r["old_language"] else "unknown")
     groups = {}
     rows = {}
     for r in lines(p / "playlists.jsonl"):
         assert groups.setdefault(r["group_id"], r["split"]) == r["split"]
-        assert len(r["track_ids"]) == len(set(r["track_ids"])) >= (3 if r["category"] == "supplement" else 5)
+        assert len(r["track_ids"]) == len(set(r["track_ids"])) >= (2 if r["split"] == "train" else 4)
         assert r["playlist_id"] not in rows
         rows[r["playlist_id"]] = r
-    for k in [0, 2, 3, 5]:
-        d = base / "splits" / ("full" if not k else "kcore/k" + str(k))
+    for k in [0, "warm", 2, 3, 5]:
+        d = base / "splits" / ("full" if not k else "warm" if k == "warm" else "kcore/k" + str(k))
         active = set(read(d / "train_track_ids.json"))
         mapping = read(d / "playlist_ids.json")
         for split, labels in mapping.items():
@@ -61,8 +112,8 @@ def check(root):
             if split == "train":
                 support = matrix.getnnz(0)
                 assert {ids[i] for i in np.flatnonzero(support)} == active
-                assert (support[support > 0] >= k).all() and (
-                    matrix.getnnz(1) >= k
+                assert (support[support > 0] >= (2 if k == "warm" else k)).all() and (
+                    matrix.getnnz(1) >= (1 if k == "warm" else k)
                 ).all()
             for j, label in enumerate(labels):
                 assert rows[label]["split"] == split

@@ -1,4 +1,4 @@
-"""Đọc từ thư mục đã giải nén, không cần dữ liệu V1."""
+"""Đọc dữ liệu DS300."""
 
 import csv
 import json
@@ -68,14 +68,22 @@ def load_catalog():
     }
     with np.load(root / "masks.npz") as f:
         masks = dict(f)
+    lyric_ids, _ = load_lyrics()
+    lookup = set(lyric_ids)
+    masks["lyrics"] = np.array([r["track_id"] in lookup for r in tracks])
     return tracks, vectors, masks
+
+
+def load_lyrics():
+    root = BASE / "embeddings"
+    return read(root / "lyrics_track_ids.json"), np.load(root / "lyrics.npy", mmap_mode="r")
 
 
 def load_split(k=0):
     root = BASE / "splits"
     if k == "selected":
         k = read(root / "kcore/selected.json")["k"]
-    if k not in (0, 2, 3, 5, "warm", "holdout"):
+    if k not in (0, 2, 3, 5, "warm", "full"):
         raise ValueError(k)
     folder = root / ("full" if k == 0 else k if isinstance(k, str) else f"kcore/k{k}")
     mapping = read(folder / "playlist_ids.json")

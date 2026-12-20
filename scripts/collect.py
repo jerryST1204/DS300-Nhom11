@@ -1,4 +1,4 @@
-"""Thu playlist Zing công khai cho thí nghiệm V5."""
+"""Thu playlist Zing công khai cho thí nghiệm mới."""
 import argparse
 import collections
 import csv
@@ -19,7 +19,7 @@ from urllib.robotparser import RobotFileParser
 import requests
 
 ROOT = Path(__file__).resolve().parents[1]
-WORK = ROOT / ".work_v5"
+WORK = ROOT / ".work"
 WORK.mkdir(exist_ok=True)
 LOCK = threading.Lock()
 LAST = [0.0]
@@ -107,8 +107,8 @@ def discover():
     train_urls = [u for _, u in train[:1500]]
     reserved = {ident(u) for u in train_urls}
     test = [u for u in urls if ident(u) not in old and ident(u) not in reserved]
-    test.sort(key=lambda u: hashlib.sha256(("ds300-independent-2027:" + ident(u)).encode()).hexdigest())
-    plan = dict(created=str(date.today()), seed="ds300-independent-2027",
+    test.sort(key=lambda u: hashlib.sha256(("ds300-independent:" + ident(u)).encode()).hexdigest())
+    plan = dict(created=str(date.today()), seed="ds300-independent",
                 test_urls=test[:1000], train_urls=train_urls,
                 test_rule="Hash sample of unobserved sitemap IDs",
                 train_rule="Artist match to tracks with <=1 train occurrence")

@@ -1,37 +1,29 @@
-# Dataset V4 · Kết quả tăng độ phủ
+# V6 · Dữ liệu và phạm vi đánh giá
 
-Danh mục cố định theo V2 gồm 30,633 bài. Bổ sung 1,797 playlist Zing công khai, chia theo mã playlist vào train/val/test, chỉ giữ bài đã có trong danh mục. Playlist nguồn có ít nhất 5 bài, cho phép giữ 3 bài khớp danh mục trong bản chiếu. Các truy vấn chính cần ít nhất 4 bài. Không tạo lượt nghe giả. Vẫn giữ nguyên 200 playlist validation và 200 playlist test của V2, cùng các bài đầu vào và đích.
+Danh mục có 30.633 bài, gồm 28.665 từ Zing và 1.968 từ Huấn. Nhãn gốc gồm 30.016 vi và 617 en. Tỷ lệ 90/10 chỉ áp dụng cho demo 6.170 bài, gồm 5.553 vi và 617 en theo nhãn gốc.
 
-| Chỉ số | V2 | V4 |
-|---|---:|---:|
-| Playlist | 2002 | 3799 |
-| Cặp playlist–bài | 59596 | 90071 |
-| Bài chỉ xuất hiện một lần / bài có tương tác | 18803/28665 (65,6%) | 13735/28665 (47.92%) |
-| Lượt đích chưa có trong train trên test V2 | 1850/5054 (36,6%) | 1429/5054 (28.27%) |
+## Tương tác và chia tập
 
-Mục tiêu hiện tại dưới 50% và dưới 30% tương ứng. Cả hai đạt trên danh mục cố định và test V2.
+3.784 playlist biểu thị ngữ cảnh đồng xuất hiện. Không có lịch sử nghe cá nhân hoặc bằng chứng về thứ tự nghe. Mỗi playlist validation và test Full có ba bài đầu vào chọn bằng phép xáo trộn cố định theo mã playlist, các bài còn lại làm đáp án.
 
-## Phạm vi và giới hạn
+| Tập | Playlist train | Bài train | Cặp train | Truy vấn val | Truy vấn test | Lượt đích test |
+|---|---:|---:|---:|---:|---:|---:|
+| Full | 3.285 | 25.476 | 70.549 | 341 | 158 | 2.876 |
+| Warm | 3.225 | 12.377 | 57.450 | 250 | 128 | 2.472 |
+| K-core 2 | 3.119 | 12.311 | 57.280 | 249 | 128 | 2.470 |
+| K-core 3 | 2.219 | 6.573 | 44.989 | 196 | 116 | 2.167 |
+| K-core 5 | 1.384 | 2.862 | 30.724 | 140 | 94 | 1.722 |
 
-So với V3 (14.451/28.665 = 50,41%), V4 cho phép giữ playlist nguồn có ít nhất 3 bài khớp danh mục. Việc này bổ sung cặp có thật từ các playlist trước đây bị loại.
+Full có 13.099/25.476 bài train chỉ xuất hiện một lần (51,42%), vượt mục tiêu nội bộ 50%. Có 65/2.876 lượt đích test chưa xuất hiện trong train (2,26%). Tỷ lệ này chỉ phản ánh danh mục cố định.
 
-Đã đọc 7757 playlist bổ sung, trong đó 1797 được giữ. Có 87046 ID khác ngoài danh mục V2. Các ID này được lưu trong bản thu thập và không tính vào chỉ số danh mục cố định. Có {'under_3_catalog_tracks': 4720, 'under_5_source_tracks': 1222, 'near_duplicate': 18} playlist bị loại. Bỏ playlist gần trùng khi Jaccard từ 0,9 trên danh mục cố định với playlist đã giữ. Playlist bổ sung được chia bằng hàm băm ID, 80% train, 10% validation, 10% test. Test mới bổ sung còn 44/2394 lượt đích chưa có trong train. Toàn bộ test gồm 1473/7448 lượt chưa có trong train. Bản thu thập và thứ tự nguồn ở thư mục source.
+Warm giữ bài có ít nhất hai playlist train. K-core lặp loại bài và playlist train có ít hơn k liên kết tới khi ổn định. Hai cách đều giữ nguyên số cột. Truy vấn sau khi lọc cần còn ít nhất một bài đầu vào và một đáp án. Cold-start bằng 0 trên những tập này do cách lọc. Điểm trên tập con cần đi kèm độ phủ.
 
-Đây là đánh giá trên danh mục cố định và test kế thừa V2. Hàng đợi thu thập ban đầu ưu tiên nghệ sĩ dựa trên tần suất tổng hợp của V2, có bao gồm val/test. Vì vậy kết quả mang tính chẩn đoán, chưa phải phép đánh giá độc lập hoàn toàn. Cần tập test mới thu độc lập nếu dùng để kết luận khả năng tổng quát hóa. Playlist biên tập là ngữ cảnh đồng xuất hiện, không phải lịch sử nghe cá nhân. Nhãn ngôn ngữ và vector kế thừa V2 vẫn có giới hạn như báo cáo V2.
+## Giới hạn
 
-## Tập Warm cho lọc cộng tác
+Đã kiểm tra thêm 1.303 URL sitemap và 712 liên kết chủ đề. Không có truy vấn mới đủ điều kiện từ hai đợt đó. Full dùng holdout nội bộ trên danh mục đã có. Trong 158 playlist test, 155 đã xuất hiện ở bản dữ liệu trước. Nguồn cũ được ưu tiên theo thống kê tổng hợp. Việc tách playlist trong V6 giúp đánh giá nội bộ, chưa chứng minh khả năng tổng quát hóa sang nguồn độc lập.
 
-Chọn bài có ít nhất 2 playlist trong train V4, giữ nguyên các cột ID. Có 12336 bài, tỷ lệ singleton và cold trên tập được chiếu đều bằng 0 theo cách chọn. Trong 7448 lượt đích test Full, 4752 lượt còn dùng được trong truy vấn có đầu vào Warm. Các lượt còn lại không được tính vào điểm Warm. Khi báo cáo cần ghi độ phủ này và đánh giá Full riêng. Dữ liệu tại data/splits/warm.
+## Ngôn ngữ và vector
 
-## Dữ liệu cho TV2
+Đợt rà đầu ưu tiên 600 bài ít tương tác có nhãn tạm. Đợt sau lấy 3.000 bài nhãn tạm khác theo thứ tự băm mã. Dấu tiếng Việt và từ tiếng Anh thường gặp hỗ trợ nhãn gốc của 2.184 bài. Có 1.414 bài thiếu bằng chứng và 2 bài có tín hiệu trái nhãn gốc. Cả 1.416 trường hợp được ghi unknown trong bảng rà tự động. Chưa có xác nhận thủ công cho toàn bộ mẫu.
 
-Dùng Full làm thí nghiệm chính. K-core chỉ tính từ train, xem bảng bên dưới. Độ phủ truy vấn giảm khi lọc. Recall tham chiếu dùng cùng tập validation Full và cho truy vấn không tính được điểm 0.
-
-| Tập | Bài train | Cặp train | Truy vấn test dùng được | Recall@100 validation |
-|---|---:|---:|---:|---:|
-| Full | 25454 | 72784 | 367 | 30.9277% |
-| 2 | 12307 | 59592 | 278 | 23.5715% |
-| 3 | 6841 | 48066 | 230 | 18.3958% |
-| 5 | 3019 | 33342 | 176 | 13.2829% |
-
-K-core được chọn theo validation là k=2. Xem data/splits để dùng ma trận và truy vấn.
+Vector 1.024 chiều gồm emotion cho 30.633 bài, summary cho 2.193 bài và BGE-M3 từ phần lời công khai cho 2.186 bài (7,14%). Lời cần ít nhất 40 từ, dùng tối đa 6.000 ký tự. Chỉ lưu vector và tín hiệu tổng hợp. Xem [số liệu máy đọc được](stats.json).

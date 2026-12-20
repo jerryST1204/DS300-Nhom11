@@ -4,7 +4,7 @@ Hệ khuyến nghị nhạc Việt qua hội thoại tiếng Việt. Nhóm sử 
 
 ## TV1 · Dữ liệu
 
-Dataset V5 bổ sung trên nền V4. Xem [HANDOFF.md](HANDOFF.md), [kết quả V5](reports/V5.md) và [báo cáo V4](reports/EDA.md). Test mới còn thiếu độ phủ để đánh giá độc lập. TV1 phụ trách thu thập, làm sạch, ánh xạ ID, phân chia dữ liệu và ghi rõ giới hạn.
+Đã chốt V6. Xem [bàn giao](HANDOFF.md) và [báo cáo](reports/EDA.md). Full dùng holdout nội bộ, chưa có test độc lập từ nguồn mới.
 
 ## TV2 · Tầng khuyến nghị
 
