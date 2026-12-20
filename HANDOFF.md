@@ -105,3 +105,10 @@ Gọi `load_catalog()` để nhận `vectors["audio"]` kích thước 30.633 × 
 ## Sử dụng metadata
 
 Dùng artist_normalized để hiển thị tên đã chuẩn hóa Unicode NFC, khoảng trắng, dấu phẩy và tên lặp trong cùng dòng. Giữ artist gốc để đối chiếu. Không đồng nhất nghệ danh khác nhau. Genre có thể chứa nhiều nhãn phân cách bởi ` | `, gồm cả nhãn chủ đề của Zing. release_year là năm công bố trên Zing theo datePublished, chưa xác nhận năm phát hành đầu tiên. Ô trống là chưa có bằng chứng. Xử lý giá trị trống riêng. Chuyển release_year sang số khi có giá trị.
+
+## Tài liệu cuối kỳ
+
+- [EDA và 10 biểu đồ](reports/EDA.md) có số liệu cho slide và báo cáo.
+- Chèn `\input{reports/data_acl.tex}` vào phần nội dung báo cáo ACL tiếng Việt, dùng trình biên dịch hỗ trợ tiếng Việt.
+- [Mood thử nghiệm](reports/review/mood_pilot.csv) chỉ dùng cho phân tích. Không coi nhãn suy từ playlist train là cảm xúc đã xác minh. Các mô hình chính tiếp tục dùng Full.
+- Chạy `python -B scripts/eda.py` để dựng lại hình và nhãn. Chạy `python -B scripts/audit.py` để kiểm tra Emotion trên validation.

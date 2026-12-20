@@ -1,0 +1,17 @@
+% Đoạn nội dung để đưa vào báo cáo ACL tiếng Việt.
+\section{Dữ liệu và thiết kế đánh giá}
+\label{sec:ds300data}
+
+\paragraph{Nguồn dữ liệu.}
+Nhóm xây dựng danh mục gồm 30.633 bài, trong đó 28.665 bài đến từ Zing MP3 và 1.968 bài bổ sung từ bộ sưu tập của nhóm. Với mỗi playlist công khai, nhóm lưu mã định danh, ngày thu, URL và các mã bài hát. Nhóm quy đổi mã cũ về mã chính, loại các lần lặp trong cùng playlist và chỉ giữ bài thuộc danh mục. Các playlist có độ tương đồng Jaccard từ 0,9 trở lên trên tập bài đã ánh xạ được coi là gần trùng. Sau xử lý, bộ dữ liệu gồm 3.784 playlist. Mỗi phần tử của ma trận tương tác nhị phân nhận giá trị 1 khi bài hát xuất hiện trong playlist tương ứng. Dữ liệu này mô tả quan hệ đồng xuất hiện và chưa cho biết hành vi nghe của từng cá nhân.
+
+\paragraph{Đặc trưng bài hát.}
+Nhóm thu được nhãn thể loại hoặc chủ đề cho 25.909 bài và năm công bố trên Zing cho 26.493 bài. Năm này có thể khác năm phát hành đầu tiên. Với 4.880 bài có tín hiệu âm thanh đã xử lý, nhóm sử dụng 28 đặc trưng gồm tempo, 12 hệ số chroma, 13 hệ số MFCC, trọng tâm phổ và tỷ lệ tín hiệu đổi dấu. Nhóm ước lượng trung bình và độ lệch chuẩn từng cột trên 4.659 bài có âm thanh trong tập huấn luyện, sau đó chuẩn hóa từng vector về độ dài đơn vị.
+
+Ba biểu diễn văn bản cùng có 1.024 chiều. Vector Emotion có mặt trên toàn danh mục, còn vector tóm tắt và vector lời bài hát lần lượt có ở 2.193 và 2.186 bài. Nhóm dùng BGE-M3 để mã hóa phần lời công khai thu được. Mỗi loại đặc trưng có mặt nạ riêng để phân biệt dữ liệu thiếu với dữ liệu quan sát được.
+
+\paragraph{Chia tập và tạo truy vấn.}
+Nhóm chia theo playlist, giữ riêng các mã dành cho kiểm tra trước khi dựng ma trận huấn luyện. Tập huấn luyện có 3.285 playlist với 70.549 cặp playlist--bài hát. Trong 25.476 bài xuất hiện ở tập này, 13.099 bài (51,42\%) chỉ xuất hiện một lần. Nhóm dùng 341 playlist để chọn tham số và 158 playlist để đánh giá cuối. Với mỗi playlist đánh giá, nhóm xáo trộn danh sách bằng hạt giống cố định theo mã playlist, chọn ba bài làm đầu vào và giữ các bài còn lại làm đáp án. Các bài đầu vào được loại khỏi danh sách gợi ý. Trong 2.876 lượt đáp án kiểm tra, 65 lượt (2,26\%) thuộc về bài chưa có tương tác huấn luyện.
+
+\paragraph{Phạm vi kết luận.}
+Nhóm so sánh các phương pháp trên cùng 158 truy vấn. Các tập Warm và $k$-core chỉ phục vụ phân tích bổ sung vì việc lọc làm thay đổi độ phủ. Chẳng hạn, ở $k=2$ chỉ còn 128 truy vấn và 2.470 lượt đáp án. Danh mục đã được cố định và quá trình chọn nguồn ban đầu có sử dụng thống kê tổng hợp. Do đó, kết quả phản ánh khả năng bổ sung playlist trong phạm vi bộ dữ liệu này. Việc đánh giá trên nguồn độc lập và đối với sở thích cá nhân cần thêm dữ liệu.

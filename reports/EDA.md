@@ -77,3 +77,25 @@ Dùng scripts/build.py để dựng lại từ source/audio.csv và data/process
 Thể loại gồm 25.680 bài từ Zing và 229 bài theo thư mục của Huấn. Các nhãn có thể gồm chủ đề như Tết. Năm lấy từ datePublished trong khoảng 2010–2026, chưa xác minh năm phát hành gốc. Giữ trống khi thiếu bằng chứng. Để dựng lại, chạy `python -B scripts/collection/metadata.py --apply` từ bản chụp `source/song_metadata.jsonl`, sau đó chạy build và validate.
 
 Với phép kiểm tra Emotion trên 176 playlist validation, bootstrap 10.000 lần theo playlist cho khoảng 95% của chênh lệch cosine là [0,0087, 0,0250]. Khoảng này chỉ phản ánh mẫu cặp bài đã chọn, chưa xác minh cảm xúc bằng nhãn độc lập.
+
+## Biểu đồ cho báo cáo
+
+| Danh mục | Tương tác và đánh giá |
+|---|---|
+| [12 nhãn phổ biến](figures/genre.png) | [Độ dài playlist train](figures/length.png) |
+| [Năm công bố](figures/year.png) | [Số lần xuất hiện](figures/frequency.png) |
+| [20 tên nghệ sĩ](figures/artists.png) | [Đuôi dài](figures/long_tail.png) |
+| [Độ phủ vector](figures/coverage.png) | [Số truy vấn sau lọc](figures/splits.png) |
+| [Tempo](figures/tempo.png) | [Đáp án đã gặp và chưa gặp](figures/cold.png) |
+
+V-Pop xuất hiện ở 13.808 bài, tiếp theo là Nhạc Trữ Tình (5.601) và Rap Việt (2.008). Một bài có thể thuộc nhiều nhóm. Tên nghệ sĩ là chuỗi ghi công từ nguồn, có thể bao gồm tên chương trình. Năm 2025 có nhiều bản ghi nhất (3.746). Trung vị tempo là 123,05 BPM trên 4.880 bài có âm thanh. Phân bố này chưa đại diện cho toàn danh mục.
+
+Trung vị độ dài playlist train là 18 bài. 2.547 bài có tần suất cao nhất chiếm 43,00% tổng số cặp train. Khi báo cáo tác động của lọc dữ liệu, đặt độ phủ truy vấn cạnh điểm xếp hạng để tránh diễn giải sai khi các tập con dễ hơn.
+
+## Mood thử nghiệm và kiểm tra Emotion
+
+[Danh sách nhãn suy luận](review/mood_pilot.csv) chỉ sử dụng tiêu đề playlist train. Quy tắc từ khóa trong [mã phân tích](../scripts/eda.py) bỏ qua tiêu đề tuyển tập nghệ sĩ, tiêu đề khớp nhiều nhóm và 240 bài nhận nhãn mâu thuẫn. Kết quả có 2.183 bài gồm 1.044 thư giãn, 923 buồn, 140 năng động, 57 hoài niệm và 19 vui. Nhóm lãng mạn chưa có ví dụ đủ điều kiện. Mỗi dòng lưu mã playlist làm bằng chứng. Nhãn phản ánh cách biên tập playlist và có thể sai ở cấp bài hát.
+
+Chỉ 353 bài được ít nhất hai playlist ủng hộ cùng nhãn. Với từng bài trong nhóm này, lấy cosine Emotion trung bình với các bài cùng nhãn trừ trung bình với các bài khác nhãn. Loại cặp trùng nghệ sĩ hoặc chung playlist cung cấp nhãn. Chênh lệch trung bình là +0,0072 ở 148 bài buồn và +0,0014 ở 205 bài thư giãn. Hai mức chênh nhỏ và chỉ có hai nhóm đủ mẫu. Chưa đủ bằng chứng để dùng Emotion như bộ phân loại cảm xúc. Cần người nghe đánh giá độc lập trước khi dùng nhãn này làm chuẩn. Không đưa Mood vào tập test hoặc dùng làm đáp án cho mô hình.
+
+Chạy `python -B scripts/eda.py` để tái tạo hình và bảng Mood. Phần báo cáo tiếng Việt nằm trong [data_acl.tex](data_acl.tex). Các giới hạn về nguồn và thiết kế đánh giá được trình bày ngay trong phần này.
