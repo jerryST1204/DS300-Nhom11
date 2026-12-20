@@ -1,5 +1,7 @@
 # V6 · Dữ liệu và phạm vi đánh giá
 
+**Quy ước đánh giá chính.** Nhóm cố định 158 playlist test Full với 474 lượt bài đầu vào và 2.876 lượt đáp án. Chỉ dùng 341 truy vấn validation để chọn tham số. Kết quả test đo khả năng bổ sung bài cho playlist trong danh mục Zing đã chọn. Do cách chọn nguồn ban đầu có sử dụng thống kê tổng hợp, kết quả chưa cho biết hiệu quả trên một nguồn playlist độc lập hay lịch sử nghe cá nhân.
+
 Danh mục có 30.633 bài, gồm 28.665 từ Zing và 1.968 từ Huấn. Nhãn gốc gồm 30.016 vi và 617 en. Tỷ lệ 90/10 chỉ áp dụng cho demo 6.170 bài, gồm 5.553 vi và 617 en theo nhãn gốc.
 
 ## Tương tác và chia tập

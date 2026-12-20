@@ -1,5 +1,11 @@
 # Bàn giao TV1 · V6
 
+## Quy tắc đánh giá đã chốt
+
+Chạy `python -B scripts/validate.py` trước khi huấn luyện và trước khi đánh giá cuối. Lệnh này đối chiếu mã playlist, thứ tự, đầu vào và đáp án của 158 truy vấn Full với bản V6 tại `01ec8dd`, kể cả khi đã tạo lại manifest. Nếu sai lệch, dừng đánh giá và kiểm tra lại bản dữ liệu.
+
+Dùng 3.285 playlist train để học và 341 truy vấn validation để chọn mô hình, tham số và điểm dừng. Lưu cấu hình đã chọn trước khi tính điểm trên 158 truy vấn test. Giữ nguyên bộ truy vấn cho mọi phương pháp, kể cả khi một phương pháp không gợi ý được bài nào. Không dùng điểm test để chỉnh lại cấu hình.
+
 Dùng duy nhất `load_data.py`. Huấn luyện lại từ đầu vì các playlist đã được chia lại. Không ghép ma trận hay mô hình đã huấn luyện từ phiên bản trước.
 
 ```python
