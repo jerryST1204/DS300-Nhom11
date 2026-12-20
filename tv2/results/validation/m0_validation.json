@@ -1,0 +1,19 @@
+{
+  "data_commit": "419148d98d52a4f03ba10994c139d4a820778664",
+  "dataset": "V6 Full",
+  "split": "val",
+  "latency_scope": "recommend through filtered ranked top 100, excluding fit and metrics",
+  "model": "M0 Most Popular",
+  "ranking": "train playlist count descending (unseen = 0), then song_id ascending",
+  "metrics": {
+    "queries": 341,
+    "recall@100": 0.02790820695726528,
+    "recall@10": 0.0032535700161284184,
+    "ndcg@10": 0.011670011409770021,
+    "hit_rate@10": 0.07038123167155426,
+    "unique_tracks@100": 102,
+    "catalog_size": 30633,
+    "catalog_coverage@100": 0.0033297424346293214,
+    "mean_latency_ms": 0.02324340169084507
+  }
+}

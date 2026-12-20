@@ -1,0 +1,74 @@
+{
+  "data_commit": "419148d98d52a4f03ba10994c139d4a820778664",
+  "dataset": "V6 Full",
+  "split": "val",
+  "latency_scope": "recommend through filtered ranked top 100, excluding fit and metrics",
+  "model": "M5 Hybrid RRF",
+  "sources": {
+    "source_commit": "419148d98d52a4f03ba10994c139d4a820778664",
+    "m1_k": 200,
+    "m2": {
+      "factors": 64,
+      "alpha": 40,
+      "regularization": 0.1,
+      "iterations": 10,
+      "seed": 42
+    },
+    "m3_features": [
+      "emotion",
+      "summary",
+      "lyrics"
+    ],
+    "m4_epoch": 5
+  },
+  "blas_threads": 1,
+  "ranking": "sum 1/(k+rank) over top 100 per source after exclusions, ties by song_id",
+  "selection": "highest Full validation recall@100, smaller k on tie",
+  "trials": {
+    "10": {
+      "queries": 341,
+      "recall@100": 0.5797269229753192,
+      "recall@10": 0.2746811796218116,
+      "ndcg@10": 0.4061129379606672,
+      "hit_rate@10": 0.8064516129032258,
+      "unique_tracks@100": 16664,
+      "catalog_size": 30633,
+      "catalog_coverage@100": 0.5439885091241472,
+      "mean_latency_ms": 16.818285337009172
+    },
+    "30": {
+      "queries": 341,
+      "recall@100": 0.5869495820031002,
+      "recall@10": 0.27103494023143804,
+      "ndcg@10": 0.40044481478351746,
+      "hit_rate@10": 0.8064516129032258,
+      "unique_tracks@100": 16553,
+      "catalog_size": 30633,
+      "catalog_coverage@100": 0.5403649658864623,
+      "mean_latency_ms": 14.958764222555363
+    },
+    "60": {
+      "queries": 341,
+      "recall@100": 0.5879174874764715,
+      "recall@10": 0.26160921642922114,
+      "ndcg@10": 0.3871380441636578,
+      "hit_rate@10": 0.7947214076246334,
+      "unique_tracks@100": 16449,
+      "catalog_size": 30633,
+      "catalog_coverage@100": 0.5369699343844874,
+      "mean_latency_ms": 15.732966568863805
+    }
+  },
+  "best_k": 60,
+  "metrics": {
+    "queries": 341,
+    "recall@100": 0.5879174874764715,
+    "recall@10": 0.26160921642922114,
+    "ndcg@10": 0.3871380441636578,
+    "hit_rate@10": 0.7947214076246334,
+    "unique_tracks@100": 16449,
+    "catalog_size": 30633,
+    "catalog_coverage@100": 0.5369699343844874,
+    "mean_latency_ms": 15.732966568863805
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "data_commit": "419148d98d52a4f03ba10994c139d4a820778664",
+  "dataset": "V6 Full",
+  "split": "val",
+  "latency_scope": "recommend through filtered ranked top 100, excluding fit and metrics",
+  "model": "M6 MMR",
+  "sources": {
+    "source_commit": "419148d98d52a4f03ba10994c139d4a820778664",
+    "m1_k": 200,
+    "m2": {
+      "factors": 64,
+      "alpha": 40,
+      "regularization": 0.1,
+      "iterations": 10,
+      "seed": 42
+    },
+    "m3_features": [
+      "emotion",
+      "summary",
+      "lyrics"
+    ],
+    "m4_epoch": 5
+  },
+  "rrf_k": 60,
+  "blas_threads": 1,
+  "ranking": "MMR on M5 top 100, min-max RRF relevance, max Emotion cosine redundancy",
+  "diversity": "mean pairwise 1 - Emotion cosine in top 10, macro over queries",
+  "baseline_lambda": 1.0,
+  "trials": {
+    "1.0": {
+      "queries": 341,
+      "recall@100": 0.5879174874764715,
+      "recall@10": 0.26160921642922114,
+      "ndcg@10": 0.3871380441636578,
+      "hit_rate@10": 0.7947214076246334,
+      "unique_tracks@100": 16449,
+      "catalog_size": 30633,
+      "catalog_coverage@100": 0.5369699343844874,
+      "mean_latency_ms": 19.536762756455616,
+      "ild@10": 0.33855606598064
+    },
+    "0.9": {
+      "queries": 341,
+      "recall@100": 0.5879174874764715,
+      "recall@10": 0.26089500570971036,
+      "ndcg@10": 0.38668110167802755,
+      "hit_rate@10": 0.8005865102639296,
+      "unique_tracks@100": 16449,
+      "catalog_size": 30633,
+      "catalog_coverage@100": 0.5369699343844874,
+      "mean_latency_ms": 21.046997067590908,
+      "ild@10": 0.34206054508249084
+    },
+    "0.75": {
+      "queries": 341,
+      "recall@100": 0.5879174874764715,
+      "recall@10": 0.2529653257697822,
+      "ndcg@10": 0.38104203558433763,
+      "hit_rate@10": 0.7976539589442815,
+      "unique_tracks@100": 16449,
+      "catalog_size": 30633,
+      "catalog_coverage@100": 0.5369699343844874,
+      "mean_latency_ms": 18.699709090509703,
+      "ild@10": 0.34814763444959246
+    },
+    "0.5": {
+      "queries": 341,
+      "recall@100": 0.5879174874764715,
+      "recall@10": 0.24624046150975434,
+      "ndcg@10": 0.36998077041465977,
+      "hit_rate@10": 0.8064516129032258,
+      "unique_tracks@100": 16449,
+      "catalog_size": 30633,
+      "catalog_coverage@100": 0.5369699343844874,
+      "mean_latency_ms": 18.490174780391524,
+      "ild@10": 0.3639053761784282
+    },
+    "0.25": {
+      "queries": 341,
+      "recall@100": 0.5879174874764715,
+      "recall@10": 0.2053188937649828,
+      "ndcg@10": 0.3331409786734592,
+      "hit_rate@10": 0.7947214076246334,
+      "unique_tracks@100": 16449,
+      "catalog_size": 30633,
+      "catalog_coverage@100": 0.5369699343844874,
+      "mean_latency_ms": 18.350388562764913,
+      "ild@10": 0.3956056118361062
+    }
+  },
+  "selection": "provisional: highest NDCG@10 among ILD@10 improvements at fixed Recall@100, otherwise M5",
+  "proposed_lambda": 0.9,
+  "metrics": {
+    "queries": 341,
+    "recall@100": 0.5879174874764715,
+    "recall@10": 0.26089500570971036,
+    "ndcg@10": 0.38668110167802755,
+    "hit_rate@10": 0.8005865102639296,
+    "unique_tracks@100": 16449,
+    "catalog_size": 30633,
+    "catalog_coverage@100": 0.5369699343844874,
+    "mean_latency_ms": 21.046997067590908,
+    "ild@10": 0.34206054508249084
+  }
+}

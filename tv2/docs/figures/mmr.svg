@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 581" width="1120" height="581">
+<title>M6 tăng độ đa dạng khi giảm λ</title><rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, sans-serif">
+<text x="32" y="46" font-size="32" fill="#142F46" font-weight="700" text-anchor="start">M6 tăng độ đa dạng khi giảm λ</text>
+<text x="33" y="81" font-size="20" fill="#142F46" font-weight="400" text-anchor="start">Validation  ·  So sánh từng chỉ số theo λ. Mốc 1,00 giữ thứ tự M5. TV2 chọn 0,90.</text>
+<rect x="34" y="106" width="18" height="18" fill="#415C9F"/>
+<text x="61" y="122" font-size="20" fill="#142F46" font-weight="400" text-anchor="start">NDCG@10</text>
+<rect x="399" y="106" width="18" height="18" fill="#00796B"/>
+<text x="426" y="122" font-size="20" fill="#142F46" font-weight="400" text-anchor="start">ILD@10</text>
+<text x="32" y="175" font-size="21" fill="#142F46" font-weight="600" text-anchor="start">λ = 1,00</text>
+<rect x="232" y="144.5" width="730" height="20" fill="#F0F4F7"/>
+<rect x="232" y="144.5" width="706.53" height="20" fill="#415C9F"/>
+<text x="1085" y="161.5" font-size="21" fill="#415C9F" font-weight="700" text-anchor="end">0,3871</text>
+<rect x="232" y="171.5" width="730" height="20" fill="#F0F4F7"/>
+<rect x="232" y="171.5" width="617.86" height="20" fill="#00796B"/>
+<text x="1085" y="188.5" font-size="21" fill="#00796B" font-weight="700" text-anchor="end">0,3386</text>
+<text x="32" y="249" font-size="21" fill="#142F46" font-weight="600" text-anchor="start">λ = 0,90</text>
+<rect x="232" y="218.5" width="730" height="20" fill="#F0F4F7"/>
+<rect x="232" y="218.5" width="705.69" height="20" fill="#415C9F"/>
+<text x="1085" y="235.5" font-size="21" fill="#415C9F" font-weight="700" text-anchor="end">0,3867</text>
+<rect x="232" y="245.5" width="730" height="20" fill="#F0F4F7"/>
+<rect x="232" y="245.5" width="624.26" height="20" fill="#00796B"/>
+<text x="1085" y="262.5" font-size="21" fill="#00796B" font-weight="700" text-anchor="end">0,3421</text>
+<text x="32" y="323" font-size="21" fill="#142F46" font-weight="600" text-anchor="start">λ = 0,75</text>
+<rect x="232" y="292.5" width="730" height="20" fill="#F0F4F7"/>
+<rect x="232" y="292.5" width="695.40" height="20" fill="#415C9F"/>
+<text x="1085" y="309.5" font-size="21" fill="#415C9F" font-weight="700" text-anchor="end">0,3810</text>
+<rect x="232" y="319.5" width="730" height="20" fill="#F0F4F7"/>
+<rect x="232" y="319.5" width="635.37" height="20" fill="#00796B"/>
+<text x="1085" y="336.5" font-size="21" fill="#00796B" font-weight="700" text-anchor="end">0,3481</text>
+<text x="32" y="397" font-size="21" fill="#142F46" font-weight="600" text-anchor="start">λ = 0,50</text>
+<rect x="232" y="366.5" width="730" height="20" fill="#F0F4F7"/>
+<rect x="232" y="366.5" width="675.21" height="20" fill="#415C9F"/>
+<text x="1085" y="383.5" font-size="21" fill="#415C9F" font-weight="700" text-anchor="end">0,3700</text>
+<rect x="232" y="393.5" width="730" height="20" fill="#F0F4F7"/>
+<rect x="232" y="393.5" width="664.13" height="20" fill="#00796B"/>
+<text x="1085" y="410.5" font-size="21" fill="#00796B" font-weight="700" text-anchor="end">0,3639</text>
+<text x="32" y="471" font-size="21" fill="#142F46" font-weight="600" text-anchor="start">λ = 0,25</text>
+<rect x="232" y="440.5" width="730" height="20" fill="#F0F4F7"/>
+<rect x="232" y="440.5" width="607.98" height="20" fill="#415C9F"/>
+<text x="1085" y="457.5" font-size="21" fill="#415C9F" font-weight="700" text-anchor="end">0,3331</text>
+<rect x="232" y="467.5" width="730" height="20" fill="#F0F4F7"/>
+<rect x="232" y="467.5" width="721.98" height="20" fill="#00796B"/>
+<text x="1085" y="484.5" font-size="21" fill="#00796B" font-weight="700" text-anchor="end">0,3956</text>
+<text x="32" y="561" font-size="17" fill="#526777" font-weight="400" text-anchor="start">DS300  /  Nhóm 11     •     TV2     •     V6 Full</text>
+</g></svg>

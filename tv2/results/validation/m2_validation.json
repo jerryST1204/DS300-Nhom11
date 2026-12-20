@@ -1,0 +1,60 @@
+{
+  "data_commit": "419148d98d52a4f03ba10994c139d4a820778664",
+  "dataset": "V6 Full",
+  "split": "val",
+  "latency_scope": "recommend through filtered ranked top 100, excluding fit and metrics",
+  "model": "M2 Implicit ALS",
+  "train": "Warm",
+  "ranking": "seed-only profile dot product with active songs, then song_id ascending",
+  "settings": {
+    "alpha": 40,
+    "regularization": 0.1,
+    "iterations": 10,
+    "seed": 42
+  },
+  "blas_threads": 1,
+  "warm_validation_coverage": {
+    "queries_retained": 250,
+    "queries_full": 341,
+    "targets_retained": 4436,
+    "targets_full": 7349,
+    "full_queries_without_active_seeds": 76
+  },
+  "selection": "highest Full validation recall@100, fewer factors on tie",
+  "trials": {
+    "32": {
+      "queries": 341,
+      "recall@100": 0.20851905012393995,
+      "recall@10": 0.05430165463005906,
+      "ndcg@10": 0.12963272175907203,
+      "hit_rate@10": 0.41348973607038125,
+      "unique_tracks@100": 6098,
+      "catalog_size": 30633,
+      "catalog_coverage@100": 0.19906636633695687,
+      "mean_latency_ms": 0.8698390029753829
+    },
+    "64": {
+      "queries": 341,
+      "recall@100": 0.2318893971336817,
+      "recall@10": 0.06274649008526262,
+      "ndcg@10": 0.13905943766412146,
+      "hit_rate@10": 0.4222873900293255,
+      "unique_tracks@100": 7837,
+      "catalog_size": 30633,
+      "catalog_coverage@100": 0.2558352103940195,
+      "mean_latency_ms": 1.9131498532065891
+    }
+  },
+  "best_factors": 64,
+  "metrics": {
+    "queries": 341,
+    "recall@100": 0.2318893971336817,
+    "recall@10": 0.06274649008526262,
+    "ndcg@10": 0.13905943766412146,
+    "hit_rate@10": 0.4222873900293255,
+    "unique_tracks@100": 7837,
+    "catalog_size": 30633,
+    "catalog_coverage@100": 0.2558352103940195,
+    "mean_latency_ms": 1.9131498532065891
+  }
+}

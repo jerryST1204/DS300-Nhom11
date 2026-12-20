@@ -1,0 +1,5 @@
+# Giữ nguyên từng byte của hồ sơ Test khi checkout trên Windows và Linux.
+results/test/*.json -text
+results/test/*.sha256 -text
+results/test/*.npz binary
+results/test/*.zip binary

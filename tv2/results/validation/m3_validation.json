@@ -1,0 +1,102 @@
+{
+  "data_commit": "419148d98d52a4f03ba10994c139d4a820778664",
+  "dataset": "V6 Full",
+  "split": "val",
+  "latency_scope": "recommend through filtered ranked top 100, excluding fit and metrics",
+  "model": "M3 Content Cosine",
+  "ranking": "mean cosine over available seeds per feature, then mean over shared features, ties by song_id",
+  "blas_threads": 1,
+  "coverage": {
+    "emotion": {
+      "usable_tracks": 30633,
+      "queries_without_feature": 0
+    },
+    "summary": {
+      "usable_tracks": 2193,
+      "queries_without_feature": 309
+    },
+    "lyrics": {
+      "usable_tracks": 2186,
+      "queries_without_feature": 267
+    },
+    "audio": {
+      "usable_tracks": 4880,
+      "queries_without_feature": 157
+    }
+  },
+  "selection": "highest Full validation recall@100, first configuration on tie",
+  "trials": {
+    "all": {
+      "queries": 341,
+      "recall@100": 0.3957857216820879,
+      "recall@10": 0.21346955565428083,
+      "ndcg@10": 0.2957785593749826,
+      "hit_rate@10": 0.5190615835777126,
+      "unique_tracks@100": 13822,
+      "catalog_size": 30633,
+      "catalog_coverage@100": 0.4512127444259459,
+      "mean_latency_ms": 15.593388856156823
+    },
+    "without_emotion": {
+      "queries": 341,
+      "recall@100": 0.022810565793790295,
+      "recall@10": 0.004123495594696794,
+      "ndcg@10": 0.00960423192330104,
+      "hit_rate@10": 0.06451612903225806,
+      "unique_tracks@100": 6740,
+      "catalog_size": 30633,
+      "catalog_coverage@100": 0.2200241569549179,
+      "mean_latency_ms": 3.3558046918849205
+    },
+    "without_summary": {
+      "queries": 341,
+      "recall@100": 0.39675495107436154,
+      "recall@10": 0.21412578209425526,
+      "ndcg@10": 0.29753569063564755,
+      "hit_rate@10": 0.5278592375366569,
+      "unique_tracks@100": 13508,
+      "catalog_size": 30633,
+      "catalog_coverage@100": 0.4409623608526752,
+      "mean_latency_ms": 13.211121407681953
+    },
+    "without_lyrics": {
+      "queries": 341,
+      "recall@100": 0.4042264349676754,
+      "recall@10": 0.21507695334322197,
+      "ndcg@10": 0.2998206603802942,
+      "hit_rate@10": 0.5278592375366569,
+      "unique_tracks@100": 14114,
+      "catalog_size": 30633,
+      "catalog_coverage@100": 0.4607449482584141,
+      "mean_latency_ms": 10.99031524906137
+    },
+    "without_audio": {
+      "queries": 341,
+      "recall@100": 0.4556795316769171,
+      "recall@10": 0.24343171821120735,
+      "ndcg@10": 0.33100735243887697,
+      "hit_rate@10": 0.5689149560117303,
+      "unique_tracks@100": 13989,
+      "catalog_size": 30633,
+      "catalog_coverage@100": 0.45666438154930955,
+      "mean_latency_ms": 12.44400234629579
+    }
+  },
+  "best_config": "without_audio",
+  "best_features": [
+    "emotion",
+    "summary",
+    "lyrics"
+  ],
+  "metrics": {
+    "queries": 341,
+    "recall@100": 0.4556795316769171,
+    "recall@10": 0.24343171821120735,
+    "ndcg@10": 0.33100735243887697,
+    "hit_rate@10": 0.5689149560117303,
+    "unique_tracks@100": 13989,
+    "catalog_size": 30633,
+    "catalog_coverage@100": 0.45666438154930955,
+    "mean_latency_ms": 12.44400234629579
+  }
+}

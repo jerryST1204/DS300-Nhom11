@@ -1,0 +1,64 @@
+{
+  "data_commit": "419148d98d52a4f03ba10994c139d4a820778664",
+  "dataset": "V6 Full",
+  "split": "val",
+  "latency_scope": "recommend through filtered ranked top 100, excluding fit and metrics",
+  "model": "M1 Item-KNN",
+  "train": "Warm",
+  "ranking": "sum of top k positive cosine neighbors per seed, then song_id ascending",
+  "warm_validation_coverage": {
+    "queries_retained": 250,
+    "queries_full": 341,
+    "targets_retained": 4436,
+    "targets_full": 7349,
+    "full_queries_without_neighbors": 76
+  },
+  "selection": "highest Full validation recall@100, smaller k on tie",
+  "trials": {
+    "50": {
+      "queries": 341,
+      "recall@100": 0.1886764723716937,
+      "recall@10": 0.07017325497165842,
+      "ndcg@10": 0.13654664177507686,
+      "hit_rate@10": 0.39296187683284456,
+      "unique_tracks@100": 8650,
+      "catalog_size": 30633,
+      "catalog_coverage@100": 0.2823752162700356,
+      "mean_latency_ms": 0.08746656942382029
+    },
+    "100": {
+      "queries": 341,
+      "recall@100": 0.20527814632268443,
+      "recall@10": 0.07242770161734158,
+      "ndcg@10": 0.13991354413748075,
+      "hit_rate@10": 0.39589442815249265,
+      "unique_tracks@100": 9014,
+      "catalog_size": 30633,
+      "catalog_coverage@100": 0.29425782652694804,
+      "mean_latency_ms": 0.12310058583643375
+    },
+    "200": {
+      "queries": 341,
+      "recall@100": 0.21218847151145967,
+      "recall@10": 0.0725183665662971,
+      "ndcg@10": 0.14017711657745552,
+      "hit_rate@10": 0.39589442815249265,
+      "unique_tracks@100": 8970,
+      "catalog_size": 30633,
+      "catalog_coverage@100": 0.29282146704534323,
+      "mean_latency_ms": 0.17391906183553024
+    }
+  },
+  "best_k": 200,
+  "metrics": {
+    "queries": 341,
+    "recall@100": 0.21218847151145967,
+    "recall@10": 0.0725183665662971,
+    "ndcg@10": 0.14017711657745552,
+    "hit_rate@10": 0.39589442815249265,
+    "unique_tracks@100": 8970,
+    "catalog_size": 30633,
+    "catalog_coverage@100": 0.29282146704534323,
+    "mean_latency_ms": 0.17391906183553024
+  }
+}

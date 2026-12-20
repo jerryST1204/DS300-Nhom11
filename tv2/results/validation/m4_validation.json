@@ -1,0 +1,134 @@
+{
+  "data_commit": "419148d98d52a4f03ba10994c139d4a820778664",
+  "dataset": "V6 Full",
+  "split": "val",
+  "latency_scope": "recommend through filtered ranked top 100, excluding fit and metrics",
+  "model": "M4 Two-Tower",
+  "train": "Full",
+  "feature": "emotion",
+  "settings": {
+    "batch_size": 256,
+    "learning_rate": 0.001,
+    "temperature": 0.1,
+    "dimensions": 64,
+    "seed": 42
+  },
+  "pairs_per_epoch": 70549,
+  "max_epochs": 15,
+  "patience": 3,
+  "loss": [
+    4.26991813803539,
+    3.9006946053561924,
+    3.7569133604941025,
+    3.6725908839918384,
+    3.6065994397516086,
+    3.556972474287713,
+    3.5233631388676643,
+    3.496150141906349
+  ],
+  "checkpoint": "exports/m4_validation.npz",
+  "blas_threads_inference": 1,
+  "selection": "highest Full validation recall@100, earlier epoch on tie",
+  "trials": {
+    "1": {
+      "queries": 341,
+      "recall@100": 0.4025481934504527,
+      "recall@10": 0.20031700239491712,
+      "ndcg@10": 0.29071920573352983,
+      "hit_rate@10": 0.5601173020527859,
+      "unique_tracks@100": 18387,
+      "catalog_size": 30633,
+      "catalog_coverage@100": 0.6002350406424444,
+      "mean_latency_ms": 2.6742134897360614
+    },
+    "2": {
+      "queries": 341,
+      "recall@100": 0.4280469014465743,
+      "recall@10": 0.21975219062742415,
+      "ndcg@10": 0.31728475995894584,
+      "hit_rate@10": 0.5953079178885631,
+      "unique_tracks@100": 18679,
+      "catalog_size": 30633,
+      "catalog_coverage@100": 0.6097672444749127,
+      "mean_latency_ms": 3.285198240676455
+    },
+    "3": {
+      "queries": 341,
+      "recall@100": 0.43497090326513893,
+      "recall@10": 0.22565912879449823,
+      "ndcg@10": 0.3246002985893844,
+      "hit_rate@10": 0.5865102639296188,
+      "unique_tracks@100": 18542,
+      "catalog_size": 30633,
+      "catalog_coverage@100": 0.6052949433617341,
+      "mean_latency_ms": 2.4618595307935274
+    },
+    "4": {
+      "queries": 341,
+      "recall@100": 0.4465164039773943,
+      "recall@10": 0.22639919100350125,
+      "ndcg@10": 0.32486976917454274,
+      "hit_rate@10": 0.5953079178885631,
+      "unique_tracks@100": 18190,
+      "catalog_size": 30633,
+      "catalog_coverage@100": 0.5938040675088956,
+      "mean_latency_ms": 2.5040483865815233
+    },
+    "5": {
+      "queries": 341,
+      "recall@100": 0.45113303216391665,
+      "recall@10": 0.23007733545957793,
+      "ndcg@10": 0.32894552920960834,
+      "hit_rate@10": 0.6041055718475073,
+      "unique_tracks@100": 18473,
+      "catalog_size": 30633,
+      "catalog_coverage@100": 0.6030424705383084,
+      "mean_latency_ms": 2.3393870966425
+    },
+    "6": {
+      "queries": 341,
+      "recall@100": 0.44394908343683764,
+      "recall@10": 0.23045247481287393,
+      "ndcg@10": 0.3265341433612625,
+      "hit_rate@10": 0.6099706744868035,
+      "unique_tracks@100": 18176,
+      "catalog_size": 30633,
+      "catalog_coverage@100": 0.593347044037476,
+      "mean_latency_ms": 2.347906452425772
+    },
+    "7": {
+      "queries": 341,
+      "recall@100": 0.4509740948900493,
+      "recall@10": 0.2331506375159679,
+      "ndcg@10": 0.32871105095250325,
+      "hit_rate@10": 0.6217008797653959,
+      "unique_tracks@100": 18576,
+      "catalog_size": 30633,
+      "catalog_coverage@100": 0.6064048575066106,
+      "mean_latency_ms": 2.2932483867231395
+    },
+    "8": {
+      "queries": 341,
+      "recall@100": 0.44918463655664925,
+      "recall@10": 0.2291154393346334,
+      "ndcg@10": 0.3335070932756543,
+      "hit_rate@10": 0.6158357771260997,
+      "unique_tracks@100": 18262,
+      "catalog_size": 30633,
+      "catalog_coverage@100": 0.5961544739333399,
+      "mean_latency_ms": 2.878118181917639
+    }
+  },
+  "best_epoch": 5,
+  "metrics": {
+    "queries": 341,
+    "recall@100": 0.45113303216391665,
+    "recall@10": 0.23007733545957793,
+    "ndcg@10": 0.32894552920960834,
+    "hit_rate@10": 0.6041055718475073,
+    "unique_tracks@100": 18473,
+    "catalog_size": 30633,
+    "catalog_coverage@100": 0.6030424705383084,
+    "mean_latency_ms": 2.3393870966425
+  }
+}
