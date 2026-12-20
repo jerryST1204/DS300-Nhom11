@@ -24,8 +24,10 @@ Ollama qwen2.5:3b trên RTX 3050 Ti 4 GB quá hạn 90 giây ở lượt thử �
 
 ## 3. Semantic Expansion và Seed Retrieval
 
-- [ ] Ánh xạ tên, bí danh và track ID tới catalog, xử lý tên gần đúng và hỏi lại khi trùng. Mở rộng ngữ nghĩa, thử BGE-M3 nếu phù hợp.
-- [ ] Nếu chưa có mã bài, đề xuất tối đa 3 bài khớp để xác nhận. Nếu chỉ có tâm trạng và thiếu bằng chứng, hỏi thêm nghệ sĩ hoặc bài mẫu. Không truyền danh sách rỗng cho M6.
+- [x] Ánh xạ tên, bí danh và track ID tới catalog, xử lý tên gần đúng và hỏi lại khi trùng. Mở rộng ngữ nghĩa, thử BGE-M3 nếu phù hợp.
+- [x] Nếu chưa có mã bài, đề xuất tối đa 3 bài khớp để xác nhận. Nếu chỉ có tâm trạng và thiếu bằng chứng, hỏi thêm nghệ sĩ hoặc bài mẫu. Không truyền danh sách rỗng cho M6.
+
+SeedFinder.parse và find dùng danh mục V6, tần suất Train và nhãn yếu từ mood_pilot.csv. Chỉ tự nhận ID hoặc tên khớp duy nhất. Tên gần đúng và gợi ý theo metadata cần xác nhận. Mở rộng theo từ điển ngữ cảnh. Thử BGE-M3 trên CPU với 3 cụm và 5 nhãn trong 3,24 giây. Cosine cao nhất lần lượt là năng động 0,561 (tập gym chạy bộ), thư giãn 0,621 (ngồi học tập trung), hoài niệm 0,783 (nhớ về ngày xưa). Mẫu nhỏ nên chưa bật BGE-M3 mặc định. Không so trực tiếp vector BGE-M3 với Emotion V6 khác không gian.
 
 ## 4. Quản lý hội thoại
 
