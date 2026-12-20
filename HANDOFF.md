@@ -1,5 +1,7 @@
 # Bàn giao TV1 · V6
 
+**TV1 sẽ tiếp tục bổ sung Genre (`genre`) và Release Year (`release_year`) sau khi bàn giao.** Bản hiện tại mới có dữ liệu cho một phần danh mục. TV2 có thể bắt đầu ngay và cần xử lý được các ô trống. Đợt cập nhật này sẽ giữ nguyên mã bài hát, các tập train/validation/test và cách gọi `load_data.py`.
+
 ## Quy tắc đánh giá đã chốt
 
 Chạy `python -B scripts/validate.py` trước khi huấn luyện và trước khi đánh giá cuối. Lệnh này đối chiếu mã playlist, thứ tự, đầu vào và đáp án của 158 truy vấn Full với bản V6 tại `01ec8dd`, kể cả khi đã tạo lại manifest. Nếu sai lệch, dừng đánh giá và kiểm tra lại bản dữ liệu.
