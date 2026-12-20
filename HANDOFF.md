@@ -2,7 +2,7 @@
 
 **TV2 có thể bắt đầu ngay với Full.** Việc đầu tiên là chạy kiểm tra dữ liệu, viết quy trình đánh giá trên validation và chạy Most Popular làm mốc so sánh. Ba việc này cùng Item-KNN và ALS chỉ cần ma trận tương tác.
 
-**TV1 sẽ tiếp tục bổ sung Genre (`genre`) và Release Year (`release_year`) sau khi bàn giao.** Bản hiện tại mới có dữ liệu cho một phần danh mục. TV2 có thể bắt đầu ngay và cần xử lý được các ô trống. Đợt cập nhật này sẽ giữ nguyên mã bài hát, các tập train/validation/test và cách gọi `load_data.py`.
+**TV1 đã cập nhật Genre và Release Year.** Có 25.909 bài có nhãn thể loại hoặc chủ đề và 26.493 bài có năm công bố trên Zing. Mã bài, ma trận, embedding, truy vấn và giao diện đọc dữ liệu giữ nguyên. TV2 có thể tiếp tục dùng mô hình chỉ dựa trên tương tác.
 
 ## 1. Nhận dữ liệu và chạy thử
 
@@ -23,11 +23,11 @@ Kiểm tra hai dòng PASS và kích thước train Full `(3285, 30633)`. Lưu m�
 
 | TV1 tiếp tục làm | TV2 có thể làm song song |
 |---|---|
-| Bổ sung thể loại và năm công bố, thống kê độ phủ | Viết hàm đánh giá và chạy Most Popular |
+| Đã bổ sung thể loại và năm công bố, kiểm tra độ phủ | Viết hàm đánh giá và chạy Most Popular |
 | Hoàn thiện biểu đồ EDA và phần dữ liệu trong báo cáo ACL | Triển khai Item-KNN và Implicit ALS |
 | Kiểm chứng Emotion, thử nhãn Mood nếu còn thời gian | Thử Content Cosine, Two-Tower và kết hợp kết quả |
 
-TV1 giữ nguyên `track_id`, `song_id`, thứ tự 30.633 bài, ma trận tương tác, các tập chia, truy vấn, embedding hiện có và giao diện `load_data.py`. Bản bàn giao ban đầu có 406 bài có thể loại và 186 bài có năm công bố. Mood chưa có trong dữ liệu bàn giao.
+TV1 giữ nguyên `track_id`, `song_id`, thứ tự 30.633 bài, ma trận tương tác, các tập chia, truy vấn, embedding hiện có và giao diện `load_data.py`. Mood chưa có trong dữ liệu bàn giao.
 
 **Khi TV1 thông báo đã cập nhật**, lưu các thay đổi đang làm trên nhánh riêng rồi chạy `git fetch origin`, xem `git diff HEAD...origin/tv1-data --stat` và dùng `git merge origin/tv1-data` để nhận bản cập nhật. Chạy lại kiểm tra, ghi mã commit mới. Mô hình chỉ dùng ma trận tương tác có thể giữ nguyên khi tập chia không đổi. Mô hình dùng trường vừa cập nhật cần dựng lại đặc trưng và đánh giá lại trên validation trước khi chốt.
 
@@ -102,6 +102,13 @@ Gọi `load_catalog()` để nhận `vectors["audio"]` kích thước 30.633 × 
 
 237 bài có cả hai mã. 1.968 bài riêng của Huấn vẫn có thể được gợi ý bằng nội dung, chưa có tương tác train. Không ghép thêm theo tên bài hoặc tự tạo lượt nghe.
 
-## Thử nghiệm bổ sung metadata
+## Sử dụng metadata
 
-Dùng artist_normalized để hiển thị tên đã chuẩn hóa Unicode NFC, khoảng trắng, dấu phẩy và tên lặp trong cùng dòng. Giữ artist gốc để đối chiếu. Không đồng nhất nghệ danh khác nhau. Genre có thể chứa nhiều nhãn phân cách bởi ` | `, gồm cả nhãn chủ đề của Zing. release_year là năm công bố trên Zing theo datePublished, chưa xác nhận năm phát hành đầu tiên. Ô trống là chưa có bằng chứng. Không lọc cứng theo hai trường này khi độ phủ còn thấp.
+Dùng artist_normalized để hiển thị tên đã chuẩn hóa Unicode NFC, khoảng trắng, dấu phẩy và tên lặp trong cùng dòng. Giữ artist gốc để đối chiếu. Không đồng nhất nghệ danh khác nhau. Genre có thể chứa nhiều nhãn phân cách bởi ` | `, gồm cả nhãn chủ đề của Zing. release_year là năm công bố trên Zing theo datePublished, chưa xác nhận năm phát hành đầu tiên. Ô trống là chưa có bằng chứng. Xử lý giá trị trống riêng. Chuyển release_year sang số khi có giá trị.
+
+## Tài liệu cuối kỳ
+
+- [EDA và 10 biểu đồ](reports/EDA.md) có số liệu cho slide và báo cáo.
+- Chèn `\input{reports/data_acl.tex}` vào phần nội dung báo cáo ACL tiếng Việt, dùng trình biên dịch hỗ trợ tiếng Việt.
+- [Mood thử nghiệm](reports/review/mood_pilot.csv) chỉ dùng cho phân tích. Không coi nhãn suy từ playlist train là cảm xúc đã xác minh. Các mô hình chính tiếp tục dùng Full.
+- Chạy `python -B scripts/eda.py` để dựng lại hình và nhãn. Chạy `python -B scripts/audit.py` để kiểm tra Emotion trên validation.
