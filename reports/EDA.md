@@ -35,3 +35,13 @@ Vector 1.024 chiều gồm emotion cho 30.633 bài, summary cho 2.193 bài và B
 Đối chiếu 100 sitemap playlist chính thức của Zing với 12.252 mã trong bản chụp trước. Trong 12.262 liên kết hiện tại có 23 mã mới. Đã đọc cả trang web và di động. Sau ánh xạ vào danh mục V6, 21 playlist khớp 0 bài, meChill khớp 1 và HepiHepi khớp 3. Không có playlist đủ 3 bài đầu vào và ít nhất 1 đáp án. Chưa thể đo cold-start hoặc độ đa dạng trên test độc lập. Giữ nguyên 158 truy vấn nội bộ.
 
 Xem [kết quả từng playlist](../source/external/audit.jsonl). Chạy `python -B scripts/external.py` để kiểm tra lại bản chụp. Thêm `--refresh` để kiểm tra mã mới so với bản chụp đã lưu. Kết quả tạm trong `.work/`. Mã được đối chiếu với bản chụp cũ và nguồn đã dùng. Kiểm tra Jaccard trên bài đã ánh xạ với cả ba tập và các playlist mới được giữ, loại từ 0,9. Chỉ dùng các trang công khai. Tập rỗng chưa đủ điều kiện đánh giá.
+
+## Rà soát bổ sung trên V6
+
+Chạy `python -B scripts/audit.py`. Thêm `--huan` khi máy có commit 6ec3503 của nhánh Huan để đối chiếu nguồn.
+
+- **Emotion.** Có 30.463 vector phân biệt trên 30.633 bài. Trong 2.205 mã đối chiếu được với Huấn, 2.193 vector Summary khác 0 khớp bản gốc. Không vector Emotion nào trong mẫu khớp từng phần tử với bản gốc ở dung sai kiểm tra, dù cosine trung vị đạt 0,973. Chưa xác định được chính xác quy trình tạo Emotion V6. Mã nguồn Huấn dùng cả tiêu đề, nghệ sĩ, thể loại và phần cảm xúc nếu có.
+- **Kiểm tra trên validation.** Với 176 playlist có cặp bài khác nghệ sĩ, chọn một cặp mỗi playlist bằng seed 42. Cosine Emotion trung bình đạt 0,5804 trong cùng playlist và 0,5635 khi ghép bài đầu với bài Zing ngoài playlist khác nghệ sĩ. Chênh lệch 0,0169 chỉ mô tả đồng xuất hiện, chưa xác nhận độ chính xác cảm xúc.
+- **Âm thanh.** Chưa tìm thấy SongFeatures.csv hoặc bảng đủ 28 cột âm thanh trong các CSV cục bộ đã rà và nhánh Huấn. Chưa xác nhận khả năng ghép ID. Không tính Emotion là đặc trưng trích từ tín hiệu âm thanh.
+- **Độ đa dạng.** 63/158 playlist test có tên bắt đầu bằng “Những Bài Hát Hay Nhất Của”. 2.876 lượt đích gồm 2.158 bài và 1.111 tên nghệ sĩ sau khi tách dấu phẩy, bỏ khoảng trắng, chuẩn hóa hoa thường và loại tên tập thể chung. Có 799 lượt đích trùng ít nhất một nghệ sĩ với đầu vào. 129/158 truy vấn thiếu vector lời ở cả ba bài đầu vào.
+- **Metadata.** Đủ tiêu đề, 38 bài thiếu nghệ sĩ và 1.968 bài thiếu URL. Có 173 nhóm gồm 353 bài cùng tên và nghệ sĩ sau chuẩn hóa hoa thường, có thể là các phiên bản khác nhau. Chưa gộp. Coi 8.132 thời lượng bằng 0 là thiếu dữ liệu. [Bảng thời lượng đề xuất](duration_candidates.csv) chứa 2.307 mã khớp trực tiếp với source/collected.jsonl có duy nhất một giá trị dương sau quy đổi sang giây. Chưa áp dụng vào danh mục.
