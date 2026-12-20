@@ -31,5 +31,51 @@ class RecommenderTests(unittest.TestCase):
                 self.model.recommend(["A"], value)
         self.model.rank.assert_not_called()
 
+    def test_tv1_metadata(self):
+        self.model.tracks = [dict(track_id="A", title="Song", artist_normalized="",
+                                  artist="Artist", url_basis="zing", page_url="link",
+                                  genre="Pop | Tết", release_year="2020")]
+        data = self.model.metadata("alias")
+        self.assertEqual(data["track_id"], "A")
+        self.assertEqual(data["genre"], ["Pop", "Tết"])
+        self.assertEqual(data["release_year"], 2020)
+        self.assertEqual(data["zing_url"], "link")
+        self.model.tracks[0].update(genre="", release_year="", url_basis="video_id")
+        data = self.model.metadata("A")
+        self.assertEqual(data["genre"], [])
+        self.assertIsNone(data["release_year"])
+        self.assertIsNone(data["zing_url"])
+
+    def test_display_preserves_rank(self):
+        self.model.metadata = Mock(side_effect=lambda t: {"track_id": t, "title": t})
+        rows = self.model.suggest(["alias"], top_k=1)
+        self.assertEqual(rows, [dict(track_id="B", title="B", rank=1, score=.5)])
+        self.assertEqual(self.model.suggest([]), [])
+        self.model.metadata.assert_called_once_with("B")
+
+    def test_unknown_manifest(self):
+        from tv2.verify import check_manifest, ROOT
+        with self.assertRaisesRegex(ValueError, "Unknown V6 manifest"):
+            check_manifest(ROOT / "requirements.txt", "unrecognized")
+
+    def test_changed_embedding(self):
+        import json
+        from pathlib import Path
+        from tempfile import TemporaryDirectory
+        from tv2.verify import check_manifest, digest
+
+        with TemporaryDirectory() as folder:
+            data = Path(folder) / "data"
+            data.mkdir()
+            vector = data / "vector.npy"
+            vector.write_bytes(b"original")
+            manifest = data / "manifest.json"
+            manifest.write_text(json.dumps({"sha256": {"data/vector.npy": digest(vector)}}))
+            expected = digest(manifest)
+            self.assertEqual(check_manifest(manifest, expected), expected)
+            vector.write_bytes(b"changed")
+            with self.assertRaisesRegex(ValueError, "Data mismatch"):
+                check_manifest(manifest, expected)
+
     def test_evidence(self):
         verify()

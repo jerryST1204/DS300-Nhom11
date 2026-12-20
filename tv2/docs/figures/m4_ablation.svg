@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 507" width="1120" height="507">
+<title>M4 đạt Recall@100 cao nhất khi thêm riêng năm</title><rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, sans-serif">
+<text x="32" y="46" font-size="32" fill="#142F46" font-weight="700" text-anchor="start">M4 đạt Recall@100 cao nhất khi thêm riêng năm</text>
+<text x="33" y="81" font-size="20" fill="#142F46" font-weight="400" text-anchor="start">Validation  ·  Năm công bố trên Zing. Hai cấu hình dẫn đầu chỉ cách nhau 0,04 điểm phần trăm.</text>
+<rect x="34" y="106" width="18" height="18" fill="#00796B"/>
+<text x="61" y="122" font-size="20" fill="#142F46" font-weight="400" text-anchor="start">Recall@100 của M4</text>
+<text x="32" y="175" font-size="21" fill="#142F46" font-weight="600" text-anchor="start">Emotion</text>
+<rect x="232" y="158.0" width="730" height="20" fill="#F0F4F7"/>
+<rect x="232" y="158.0" width="658.65" height="20" fill="#00796B"/>
+<text x="1085" y="175.0" font-size="21" fill="#00796B" font-weight="700" text-anchor="end">45,11%</text>
+<text x="32" y="249" font-size="21" fill="#142F46" font-weight="600" text-anchor="start">+ Thể loại</text>
+<rect x="232" y="232.0" width="730" height="20" fill="#F0F4F7"/>
+<rect x="232" y="232.0" width="686.12" height="20" fill="#00796B"/>
+<text x="1085" y="249.0" font-size="21" fill="#00796B" font-weight="700" text-anchor="end">46,99%</text>
+<text x="32" y="323" font-size="21" fill="#142F46" font-weight="600" text-anchor="start">+ Năm</text>
+<rect x="232" y="306.0" width="730" height="20" fill="#F0F4F7"/>
+<rect x="232" y="306.0" width="697.77" height="20" fill="#00796B"/>
+<text x="1085" y="323.0" font-size="21" fill="#00796B" font-weight="700" text-anchor="end">47,79%</text>
+<text x="32" y="397" font-size="21" fill="#142F46" font-weight="600" text-anchor="start">+ Cả hai</text>
+<rect x="232" y="380.0" width="730" height="20" fill="#F0F4F7"/>
+<rect x="232" y="380.0" width="697.17" height="20" fill="#00796B"/>
+<text x="1085" y="397.0" font-size="21" fill="#00796B" font-weight="700" text-anchor="end">47,75%</text>
+<text x="32" y="487" font-size="17" fill="#526777" font-weight="400" text-anchor="start">DS300  /  Nhóm 11     •     TV2     •     V6 Full</text>
+</g></svg>

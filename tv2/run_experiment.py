@@ -5,11 +5,13 @@ from datetime import datetime, timezone
 from functools import partial
 import json
 from pathlib import Path
-import subprocess
 
 from load_data import load_catalog, load_split
 from tv2.evaluator import evaluate_validation
 from tv2.models.popularity import MostPopular
+from tv2.final_eval import CHECKPOINT, checked_queries, digest
+from tv2.runtime import runtime_info
+from tv2.verify import validation_source
 
 
 def run_knn(validation, track_ids):
@@ -149,7 +151,8 @@ def run_two_tower(train, validation, track_ids, vectors, masks, root):
         "model": "M4 Two-Tower", "train": "Full", "feature": "emotion",
         "settings": {**settings, **init}, "pairs_per_epoch": pairs,
         "max_epochs": max_epochs, "patience": patience,
-        "loss": losses, "checkpoint": checkpoint, "blas_threads_inference": 1,
+        "loss": losses, "checkpoint": checkpoint, "checkpoint_sha256": digest(root / checkpoint),
+        "blas_threads_inference": 1,
         "selection": "highest Full validation recall@100, earlier epoch on tie",
         "trials": trials, "best_epoch": best, "metrics": trials[best],
     }
@@ -224,16 +227,15 @@ def main():
     parser.add_argument("--model", choices=["m0", "m1", "m2", "m3", "m4", "m5", "m6"], default="m0")
     args = parser.parse_args()
     root = Path(__file__).resolve().parents[1]
-    commit = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=root, text=True).strip()
+    source = validation_source()
     matrices, playlist_ids, queries = load_split()
-    validation = [q for q in queries if q["split"] == "val"]
-    if len(validation) != 341 or [q["playlist_id"] for q in validation] != playlist_ids["val"]:
-        raise ValueError("Expected all 341 V6 Full validation playlists in order")
+    validation = checked_queries(playlist_ids, queries, "val")
 
     tracks, vectors, masks = load_catalog()
     track_ids = [row["track_id"] for row in tracks]
     report = {
-        "data_commit": commit,
+        **source,
+        "runtime": runtime_info(),
         "dataset": "V6 Full",
         "split": "val",
         "latency_scope": "recommend through filtered ranked top 100, excluding fit and metrics",
@@ -257,7 +259,9 @@ def main():
             "ranking": "train playlist count descending (unseen = 0), then song_id ascending",
             "metrics": evaluate_validation(model.recommend, validation, track_ids),
         })
-    output = json.dumps(report, indent=2)
+    if args.model in ("m5", "m6"):
+        report["m4_checkpoint_sha256"] = digest(CHECKPOINT)
+    output = json.dumps(report, indent=2, allow_nan=False)
     print(output)
     folder = root / "exports/validation"
     folder.mkdir(parents=True, exist_ok=True)

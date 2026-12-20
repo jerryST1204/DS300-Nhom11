@@ -3,3 +3,9 @@ results/test/*.json -text
 results/test/*.sha256 -text
 results/test/*.npz binary
 results/test/*.zip binary
+results/metadata/*.npz binary
+results/precomputed/*.npz binary
+results/studies/*.npz binary
+*.py text eol=lf
+results/studies/*.json -text
+results/studies/*.zip binary

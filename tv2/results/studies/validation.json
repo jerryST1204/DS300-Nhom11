@@ -1,0 +1,852 @@
+{
+  "data_commit": "27a0b04cd384204937f8e99f1ec8f117922d6737",
+  "manifest_sha256": "c2a27c81640d98c8e5d66163fb1f03f195267eb58337af9d04550fb9ba4ccaf0",
+  "runtime": {
+    "recorded_utc": "2026-12-20T13:57:19.513998+00:00",
+    "python": "3.12.16",
+    "system": "Windows",
+    "architecture": "AMD64",
+    "packages": {
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.10.0",
+      "threadpoolctl": "3.8.0",
+      "joblib": "1.6.0",
+      "cloudpickle": "3.1.3",
+      "narwhals": "2.31.0"
+    },
+    "code_commit": "4b48eca98bc387db1ecf1d240c54ddd4edd2501f",
+    "working_tree_dirty": true,
+    "source_sha256": {
+      "data/manifest.json": "c2a27c81640d98c8e5d66163fb1f03f195267eb58337af9d04550fb9ba4ccaf0",
+      "load_data.py": "f06a23f49d418f48a3e013e99f36eef3d32052cefa5c9bb55ecdef7710033cc7",
+      "scripts/validate.py": "aad2f3785b3fc8c3024854c6a284c3d9532fa993d499f97aa566c71bc606ee82",
+      "tv2/__init__.py": "e1cbd404ebad57bdc9ffe02a85349021cce556f940a7f42c19d3fce660bc0217",
+      "tv2/evaluator.py": "480e48be3b8eb3cbd7400657939c2658607267dac3d2ca9da59ca3567dfd424c",
+      "tv2/feature_ablation.py": "a2c46349861df68aec266c42cb959ddaf4f801e7588db3db64d3a97ec50739e1",
+      "tv2/final_eval.py": "d7a122c440be9f2b29a67e8668ecf7d5dbaf34b8057f736dbb6e7b9b7c92edf0",
+      "tv2/metadata_validation.py": "48496ed2bb640d286a9e378088cbf7911db703f09cfc013eeb976b1d8a0f8043",
+      "tv2/models/__init__.py": "6b632180547d905e14896c1fa52938bcf2bd8e384b2f3b50a236c2b4c05037af",
+      "tv2/models/als.py": "de75a55771a506d1c94bef8472fe5c21a71b2304027aa3d392fde1ccecb35f14",
+      "tv2/models/content_cosine.py": "c332e4ead607b73c02f8972d3530c5b062e3a63091c8965554c4db2f97b232ec",
+      "tv2/models/hybrid_rrf.py": "fd8b42a6b67987d995fda461fe37545a80a381f52dc87637b7a9c51632464a4b",
+      "tv2/models/item_knn.py": "d203934af74c9223a9d9d9d6f4707641c6f7e0ddbfea9ccab6bf66192166d4d8",
+      "tv2/models/mmr.py": "fa0d75da4cd05d904d4f43379abbdd0b03c9a3615fcff87ddc8460cfa93fbd22",
+      "tv2/models/popularity.py": "c73c143ad91ed511429f08a3d8ca422726fe15310dca97ba5ea5f249aa62af01",
+      "tv2/models/two_tower.py": "6775c6cc2fe5247c4ce9934950ff8edcabcb46c247b437644e664fbca3b29051",
+      "tv2/recommender.py": "e78798149cd86dd2d1aa5895157ef7564223f10386232ad4b512d9e913403605",
+      "tv2/run_experiment.py": "6d034af5e98ec86febeb73b9c8a58d5f9cad26892d2609033cbfffd190c00b1d",
+      "tv2/runtime.py": "576003c173cb7ec0acd38f6c7bc36c3354264c0dd2b903d4bc2bc7eae75e376f",
+      "tv2/validation_study.py": "cfc0dbaa66f3b5a8a43ee7b41e4b6211cc7149102beb1f77cb2cb096fe50d6b0",
+      "tv2/verify.py": "99d2d821a2c56f2f9ad58ae1a06e5ca566dfb4cac9b30ae7ff9e96685ce909f1"
+    }
+  },
+  "split": "val",
+  "dataset": "V6 Full",
+  "rrf_k": 60,
+  "lambda": 0.9,
+  "original": {
+    "full": {
+      "m1": {
+        "queries": 341,
+        "recall@100": 0.21218847151145967,
+        "recall@10": 0.0725183665662971,
+        "ndcg@10": 0.14017711657745552,
+        "hit_rate@10": 0.39589442815249265,
+        "unique_tracks@100": 8970,
+        "catalog_size": 30633,
+        "catalog_coverage@100": 0.29282146704534323,
+        "empty": 76
+      },
+      "m2": {
+        "queries": 341,
+        "recall@100": 0.2318893971336817,
+        "recall@10": 0.06274649008526262,
+        "ndcg@10": 0.13905943766412146,
+        "hit_rate@10": 0.4222873900293255,
+        "unique_tracks@100": 7837,
+        "catalog_size": 30633,
+        "catalog_coverage@100": 0.2558352103940195,
+        "empty": 76
+      },
+      "m3": {
+        "queries": 341,
+        "recall@100": 0.4556795316769171,
+        "recall@10": 0.24343171821120735,
+        "ndcg@10": 0.33100735243887697,
+        "hit_rate@10": 0.5689149560117303,
+        "unique_tracks@100": 13989,
+        "catalog_size": 30633,
+        "catalog_coverage@100": 0.45666438154930955,
+        "empty": 0
+      },
+      "m4": {
+        "queries": 341,
+        "recall@100": 0.45113303216391665,
+        "recall@10": 0.23007733545957793,
+        "ndcg@10": 0.32894552920960834,
+        "hit_rate@10": 0.6041055718475073,
+        "unique_tracks@100": 18473,
+        "catalog_size": 30633,
+        "catalog_coverage@100": 0.6030424705383084,
+        "empty": 0
+      },
+      "m5": {
+        "queries": 341,
+        "recall@100": 0.5879174874764715,
+        "recall@10": 0.26160921642922114,
+        "ndcg@10": 0.3871380441636578,
+        "hit_rate@10": 0.7947214076246334,
+        "unique_tracks@100": 16449,
+        "catalog_size": 30633,
+        "catalog_coverage@100": 0.5369699343844874,
+        "empty": 0
+      },
+      "m6": {
+        "queries": 341,
+        "recall@100": 0.5879174874764715,
+        "recall@10": 0.26089500570971036,
+        "ndcg@10": 0.38668110167802755,
+        "hit_rate@10": 0.8005865102639296,
+        "unique_tracks@100": 16449,
+        "catalog_size": 30633,
+        "catalog_coverage@100": 0.5369699343844874,
+        "empty": 0
+      }
+    },
+    "without": {
+      "m1": {
+        "queries": 341,
+        "recall@100": 0.5702050823711884,
+        "recall@10": 0.2719434933660363,
+        "ndcg@10": 0.382030133271509,
+        "hit_rate@10": 0.7478005865102639,
+        "unique_tracks@100": 16686,
+        "catalog_size": 30633,
+        "catalog_coverage@100": 0.5447066888649496,
+        "empty": 0
+      },
+      "m2": {
+        "queries": 341,
+        "recall@100": 0.5546558164708812,
+        "recall@10": 0.26763988146174944,
+        "ndcg@10": 0.37540548919657724,
+        "hit_rate@10": 0.7390029325513197,
+        "unique_tracks@100": 17489,
+        "catalog_size": 30633,
+        "catalog_coverage@100": 0.5709202494042372,
+        "empty": 0
+      },
+      "m3": {
+        "queries": 341,
+        "recall@100": 0.5456811376107604,
+        "recall@10": 0.17529767082876185,
+        "ndcg@10": 0.3072507852407522,
+        "hit_rate@10": 0.6950146627565983,
+        "unique_tracks@100": 16237,
+        "catalog_size": 30633,
+        "catalog_coverage@100": 0.5300492932458459,
+        "empty": 0
+      },
+      "m4": {
+        "queries": 341,
+        "recall@100": 0.5600861969095489,
+        "recall@10": 0.18745086738113154,
+        "ndcg@10": 0.3243445710095776,
+        "hit_rate@10": 0.6950146627565983,
+        "unique_tracks@100": 14786,
+        "catalog_size": 30633,
+        "catalog_coverage@100": 0.48268207488656023,
+        "empty": 0
+      }
+    },
+    "cold_seed_groups": {
+      "0": {
+        "queries": 210,
+        "models": {
+          "m1": {
+            "queries": 210,
+            "recall@100": 0.3029268705179884,
+            "recall@10": 0.10952155597191668,
+            "ndcg@10": 0.20830097535655315,
+            "hit_rate@10": 0.5476190476190477,
+            "unique_tracks@100": 7894,
+            "catalog_size": 30633,
+            "catalog_coverage@100": 0.2576959488133712,
+            "empty": 11
+          },
+          "m2": {
+            "queries": 210,
+            "recall@100": 0.3292248435979903,
+            "recall@10": 0.09456353903051982,
+            "ndcg@10": 0.20466996106814533,
+            "hit_rate@10": 0.5904761904761905,
+            "unique_tracks@100": 6674,
+            "catalog_size": 30633,
+            "catalog_coverage@100": 0.21786961773251068,
+            "empty": 11
+          },
+          "m3": {
+            "queries": 210,
+            "recall@100": 0.33435655080345505,
+            "recall@10": 0.19672302907889927,
+            "ndcg@10": 0.22265455013227628,
+            "hit_rate@10": 0.44761904761904764,
+            "unique_tracks@100": 10300,
+            "catalog_size": 30633,
+            "catalog_coverage@100": 0.3362386968302158,
+            "empty": 0
+          },
+          "m4": {
+            "queries": 210,
+            "recall@100": 0.34618976828895665,
+            "recall@10": 0.19453453561201142,
+            "ndcg@10": 0.22944536799157536,
+            "hit_rate@10": 0.5142857142857142,
+            "unique_tracks@100": 13461,
+            "catalog_size": 30633,
+            "catalog_coverage@100": 0.4394280677700519,
+            "empty": 0
+          },
+          "m5": {
+            "queries": 210,
+            "recall@100": 0.5265577740658332,
+            "recall@10": 0.2358387534309701,
+            "ndcg@10": 0.32867122792092435,
+            "hit_rate@10": 0.7857142857142857,
+            "unique_tracks@100": 11395,
+            "catalog_size": 30633,
+            "catalog_coverage@100": 0.3719844612019717,
+            "empty": 0
+          },
+          "m6": {
+            "queries": 210,
+            "recall@100": 0.5265577740658332,
+            "recall@10": 0.23537016580759684,
+            "ndcg@10": 0.32873655974142096,
+            "hit_rate@10": 0.7952380952380952,
+            "unique_tracks@100": 11395,
+            "catalog_size": 30633,
+            "catalog_coverage@100": 0.3719844612019717,
+            "empty": 0
+          }
+        }
+      },
+      "1": {
+        "queries": 74,
+        "models": {
+          "m1": {
+            "queries": 74,
+            "recall@100": 0.10163652332991314,
+            "recall@10": 0.02162256186943432,
+            "ndcg@10": 0.0508613005356585,
+            "hit_rate@10": 0.24324324324324326,
+            "unique_tracks@100": 3329,
+            "catalog_size": 30633,
+            "catalog_coverage@100": 0.10867365259687266,
+            "empty": 22
+          },
+          "m2": {
+            "queries": 74,
+            "recall@100": 0.11319557074613627,
+            "recall@10": 0.01623026569949103,
+            "ndcg@10": 0.05073727292620621,
+            "hit_rate@10": 0.20270270270270271,
+            "unique_tracks@100": 3682,
+            "catalog_size": 30633,
+            "catalog_coverage@100": 0.12019717298338393,
+            "empty": 22
+          },
+          "m3": {
+            "queries": 74,
+            "recall@100": 0.5912552382351747,
+            "recall@10": 0.2921309765838657,
+            "ndcg@10": 0.39649080754960325,
+            "hit_rate@10": 0.6756756756756757,
+            "unique_tracks@100": 5400,
+            "catalog_size": 30633,
+            "catalog_coverage@100": 0.17628048183331702,
+            "empty": 0
+          },
+          "m4": {
+            "queries": 74,
+            "recall@100": 0.5604480459248058,
+            "recall@10": 0.28115738815704655,
+            "ndcg@10": 0.3978702131139981,
+            "hit_rate@10": 0.6486486486486487,
+            "unique_tracks@100": 6361,
+            "catalog_size": 30633,
+            "catalog_coverage@100": 0.20765187869291288,
+            "empty": 0
+          },
+          "m5": {
+            "queries": 74,
+            "recall@100": 0.6271257015193251,
+            "recall@10": 0.26705475252913347,
+            "ndcg@10": 0.36826727091251216,
+            "hit_rate@10": 0.7297297297297297,
+            "unique_tracks@100": 6113,
+            "catalog_size": 30633,
+            "catalog_coverage@100": 0.19955603434204944,
+            "empty": 0
+          },
+          "m6": {
+            "queries": 74,
+            "recall@100": 0.6271257015193251,
+            "recall@10": 0.26471475018913115,
+            "ndcg@10": 0.3662961798640775,
+            "hit_rate@10": 0.7297297297297297,
+            "unique_tracks@100": 6113,
+            "catalog_size": 30633,
+            "catalog_coverage@100": 0.19955603434204944,
+            "empty": 0
+          }
+        }
+      },
+      "2": {
+        "queries": 33,
+        "models": {
+          "m1": {
+            "queries": 33,
+            "recall@100": 0.03698555303686718,
+            "recall@10": 0.003914141414141414,
+            "ndcg@10": 0.00889259661810425,
+            "hit_rate@10": 0.06060606060606061,
+            "unique_tracks@100": 974,
+            "catalog_size": 30633,
+            "catalog_coverage@100": 0.03179577579734273,
+            "empty": 19
+          },
+          "m2": {
+            "queries": 33,
+            "recall@100": 0.04729075853919409,
+            "recall@10": 0.010217280633425816,
+            "ndcg@10": 0.020727824927746562,
+            "hit_rate@10": 0.15151515151515152,
+            "unique_tracks@100": 1236,
+            "catalog_size": 30633,
+            "catalog_coverage@100": 0.040348643619625896,
+            "empty": 19
+          },
+          "m3": {
+            "queries": 33,
+            "recall@100": 0.6616680072296347,
+            "recall@10": 0.3327246470943263,
+            "ndcg@10": 0.5787144563983041,
+            "hit_rate@10": 0.8181818181818182,
+            "unique_tracks@100": 2817,
+            "catalog_size": 30633,
+            "catalog_coverage@100": 0.09195965135638037,
+            "empty": 0
+          },
+          "m4": {
+            "queries": 33,
+            "recall@100": 0.6621447855324593,
+            "recall@10": 0.2665897108887367,
+            "ndcg@10": 0.5387345519856394,
+            "hit_rate@10": 0.8181818181818182,
+            "unique_tracks@100": 3029,
+            "catalog_size": 30633,
+            "catalog_coverage@100": 0.09888029249502171,
+            "empty": 0
+          },
+          "m5": {
+            "queries": 33,
+            "recall@100": 0.7165640332505822,
+            "recall@10": 0.3207403808298242,
+            "ndcg@10": 0.5313272398330179,
+            "hit_rate@10": 0.9090909090909091,
+            "unique_tracks@100": 3011,
+            "catalog_size": 30633,
+            "catalog_coverage@100": 0.09829269088891066,
+            "empty": 0
+          },
+          "m6": {
+            "queries": 33,
+            "recall@100": 0.7165640332505822,
+            "recall@10": 0.32158940260907853,
+            "ndcg@10": 0.5316432064322009,
+            "hit_rate@10": 0.9090909090909091,
+            "unique_tracks@100": 3011,
+            "catalog_size": 30633,
+            "catalog_coverage@100": 0.09829269088891066,
+            "empty": 0
+          }
+        }
+      },
+      "3": {
+        "queries": 24,
+        "models": {
+          "m1": {
+            "queries": 24,
+            "recall@100": 0.0,
+            "recall@10": 0.0,
+            "ndcg@10": 0.0,
+            "hit_rate@10": 0.0,
+            "unique_tracks@100": 0,
+            "catalog_size": 30633,
+            "catalog_coverage@100": 0.0,
+            "empty": 24
+          },
+          "m2": {
+            "queries": 24,
+            "recall@100": 0.0,
+            "recall@10": 0.0,
+            "ndcg@10": 0.0,
+            "hit_rate@10": 0.0,
+            "unique_tracks@100": 0,
+            "catalog_size": 30633,
+            "catalog_coverage@100": 0.0,
+            "empty": 24
+          },
+          "m3": {
+            "queries": 24,
+            "recall@100": 0.8159963652134289,
+            "recall@10": 0.37919892425558477,
+            "ndcg@10": 0.7365897847526814,
+            "hit_rate@10": 0.9583333333333334,
+            "unique_tracks@100": 2156,
+            "catalog_size": 30633,
+            "catalog_coverage@100": 0.07038161459863546,
+            "empty": 0
+          },
+          "m4": {
+            "queries": 24,
+            "recall@100": 0.7421908044253288,
+            "recall@10": 0.33337548876016343,
+            "ndcg@10": 0.6985942581784863,
+            "hit_rate@10": 0.9583333333333334,
+            "unique_tracks@100": 2323,
+            "catalog_size": 30633,
+            "catalog_coverage@100": 0.07583325172199915,
+            "empty": 0
+          },
+          "m5": {
+            "queries": 24,
+            "recall@100": 0.8270339860813574,
+            "recall@10": 0.38900501363835854,
+            "ndcg@10": 0.7586474264332383,
+            "hit_rate@10": 0.9166666666666666,
+            "unique_tracks@100": 2255,
+            "catalog_size": 30633,
+            "catalog_coverage@100": 0.07361342343224626,
+            "empty": 0
+          },
+          "m6": {
+            "queries": 24,
+            "recall@100": 0.8270339860813574,
+            "recall@10": 0.38900501363835854,
+            "ndcg@10": 0.7572264585126928,
+            "hit_rate@10": 0.9166666666666666,
+            "unique_tracks@100": 2255,
+            "catalog_size": 30633,
+            "catalog_coverage@100": 0.07361342343224626,
+            "empty": 0
+          }
+        }
+      }
+    }
+  },
+  "metadata_m4": {
+    "full": {
+      "m1": {
+        "queries": 341,
+        "recall@100": 0.21218847151145967,
+        "recall@10": 0.0725183665662971,
+        "ndcg@10": 0.14017711657745552,
+        "hit_rate@10": 0.39589442815249265,
+        "unique_tracks@100": 8970,
+        "catalog_size": 30633,
+        "catalog_coverage@100": 0.29282146704534323,
+        "empty": 76
+      },
+      "m2": {
+        "queries": 341,
+        "recall@100": 0.2318893971336817,
+        "recall@10": 0.06274649008526262,
+        "ndcg@10": 0.13905943766412146,
+        "hit_rate@10": 0.4222873900293255,
+        "unique_tracks@100": 7837,
+        "catalog_size": 30633,
+        "catalog_coverage@100": 0.2558352103940195,
+        "empty": 76
+      },
+      "m3": {
+        "queries": 341,
+        "recall@100": 0.4556795316769171,
+        "recall@10": 0.24343171821120735,
+        "ndcg@10": 0.33100735243887697,
+        "hit_rate@10": 0.5689149560117303,
+        "unique_tracks@100": 13989,
+        "catalog_size": 30633,
+        "catalog_coverage@100": 0.45666438154930955,
+        "empty": 0
+      },
+      "m4": {
+        "queries": 341,
+        "recall@100": 0.47751102225825276,
+        "recall@10": 0.2441327365919072,
+        "ndcg@10": 0.3702159329053448,
+        "hit_rate@10": 0.6862170087976539,
+        "unique_tracks@100": 17931,
+        "catalog_size": 30633,
+        "catalog_coverage@100": 0.5853491332876309,
+        "empty": 0
+      },
+      "m5": {
+        "queries": 341,
+        "recall@100": 0.5968237216357122,
+        "recall@10": 0.2634509240772973,
+        "ndcg@10": 0.3959269628788661,
+        "hit_rate@10": 0.8152492668621701,
+        "unique_tracks@100": 16237,
+        "catalog_size": 30633,
+        "catalog_coverage@100": 0.5300492932458459,
+        "empty": 0
+      },
+      "m6": {
+        "queries": 341,
+        "recall@100": 0.5968237216357122,
+        "recall@10": 0.2616862428199101,
+        "ndcg@10": 0.39329507873486114,
+        "hit_rate@10": 0.8181818181818182,
+        "unique_tracks@100": 16237,
+        "catalog_size": 30633,
+        "catalog_coverage@100": 0.5300492932458459,
+        "empty": 0
+      }
+    },
+    "without": {
+      "m1": {
+        "queries": 341,
+        "recall@100": 0.5846797978034776,
+        "recall@10": 0.29126542987315485,
+        "ndcg@10": 0.4257380515002694,
+        "hit_rate@10": 0.8093841642228738,
+        "unique_tracks@100": 16490,
+        "catalog_size": 30633,
+        "catalog_coverage@100": 0.5383083602650736,
+        "empty": 0
+      },
+      "m2": {
+        "queries": 341,
+        "recall@100": 0.5700523844706951,
+        "recall@10": 0.28942997152133954,
+        "ndcg@10": 0.4194933821759222,
+        "hit_rate@10": 0.7800586510263929,
+        "unique_tracks@100": 17272,
+        "catalog_size": 30633,
+        "catalog_coverage@100": 0.5638363855972317,
+        "empty": 0
+      },
+      "m3": {
+        "queries": 341,
+        "recall@100": 0.5432934027154211,
+        "recall@10": 0.18249533806833151,
+        "ndcg@10": 0.3229176537932041,
+        "hit_rate@10": 0.7126099706744868,
+        "unique_tracks@100": 15957,
+        "catalog_size": 30633,
+        "catalog_coverage@100": 0.5209088238174517,
+        "empty": 0
+      },
+      "m4": {
+        "queries": 341,
+        "recall@100": 0.5600861969095489,
+        "recall@10": 0.18745086738113154,
+        "ndcg@10": 0.3243445710095776,
+        "hit_rate@10": 0.6950146627565983,
+        "unique_tracks@100": 14786,
+        "catalog_size": 30633,
+        "catalog_coverage@100": 0.48268207488656023,
+        "empty": 0
+      }
+    },
+    "cold_seed_groups": {
+      "0": {
+        "queries": 210,
+        "models": {
+          "m1": {
+            "queries": 210,
+            "recall@100": 0.3029268705179884,
+            "recall@10": 0.10952155597191668,
+            "ndcg@10": 0.20830097535655315,
+            "hit_rate@10": 0.5476190476190477,
+            "unique_tracks@100": 7894,
+            "catalog_size": 30633,
+            "catalog_coverage@100": 0.2576959488133712,
+            "empty": 11
+          },
+          "m2": {
+            "queries": 210,
+            "recall@100": 0.3292248435979903,
+            "recall@10": 0.09456353903051982,
+            "ndcg@10": 0.20466996106814533,
+            "hit_rate@10": 0.5904761904761905,
+            "unique_tracks@100": 6674,
+            "catalog_size": 30633,
+            "catalog_coverage@100": 0.21786961773251068,
+            "empty": 11
+          },
+          "m3": {
+            "queries": 210,
+            "recall@100": 0.33435655080345505,
+            "recall@10": 0.19672302907889927,
+            "ndcg@10": 0.22265455013227628,
+            "hit_rate@10": 0.44761904761904764,
+            "unique_tracks@100": 10300,
+            "catalog_size": 30633,
+            "catalog_coverage@100": 0.3362386968302158,
+            "empty": 0
+          },
+          "m4": {
+            "queries": 210,
+            "recall@100": 0.4028761840650928,
+            "recall@10": 0.20755097755610585,
+            "ndcg@10": 0.27324790680564215,
+            "hit_rate@10": 0.6190476190476191,
+            "unique_tracks@100": 12766,
+            "catalog_size": 30633,
+            "catalog_coverage@100": 0.41674011686743057,
+            "empty": 0
+          },
+          "m5": {
+            "queries": 210,
+            "recall@100": 0.539695875366196,
+            "recall@10": 0.23190297713831937,
+            "ndcg@10": 0.33493783581653763,
+            "hit_rate@10": 0.8047619047619048,
+            "unique_tracks@100": 11114,
+            "catalog_size": 30633,
+            "catalog_coverage@100": 0.36281134723990466,
+            "empty": 0
+          },
+          "m6": {
+            "queries": 210,
+            "recall@100": 0.539695875366196,
+            "recall@10": 0.22935726549058635,
+            "ndcg@10": 0.3325854794811506,
+            "hit_rate@10": 0.8095238095238095,
+            "unique_tracks@100": 11114,
+            "catalog_size": 30633,
+            "catalog_coverage@100": 0.36281134723990466,
+            "empty": 0
+          }
+        }
+      },
+      "1": {
+        "queries": 74,
+        "models": {
+          "m1": {
+            "queries": 74,
+            "recall@100": 0.10163652332991314,
+            "recall@10": 0.02162256186943432,
+            "ndcg@10": 0.0508613005356585,
+            "hit_rate@10": 0.24324324324324326,
+            "unique_tracks@100": 3329,
+            "catalog_size": 30633,
+            "catalog_coverage@100": 0.10867365259687266,
+            "empty": 22
+          },
+          "m2": {
+            "queries": 74,
+            "recall@100": 0.11319557074613627,
+            "recall@10": 0.01623026569949103,
+            "ndcg@10": 0.05073727292620621,
+            "hit_rate@10": 0.20270270270270271,
+            "unique_tracks@100": 3682,
+            "catalog_size": 30633,
+            "catalog_coverage@100": 0.12019717298338393,
+            "empty": 22
+          },
+          "m3": {
+            "queries": 74,
+            "recall@100": 0.5912552382351747,
+            "recall@10": 0.2921309765838657,
+            "ndcg@10": 0.39649080754960325,
+            "hit_rate@10": 0.6756756756756757,
+            "unique_tracks@100": 5400,
+            "catalog_size": 30633,
+            "catalog_coverage@100": 0.17628048183331702,
+            "empty": 0
+          },
+          "m4": {
+            "queries": 74,
+            "recall@100": 0.5484834174589659,
+            "recall@10": 0.29153367922757545,
+            "ndcg@10": 0.43577688688954475,
+            "hit_rate@10": 0.7162162162162162,
+            "unique_tracks@100": 6366,
+            "catalog_size": 30633,
+            "catalog_coverage@100": 0.20781510136127707,
+            "empty": 0
+          },
+          "m5": {
+            "queries": 74,
+            "recall@100": 0.6371788307861654,
+            "recall@10": 0.2772974351326028,
+            "ndcg@10": 0.3809920562068524,
+            "hit_rate@10": 0.7432432432432432,
+            "unique_tracks@100": 6072,
+            "catalog_size": 30633,
+            "catalog_coverage@100": 0.19821760846146314,
+            "empty": 0
+          },
+          "m6": {
+            "queries": 74,
+            "recall@100": 0.6371788307861654,
+            "recall@10": 0.2792052252756871,
+            "ndcg@10": 0.37881898493215654,
+            "hit_rate@10": 0.7432432432432432,
+            "unique_tracks@100": 6072,
+            "catalog_size": 30633,
+            "catalog_coverage@100": 0.19821760846146314,
+            "empty": 0
+          }
+        }
+      },
+      "2": {
+        "queries": 33,
+        "models": {
+          "m1": {
+            "queries": 33,
+            "recall@100": 0.03698555303686718,
+            "recall@10": 0.003914141414141414,
+            "ndcg@10": 0.00889259661810425,
+            "hit_rate@10": 0.06060606060606061,
+            "unique_tracks@100": 974,
+            "catalog_size": 30633,
+            "catalog_coverage@100": 0.03179577579734273,
+            "empty": 19
+          },
+          "m2": {
+            "queries": 33,
+            "recall@100": 0.04729075853919409,
+            "recall@10": 0.010217280633425816,
+            "ndcg@10": 0.020727824927746562,
+            "hit_rate@10": 0.15151515151515152,
+            "unique_tracks@100": 1236,
+            "catalog_size": 30633,
+            "catalog_coverage@100": 0.040348643619625896,
+            "empty": 19
+          },
+          "m3": {
+            "queries": 33,
+            "recall@100": 0.6616680072296347,
+            "recall@10": 0.3327246470943263,
+            "ndcg@10": 0.5787144563983041,
+            "hit_rate@10": 0.8181818181818182,
+            "unique_tracks@100": 2817,
+            "catalog_size": 30633,
+            "catalog_coverage@100": 0.09195965135638037,
+            "empty": 0
+          },
+          "m4": {
+            "queries": 33,
+            "recall@100": 0.6095274854895483,
+            "recall@10": 0.2876697598775143,
+            "ndcg@10": 0.5736142604811321,
+            "hit_rate@10": 0.8484848484848485,
+            "unique_tracks@100": 3099,
+            "catalog_size": 30633,
+            "catalog_coverage@100": 0.10116540985212026,
+            "empty": 0
+          },
+          "m5": {
+            "queries": 33,
+            "recall@100": 0.7002570565661317,
+            "recall@10": 0.32038858524121555,
+            "ndcg@10": 0.5181675220281177,
+            "hit_rate@10": 0.9090909090909091,
+            "unique_tracks@100": 3031,
+            "catalog_size": 30633,
+            "catalog_coverage@100": 0.09894558156236738,
+            "empty": 0
+          },
+          "m6": {
+            "queries": 33,
+            "recall@100": 0.7002570565661317,
+            "recall@10": 0.3140754539280842,
+            "ndcg@10": 0.5110627025437174,
+            "hit_rate@10": 0.9090909090909091,
+            "unique_tracks@100": 3031,
+            "catalog_size": 30633,
+            "catalog_coverage@100": 0.09894558156236738,
+            "empty": 0
+          }
+        }
+      },
+      "3": {
+        "queries": 24,
+        "models": {
+          "m1": {
+            "queries": 24,
+            "recall@100": 0.0,
+            "recall@10": 0.0,
+            "ndcg@10": 0.0,
+            "hit_rate@10": 0.0,
+            "unique_tracks@100": 0,
+            "catalog_size": 30633,
+            "catalog_coverage@100": 0.0,
+            "empty": 24
+          },
+          "m2": {
+            "queries": 24,
+            "recall@100": 0.0,
+            "recall@10": 0.0,
+            "ndcg@10": 0.0,
+            "hit_rate@10": 0.0,
+            "unique_tracks@100": 0,
+            "catalog_size": 30633,
+            "catalog_coverage@100": 0.0,
+            "empty": 24
+          },
+          "m3": {
+            "queries": 24,
+            "recall@100": 0.8159963652134289,
+            "recall@10": 0.37919892425558477,
+            "ndcg@10": 0.7365897847526814,
+            "hit_rate@10": 0.9583333333333334,
+            "unique_tracks@100": 2156,
+            "catalog_size": 30633,
+            "catalog_coverage@100": 0.07038161459863546,
+            "empty": 0
+          },
+          "m4": {
+            "queries": 24,
+            "recall@100": 0.7302116676365058,
+            "recall@10": 0.3582068146774823,
+            "ndcg@10": 0.7368671860764197,
+            "hit_rate@10": 0.9583333333333334,
+            "unique_tracks@100": 2282,
+            "catalog_size": 30633,
+            "catalog_coverage@100": 0.07449482584141286,
+            "empty": 0
+          },
+          "m5": {
+            "queries": 24,
+            "recall@100": 0.8300432877507539,
+            "recall@10": 0.41851276660577463,
+            "ndcg@10": 0.8075503514160614,
+            "hit_rate@10": 1.0,
+            "unique_tracks@100": 2260,
+            "catalog_size": 30633,
+            "catalog_coverage@100": 0.07377664610061045,
+            "empty": 0
+          },
+          "m6": {
+            "queries": 24,
+            "recall@100": 0.8300432877507539,
+            "recall@10": 0.41851276660577463,
+            "ndcg@10": 0.8072082120259904,
+            "hit_rate@10": 1.0,
+            "unique_tracks@100": 2260,
+            "catalog_size": 30633,
+            "catalog_coverage@100": 0.07377664610061045,
+            "empty": 0
+          }
+        }
+      }
+    }
+  }
+}

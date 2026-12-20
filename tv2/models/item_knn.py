@@ -31,7 +31,8 @@ class ItemKNN:
         if k < 1:
             raise ValueError("k must be positive")
         totals = defaultdict(float)
-        for seed in seed_ids:
+        # Cố định thứ tự cộng để các điểm gần bằng nhau không đổi theo thứ tự nhập.
+        for seed in sorted(seed_ids, key=self.index.__getitem__):
             ids, scores = self.neighbors[self.index[seed]]
             for i, score in zip(ids[:k], scores[:k]):
                 totals[int(i)] += float(score)

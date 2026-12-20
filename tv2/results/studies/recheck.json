@@ -1,0 +1,74 @@
+{
+  "data_commit": "27a0b04cd384204937f8e99f1ec8f117922d6737",
+  "manifest_sha256": "c2a27c81640d98c8e5d66163fb1f03f195267eb58337af9d04550fb9ba4ccaf0",
+  "split": "val",
+  "runtime": {
+    "recorded_utc": "2026-12-20T14:19:19.758784+00:00",
+    "python": "3.12.16",
+    "system": "Windows",
+    "architecture": "AMD64",
+    "packages": {
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.10.0",
+      "threadpoolctl": "3.8.0",
+      "joblib": "1.6.0",
+      "cloudpickle": "3.1.3",
+      "narwhals": "2.31.0"
+    },
+    "code_commit": "4b48eca98bc387db1ecf1d240c54ddd4edd2501f",
+    "working_tree_dirty": true,
+    "source_sha256": {
+      "data/manifest.json": "c2a27c81640d98c8e5d66163fb1f03f195267eb58337af9d04550fb9ba4ccaf0",
+      "load_data.py": "f06a23f49d418f48a3e013e99f36eef3d32052cefa5c9bb55ecdef7710033cc7",
+      "scripts/validate.py": "aad2f3785b3fc8c3024854c6a284c3d9532fa993d499f97aa566c71bc606ee82",
+      "tv2/__init__.py": "e1cbd404ebad57bdc9ffe02a85349021cce556f940a7f42c19d3fce660bc0217",
+      "tv2/evaluator.py": "480e48be3b8eb3cbd7400657939c2658607267dac3d2ca9da59ca3567dfd424c",
+      "tv2/feature_ablation.py": "a2c46349861df68aec266c42cb959ddaf4f801e7588db3db64d3a97ec50739e1",
+      "tv2/final_eval.py": "da5fd5427bfc924014f16ca55411f3f02e8fb5539e13a2044a468d43cef86a9b",
+      "tv2/metadata_validation.py": "48496ed2bb640d286a9e378088cbf7911db703f09cfc013eeb976b1d8a0f8043",
+      "tv2/models/__init__.py": "6b632180547d905e14896c1fa52938bcf2bd8e384b2f3b50a236c2b4c05037af",
+      "tv2/models/als.py": "de75a55771a506d1c94bef8472fe5c21a71b2304027aa3d392fde1ccecb35f14",
+      "tv2/models/content_cosine.py": "c332e4ead607b73c02f8972d3530c5b062e3a63091c8965554c4db2f97b232ec",
+      "tv2/models/hybrid_rrf.py": "ec0cd7e08844984012828364661aac75cd760170bfac3eea54d29eee42282eff",
+      "tv2/models/item_knn.py": "195340d1420b9ed3a33d405b4f9a98a1bfd7e7f169caeeed5a3c1354e9f862e2",
+      "tv2/models/mmr.py": "fa0d75da4cd05d904d4f43379abbdd0b03c9a3615fcff87ddc8460cfa93fbd22",
+      "tv2/models/popularity.py": "c73c143ad91ed511429f08a3d8ca422726fe15310dca97ba5ea5f249aa62af01",
+      "tv2/models/two_tower.py": "6775c6cc2fe5247c4ce9934950ff8edcabcb46c247b437644e664fbca3b29051",
+      "tv2/precompute.py": "368e92b3569c96bb02b2fe4a249f2f7386c921e26c5955d6d388e7b0a672f47f",
+      "tv2/recheck.py": "062591e18019aaa17eddd24880ca5b1c557bba35db572c434487b543485b47cc",
+      "tv2/recommender.py": "a05da03397848041f424a0daf98da72a75b7cf9a55b3da680e5e1188f8140262",
+      "tv2/run_experiment.py": "6d034af5e98ec86febeb73b9c8a58d5f9cad26892d2609033cbfffd190c00b1d",
+      "tv2/runtime.py": "576003c173cb7ec0acd38f6c7bc36c3354264c0dd2b903d4bc2bc7eae75e376f",
+      "tv2/validation_study.py": "74131d780c262aa12fb4ce3489b3fa6276497bd06817c0c25ca4371069c1a2fd",
+      "tv2/verify.py": "522ddc9e74b9c07434aeaa1dfa573502b0d20d6d9145d01d0a1d4a77951fc1f3"
+    }
+  },
+  "archive_sha256": "16deff2058ce0f8ff6bb5d7111bd5904c8c023c060fd7332a74067931afdc773",
+  "paired": {
+    "metric": "recall@100",
+    "queries": 341,
+    "seed": 42,
+    "original": 0.5879174874764715,
+    "metadata_m4": 0.5968237216357121,
+    "delta": 0.008906234159240588,
+    "bootstrap_samples": 20000,
+    "percentile_95": [
+      -8.287959665232967e-05,
+      0.01675537384483547
+    ],
+    "sign_flips": 100000,
+    "two_sided_p": 0.03075969240307597,
+    "wins": 83,
+    "ties": 223,
+    "losses": 35
+  },
+  "verified": [
+    "m1_order",
+    "warm_cache",
+    "genre",
+    "release_year",
+    "hybrid",
+    "cold"
+  ]
+}

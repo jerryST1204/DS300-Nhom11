@@ -1,0 +1,14 @@
+{
+  "genre": {
+    "file": "m4_genre.npz",
+    "sha256": "7462b607890999e6aa04b26ef9955275e20bf296c01643e3c551844c84734fcc",
+    "original_sha256": "42717fce9061ed9a9cc710783aaa604d644e909a979f4ef85deecd7b5d54b3af",
+    "epoch": 10
+  },
+  "release_year": {
+    "file": "m4_release_year.npz",
+    "sha256": "9264aa694074cff671eda632fcb090ab18df783eb331f0b8d25d861d7153dc15",
+    "original_sha256": "f1d9c5e5eee830294e8dd558d0c602e17ec6265092acd088283e40ba6dd9b194",
+    "epoch": 14
+  }
+}

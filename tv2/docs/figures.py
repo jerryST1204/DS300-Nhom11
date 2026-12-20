@@ -1,4 +1,4 @@
-"""Tạo lại bốn biểu đồ SVG từ các JSON gốc, chỉ dùng thư viện chuẩn."""
+"""Tạo bảy biểu đồ SVG từ các báo cáo thực nghiệm."""
 import json
 from pathlib import Path
 from xml.sax.saxutils import escape
@@ -72,6 +72,28 @@ def main():
           ["λ = " + f"{float(k):.2f}".replace(".", ",") for k in keys],
           [(k.upper(), color, [trials[i][k] for i in keys]) for k, color in
            [("ndcg@10", BLUE), ("ild@10", TEAL)]], limit=0.4, percent=False)
+
+
+    variants = read("studies/features.json")["variants"]
+    chart("m4_ablation", "M4 đạt Recall@100 cao nhất khi thêm riêng năm",
+          "Validation  ·  Năm công bố trên Zing. Hai cấu hình dẫn đầu chỉ cách nhau 0,04 điểm phần trăm.",
+          ["Emotion", "+ Thể loại", "+ Năm", "+ Cả hai"],
+          [("Recall@100 của M4", TEAL, [variants[n]["metrics"]["recall@100"]
+                                     for n in ("emotion", "genre", "release_year", "both")])], limit=.5)
+    study = read("studies/validation.json")
+    versions = [("Bản gốc", BLUE, study["original"]), ("M4 thêm thể loại và năm", TEAL, study["metadata_m4"])]
+    chart("hybrid_ablation", "Bỏ M3 khiến Recall@100 của Hybrid giảm nhiều nhất",
+          "Validation  ·  Mỗi lần bỏ một nguồn, giữ hằng số RRF bằng 60 và cùng 341 truy vấn.",
+          ["Đủ bốn nguồn", "Bỏ M1", "Bỏ M2", "Bỏ M3", "Bỏ M4"],
+          [(label, color, [rows["full"]["m5"]["recall@100"]] +
+            [rows["without"][f"m{i}"]["recall@100"] for i in range(1, 5)])
+           for label, color, rows in versions], limit=.65)
+    groups = study["original"]["cold_seed_groups"]
+    chart("cold_start", "Recall@100 của M6 theo số bài đầu vào chưa gặp",
+          "Validation  ·  Các nhóm playlist khác nhau. Nhóm có cả ba bài chưa gặp chỉ gồm 24 truy vấn.",
+          [f"{i} bài  (n={g['queries']})" for i, g in groups.items()],
+          [(label, color, [rows["cold_seed_groups"][i]["models"]["m6"]["recall@100"]
+                           for i in groups]) for label, color, rows in versions], limit=1)
 
 
 if __name__ == "__main__":

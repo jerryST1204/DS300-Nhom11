@@ -15,16 +15,27 @@ class HybridRRF:
         self.index = {t: i for i, t in enumerate(track_ids)}
         self.recommenders = recommenders
 
-    def recommend(self, seed_ids, k):
+    def recommend(self, seed_ids, k, *, evidence=None):
+        lists = (top_100(fn(seed_ids), seed_ids, self.index) for fn in self.recommenders)
+        return self.fuse(lists, k, evidence=evidence)
+
+    def fuse(self, lists, k, *, evidence=None):
+        """Gộp các Top 100 đã lọc. Chỉ thu bằng chứng khi bên gọi yêu cầu."""
         if k < 0:
             raise ValueError("RRF constant must be nonnegative")
         totals = defaultdict(float)
-        for recommend in self.recommenders:
-            # Full V6 loại đúng các seed trước khi đánh thứ hạng từ 1.
-            rows = top_100(recommend(seed_ids), seed_ids, self.index)
+        ranks = defaultdict(dict) if evidence is not None else None
+        for source, rows in enumerate(lists, 1):
             for row in rows:
                 totals[row["track_id"]] += 1 / (k + row["rank"])
+                if ranks is not None:
+                    ranks[row["track_id"]][f"m{source}"] = row["rank"]
         order = sorted(totals, key=lambda t: (-totals[t], self.index[t]))
+        if evidence is not None:
+            evidence.clear()
+            for pos, t in enumerate(order[:100], 1):
+                evidence[t] = {"source_ranks": ranks[t], "rrf_rank": pos,
+                               "rrf_score": totals[t], "rrf_k": k}
         return [(t, totals[t]) for t in order[:100]]
 
 
@@ -42,7 +53,7 @@ def build_hybrid(root, track_ids, vectors, masks):
     return build_from_settings(root, track_ids, vectors, masks, *reports)
 
 
-def build_from_settings(root, track_ids, vectors, masks, m1, m2, m3, m4):
+def build_from_settings(root, track_ids, vectors, masks, m1, m2, m3, m4, *, collaborative=None):
     """Dựng các mô hình từ cấu hình truyền vào, không đọc báo cáo validation."""
     from tv2.models.als import ImplicitALS
     from tv2.models.content_cosine import ContentCosine
@@ -60,14 +71,17 @@ def build_from_settings(root, track_ids, vectors, masks, m1, m2, m3, m4):
             raise ValueError("M4 validation selection differs from frozen model")
         checkpoint = root / "tv2/results/test/frozen_m4.npz"
     if not checkpoint.is_file():
-        raise FileNotFoundError("Run python -B -m tv2.run_experiment --model m4 first")
+        raise FileNotFoundError(f"Restore the original M4 checkpoint from the TV2 package: {checkpoint}")
     with np.load(checkpoint) as saved:
         if int(saved["epoch"]) != m4["best_epoch"]:
             raise ValueError("M4 checkpoint epoch differs from validation report")
     tower = TwoTower.load(checkpoint, track_ids, vectors["emotion"], masks["emotion"])
-    train = load_split("warm")[0]["train"]
-    knn = ItemKNN(train, track_ids)
-    als = ImplicitALS(train, track_ids, factors=m2["best_factors"], **m2["settings"])
+    if collaborative is None:
+        train = load_split("warm")[0]["train"]
+        knn = ItemKNN(train, track_ids)
+        als = ImplicitALS(train, track_ids, factors=m2["best_factors"], **m2["settings"])
+    else:
+        knn, als = collaborative
     content = ContentCosine(track_ids, vectors, masks)
     sources = [
         partial(knn.recommend, k=m1["best_k"]),

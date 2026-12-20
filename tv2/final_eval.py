@@ -85,9 +85,9 @@ def selected_settings(reports):
     return settings
 
 
-def build_models(settings, train, ids, vectors, masks):
+def build_models(settings, train, ids, vectors, masks, *, collaborative=None):
     hybrid, sources = build_from_settings(ROOT, ids, vectors, masks,
-                                          *(settings[n] for n in NAMES[1:5]))
+                                          *(settings[n] for n in NAMES[1:5]), collaborative=collaborative)
     k = settings["m5"]["best_k"]
     if (sources != settings["m5"]["sources"] or sources != settings["m6"]["sources"]
             or k != settings["m6"]["rrf_k"]):
@@ -95,8 +95,8 @@ def build_models(settings, train, ids, vectors, masks):
     mmr = MMR(ids, vectors["emotion"], masks["emotion"])
     rrf = partial(hybrid.recommend, k=k)
 
-    def rerank(seeds):
-        return mmr.rerank(rrf(seeds), settings["m6"]["lambda"])
+    def rerank(seeds, *, evidence=None):
+        return mmr.rerank(rrf(seeds, evidence=evidence), settings["m6"]["lambda"])
 
     models = [MostPopular(train, ids).recommend, *hybrid.recommenders, rrf, rerank]
     return dict(zip(NAMES, models, strict=True)), mmr.diversity_at_10
