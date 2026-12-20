@@ -1,0 +1,1159 @@
+{
+ "model": "qwen2.5:3b",
+ "alpha": 0.75,
+ "cases": [
+  {
+   "turns": [
+    {
+     "text": "Bước Qua Nhau của Vũ.",
+     "status": "ready",
+     "mode": "M7",
+     "ids": [
+      "ZOWAFOA8",
+      "Z7BF70E7",
+      "Z7UZO6IA",
+      "ZW9ABCWA",
+      "Z6ZZAI6D",
+      "Z6WB6CWZ",
+      "Z79AAO80",
+      "ZW9ABCW6",
+      "Z6UFF7EC",
+      "ZW78E6A9"
+     ],
+     "fallback": "disabled",
+     "hard": {},
+     "soft": {},
+     "seeds": [
+      "Z6ZZACB6"
+     ],
+     "pool": [
+      "ZOWAFOA8",
+      "Z7BF70E7",
+      "Z7UZO6IA",
+      "ZW9ABCWA",
+      "Z6ZZAI6D",
+      "Z6WB6CWZ",
+      "Z79AAO80",
+      "ZW9ABCW6",
+      "Z6UFF7EC",
+      "ZW78E6A9",
+      "Z7ACFBEU",
+      "Z9WBA776",
+      "ZZCIUOOO",
+      "ZZI76DZ7",
+      "Z7E6ECUZ",
+      "ZW9ABCW8",
+      "Z6ZZAWI9",
+      "ZOU7OB7I",
+      "Z90CC6CB",
+      "ZZDUD9FA"
+     ],
+     "scores": null
+    },
+    {
+     "text": "Chỉ tiếng Việt, không rap, ưu tiên sau 2020",
+     "status": "ready",
+     "mode": "M9",
+     "ids": [
+      "Z7ACFBEU",
+      "ZZCIUOOO",
+      "ZZI76DZ7",
+      "Z7E6ECUZ",
+      "ZW9ABCW8",
+      "Z6ZZAWI9",
+      "ZOU7OB7I",
+      "Z90CC6CB",
+      "ZZDUD9FA",
+      "Z9066ZUC"
+     ],
+     "fallback": null,
+     "hard": {
+      "language": [
+       "vi"
+      ],
+      "exclude_genres": [
+       "rap"
+      ]
+     },
+     "soft": {
+      "year_min": 2021
+     },
+     "seeds": [
+      "Z6ZZACB6"
+     ],
+     "pool": [
+      "Z7ACFBEU",
+      "ZZCIUOOO",
+      "ZZI76DZ7",
+      "Z7E6ECUZ",
+      "ZW9ABCW8",
+      "Z6ZZAWI9",
+      "ZOU7OB7I",
+      "Z90CC6CB",
+      "ZZDUD9FA",
+      "Z9066ZUC",
+      "Z9IBU96W",
+      "Z6EAED60",
+      "Z7BF70EA",
+      "ZW9ABC77",
+      "Z7Z7A7OF",
+      "Z9WZ9UOD",
+      "Z7BZECA8",
+      "Z90CC6AF",
+      "Z90C7AF8",
+      "ZUEWO89I"
+     ],
+     "scores": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "passed": true,
+   "expected": [
+    {
+     "language": [
+      "vi"
+     ],
+     "exclude_genres": [
+      "rap"
+     ]
+    },
+    {
+     "year_min": 2021
+    },
+    "rank"
+   ]
+  },
+  {
+   "turns": [
+    {
+     "text": "Nhạc Việt để học bài",
+     "status": "confirm",
+     "mode": "dialogue",
+     "ids": [],
+     "fallback": null,
+     "hard": {
+      "language": [
+       "vi"
+      ]
+     },
+     "soft": {
+      "context": [
+       "study"
+      ]
+     },
+     "seeds": [],
+     "pool": null,
+     "scores": null
+    },
+    {
+     "text": "Chọn 2",
+     "status": "ready",
+     "mode": "M7",
+     "ids": [
+      "Z70U0B98",
+      "ZZCDIFUC",
+      "Z7IBO90D",
+      "Z9ZZZBZ0",
+      "Z7D7ZWAD",
+      "Z7D7ZWAA",
+      "Z6708WAZ",
+      "huan:Wt3y-4GFgUY",
+      "Z70UUZU0",
+      "Z7D7ZWA9"
+     ],
+     "fallback": "disabled",
+     "hard": {
+      "language": [
+       "vi"
+      ]
+     },
+     "soft": {
+      "context": [
+       "study"
+      ]
+     },
+     "seeds": [
+      "Z6FWCOO0"
+     ],
+     "pool": [
+      "Z70U0B98",
+      "ZZCDIFUC",
+      "Z7IBO90D",
+      "Z9ZZZBZ0",
+      "Z7D7ZWAD",
+      "Z7D7ZWAA",
+      "Z6708WAZ",
+      "huan:Wt3y-4GFgUY",
+      "Z70UUZU0",
+      "Z7D7ZWA9",
+      "Z6EUB99Z",
+      "Z6ED68UB",
+      "ZWBICCZF",
+      "Z7D7ZWBI",
+      "Z7D7ZWAE",
+      "Z700DDZW",
+      "Z7U00WDE",
+      "huan:GpmOn4RyzZI",
+      "Z7Z0DCU9",
+      "Z70WEIW8"
+     ],
+     "scores": null
+    },
+    {
+     "text": "Nhẹ nhàng hơn, không rock",
+     "status": "ready",
+     "mode": "M9",
+     "ids": [
+      "Z6EUB99Z",
+      "Z6ED68UB",
+      "ZWBICCZF",
+      "Z7D7ZWBI",
+      "Z7D7ZWAE",
+      "Z700DDZW",
+      "Z7U00WDE",
+      "Z7Z0DCU9",
+      "Z70WEIW8",
+      "ZWBOEWB7"
+     ],
+     "fallback": null,
+     "hard": {
+      "language": [
+       "vi"
+      ],
+      "exclude_genres": [
+       "rock"
+      ]
+     },
+     "soft": {
+      "context": [
+       "study"
+      ],
+      "mood": [
+       "gentle"
+      ]
+     },
+     "seeds": [
+      "Z6FWCOO0"
+     ],
+     "pool": [
+      "Z6EUB99Z",
+      "Z6ED68UB",
+      "ZWBICCZF",
+      "Z7D7ZWBI",
+      "Z7D7ZWAE",
+      "Z700DDZW",
+      "Z7U00WDE",
+      "Z7Z0DCU9",
+      "Z70WEIW8",
+      "ZWBOEWB7",
+      "Z7I0OFE0",
+      "Z708O0OU",
+      "Z8E6O9FU",
+      "Z7W0O8UO",
+      "Z7IBDFI7",
+      "Z69C9IB7",
+      "Z7WWD9F7",
+      "Z7IADBDF",
+      "Z6C86FIW",
+      "Z6FW00U6"
+     ],
+     "scores": [
+      8,
+      7,
+      8,
+      8,
+      8,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+     ]
+    }
+   ],
+   "passed": true,
+   "expected": [
+    {
+     "language": [
+      "vi"
+     ],
+     "exclude_genres": [
+      "rock"
+     ]
+    },
+    {
+     "context": [
+      "study"
+     ],
+     "mood": [
+      "gentle"
+     ]
+    },
+    "rank"
+   ]
+  },
+  {
+   "turns": [
+    {
+     "text": "Em Gái Mưa",
+     "status": "confirm",
+     "mode": "dialogue",
+     "ids": [],
+     "fallback": null,
+     "hard": {},
+     "soft": {},
+     "seeds": [],
+     "pool": null,
+     "scores": null
+    },
+    {
+     "text": "Chọn bài 1",
+     "status": "ready",
+     "mode": "M7",
+     "ids": [
+      "ZW7808DB",
+      "ZW8WOFI7",
+      "Z8WCI0Z0",
+      "ZW8I68DD",
+      "ZW80Z8DE",
+      "ZW7FC0FB",
+      "ZW9BCU0D",
+      "ZW7W0F0E",
+      "ZW7U86AD",
+      "ZW8IFZUI"
+     ],
+     "fallback": "disabled",
+     "hard": {},
+     "soft": {},
+     "seeds": [
+      "ZW8IZECW"
+     ],
+     "pool": [
+      "ZW7808DB",
+      "ZW8WOFI7",
+      "Z8WCI0Z0",
+      "ZW8I68DD",
+      "ZW80Z8DE",
+      "ZW7FC0FB",
+      "ZW9BCU0D",
+      "ZW7W0F0E",
+      "ZW7U86AD",
+      "ZW8IFZUI",
+      "ZW8WUICD",
+      "ZW7OA9Z0",
+      "Z7O67BO6",
+      "ZW7U867U",
+      "ZW9CU860",
+      "ZW7FDBA8",
+      "ZW9C0DOU",
+      "ZWABWOFZ",
+      "ZW78U908",
+      "ZWAEE87A"
+     ],
+     "scores": null
+    },
+    {
+     "text": "Ưu tiên nhạc V-Pop, không rap",
+     "status": "ready",
+     "mode": "M9",
+     "ids": [
+      "Z7O67BO6",
+      "ZW8WUICD",
+      "ZW7U867U",
+      "ZW9CU860",
+      "ZW9C0DOU",
+      "ZWABWOFZ",
+      "ZWAEE87A",
+      "ZWDZCE80",
+      "ZW788B6F",
+      "Z86DD86U"
+     ],
+     "fallback": null,
+     "hard": {
+      "exclude_genres": [
+       "rap"
+      ]
+     },
+     "soft": {
+      "genres": [
+       "vpop"
+      ]
+     },
+     "seeds": [
+      "ZW8IZECW"
+     ],
+     "pool": [
+      "ZW8WUICD",
+      "Z7O67BO6",
+      "ZW7U867U",
+      "ZW9CU860",
+      "ZW9C0DOU",
+      "ZWABWOFZ",
+      "ZWAEE87A",
+      "ZWDZCE80",
+      "ZW788B6F",
+      "Z86DD86U",
+      "ZW79ABDE",
+      "ZW786WBF",
+      "ZWADIED6",
+      "ZWADZBB9",
+      "ZW9BO8BC",
+      "ZW8I8008",
+      "ZW8WD9BE",
+      "ZW78I80B",
+      "ZW7898I6",
+      "ZW7DAIDA"
+     ],
+     "scores": [
+      0,
+      8,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "passed": true,
+   "expected": [
+    {
+     "exclude_genres": [
+      "rap"
+     ]
+    },
+    {
+     "genres": [
+      "vpop"
+     ]
+    },
+    "rank"
+   ]
+  },
+  {
+   "turns": [
+    {
+     "text": "Nhạc Việt buồn",
+     "status": "confirm",
+     "mode": "dialogue",
+     "ids": [],
+     "fallback": null,
+     "hard": {
+      "language": [
+       "vi"
+      ]
+     },
+     "soft": {
+      "mood": [
+       "sad"
+      ]
+     },
+     "seeds": [],
+     "pool": null,
+     "scores": null
+    },
+    {
+     "text": "Chọn 1",
+     "status": "ready",
+     "mode": "M7",
+     "ids": [
+      "Z6BAUD7B",
+      "Z70ACF6A",
+      "Z6B0U0BC",
+      "Z6AD7OU0",
+      "Z6EUB99Z",
+      "Z6DA0D09",
+      "Z68O08U9",
+      "Z6AFC9WD",
+      "Z6CUFFZA",
+      "Z6BAUD9I"
+     ],
+     "fallback": "disabled",
+     "hard": {
+      "language": [
+       "vi"
+      ]
+     },
+     "soft": {
+      "mood": [
+       "sad"
+      ]
+     },
+     "seeds": [
+      "Z6AABFU6"
+     ],
+     "pool": [
+      "Z6BAUD7B",
+      "Z70ACF6A",
+      "Z6B0U0BC",
+      "Z6AD7OU0",
+      "Z6EUB99Z",
+      "Z6DA0D09",
+      "Z68O08U9",
+      "Z6AFC9WD",
+      "Z6CUFFZA",
+      "Z6BAUD9I",
+      "Z6600ZCO",
+      "Z96WOAEI",
+      "Z6C86FIW",
+      "Z67CFZDA",
+      "Z6U9Z99B",
+      "Z6BADFAZ",
+      "Z9IOD8WB",
+      "Z90F06OD",
+      "Z8WFC7OF",
+      "Z6A9IAC6"
+     ],
+     "scores": null
+    },
+    {
+     "text": "Đổi sang tiếng Anh, vẫn nhẹ nhàng",
+     "status": "shortfall",
+     "mode": "M7",
+     "ids": [],
+     "fallback": "insufficient_candidates",
+     "hard": {
+      "language": [
+       "en"
+      ]
+     },
+     "soft": {
+      "mood": [
+       "gentle"
+      ]
+     },
+     "seeds": [
+      "Z6AABFU6"
+     ],
+     "pool": [],
+     "scores": null
+    }
+   ],
+   "passed": true,
+   "expected": [
+    {
+     "language": [
+      "en"
+     ]
+    },
+    {
+     "mood": [
+      "gentle"
+     ]
+    },
+    "rank"
+   ]
+  },
+  {
+   "turns": [
+    {
+     "text": "Z6ZZACB6",
+     "status": "ready",
+     "mode": "M7",
+     "ids": [
+      "ZOWAFOA8",
+      "Z7BF70E7",
+      "Z7UZO6IA",
+      "ZW9ABCWA",
+      "Z6ZZAI6D",
+      "Z6WB6CWZ",
+      "Z79AAO80",
+      "ZW9ABCW6",
+      "Z6UFF7EC",
+      "ZW78E6A9"
+     ],
+     "fallback": "disabled",
+     "hard": {},
+     "soft": {},
+     "seeds": [
+      "Z6ZZACB6"
+     ],
+     "pool": [
+      "ZOWAFOA8",
+      "Z7BF70E7",
+      "Z7UZO6IA",
+      "ZW9ABCWA",
+      "Z6ZZAI6D",
+      "Z6WB6CWZ",
+      "Z79AAO80",
+      "ZW9ABCW6",
+      "Z6UFF7EC",
+      "ZW78E6A9",
+      "Z7ACFBEU",
+      "Z9WBA776",
+      "ZZCIUOOO",
+      "ZZI76DZ7",
+      "Z7E6ECUZ",
+      "ZW9ABCW8",
+      "Z6ZZAWI9",
+      "ZOU7OB7I",
+      "Z90CC6CB",
+      "ZZDUD9FA"
+     ],
+     "scores": null
+    },
+    {
+     "text": "Sau năm 2019",
+     "status": "ready",
+     "mode": "M7",
+     "ids": [
+      "Z7ACFBEU",
+      "Z9WBA776",
+      "ZZCIUOOO",
+      "ZZI76DZ7",
+      "Z7E6ECUZ",
+      "Z6ZZAWI9",
+      "ZOU7OB7I",
+      "Z90CC6CB",
+      "ZZDUD9FA",
+      "Z9066ZUC"
+     ],
+     "fallback": "disabled",
+     "hard": {
+      "year_min": 2020
+     },
+     "soft": {},
+     "seeds": [
+      "Z6ZZACB6"
+     ],
+     "pool": [
+      "Z7ACFBEU",
+      "Z9WBA776",
+      "ZZCIUOOO",
+      "ZZI76DZ7",
+      "Z7E6ECUZ",
+      "Z6ZZAWI9",
+      "ZOU7OB7I",
+      "Z90CC6CB",
+      "ZZDUD9FA",
+      "Z9066ZUC",
+      "Z9IBU96W",
+      "Z6EAED60",
+      "Z7BF70EA",
+      "Z7Z7A7OF",
+      "Z9WZ9UOD",
+      "ZZ98C8I6",
+      "Z7BZECA8",
+      "Z90CC6AF",
+      "Z90C7AF8",
+      "ZUEWO89I"
+     ],
+     "scores": null
+    },
+    {
+     "text": "Trước năm 2010",
+     "status": "clarify",
+     "mode": "dialogue",
+     "ids": [],
+     "fallback": null,
+     "hard": {
+      "year_min": 2020
+     },
+     "soft": {},
+     "seeds": [
+      "Z6ZZACB6"
+     ],
+     "pool": null,
+     "scores": null
+    }
+   ],
+   "passed": true,
+   "expected": [
+    {
+     "year_min": 2020
+    },
+    {},
+    "clarify"
+   ]
+  },
+  {
+   "turns": [
+    {
+     "text": "Z6ZZACB6",
+     "status": "ready",
+     "mode": "M7",
+     "ids": [
+      "ZOWAFOA8",
+      "Z7BF70E7",
+      "Z7UZO6IA",
+      "ZW9ABCWA",
+      "Z6ZZAI6D",
+      "Z6WB6CWZ",
+      "Z79AAO80",
+      "ZW9ABCW6",
+      "Z6UFF7EC",
+      "ZW78E6A9"
+     ],
+     "fallback": "disabled",
+     "hard": {},
+     "soft": {},
+     "seeds": [
+      "Z6ZZACB6"
+     ],
+     "pool": [
+      "ZOWAFOA8",
+      "Z7BF70E7",
+      "Z7UZO6IA",
+      "ZW9ABCWA",
+      "Z6ZZAI6D",
+      "Z6WB6CWZ",
+      "Z79AAO80",
+      "ZW9ABCW6",
+      "Z6UFF7EC",
+      "ZW78E6A9",
+      "Z7ACFBEU",
+      "Z9WBA776",
+      "ZZCIUOOO",
+      "ZZI76DZ7",
+      "Z7E6ECUZ",
+      "ZW9ABCW8",
+      "Z6ZZAWI9",
+      "ZOU7OB7I",
+      "Z90CC6CB",
+      "ZZDUD9FA"
+     ],
+     "scores": null
+    },
+    {
+     "text": "Thích bài thứ 2",
+     "status": "feedback",
+     "mode": "dialogue",
+     "ids": [],
+     "fallback": null,
+     "hard": {},
+     "soft": {},
+     "seeds": [
+      "Z7BF70E7",
+      "Z6ZZACB6"
+     ],
+     "pool": null,
+     "scores": null
+    },
+    {
+     "text": "Thêm bài khác, không lấy rap",
+     "status": "ready",
+     "mode": "M9",
+     "ids": [
+      "Z7BF70E8",
+      "Z7BF70EA",
+      "ZW9ABC77",
+      "ZWB9ZBZB",
+      "Z7Z7A7OF",
+      "Z9IBU96W",
+      "Z90C7AF8",
+      "Z7BF70EB",
+      "Z90CC6AF",
+      "Z7ACFBEU"
+     ],
+     "fallback": null,
+     "hard": {
+      "exclude_genres": [
+       "rap"
+      ]
+     },
+     "soft": {},
+     "seeds": [
+      "Z7BF70E7",
+      "Z6ZZACB6"
+     ],
+     "pool": [
+      "Z7BF70E8",
+      "ZW9ABC77",
+      "Z7BF70EA",
+      "ZWB9ZBZB",
+      "Z7Z7A7OF",
+      "Z9IBU96W",
+      "Z90C7AF8",
+      "Z7BF70EB",
+      "Z90CC6AF",
+      "Z7ACFBEU",
+      "ZZCIUOOO",
+      "Z90CZ0OF",
+      "Z90CZWIW",
+      "Z7E6ECUZ",
+      "ZZI76DZ7",
+      "ZZ909EEU",
+      "Z90CC6CB",
+      "Z6ZZAWI9",
+      "ZWBE889A",
+      "ZW9ABCW8"
+     ],
+     "scores": [
+      8,
+      2,
+      8,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+     ]
+    }
+   ],
+   "passed": true,
+   "expected": [
+    {
+     "exclude_genres": [
+      "rap"
+     ]
+    },
+    {},
+    "rank"
+   ]
+  },
+  {
+   "turns": [
+    {
+     "text": "Nhạc Việt để chạy bộ",
+     "status": "confirm",
+     "mode": "dialogue",
+     "ids": [],
+     "fallback": null,
+     "hard": {
+      "language": [
+       "vi"
+      ]
+     },
+     "soft": {
+      "context": [
+       "exercise"
+      ]
+     },
+     "seeds": [],
+     "pool": null,
+     "scores": null
+    },
+    {
+     "text": "Chọn 1",
+     "status": "ready",
+     "mode": "M7",
+     "ids": [
+      "Z8CB0AO8",
+      "Z9Z6DFFO",
+      "Z80CUAEO",
+      "ZZBZA009",
+      "Z7EIFUOZ",
+      "Z9Z6DFE8",
+      "Z8COIWZ8",
+      "Z9Z6DFE7",
+      "Z8C9Z6I9",
+      "Z6A9FUC6"
+     ],
+     "fallback": "disabled",
+     "hard": {
+      "language": [
+       "vi"
+      ]
+     },
+     "soft": {
+      "context": [
+       "exercise"
+      ]
+     },
+     "seeds": [
+      "Z8CODFW0"
+     ],
+     "pool": [
+      "Z8CB0AO8",
+      "Z9Z6DFFO",
+      "Z80CUAEO",
+      "ZZBZA009",
+      "Z7EIFUOZ",
+      "Z9Z6DFE8",
+      "Z8COIWZ8",
+      "Z9Z6DFE7",
+      "Z8C9Z6I9",
+      "Z6A9FUC6",
+      "Z8CI7A9A",
+      "Z9Z6DFED",
+      "ZW7W6ZA7",
+      "ZW7I97WF",
+      "Z6WDAAZA",
+      "Z8COFZBA",
+      "Z8B9A89B",
+      "ZZB8DBOB",
+      "Z8CU677A",
+      "Z9Z6DFEB"
+     ],
+     "scores": null
+    },
+    {
+     "text": "Bỏ qua bài đầu",
+     "status": "feedback",
+     "mode": "dialogue",
+     "ids": [],
+     "fallback": null,
+     "hard": {
+      "language": [
+       "vi"
+      ]
+     },
+     "soft": {
+      "context": [
+       "exercise"
+      ]
+     },
+     "seeds": [
+      "Z8CODFW0"
+     ],
+     "pool": null,
+     "scores": null
+    },
+    {
+     "text": "Gợi ý tiếp, ưu tiên sau 2018",
+     "status": "ready",
+     "mode": "M9",
+     "ids": [
+      "Z8CI7A9A",
+      "Z9Z6DFED",
+      "ZW7W6ZA7",
+      "ZW7I97WF",
+      "Z6WDAAZA",
+      "Z8COFZBA",
+      "Z8B9A89B",
+      "ZW7O9AI7",
+      "ZZB8DBOB",
+      "Z8CU677A"
+     ],
+     "fallback": null,
+     "hard": {
+      "language": [
+       "vi"
+      ]
+     },
+     "soft": {
+      "context": [
+       "exercise"
+      ],
+      "year_min": 2019
+     },
+     "seeds": [
+      "Z8CODFW0"
+     ],
+     "pool": [
+      "Z8CI7A9A",
+      "Z9Z6DFED",
+      "ZW7W6ZA7",
+      "ZW7I97WF",
+      "Z6WDAAZA",
+      "Z8COFZBA",
+      "Z8B9A89B",
+      "ZZB8DBOB",
+      "Z8CU677A",
+      "Z9Z6DFEB",
+      "ZW6EC7BZ",
+      "Z6Z8WUEB",
+      "ZW7O9AI7",
+      "ZZEEB0CZ",
+      "Z8C6ZFIB",
+      "ZW6A9786",
+      "Z80ECBF9",
+      "Z9Z6DFEE",
+      "Z9Z6DFE9",
+      "ZW9AE7UC"
+     ],
+     "scores": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8,
+      0,
+      0,
+      0,
+      8,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "passed": true,
+   "expected": [
+    {
+     "language": [
+      "vi"
+     ]
+    },
+    {
+     "context": [
+      "exercise"
+     ],
+     "year_min": 2019
+    },
+    "rank"
+   ]
+  },
+  {
+   "turns": [
+    {
+     "text": "Nhạc Việt buồn",
+     "status": "confirm",
+     "mode": "dialogue",
+     "ids": [],
+     "fallback": null,
+     "hard": {
+      "language": [
+       "vi"
+      ]
+     },
+     "soft": {
+      "mood": [
+       "sad"
+      ]
+     },
+     "seeds": [],
+     "pool": null,
+     "scores": null
+    },
+    {
+     "text": "Chọn 1",
+     "status": "ready",
+     "mode": "M7",
+     "ids": [
+      "Z6BAUD7B",
+      "Z70ACF6A",
+      "Z6B0U0BC",
+      "Z6AD7OU0",
+      "Z6EUB99Z",
+      "Z6DA0D09",
+      "Z68O08U9",
+      "Z6AFC9WD",
+      "Z6CUFFZA",
+      "Z6BAUD9I"
+     ],
+     "fallback": "disabled",
+     "hard": {
+      "language": [
+       "vi"
+      ]
+     },
+     "soft": {
+      "mood": [
+       "sad"
+      ]
+     },
+     "seeds": [
+      "Z6AABFU6"
+     ],
+     "pool": [
+      "Z6BAUD7B",
+      "Z70ACF6A",
+      "Z6B0U0BC",
+      "Z6AD7OU0",
+      "Z6EUB99Z",
+      "Z6DA0D09",
+      "Z68O08U9",
+      "Z6AFC9WD",
+      "Z6CUFFZA",
+      "Z6BAUD9I",
+      "Z6600ZCO",
+      "Z96WOAEI",
+      "Z6C86FIW",
+      "Z67CFZDA",
+      "Z6U9Z99B",
+      "Z6BADFAZ",
+      "Z9IOD8WB",
+      "Z90F06OD",
+      "Z8WFC7OF",
+      "Z6A9IAC6"
+     ],
+     "scores": null
+    },
+    {
+     "text": "Đặt lại",
+     "status": "reset",
+     "mode": "dialogue",
+     "ids": [],
+     "fallback": null,
+     "hard": {},
+     "soft": {},
+     "seeds": [],
+     "pool": null,
+     "scores": null
+    },
+    {
+     "text": "Thêm nữa",
+     "status": "clarify",
+     "mode": "dialogue",
+     "ids": [],
+     "fallback": null,
+     "hard": {},
+     "soft": {},
+     "seeds": [],
+     "pool": null,
+     "scores": null
+    }
+   ],
+   "passed": true,
+   "expected": [
+    {},
+    {},
+    "clarify"
+   ]
+  }
+ ]
+}

@@ -61,3 +61,40 @@ M8 thắng 6, hòa 17, thua 7 theo NDCG@10. Chênh lệch trung bình M8 trừ M
 Kết quả chỉ áp dụng cho cấu hình này và yêu cầu mô phỏng. Validation từng được dùng chọn tham số TV2. Đáp án playlist đo mức phù hợp với các bài đồng xuất hiện. Muốn đánh giá người nghe, cần chấm mù các danh sách cùng truy vấn với thứ tự hiển thị ngẫu nhiên. Giữ M7 làm mốc và M8 ở mức thử nghiệm.
 
 Tính lại điểm từ bản lưu bằng `python -X utf8 -B -m tv3.score_relevance relevance_v1`. Để gọi lại Ollama, chạy `python -X utf8 -B -m tv3.relevance relevance_repeat` rồi chấm tên `relevance_repeat`.
+
+## Phase 9 · Xếp hạng bằng điểm Qwen và hạng M6
+
+**M9 chưa cải thiện NDCG@10 so với M7 trên 30 playlist giữ riêng.** Cấu hình chọn ở [commit 63dfa08](https://github.com/jerryST1204/DS300-Nhom11/commit/63dfa08) dùng Qwen2.5:3B, 75% điểm thứ hạng M6 và 25% điểm LLM. Thử nghiệm chạy cục bộ bằng Ollama CPU, cùng 20 ứng viên cho mỗi playlist. Toàn bộ cấu hình dùng ba seed và cùng yêu cầu mô phỏng ưu tiên nghệ sĩ đầu tiên của seed thứ nhất. Qwen nhận thêm metadata của ba seed, thứ hạng M6, hạng RRF, số mô hình hỗ trợ và cờ khớp nghệ sĩ. M8 giữ nguyên prompt gốc. Vì thay đổi đồng thời nhiều thành phần, thí nghiệm không xác định riêng đóng góp của từng thành phần.
+
+### Tách dữ liệu và chọn cấu hình
+
+[Thiết kế](phase9_plan.md) sử dụng 10 playlist từ thí nghiệm trước để phát triển. Bản thử [mảng điểm](phase9_v1/selection.json) gặp tình trạng đồng điểm trên toàn bộ 20 bài ở 9/10 playlist với 0.5B và 2/10 với 3B. Trước khi chạy holdout, nhóm chuyển sang JSON có khóa cố định A–T và bổ sung hướng dẫn chấm. Trong [bản khóa](phase9_v2/selection.json), số lượt đồng điểm giảm còn 4/10 và 0/10. NDCG@10 trên dev của cấu hình chọn đạt 0,4493 so với 0,4321 của M7.
+
+Tập giữ riêng gồm 30 playlist Validation khác toàn bộ 30 playlist của relevance_v1. Đây là các playlist chưa dùng điều chỉnh TV3, vẫn thuộc Validation từng dùng chọn tham số TV2. Không huấn luyện lại TV2, không chấm lại Test và không có dữ liệu người dùng mới.
+
+### Kết quả trên tập giữ riêng
+
+| Cấu hình | NDCG@10 | Recall@10 | HR@10 | Số bài cùng nghệ sĩ trong Top 10 |
+|---|---:|---:|---:|---:|
+| M7 | 0,3419 | 24,56% | 73,33% | 3,83 |
+| M8 xếp lại bằng ID | 0,3248 | 24,48% | 73,33% | 3,97 |
+| Ưu tiên nghệ sĩ bằng quy tắc | 0,3662 | 25,79% | 76,67% | 4,57 |
+| M9 0.5B, alpha 0,5 | 0,3161 | 24,56% | 73,33% | 3,83 |
+| M9 3B, alpha 0,5 | 0,3319 | 21,46% | 66,67% | 4,23 |
+| M9 3B, alpha 0,75 đã chọn | 0,3414 | 24,90% | 70,00% | 4,07 |
+
+[Điểm từng playlist và bootstrap](phase9_v2/summary.json) dùng 10.000 lần lấy mẫu ghép cặp. Với chỉ số chính, M9 trừ M7 bằng −0,00054, khoảng 95% [−0,03201, +0,02328], 9 thắng, 16 hòa, 5 thua. Một ví dụ là IPEYCuDJcvx. Bài đúng Z9UDCD7D cùng nghệ sĩ bị Qwen chấm 1/9 và tụt từ hạng 1 xuống 2, làm NDCG giảm từ 1 xuống 0,6309. Giữ nguyên ca này trong trung bình.
+
+So sánh phụ M9 đã chọn trừ M8 đạt +0,01656 [−0,02625, +0,05701]. So sánh 3B và 0.5B tại cùng alpha 0,5 đạt +0,01572 [−0,02697, +0,05713]. Cả hai khoảng đều chứa 0. Quy tắc nghệ sĩ đứng đầu theo điểm trung bình trong tình huống mô phỏng này. Chưa có bằng chứng để suy rộng sang mọi loại truy vấn. Kiểm tra độc lập 180 giá trị NDCG@10 với scikit-learn khớp trong sai số 1e-10.
+
+| Bước LLM | P50 | P95 | Lượt dự phòng | Lượt đồng điểm toàn bộ |
+|---|---:|---:|---:|---:|
+| [M8 3B](phase9_v2/holdout_m8.jsonl) | 19,31 s | 26,50 s | 1/30 do lặp ID | Không áp dụng |
+| [M9 0.5B](phase9_v2/holdout_small.jsonl) | 9,56 s | 13,35 s | 0/30 | 6 |
+| [M9 3B](phase9_v2/holdout_large.jsonl) | 31,36 s | 40,23 s | 1/30 quá hạn | 1 |
+
+Điểm 0–9 có thể trùng hợp lệ. M9 không sinh ID, nhưng điểm hợp lệ về cấu trúc chưa đảm bảo xếp hạng có ích. Tất cả lượt dự phòng đều giữ M7 và được tính vào kết quả. Thời gian đo riêng bước LLM theo từng lô, có ảnh hưởng của tải máy và thời gian nạp. Khuyến nghị giữ M7 khi cần phản hồi nhanh, dùng quy tắc nếu người dùng nêu rõ nghệ sĩ, giữ M9 làm cấu hình thực nghiệm. Chưa có chấm mù của người nghe.
+
+### Hội thoại nhiều lượt
+
+[8 hội thoại](phase9_v2/dialogues.json) kiểm tra kết hợp điều kiện, tên trùng, thay đổi sở thích, phủ định, phản hồi và reset. Lượt tạo ngữ cảnh dùng M7 để cố định lịch sử. Lượt cuối bật M9 khi đủ ứng viên. Cả 8/8 đạt điều kiện kiểm tra trạng thái và lọc. 5 lượt trả 10 bài qua M9, 2 lượt hỏi lại và 1 lượt hết ứng viên khi chuyển sang tiếng Anh. Đây là kiểm thử chức năng, chưa đo chất lượng cảm xúc. Thời gian Phase 9 tính đến khi kết thúc kiểm thử cuối, gồm cả suy luận CPU.

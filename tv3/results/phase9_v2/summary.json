@@ -1,0 +1,1371 @@
+{
+  "n": 30,
+  "choice": {
+    "label": "large",
+    "alpha": 0.75,
+    "ndcg10": 0.4493017343771827
+  },
+  "runs": {
+    "small": {
+      "errors": {},
+      "p50_p95_ms": [
+        9557.7,
+        13349.404999999995
+      ],
+      "all_tied": 6,
+      "changed_orders_at_half": 23
+    },
+    "large": {
+      "errors": {
+        "timeout": 1
+      },
+      "p50_p95_ms": [
+        31357.15,
+        40234.604999999996
+      ],
+      "all_tied": 1,
+      "changed_orders_at_half": 26
+    },
+    "m8": {
+      "errors": {
+        "duplicate_id": 1
+      },
+      "p50_p95_ms": [
+        19311.5,
+        26495.069999999996
+      ]
+    }
+  },
+  "summary": {
+    "M7": {
+      "ndcg10": 0.3419011953323452,
+      "recall10": 0.24559098978397315,
+      "hr10": 0.7333333333333333,
+      "artist_hits": 3.8333333333333335
+    },
+    "M8": {
+      "ndcg10": 0.32480763351839265,
+      "recall10": 0.2448081574583664,
+      "hr10": 0.7333333333333333,
+      "artist_hits": 3.966666666666667
+    },
+    "artist_first": {
+      "ndcg10": 0.3661683984569698,
+      "recall10": 0.2578621335569943,
+      "hr10": 0.7666666666666667,
+      "artist_hits": 4.566666666666666
+    },
+    "small_half": {
+      "ndcg10": 0.316146025410072,
+      "recall10": 0.24559098978397315,
+      "hr10": 0.7333333333333333,
+      "artist_hits": 3.8333333333333335
+    },
+    "large_half": {
+      "ndcg10": 0.33186888874694126,
+      "recall10": 0.21464761287120923,
+      "hr10": 0.6666666666666666,
+      "artist_hits": 4.233333333333333
+    },
+    "selected": {
+      "ndcg10": 0.3413632626774981,
+      "recall10": 0.2489664513744449,
+      "hr10": 0.7,
+      "artist_hits": 4.066666666666666
+    }
+  },
+  "differences": {
+    "selected_minus_M7": {
+      "mean": -0.0005379326548470555,
+      "ci95": [
+        -0.032005612108509954,
+        0.02328459453960117
+      ],
+      "wins": 9,
+      "ties": 16,
+      "losses": 5
+    },
+    "selected_minus_M8": {
+      "mean": 0.016555629159105436,
+      "ci95": [
+        -0.026246995548580024,
+        0.05700838838991392
+      ],
+      "wins": 13,
+      "ties": 10,
+      "losses": 7
+    },
+    "selected_minus_artist_first": {
+      "mean": -0.02480513577947161,
+      "ci95": [
+        -0.06152403354456452,
+        0.006974405172273868
+      ],
+      "wins": 8,
+      "ties": 14,
+      "losses": 8
+    },
+    "large_half_minus_small_half": {
+      "mean": 0.015722863336869317,
+      "ci95": [
+        -0.026974212756263275,
+        0.05712639949987114
+      ],
+      "wins": 12,
+      "ties": 10,
+      "losses": 8
+    },
+    "small_half_minus_M7": {
+      "mean": -0.025755169922273193,
+      "ci95": [
+        -0.08894771783653525,
+        0.027575683784048965
+      ],
+      "wins": 7,
+      "ties": 16,
+      "losses": 7
+    },
+    "large_half_minus_M7": {
+      "mean": -0.01003230658540388,
+      "ci95": [
+        -0.08898269126506818,
+        0.04232058082689405
+      ],
+      "wins": 10,
+      "ties": 13,
+      "losses": 7
+    }
+  },
+  "playlists": [
+    {
+      "id": "o0OObraG3MGx",
+      "metrics": {
+        "M7": {
+          "ndcg10": 0.1487639058405727,
+          "recall10": 0.125,
+          "hr10": 1.0,
+          "artist_hits": 1
+        },
+        "M8": {
+          "ndcg10": 0.2726701556894781,
+          "recall10": 0.25,
+          "hr10": 1.0,
+          "artist_hits": 1
+        },
+        "artist_first": {
+          "ndcg10": 0.2934556883974402,
+          "recall10": 0.125,
+          "hr10": 1.0,
+          "artist_hits": 2
+        },
+        "small_half": {
+          "ndcg10": 0.1487639058405727,
+          "recall10": 0.125,
+          "hr10": 1.0,
+          "artist_hits": 1
+        },
+        "large_half": {
+          "ndcg10": 0.1487639058405727,
+          "recall10": 0.125,
+          "hr10": 1.0,
+          "artist_hits": 1
+        },
+        "selected": {
+          "ndcg10": 0.1487639058405727,
+          "recall10": 0.125,
+          "hr10": 1.0,
+          "artist_hits": 1
+        }
+      }
+    },
+    {
+      "id": "xjgP8mtErW2J",
+      "metrics": {
+        "M7": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hr10": 0.0,
+          "artist_hits": 0
+        },
+        "M8": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hr10": 0.0,
+          "artist_hits": 0
+        },
+        "artist_first": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hr10": 0.0,
+          "artist_hits": 0
+        },
+        "small_half": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hr10": 0.0,
+          "artist_hits": 0
+        },
+        "large_half": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hr10": 0.0,
+          "artist_hits": 0
+        },
+        "selected": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hr10": 0.0,
+          "artist_hits": 0
+        }
+      }
+    },
+    {
+      "id": "cZFLiJ3Nh3ZF",
+      "metrics": {
+        "M7": {
+          "ndcg10": 0.15130120674940675,
+          "recall10": 0.16666666666666666,
+          "hr10": 1.0,
+          "artist_hits": 1
+        },
+        "M8": {
+          "ndcg10": 0.3026024134988135,
+          "recall10": 0.16666666666666666,
+          "hr10": 1.0,
+          "artist_hits": 1
+        },
+        "artist_first": {
+          "ndcg10": 0.3026024134988135,
+          "recall10": 0.16666666666666666,
+          "hr10": 1.0,
+          "artist_hits": 2
+        },
+        "small_half": {
+          "ndcg10": 0.10086747116627115,
+          "recall10": 0.16666666666666666,
+          "hr10": 1.0,
+          "artist_hits": 1
+        },
+        "large_half": {
+          "ndcg10": 0.3026024134988135,
+          "recall10": 0.16666666666666666,
+          "hr10": 1.0,
+          "artist_hits": 1
+        },
+        "selected": {
+          "ndcg10": 0.3026024134988135,
+          "recall10": 0.16666666666666666,
+          "hr10": 1.0,
+          "artist_hits": 1
+        }
+      }
+    },
+    {
+      "id": "DnqSYGmplYkd",
+      "metrics": {
+        "M7": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hr10": 0.0,
+          "artist_hits": 2
+        },
+        "M8": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hr10": 0.0,
+          "artist_hits": 2
+        },
+        "artist_first": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hr10": 0.0,
+          "artist_hits": 3
+        },
+        "small_half": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hr10": 0.0,
+          "artist_hits": 2
+        },
+        "large_half": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hr10": 0.0,
+          "artist_hits": 3
+        },
+        "selected": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hr10": 0.0,
+          "artist_hits": 3
+        }
+      }
+    },
+    {
+      "id": "jZn8YO75haRg",
+      "metrics": {
+        "M7": {
+          "ndcg10": 0.08514311764162098,
+          "recall10": 0.012048192771084338,
+          "hr10": 1.0,
+          "artist_hits": 3
+        },
+        "M8": {
+          "ndcg10": 0.06625422345438903,
+          "recall10": 0.012048192771084338,
+          "hr10": 1.0,
+          "artist_hits": 3
+        },
+        "artist_first": {
+          "ndcg10": 0.06943122193677727,
+          "recall10": 0.012048192771084338,
+          "hr10": 1.0,
+          "artist_hits": 4
+        },
+        "small_half": {
+          "ndcg10": 0.08514311764162098,
+          "recall10": 0.012048192771084338,
+          "hr10": 1.0,
+          "artist_hits": 3
+        },
+        "large_half": {
+          "ndcg10": 0.06625422345438903,
+          "recall10": 0.012048192771084338,
+          "hr10": 1.0,
+          "artist_hits": 4
+        },
+        "selected": {
+          "ndcg10": 0.07839826897867533,
+          "recall10": 0.012048192771084338,
+          "hr10": 1.0,
+          "artist_hits": 4
+        }
+      }
+    },
+    {
+      "id": "YVSTrLjYBimV",
+      "metrics": {
+        "M7": {
+          "ndcg10": 0.29127873064148246,
+          "recall10": 0.5,
+          "hr10": 1.0,
+          "artist_hits": 10
+        },
+        "M8": {
+          "ndcg10": 0.13905617951077562,
+          "recall10": 0.25,
+          "hr10": 1.0,
+          "artist_hits": 10
+        },
+        "artist_first": {
+          "ndcg10": 0.29127873064148246,
+          "recall10": 0.5,
+          "hr10": 1.0,
+          "artist_hits": 10
+        },
+        "small_half": {
+          "ndcg10": 0.29127873064148246,
+          "recall10": 0.5,
+          "hr10": 1.0,
+          "artist_hits": 10
+        },
+        "large_half": {
+          "ndcg10": 0.3071837157818931,
+          "recall10": 0.5,
+          "hr10": 1.0,
+          "artist_hits": 10
+        },
+        "selected": {
+          "ndcg10": 0.29127873064148246,
+          "recall10": 0.5,
+          "hr10": 1.0,
+          "artist_hits": 10
+        }
+      }
+    },
+    {
+      "id": "nerRjiClY2s3",
+      "metrics": {
+        "M7": {
+          "ndcg10": 0.6713860725233041,
+          "recall10": 0.6666666666666666,
+          "hr10": 1.0,
+          "artist_hits": 2
+        },
+        "M8": {
+          "ndcg10": 0.4367467095119258,
+          "recall10": 0.6666666666666666,
+          "hr10": 1.0,
+          "artist_hits": 2
+        },
+        "artist_first": {
+          "ndcg10": 0.7653606369886217,
+          "recall10": 0.6666666666666666,
+          "hr10": 1.0,
+          "artist_hits": 2
+        },
+        "small_half": {
+          "ndcg10": 0.3084274278260313,
+          "recall10": 0.6666666666666666,
+          "hr10": 1.0,
+          "artist_hits": 2
+        },
+        "large_half": {
+          "ndcg10": 0.6257049680303419,
+          "recall10": 0.6666666666666666,
+          "hr10": 1.0,
+          "artist_hits": 2
+        },
+        "selected": {
+          "ndcg10": 0.6364391809889587,
+          "recall10": 0.6666666666666666,
+          "hr10": 1.0,
+          "artist_hits": 2
+        }
+      }
+    },
+    {
+      "id": "6WKyrHnh3HxS",
+      "metrics": {
+        "M7": {
+          "ndcg10": 0.5289638450374726,
+          "recall10": 0.18518518518518517,
+          "hr10": 1.0,
+          "artist_hits": 5
+        },
+        "M8": {
+          "ndcg10": 0.47938213678331176,
+          "recall10": 0.18518518518518517,
+          "hr10": 1.0,
+          "artist_hits": 5
+        },
+        "artist_first": {
+          "ndcg10": 0.857980942822373,
+          "recall10": 0.2962962962962963,
+          "hr10": 1.0,
+          "artist_hits": 10
+        },
+        "small_half": {
+          "ndcg10": 0.5983950669742499,
+          "recall10": 0.18518518518518517,
+          "hr10": 1.0,
+          "artist_hits": 5
+        },
+        "large_half": {
+          "ndcg10": 0.70844095012329,
+          "recall10": 0.2222222222222222,
+          "hr10": 1.0,
+          "artist_hits": 7
+        },
+        "selected": {
+          "ndcg10": 0.5965377185773229,
+          "recall10": 0.18518518518518517,
+          "hr10": 1.0,
+          "artist_hits": 6
+        }
+      }
+    },
+    {
+      "id": "XmtVxzh6SQK0",
+      "metrics": {
+        "M7": {
+          "ndcg10": 0.8611375561264454,
+          "recall10": 0.2903225806451613,
+          "hr10": 1.0,
+          "artist_hits": 0
+        },
+        "M8": {
+          "ndcg10": 0.7663491917568946,
+          "recall10": 0.25806451612903225,
+          "hr10": 1.0,
+          "artist_hits": 0
+        },
+        "artist_first": {
+          "ndcg10": 0.8611375561264454,
+          "recall10": 0.2903225806451613,
+          "hr10": 1.0,
+          "artist_hits": 0
+        },
+        "small_half": {
+          "ndcg10": 0.9305687780632227,
+          "recall10": 0.2903225806451613,
+          "hr10": 1.0,
+          "artist_hits": 0
+        },
+        "large_half": {
+          "ndcg10": 0.8611375561264454,
+          "recall10": 0.2903225806451613,
+          "hr10": 1.0,
+          "artist_hits": 0
+        },
+        "selected": {
+          "ndcg10": 0.8611375561264454,
+          "recall10": 0.2903225806451613,
+          "hr10": 1.0,
+          "artist_hits": 0
+        }
+      }
+    },
+    {
+      "id": "IPEYCuDJcvx",
+      "metrics": {
+        "M7": {
+          "ndcg10": 1.0,
+          "recall10": 1.0,
+          "hr10": 1.0,
+          "artist_hits": 1
+        },
+        "M8": {
+          "ndcg10": 1.0,
+          "recall10": 1.0,
+          "hr10": 1.0,
+          "artist_hits": 1
+        },
+        "artist_first": {
+          "ndcg10": 1.0,
+          "recall10": 1.0,
+          "hr10": 1.0,
+          "artist_hits": 1
+        },
+        "small_half": {
+          "ndcg10": 0.3010299956639812,
+          "recall10": 1.0,
+          "hr10": 1.0,
+          "artist_hits": 1
+        },
+        "large_half": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hr10": 0.0,
+          "artist_hits": 0
+        },
+        "selected": {
+          "ndcg10": 0.6309297535714575,
+          "recall10": 1.0,
+          "hr10": 1.0,
+          "artist_hits": 1
+        }
+      }
+    },
+    {
+      "id": "Yu8qSsDi51LV",
+      "metrics": {
+        "M7": {
+          "ndcg10": 0.49779626886687345,
+          "recall10": 0.15151515151515152,
+          "hr10": 1.0,
+          "artist_hits": 0
+        },
+        "M8": {
+          "ndcg10": 0.5736899196572436,
+          "recall10": 0.15151515151515152,
+          "hr10": 1.0,
+          "artist_hits": 0
+        },
+        "artist_first": {
+          "ndcg10": 0.49779626886687345,
+          "recall10": 0.15151515151515152,
+          "hr10": 1.0,
+          "artist_hits": 0
+        },
+        "small_half": {
+          "ndcg10": 0.5836175861945262,
+          "recall10": 0.15151515151515152,
+          "hr10": 1.0,
+          "artist_hits": 0
+        },
+        "large_half": {
+          "ndcg10": 0.49118023727106,
+          "recall10": 0.12121212121212122,
+          "hr10": 1.0,
+          "artist_hits": 0
+        },
+        "selected": {
+          "ndcg10": 0.5084738176924019,
+          "recall10": 0.15151515151515152,
+          "hr10": 1.0,
+          "artist_hits": 0
+        }
+      }
+    },
+    {
+      "id": "3eylZaM5K3zo",
+      "metrics": {
+        "M7": {
+          "ndcg10": 0.8611375561264454,
+          "recall10": 0.8181818181818182,
+          "hr10": 1.0,
+          "artist_hits": 10
+        },
+        "M8": {
+          "ndcg10": 0.8611375561264454,
+          "recall10": 0.8181818181818182,
+          "hr10": 1.0,
+          "artist_hits": 10
+        },
+        "artist_first": {
+          "ndcg10": 0.8611375561264454,
+          "recall10": 0.8181818181818182,
+          "hr10": 1.0,
+          "artist_hits": 10
+        },
+        "small_half": {
+          "ndcg10": 0.9305687780632227,
+          "recall10": 0.8181818181818182,
+          "hr10": 1.0,
+          "artist_hits": 10
+        },
+        "large_half": {
+          "ndcg10": 0.8389574121760602,
+          "recall10": 0.7272727272727273,
+          "hr10": 1.0,
+          "artist_hits": 10
+        },
+        "selected": {
+          "ndcg10": 0.8611375561264454,
+          "recall10": 0.8181818181818182,
+          "hr10": 1.0,
+          "artist_hits": 10
+        }
+      }
+    },
+    {
+      "id": "1NHbcMSBlt85",
+      "metrics": {
+        "M7": {
+          "ndcg10": 0.7788065869851872,
+          "recall10": 0.23333333333333334,
+          "hr10": 1.0,
+          "artist_hits": 9
+        },
+        "M8": {
+          "ndcg10": 0.7605591431973849,
+          "recall10": 0.23333333333333334,
+          "hr10": 1.0,
+          "artist_hits": 10
+        },
+        "artist_first": {
+          "ndcg10": 0.7846170207230129,
+          "recall10": 0.23333333333333334,
+          "hr10": 1.0,
+          "artist_hits": 10
+        },
+        "small_half": {
+          "ndcg10": 0.6563033086078546,
+          "recall10": 0.23333333333333334,
+          "hr10": 1.0,
+          "artist_hits": 9
+        },
+        "large_half": {
+          "ndcg10": 0.8364586133797037,
+          "recall10": 0.26666666666666666,
+          "hr10": 1.0,
+          "artist_hits": 10
+        },
+        "selected": {
+          "ndcg10": 0.7791714369672127,
+          "recall10": 0.23333333333333334,
+          "hr10": 1.0,
+          "artist_hits": 10
+        }
+      }
+    },
+    {
+      "id": "s4UKe2bLNT6K",
+      "metrics": {
+        "M7": {
+          "ndcg10": 0.38685280723454163,
+          "recall10": 0.5,
+          "hr10": 1.0,
+          "artist_hits": 10
+        },
+        "M8": {
+          "ndcg10": 0.38685280723454163,
+          "recall10": 0.5,
+          "hr10": 1.0,
+          "artist_hits": 10
+        },
+        "artist_first": {
+          "ndcg10": 0.38685280723454163,
+          "recall10": 0.5,
+          "hr10": 1.0,
+          "artist_hits": 10
+        },
+        "small_half": {
+          "ndcg10": 0.38685280723454163,
+          "recall10": 0.5,
+          "hr10": 1.0,
+          "artist_hits": 10
+        },
+        "large_half": {
+          "ndcg10": 0.38685280723454163,
+          "recall10": 0.5,
+          "hr10": 1.0,
+          "artist_hits": 10
+        },
+        "selected": {
+          "ndcg10": 0.38685280723454163,
+          "recall10": 0.5,
+          "hr10": 1.0,
+          "artist_hits": 10
+        }
+      }
+    },
+    {
+      "id": "R9QFLIQz3xTm",
+      "metrics": {
+        "M7": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hr10": 0.0,
+          "artist_hits": 8
+        },
+        "M8": {
+          "ndcg10": 0.1635413866202963,
+          "recall10": 0.2,
+          "hr10": 1.0,
+          "artist_hits": 9
+        },
+        "artist_first": {
+          "ndcg10": 0.06625422345438903,
+          "recall10": 0.1,
+          "hr10": 1.0,
+          "artist_hits": 10
+        },
+        "small_half": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hr10": 0.0,
+          "artist_hits": 8
+        },
+        "large_half": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hr10": 0.0,
+          "artist_hits": 8
+        },
+        "selected": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hr10": 0.0,
+          "artist_hits": 8
+        }
+      }
+    },
+    {
+      "id": "QNAoOil9vhFs",
+      "metrics": {
+        "M7": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hr10": 0.0,
+          "artist_hits": 2
+        },
+        "M8": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hr10": 0.0,
+          "artist_hits": 1
+        },
+        "artist_first": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hr10": 0.0,
+          "artist_hits": 3
+        },
+        "small_half": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hr10": 0.0,
+          "artist_hits": 2
+        },
+        "large_half": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hr10": 0.0,
+          "artist_hits": 3
+        },
+        "selected": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hr10": 0.0,
+          "artist_hits": 3
+        }
+      }
+    },
+    {
+      "id": "k6M2mbdRSSNF",
+      "metrics": {
+        "M7": {
+          "ndcg10": 0.31546487678572877,
+          "recall10": 1.0,
+          "hr10": 1.0,
+          "artist_hits": 1
+        },
+        "M8": {
+          "ndcg10": 0.31546487678572877,
+          "recall10": 1.0,
+          "hr10": 1.0,
+          "artist_hits": 1
+        },
+        "artist_first": {
+          "ndcg10": 0.3010299956639812,
+          "recall10": 1.0,
+          "hr10": 1.0,
+          "artist_hits": 2
+        },
+        "small_half": {
+          "ndcg10": 0.6309297535714575,
+          "recall10": 1.0,
+          "hr10": 1.0,
+          "artist_hits": 1
+        },
+        "large_half": {
+          "ndcg10": 0.5,
+          "recall10": 1.0,
+          "hr10": 1.0,
+          "artist_hits": 2
+        },
+        "selected": {
+          "ndcg10": 0.38685280723454163,
+          "recall10": 1.0,
+          "hr10": 1.0,
+          "artist_hits": 1
+        }
+      }
+    },
+    {
+      "id": "Q83K2WGSQ1nu",
+      "metrics": {
+        "M7": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hr10": 0.0,
+          "artist_hits": 2
+        },
+        "M8": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hr10": 0.0,
+          "artist_hits": 2
+        },
+        "artist_first": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hr10": 0.0,
+          "artist_hits": 2
+        },
+        "small_half": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hr10": 0.0,
+          "artist_hits": 2
+        },
+        "large_half": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hr10": 0.0,
+          "artist_hits": 2
+        },
+        "selected": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hr10": 0.0,
+          "artist_hits": 2
+        }
+      }
+    },
+    {
+      "id": "s4SfZMRNNGLo",
+      "metrics": {
+        "M7": {
+          "ndcg10": 0.22009176629808017,
+          "recall10": 0.07692307692307693,
+          "hr10": 1.0,
+          "artist_hits": 2
+        },
+        "M8": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hr10": 0.0,
+          "artist_hits": 0
+        },
+        "artist_first": {
+          "ndcg10": 0.09478836436955078,
+          "recall10": 0.07692307692307693,
+          "hr10": 1.0,
+          "artist_hits": 3
+        },
+        "small_half": {
+          "ndcg10": 0.06625422345438903,
+          "recall10": 0.07692307692307693,
+          "hr10": 1.0,
+          "artist_hits": 2
+        },
+        "large_half": {
+          "ndcg10": 0.22009176629808017,
+          "recall10": 0.07692307692307693,
+          "hr10": 1.0,
+          "artist_hits": 3
+        },
+        "selected": {
+          "ndcg10": 0.22009176629808017,
+          "recall10": 0.07692307692307693,
+          "hr10": 1.0,
+          "artist_hits": 2
+        }
+      }
+    },
+    {
+      "id": "Ji23z9bG4Ld9",
+      "metrics": {
+        "M7": {
+          "ndcg10": 0.13886244387355454,
+          "recall10": 0.058823529411764705,
+          "hr10": 1.0,
+          "artist_hits": 4
+        },
+        "M8": {
+          "ndcg10": 0.11004588314904008,
+          "recall10": 0.058823529411764705,
+          "hr10": 1.0,
+          "artist_hits": 7
+        },
+        "artist_first": {
+          "ndcg10": 0.15139734109601002,
+          "recall10": 0.11764705882352941,
+          "hr10": 1.0,
+          "artist_hits": 8
+        },
+        "small_half": {
+          "ndcg10": 0.06943122193677727,
+          "recall10": 0.058823529411764705,
+          "hr10": 1.0,
+          "artist_hits": 4
+        },
+        "large_half": {
+          "ndcg10": 0.15457433957839825,
+          "recall10": 0.11764705882352941,
+          "hr10": 1.0,
+          "artist_hits": 6
+        },
+        "selected": {
+          "ndcg10": 0.1736666713479918,
+          "recall10": 0.11764705882352941,
+          "hr10": 1.0,
+          "artist_hits": 5
+        }
+      }
+    },
+    {
+      "id": "kHmKjhD32mem",
+      "metrics": {
+        "M7": {
+          "ndcg10": 0.22082856303278728,
+          "recall10": 0.10344827586206896,
+          "hr10": 1.0,
+          "artist_hits": 0
+        },
+        "M8": {
+          "ndcg10": 0.08514311764162098,
+          "recall10": 0.034482758620689655,
+          "hr10": 1.0,
+          "artist_hits": 1
+        },
+        "artist_first": {
+          "ndcg10": 0.20827328063201608,
+          "recall10": 0.10344827586206896,
+          "hr10": 1.0,
+          "artist_hits": 1
+        },
+        "small_half": {
+          "ndcg10": 0.38113435412202,
+          "recall10": 0.10344827586206896,
+          "hr10": 1.0,
+          "artist_hits": 0
+        },
+        "large_half": {
+          "ndcg10": 0.2114502791144043,
+          "recall10": 0.10344827586206896,
+          "hr10": 1.0,
+          "artist_hits": 1
+        },
+        "selected": {
+          "ndcg10": 0.22082856303278728,
+          "recall10": 0.10344827586206896,
+          "hr10": 1.0,
+          "artist_hits": 0
+        }
+      }
+    },
+    {
+      "id": "6LPbtIa6uRtD",
+      "metrics": {
+        "M7": {
+          "ndcg10": 0.9363792118010483,
+          "recall10": 0.6923076923076923,
+          "hr10": 1.0,
+          "artist_hits": 9
+        },
+        "M8": {
+          "ndcg10": 0.933745776545611,
+          "recall10": 0.6923076923076923,
+          "hr10": 1.0,
+          "artist_hits": 9
+        },
+        "artist_first": {
+          "ndcg10": 1.0,
+          "recall10": 0.7692307692307693,
+          "hr10": 1.0,
+          "artist_hits": 10
+        },
+        "small_half": {
+          "ndcg10": 0.9363792118010483,
+          "recall10": 0.6923076923076923,
+          "hr10": 1.0,
+          "artist_hits": 9
+        },
+        "large_half": {
+          "ndcg10": 1.0,
+          "recall10": 0.7692307692307693,
+          "hr10": 1.0,
+          "artist_hits": 10
+        },
+        "selected": {
+          "ndcg10": 1.0,
+          "recall10": 0.7692307692307693,
+          "hr10": 1.0,
+          "artist_hits": 10
+        }
+      }
+    },
+    {
+      "id": "gJIV3sC81kR1",
+      "metrics": {
+        "M7": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hr10": 0.0,
+          "artist_hits": 1
+        },
+        "M8": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hr10": 0.0,
+          "artist_hits": 1
+        },
+        "artist_first": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hr10": 0.0,
+          "artist_hits": 1
+        },
+        "small_half": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hr10": 0.0,
+          "artist_hits": 1
+        },
+        "large_half": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hr10": 0.0,
+          "artist_hits": 1
+        },
+        "selected": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hr10": 0.0,
+          "artist_hits": 1
+        }
+      }
+    },
+    {
+      "id": "w7kjtxtQA9iR",
+      "metrics": {
+        "M7": {
+          "ndcg10": 0.5582604437617528,
+          "recall10": 0.14285714285714285,
+          "hr10": 1.0,
+          "artist_hits": 1
+        },
+        "M8": {
+          "ndcg10": 0.38589303732090635,
+          "recall10": 0.11428571428571428,
+          "hr10": 1.0,
+          "artist_hits": 1
+        },
+        "artist_first": {
+          "ndcg10": 0.44821456061271264,
+          "recall10": 0.14285714285714285,
+          "hr10": 1.0,
+          "artist_hits": 1
+        },
+        "small_half": {
+          "ndcg10": 0.5582604437617528,
+          "recall10": 0.14285714285714285,
+          "hr10": 1.0,
+          "artist_hits": 1
+        },
+        "large_half": {
+          "ndcg10": 0.5736899196572436,
+          "recall10": 0.14285714285714285,
+          "hr10": 1.0,
+          "artist_hits": 1
+        },
+        "selected": {
+          "ndcg10": 0.5455206287241073,
+          "recall10": 0.14285714285714285,
+          "hr10": 1.0,
+          "artist_hits": 1
+        }
+      }
+    },
+    {
+      "id": "17SNZGNkOHuU",
+      "metrics": {
+        "M7": {
+          "ndcg10": 0.22009176629808017,
+          "recall10": 0.043478260869565216,
+          "hr10": 1.0,
+          "artist_hits": 0
+        },
+        "M8": {
+          "ndcg10": 0.23297260855707355,
+          "recall10": 0.13043478260869565,
+          "hr10": 1.0,
+          "artist_hits": 0
+        },
+        "artist_first": {
+          "ndcg10": 0.22009176629808017,
+          "recall10": 0.043478260869565216,
+          "hr10": 1.0,
+          "artist_hits": 0
+        },
+        "small_half": {
+          "ndcg10": 0.06625422345438903,
+          "recall10": 0.043478260869565216,
+          "hr10": 1.0,
+          "artist_hits": 0
+        },
+        "large_half": {
+          "ndcg10": 0.22009176629808017,
+          "recall10": 0.043478260869565216,
+          "hr10": 1.0,
+          "artist_hits": 0
+        },
+        "selected": {
+          "ndcg10": 0.22009176629808017,
+          "recall10": 0.043478260869565216,
+          "hr10": 1.0,
+          "artist_hits": 0
+        }
+      }
+    },
+    {
+      "id": "OYPFEjA7sNci",
+      "metrics": {
+        "M7": {
+          "ndcg10": 0.8611375561264454,
+          "recall10": 0.19148936170212766,
+          "hr10": 1.0,
+          "artist_hits": 9
+        },
+        "M8": {
+          "ndcg10": 1.0,
+          "recall10": 0.2127659574468085,
+          "hr10": 1.0,
+          "artist_hits": 10
+        },
+        "artist_first": {
+          "ndcg10": 1.0,
+          "recall10": 0.2127659574468085,
+          "hr10": 1.0,
+          "artist_hits": 10
+        },
+        "small_half": {
+          "ndcg10": 0.9305687780632227,
+          "recall10": 0.19148936170212766,
+          "hr10": 1.0,
+          "artist_hits": 9
+        },
+        "large_half": {
+          "ndcg10": 1.0,
+          "recall10": 0.2127659574468085,
+          "hr10": 1.0,
+          "artist_hits": 10
+        },
+        "selected": {
+          "ndcg10": 0.914856882358379,
+          "recall10": 0.19148936170212766,
+          "hr10": 1.0,
+          "artist_hits": 9
+        }
+      }
+    },
+    {
+      "id": "OJhxnsZ9OWcL",
+      "metrics": {
+        "M7": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hr10": 0.0,
+          "artist_hits": 1
+        },
+        "M8": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hr10": 0.0,
+          "artist_hits": 1
+        },
+        "artist_first": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hr10": 0.0,
+          "artist_hits": 1
+        },
+        "small_half": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hr10": 0.0,
+          "artist_hits": 1
+        },
+        "large_half": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hr10": 0.0,
+          "artist_hits": 1
+        },
+        "selected": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hr10": 0.0,
+          "artist_hits": 1
+        }
+      }
+    },
+    {
+      "id": "ZhsJs90vON3U",
+      "metrics": {
+        "M7": {
+          "ndcg10": 0.06362078819895171,
+          "recall10": 0.034482758620689655,
+          "hr10": 1.0,
+          "artist_hits": 10
+        },
+        "M8": {
+          "ndcg10": 0.13886244387355454,
+          "recall10": 0.034482758620689655,
+          "hr10": 1.0,
+          "artist_hits": 10
+        },
+        "artist_first": {
+          "ndcg10": 0.06362078819895171,
+          "recall10": 0.034482758620689655,
+          "hr10": 1.0,
+          "artist_hits": 10
+        },
+        "small_half": {
+          "ndcg10": 0.06362078819895171,
+          "recall10": 0.034482758620689655,
+          "hr10": 1.0,
+          "artist_hits": 10
+        },
+        "large_half": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hr10": 0.0,
+          "artist_hits": 10
+        },
+        "selected": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hr10": 0.0,
+          "artist_hits": 10
+        }
+      }
+    },
+    {
+      "id": "ofrlfEgg2KTL",
+      "metrics": {
+        "M7": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hr10": 0.0,
+          "artist_hits": 1
+        },
+        "M8": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hr10": 0.0,
+          "artist_hits": 1
+        },
+        "artist_first": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hr10": 0.0,
+          "artist_hits": 1
+        },
+        "small_half": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hr10": 0.0,
+          "artist_hits": 1
+        },
+        "large_half": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hr10": 0.0,
+          "artist_hits": 1
+        },
+        "selected": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hr10": 0.0,
+          "artist_hits": 1
+        }
+      }
+    },
+    {
+      "id": "msBcsC2NDkpx",
+      "metrics": {
+        "M7": {
+          "ndcg10": 0.4597307900205735,
+          "recall10": 0.375,
+          "hr10": 1.0,
+          "artist_hits": 10
+        },
+        "M8": {
+          "ndcg10": 0.3332594386367449,
+          "recall10": 0.375,
+          "hr10": 1.0,
+          "artist_hits": 10
+        },
+        "artist_first": {
+          "ndcg10": 0.4597307900205735,
+          "recall10": 0.375,
+          "hr10": 1.0,
+          "artist_hits": 10
+        },
+        "small_half": {
+          "ndcg10": 0.4597307900205735,
+          "recall10": 0.375,
+          "hr10": 1.0,
+          "artist_hits": 10
+        },
+        "large_half": {
+          "ndcg10": 0.5026317885449212,
+          "recall10": 0.375,
+          "hr10": 1.0,
+          "artist_hits": 10
+        },
+        "selected": {
+          "ndcg10": 0.4772656487866462,
+          "recall10": 0.375,
+          "hr10": 1.0,
+          "artist_hits": 10
+        }
+      }
+    }
+  ]
+}

@@ -79,3 +79,9 @@ python -X utf8 -B -m unittest discover -s tv2/tests
 python -X utf8 -B -m unittest tv2.tests.integration -v
 python -X utf8 -B -m tv2.recommender --explain
 ~~~
+
+## 9. Chấm điểm và kết hợp LLM · đã thực hiện
+
+- [x] Thêm seed và bằng chứng xếp hạng vào prompt. Dùng điểm theo khóa từng bài, kiểm tra miền và kết hợp thứ hạng M6.
+- [x] So sánh 0.5B với 3B, chọn alpha trên dev, khóa cấu hình, đánh giá 30 playlist giữ riêng cho TV3 và chạy 8 hội thoại.
+- [x] Lưu [kết quả](tv3/results/README.md) và [hướng dẫn chạy](tv3/README.md). Chưa chứng minh tăng NDCG@10 so với M7. M9 là lựa chọn thử nghiệm.

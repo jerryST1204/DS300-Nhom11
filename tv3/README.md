@@ -43,3 +43,38 @@ python -X utf8 -B -m tv3.audit replay_local
 Mỗi lần dùng tên mới để giữ kết quả cũ. Có thể kiểm tra ngay bản lưu bằng python -X utf8 -B -m tv3.audit live_v1. Lệnh audit không cần gọi LLM. Bộ [30 ca](tests/cases.csv) có các phản hồi lỗi giả lập cuối bảng. [Lần đầu](results/initial.json) dùng M7 và [lần chạy lại](results/live_v1.json) bật M8 sau sửa. Mỗi bản lưu đủ ID M6, nhóm sau lọc, kết quả cuối, thời gian và trạng thái. So sánh M6, M7 và kết quả thực tế trong cùng lượt, dùng chung lịch sử của phiên đó. Không so sánh trực tiếp tốc độ hai lượt chạy khác cấu hình.
 
 Trong summary, m6, pool và items được tính trên Top 10, bỏ các ca mô phỏng lỗi. forbidden đếm mọi bài vi phạm điều kiện hoặc danh sách loại trừ. repeated đếm ID trùng trong một danh sách. satisfied cần ít nhất một kết quả và không có bài vi phạm. constrained chỉ xét lượt có điều kiện bắt buộc. live_ms tính từ đầu lượt có gọi Qwen tới khi trả kết quả, llm_ms đo riêng bước xếp hạng. Kiểm tra tính đúng của chương trình không thay thế khảo sát người nghe.
+## Phase 9 · M9 chấm từng ứng viên
+
+Khởi tạo bằng `MusicEngine(score_model="qwen2.5:3b", alpha=0.75)`. Dùng chung API reply và session. Bản mặc định MusicEngine() vẫn là M8. Truyền generate=None để giữ M7. Không gửi dữ liệu tới dịch vụ đám mây.
+
+~~~python
+from tv3.engine import MusicEngine
+
+engine = MusicEngine(score_model="qwen2.5:3b", alpha=0.75)
+s = engine.session()
+trace = {}
+result = engine.reply(s, "Bước Qua Nhau của Vũ.", trace=trace)
+print(result["mode"], result["fallback"])
+for r in result["items"]:
+    print(r["rank_tv3"], r["title"], r["artist"])
+~~~
+
+Mỗi ứng viên nhận khóa cố định A–T. Mô hình nhận tối đa 20 ứng viên và metadata bài mẫu. JSON chứa điểm nguyên 0–9 cho từng khóa. Khóa lặp, thiếu khóa, sai kiểu, ngoài miền hoặc hết giờ đều kích hoạt M7. Điểm hợp lệ lưu theo thứ tự trace["pool"] trong trace["scores"]. Thứ tự M9 dựa trên điểm kết hợp
+
+`alpha * (r_max - rank_tv2)/(r_max - r_min) + (1-alpha) * score/9`
+
+Hai biên là hạng M6 tốt nhất và kém nhất trong chính nhóm ứng viên. Khi hòa điểm, giữ nguyên thứ tự M7. Đây là phép chuẩn hóa thứ hạng. Giá trị score MMR gốc do TV2 trả về vẫn được giữ nguyên. Trường mode cho biết phương pháp đã dùng.
+
+### Chạy lại thí nghiệm
+
+Môi trường cục bộ dùng Ollama qwen2.5:0.5b (a8b0c5157701) và qwen2.5:3b (357c53fb659c). Dùng tên thư mục mới khi chạy thử. Các tệp JSONL được nối tiếp theo thứ tự playlist để khôi phục khi bị ngắt. Chỉ tiếp tục với cùng phiên bản code, model và dữ liệu.
+
+~~~powershell
+python -X utf8 -B -m tv3.phase9 dev new_run
+python -X utf8 -B -m tv3.phase9_score dev new_run
+python -X utf8 -B -m tv3.phase9 holdout new_run
+python -X utf8 -B -m tv3.phase9_score holdout new_run
+python -X utf8 -B -m tv3.dialogue_study new_run --live
+~~~
+
+Có thể kiểm tra lại kết quả sẵn có bằng `python -X utf8 -B -m tv3.phase9_score holdout phase9_v2` mà không cần chạy LLM. [Thiết kế](results/phase9_plan.md) và [bảng kết quả](results/README.md) ghi rõ giới hạn. Bản thử mảng điểm phase9_v1 ở commit 495487b chỉ phục vụ chẩn đoán trên dev.
