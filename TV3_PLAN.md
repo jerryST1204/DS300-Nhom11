@@ -31,7 +31,18 @@ SeedFinder.parse và find dùng danh mục V6, tần suất Train và nhãn yế
 
 ## 4. Quản lý hội thoại
 
-- [ ] Giữ trạng thái riêng từng phiên. Hỗ trợ đổi sở thích, bỏ thể loại, thích, bỏ qua, yêu cầu thêm và đặt lại. Phân biệt yêu cầu thay thế với bổ sung. Hỏi lại nếu có mâu thuẫn.
+- [x] Giữ trạng thái riêng từng phiên. Hỗ trợ đổi sở thích, bỏ thể loại, thích, bỏ qua, yêu cầu thêm và đặt lại. Phân biệt yêu cầu thay thế với bổ sung. Hỏi lại nếu có mâu thuẫn.
+
+Mỗi phiên tạo một Conversation(finder), dùng chung SeedFinder. Gọi turn(text), xử lý clarify, confirm, reset và feedback trước. Chỉ chuyển sang M6 khi status là ready. Sau khi thực sự trả kết quả, gọi record(danh_sách_ID) để cập nhật bài đã thấy. Danh sách excluded_ids chỉ áp dụng khi lọc đầu ra. Bộ nhớ nằm trong RAM.
+
+Đo 20 lượt mỗi câu, sau khởi tạo 2,12 giây. P50 và P95 tính bằng ms, chưa gồm M6 và LLM.
+
+| Tình huống | P50 | P95 |
+|---|---:|---:|
+| Tên bài kèm nghệ sĩ | 0,136 | 0,205 |
+| Tên gần đúng | 47,819 | 65,637 |
+| Nhạc Việt để học bài | 131,239 | 164,190 |
+| Gợi ý tiếp khi đã có bài mẫu | 0,078 | 0,106 |
 
 ## 5. Lấy và lọc ứng viên
 

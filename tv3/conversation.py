@@ -1,0 +1,124 @@
+"""One in-memory conversation per user. Share only the read-only SeedFinder."""
+from copy import deepcopy
+import re
+
+from tv3.nlu import words
+
+
+def merge(previous, incoming, replace):
+    result = deepcopy(previous)
+    for key, value in incoming.items():
+        if replace:
+            if key in ("year_min", "year_max"):
+                for field in ("year_min", "year_max", "exclude_year_ranges"):
+                    if field not in incoming:
+                        result.pop(field, None)
+            elif not key.startswith("exclude_"):
+                opposite = "exclude_" + key
+                if opposite in result:
+                    result[opposite] = [v for v in result[opposite] if v not in value]
+        if key.startswith("exclude_") or (key in ("mood", "context") and not replace):
+            result[key] = result.get(key, []) + [v for v in value if v not in result.get(key, [])]
+        else:
+            result[key] = value
+    return result
+
+
+class Conversation:
+    def __init__(self, finder):
+        self.finder = finder
+        self.reset()
+
+    def reset(self):
+        self.hard, self.soft = {}, {}
+        self.similar, self.seeds, self.pending, self.last = [], [], [], []
+        self.seen, self.liked, self.blocked = set(), set(), set()
+
+    def output(self, status, message=""):
+        return deepcopy(dict(status=status, message=message, seed_ids=self.seeds,
+            hard_constraints=self.hard, soft_preferences=self.soft, similar_artists=self.similar,
+            choices=self.pending, liked_ids=sorted(self.liked),
+            excluded_ids=sorted(self.seen | self.blocked | set(self.seeds))))
+
+    def record(self, codes):
+        """Called only after recommendations have actually been shown."""
+        if not isinstance(codes, (list, tuple)):
+            raise TypeError("Cần danh sách ID.")
+        ids = [self.finder.canonical(code) for code in codes]
+        if len(set(ids)) != len(ids) or set(ids) & (self.seen | self.blocked | set(self.seeds)):
+            raise ValueError("Danh sách chứa bài lặp, bị chặn hoặc bài mẫu.")
+        self.last = ids
+        self.seen.update(ids)
+
+    def turn(self, text):
+        q = self.finder.parse(text)
+        key = words(text)
+        if q["intent"] == "reset":
+            self.reset()
+            return self.output("reset")
+        choice = re.fullmatch(r"(?:chon )?(?:bai )?(?:so |thu )?(\d+|dau|cuoi)", key)
+        if choice and self.pending and (len(key) == 1 or " " in key):
+            index = position(choice[1], len(self.pending))
+            if index is None:
+                return self.output("clarify", "Hãy chọn một số trong danh sách bài mẫu.")
+            self.seeds = [self.pending[index]["track_id"]]
+            self.pending = []
+            return self.output("ready")
+
+        feedback = re.fullmatch(r"(khong thich|bo qua|bo|thich|luu) bai(?: (?:thu |so )?(\d+|dau|cuoi|nay))?", key)
+        if feedback:
+            index = position(feedback[2], len(self.last))
+            if index is None:
+                return self.output("clarify", "Bạn muốn chọn bài số mấy trong kết quả vừa rồi?")
+            code = self.last[index]
+            if feedback[1] in ("thich", "luu"):
+                self.liked.add(code)
+                self.blocked.discard(code)
+                self.seeds = [code] + [c for c in self.seeds if c != code][:2]
+            else:
+                self.blocked.add(code)
+                self.liked.discard(code)
+                self.seeds = [c for c in self.seeds if c != code]
+            return self.output("feedback")
+
+        if q["conflicts"]:
+            return self.output("clarify", "Điều kiện mâu thuẫn. Bạn muốn giữ điều kiện nào?")
+        replace = bool(re.search(r"\b(doi sang|thay bang|chuyen sang)\b", key))
+        # The artist qualifying a title identifies the seed, not every future recommendation.
+        filters = q["hard_constraints"].copy()
+        artist = filters.pop("artists", None) if q["titles"] else None
+        hard = merge(self.hard, filters, replace)
+        soft = merge(self.soft, q["soft_preferences"], replace)
+        for k in ("mood", "context"):
+            if "exclude_" + k in q["soft_preferences"]:
+                soft[k] = [v for v in soft.get(k, []) if v not in soft["exclude_" + k]]
+        similar = q["similar_artists"] or self.similar
+        if (hard.get("year_min", 0) > hard.get("year_max", 9999) or
+                any(set(hard.get(k, [])) & set(hard.get("exclude_" + k, []))
+                    for k in ("artists", "genres", "language"))):
+            return self.output("clarify", "Yêu cầu mới xung đột với điều kiện đang giữ.")
+        explicit = q.get("seed_id") or q["titles"]
+        if not explicit and q["intent"] == "clarify":
+            return self.output("clarify", "Bạn có thể nói rõ tên bài hoặc nghệ sĩ không?")
+        if q["intent"] == "more" and not self.seeds:
+            if self.pending:
+                return self.output("confirm", "Bạn chọn bài mẫu nào?")
+            return self.output("clarify", "Bạn muốn dùng bài nào làm mẫu?")
+        if explicit or not self.seeds or q["similar_artists"]:
+            query = dict(q, hard_constraints=({"artists": artist} if artist else {}) if explicit else hard,
+                         soft_preferences=soft, similar_artists=similar)
+            result = self.finder.find(query, self.blocked if explicit else self.blocked | self.seen)
+            if result["status"] == "clarify":
+                return self.output("clarify", "Bạn hãy chọn bài mẫu khác hoặc bổ sung thông tin.")
+            self.seeds, self.pending = result["seed_ids"], result["choices"]
+        self.hard, self.soft, self.similar = hard, soft, similar
+        if self.pending:
+            return self.output("confirm", "Bạn chọn bài nào để làm mẫu?")
+        return self.output("ready")
+
+
+def position(token, size):
+    if token in (None, "nay"):
+        return 0 if size == 1 else None
+    n = 1 if token == "dau" else size if token == "cuoi" else int(token)
+    return n - 1 if 1 <= n <= size else None

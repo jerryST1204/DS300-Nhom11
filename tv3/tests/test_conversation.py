@@ -1,0 +1,72 @@
+import unittest
+from tv3.conversation import Conversation
+from tv3.seeds import SeedFinder
+
+
+class TestConversation(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.finder = SeedFinder()
+
+    def setUp(self):
+        self.c = Conversation(self.finder)
+
+    def test_context(self):
+        r = self.c.turn("nhạc Việt buồn")
+        self.assertEqual(r["status"], "confirm")
+        self.assertEqual(self.c.turn("chọn 9")["status"], "clarify")
+        self.assertEqual(self.c.turn("chọn bài 2")["seed_ids"], [r["choices"][1]["track_id"]])
+        self.c.turn("nhẹ nhàng hơn")
+        self.c.turn("không rap")
+        r = self.c.turn("đổi sang tiếng Anh")
+        self.assertEqual(r["hard_constraints"], {"language": ["en"], "exclude_genres": ["rap"]})
+        self.assertEqual(r["soft_preferences"]["mood"], ["sad", "gentle"])
+
+    def test_pending_number(self):
+        result = self.c.turn("nhạc của Mỹ Tâm")
+        self.assertEqual(self.c.turn("2")["seed_ids"], [result["choices"][1]["track_id"]])
+
+    def test_feedback(self):
+        self.c.turn("Bước Qua Nhau của Vũ.")
+        self.c.record(["ZW6OWZZZ", "Z7U00WDE"])
+        self.assertEqual(self.c.turn("thích bài này")["status"], "clarify")
+        self.assertEqual(self.c.turn("thích bài thứ 2")["seed_ids"][0], "Z7U00WDE")
+        self.c.turn("bỏ qua bài thứ 2")
+        r = self.c.turn("gợi ý tiếp nhé")
+        self.assertEqual(r["seed_ids"], ["Z6ZZACB6"])
+        self.assertFalse(r["liked_ids"])
+        self.assertTrue({"ZW6OWZZZ","Z7U00WDE"} <= set(r["excluded_ids"]))
+        self.assertEqual(self.c.turn("Z7U00WDE")["status"], "clarify")
+
+    def test_record_atomic(self):
+        self.c.turn("Z6ZZACB6")
+        self.c.record(["Z7U00WDE"])
+        for codes in (["Z7U00WDE"], ["Z6ZZACB6"], ["ZW6OWZZZ", "bad_id"], ["ZWZABA98","ZWZDZZZ8"]):
+            with self.assertRaises(ValueError):
+                self.c.record(codes)
+        self.assertEqual(self.c.last, ["Z7U00WDE"])
+
+    def test_reset_and_isolation(self):
+        other = Conversation(self.finder)
+        r = self.c.turn("Z6ZZACB6")
+        r["seed_ids"].clear()
+        self.assertEqual(self.c.seeds, ["Z6ZZACB6"])
+        self.assertEqual(other.turn("gợi ý tiếp")["status"], "clarify")
+        self.c.record(["ZW6OWZZZ"])
+        self.c.turn("làm lại từ đầu")
+        self.assertEqual(self.c.output("reset"), other.output("reset"))
+
+    def test_contradiction(self):
+        self.c.turn("Z6ZZACB6")
+        self.c.turn("sau 2017")
+        before = self.c.output("ready")
+        self.assertEqual(self.c.turn("trước 2011")["status"], "clarify")
+        self.assertEqual(self.c.output("ready"), before)
+        self.assertEqual(self.c.turn("đổi sang trước 2011")["hard_constraints"], {"year_max": 2010})
+
+    def test_artist_reference(self):
+        r = self.c.turn("Bước Qua Nhau của Vũ.")
+        self.assertEqual(r["status"], "ready")
+        self.assertFalse(r["hard_constraints"])
+        self.assertEqual(self.c.turn("Em Gái Mưa")["status"], "confirm")
+        self.assertEqual(self.c.turn("chọn 1")["status"], "ready")
