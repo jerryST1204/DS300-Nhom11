@@ -42,3 +42,7 @@ Mỗi dòng trong `data/processed/id_map.csv` ứng với một song_id. Hàm `s
 Gọi `load_catalog()` để nhận `vectors["audio"]` kích thước 30.633 × 28. Chỉ dùng hàng i khi `masks["audio"][i]` là True. Các cột theo AUDIO_COLUMNS đã chuẩn hóa theo train Full rồi chuẩn hóa L2. Khi không có audio ở đầu vào hoặc ứng viên, bỏ thành phần này và chuẩn hóa lại trọng số các thành phần còn dùng được. Giữ đủ 158 truy vấn test. Tham số audio_csv chỉ dành cho đọc giá trị thô theo mã đã biết, không dùng thay cho bản đã chuẩn hóa khi thực nghiệm.
 
 237 bài có cả hai mã. 1.968 bài riêng của Huấn vẫn có thể được gợi ý bằng nội dung, chưa có tương tác train. Không ghép thêm theo tên bài hoặc tự tạo lượt nghe.
+
+## Thử nghiệm bổ sung metadata
+
+Dùng artist_normalized để hiển thị tên đã chuẩn hóa Unicode NFC, khoảng trắng, dấu phẩy và tên lặp trong cùng dòng. Giữ artist gốc để đối chiếu. Không đồng nhất nghệ danh khác nhau. Genre có thể chứa nhiều nhãn phân cách bởi ` | `, gồm cả nhãn chủ đề của Zing. release_year là năm công bố trên Zing theo datePublished, chưa xác nhận năm phát hành đầu tiên. Ô trống là chưa có bằng chứng. Không lọc cứng theo hai trường này khi độ phủ còn thấp.

@@ -63,3 +63,9 @@ Dữ liệu 22.050 Hz gồm tempo, 12 chroma, 13 MFCC, spectral centroid và zer
 | Test | 109/158 | 200/474 | 1.554/2.876 |
 
 Dùng scripts/build.py để dựng lại từ source/audio.csv và data/processed/audio_ids.csv. Bản nguồn rút gọn chỉ giữ mã Zing, thông tin kỹ thuật và đặc trưng cho các bài khớp. Muốn nhập lại từ CSV gốc, chạy scripts/resolve_audio.py rồi scripts/import_audio.py với đường dẫn CSV làm đối số từ thư mục gốc, sau đó dựng và kiểm tra lại. Kết quả tra cứu trực tuyến có thể thay đổi.
+
+## Thử nghiệm metadata theo bài hát
+
+Chuẩn hóa 2.748 dòng nghệ sĩ thay đổi cách viết, giữ nguyên cột gốc và 38 bài thiếu tên. Lấy 200 bài Zing ngẫu nhiên với seed 42 trong 28.663 bài có URL Zing. Sau kiểm tra ID và bỏ nhãn quốc gia Việt Nam, có 177 bài có nhãn thể loại hoặc chủ đề và 186 bài có năm công bố. Thêm 229 nhãn thể loại theo thư mục Huấn, tổng cộng 406 bài có genre. Chạy `python -B scripts/sample_metadata.py --apply` để áp dụng lại bản chụp source/metadata_sample.jsonl rồi chạy build và validate.
+
+Với phép kiểm tra Emotion trên 176 playlist validation, bootstrap 10.000 lần theo playlist cho khoảng 95% của chênh lệch cosine là [0,0087, 0,0250]. Khoảng này chỉ phản ánh mẫu cặp bài đã chọn, chưa xác minh cảm xúc bằng nhãn độc lập.

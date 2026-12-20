@@ -59,6 +59,10 @@ for q in queries:
             other = rng.choice(pool)
         scores.append((emotion[i] @ emotion[j], emotion[i] @ emotion[other]))
 print("validation playlists, same vs random cosine", len(scores), np.mean(scores, axis=0))
+delta = np.asarray(scores)[:, 0] - np.asarray(scores)[:, 1]
+samples = np.random.default_rng(42).choice(delta, size=(10000, len(delta)))
+print("paired cosine difference, playlist bootstrap 95% interval",
+      delta.mean(), np.quantile(samples.mean(axis=1), [.025, .975]))
 if "--huan" in sys.argv:
     def original(file):
         return subprocess.check_output(["git", "show", "6ec3503734571e8af169a678f40f827f33bdab8f:emotion_artifacts/" + file])
