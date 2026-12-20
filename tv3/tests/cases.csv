@@ -1,0 +1,31 @@
+id,group,turns,expected
+01,title,Nỗi Buồn Gác Trọ của Lệ Quyên,seed=Z860A6I9
+02,title,Đoạn Tái Bút của Trường Vũ,seed=Z68IU6F9
+03,title,Nỗi Buồn Hoa Phượng của Cẩm Ly,seed=ZWZAIBI8
+04,title,Chuyện Chúng Mình của Như Quỳnh,seed=ZWZC9FW0
+05,title,Nối Lại Tình Xưa của Như Quỳnh và Mạnh Quỳnh,seed=ZW780WWE
+06,lookup,noi buon gac tro le quyen,seed=Z860A6I9
+07,lookup,DOAN TAI BUT truong vu,seed=Z68IU6F9
+08,lookup,Chuyện Chúng Mình,ask_version
+09,lookup,noi buon hoa phuong,ask_version
+10,lookup,Nối Lại Tình Xưa,ask_version
+11,no_seed,Nhạc Việt V-Pop,confirm_vi_vpop
+12,no_seed,Nhạc trữ tình,confirm_genre
+13,no_seed,Cho tôi nhạc tiếng Anh,confirm_en
+14,no_seed,Nhạc của Lệ Quyên,confirm_artist
+15,no_seed,Tôi thấy hơi buồn,clarify_mood
+16,session,Z860A6I9|Thêm bài khác,no_repeat
+17,session,Z68IU6F9|Chỉ nhạc Việt|Đổi sang nhạc tiếng Anh,replace_language_en
+18,session,ZWZAIBI8|Bỏ qua bài đầu|Gợi ý tiếp,exclude_first
+19,session,ZWZC9FW0|Đặt lại|Thêm nữa,ask_seed
+20,session,ZW780WWE|Chỉ nhạc Việt|Thêm điều kiện sau 2020,vi_year_gt_2020
+21,constraint,Z860A6I9|Không lấy rap,exclude_rap
+22,constraint,Z68IU6F9|Loại bài của Trường Vũ,exclude_artist
+23,constraint,ZWZAIBI8|Chỉ tiếng Việt và không lấy tiếng Việt,clarify_conflict
+24,constraint,ZWZC9FW0|Sau 2022 và trước 2010,clarify_conflict
+25,constraint,ZW780WWE|Chỉ nhạc trước 2000,year_lt_2000_or_shortfall
+26,error,ZZZ_INVALID_999,ask_seed
+27,error,Z860A6I9,fallback_timeout
+28,error,Z68IU6F9,fallback_invalid_json
+29,error,ZWZAIBI8,fallback_unknown_id
+30,error,ZWZC9FW0,fallback_duplicate_id
