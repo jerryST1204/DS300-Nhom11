@@ -1,4 +1,5 @@
 """Rebuild all evaluation splits from the frozen playlist snapshot."""
+import csv
 import hashlib
 import json
 import random
@@ -18,6 +19,15 @@ def dump(path, value):
 def main():
     ids = json.loads((DATA / "processed/track_ids.json").read_text())
     index = {t: i for i, t in enumerate(ids)}
+    with (DATA / "processed/tracks.csv").open(encoding="utf8", newline="") as f:
+        tracks = list(csv.DictReader(f))
+    assert ids == [r["track_id"] for r in tracks]
+    with (DATA / "processed/id_map.csv").open("w", encoding="utf8", newline="") as f:
+        writer = csv.writer(f, lineterminator="\n")
+        writer.writerow(["song_id", "track_id", "zing_song_id", "huan_id", "source"])
+        for i, r in enumerate(tracks):
+            zing = r["track_id"] if r["source"] == "zing" else ""
+            writer.writerow([i, r["track_id"], zing, r["huan_id"], r["source"]])
     plan = json.loads((ROOT / "source/holdout/plan.json").read_text())
     rows = list(map(json.loads, (DATA / "processed/playlists.jsonl").read_text(encoding="utf8").splitlines()))
     matrices, labels, queries = {}, {}, []

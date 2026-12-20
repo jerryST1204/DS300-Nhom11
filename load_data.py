@@ -58,7 +58,53 @@ def load_vectors(root, name):
     return ShardedVectors(root, name)
 
 
-def load_catalog():
+def song_index(tracks):
+    """Resolve canonical, Huấn and legacy Zing IDs to the same catalog row."""
+    lookup = {}
+    for i, row in enumerate(tracks):
+        if int(row["song_id"]) != i or not row["track_id"]:
+            raise ValueError(f"Invalid catalog row {i}")
+        for key in (row["track_id"], row["huan_id"]):
+            if key and lookup.setdefault(key, i) != i:
+                raise ValueError(f"Ambiguous ID {key}")
+    with (BASE / "processed/aliases.csv").open(encoding="utf8", newline="") as f:
+        for row in csv.DictReader(f):
+            key, i = row["original_id"], lookup[row["canonical_id"]]
+            if lookup.setdefault(key, i) != i:
+                raise ValueError(f"Ambiguous alias {key}")
+    return lookup
+
+
+AUDIO_COLUMNS = (["tempo"] + [f"chroma_{i:02d}" for i in range(1, 13)]
+                 + [f"mfcc_{i:02d}" for i in range(1, 14)]
+                 + ["spectral_centroid", "zero_crossing_rate"])
+
+
+def load_audio(path, lookup, size):
+    values = np.zeros((size, len(AUDIO_COLUMNS)), dtype=np.float32)
+    present = np.zeros(size, dtype=bool)
+    with Path(path).open(encoding="utf-8-sig", newline="") as f:
+        reader = csv.DictReader(f)
+        required = {"zing_song_id", "status", *AUDIO_COLUMNS}
+        if missing := required.difference(reader.fieldnames or []):
+            raise ValueError(f"Missing audio columns: {sorted(missing)}")
+        for row in reader:
+            key = (row["zing_song_id"] or "").strip()
+            if row["status"] != "success" or key not in lookup:
+                continue
+            i = lookup[key]
+            vector = np.array([row[k] for k in AUDIO_COLUMNS], dtype=np.float32)
+            if not np.isfinite(vector).all() or not vector.any():
+                raise ValueError(f"Invalid audio for {key}")
+            if present[i] and not np.array_equal(values[i], vector):
+                raise ValueError(f"Conflicting audio for {key}")
+            values[i], present[i] = vector, True
+    if not present.any():
+        raise ValueError("No valid audio matched the catalog")
+    return values, present
+
+
+def load_catalog(audio_csv=None):
     with (BASE / "processed/tracks.csv").open(encoding="utf8", newline="") as f:
         tracks = list(csv.DictReader(f))
     root = BASE / "embeddings"
@@ -68,9 +114,17 @@ def load_catalog():
     }
     with np.load(root / "masks.npz") as f:
         masks = dict(f)
-    lyric_ids, _ = load_lyrics()
-    lookup = set(lyric_ids)
-    masks["lyrics"] = np.array([r["track_id"] in lookup for r in tracks])
+    lookup = song_index(tracks)
+    lyric_ids, lyrics = load_lyrics()
+    rows = [lookup[t] for t in lyric_ids]
+    if len(set(rows)) != len(rows) or len(rows) != len(lyrics):
+        raise ValueError("Inconsistent lyric rows")
+    vectors["lyrics"] = np.zeros((len(tracks), lyrics.shape[1]), dtype=lyrics.dtype)
+    vectors["lyrics"][rows] = lyrics
+    masks["lyrics"] = np.zeros(len(tracks), dtype=bool)
+    masks["lyrics"][rows] = True
+    if audio_csv is not None:
+        vectors["audio"], masks["audio"] = load_audio(audio_csv, lookup, len(tracks))
     return tracks, vectors, masks
 
 

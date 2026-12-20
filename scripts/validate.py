@@ -10,7 +10,7 @@ from pathlib import Path
 import numpy as np
 from scipy.sparse import load_npz
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from load_data import load_vectors, load_split, load_lyrics
+from load_data import load_vectors, load_split, load_lyrics, load_catalog, song_index
 ROOT = Path(__file__).resolve().parents[1]
 
 
@@ -118,6 +118,15 @@ def check(root):
         for j in range(0, len(ids), 512):
             norms = np.linalg.norm(a[j : j + 512], axis=1)
             assert np.allclose(norms, masks[name][j : j + 512].astype(float), atol=1e-5)
+    catalog, aligned, available = load_catalog()
+    lookup = song_index(catalog)
+    assert catalog == tracks
+    with (p / "id_map.csv").open(encoding="utf8", newline="") as f:
+        for i, (row, track) in enumerate(zip(csv.DictReader(f), tracks, strict=True)):
+            assert row["song_id"] == str(i) and row["track_id"] == track["track_id"]
+            assert row["huan_id"] == track["huan_id"] and row["source"] == track["source"]
+            assert row["zing_song_id"] == (ids[i] if track["source"] == "zing" else "")
+            assert all(lookup[k] == i for k in (ids[i], row["huan_id"], row["zing_song_id"]) if k)
     check_holdout(ids)
     lyric_ids, vectors = load_lyrics()
     reviews = list(csv.DictReader((p / "language_review.csv").open(encoding="utf8", newline="")))
@@ -126,6 +135,9 @@ def check(root):
     assert len(set(planned)) == len(planned) and set(planned) <= ix.keys()
     assert sorted(r["track_id"] for r in reviews if r["has_vector"] == "True") == lyric_ids
     assert vectors.shape == (len(lyric_ids), 1024)
+    assert np.array_equal(aligned["lyrics"][[ix[t] for t in lyric_ids]], vectors)
+    assert available["lyrics"].sum() == len(lyric_ids)
+    assert not aligned["lyrics"][~available["lyrics"]].any()
     assert np.allclose(np.linalg.norm(vectors, axis=1), 1, atol=1e-4)
     for r in reviews:
         assert r["old_language"] == tracks[ix[r["track_id"]]]["language"]

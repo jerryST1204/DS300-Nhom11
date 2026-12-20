@@ -9,16 +9,16 @@ Dùng 3.285 playlist train để học và 341 truy vấn validation để chọ
 Dùng duy nhất `load_data.py`. Huấn luyện lại từ đầu vì các playlist đã được chia lại. Không ghép ma trận hay mô hình đã huấn luyện từ phiên bản trước.
 
 ```python
-from load_data import load_catalog, load_split, load_lyrics
+from load_data import load_catalog, load_split, song_index
 
 tracks, vectors, masks = load_catalog()
 matrices, playlist_ids, queries = load_split()
 train = matrices["train"]
 validation = [q for q in queries if q["split"] == "val"]
 test = [q for q in queries if q["split"] == "test"]
-song_id = {r["track_id"]: i for i, r in enumerate(tracks)}
-lyric_ids, lyrics = load_lyrics()
-lyric_row = {t: j for j, t in enumerate(lyric_ids)}
+song_id = song_index(tracks)
+i = song_id[validation[0]["seed_ids"][0]]
+features = {k: v[i] for k, v in vectors.items() if masks[k][i]}
 ```
 
 Mỗi hàng ma trận tương ứng một mã trong `playlist_ids[split]`. Cột theo `song_id`. Mỗi ô 1 biểu thị bài có mặt trong playlist. Chỉ dùng train để tính độ phổ biến, đồng xuất hiện và học mô hình. Chọn tham số trên validation rồi khóa trước khi đánh giá test.
@@ -27,10 +27,18 @@ Với mỗi truy vấn, đưa `seed_ids` vào mô hình, loại `excluded_ids` k
 
 Full dùng chung để so sánh các mô hình. `load_split("warm")` và `load_split(2)`, `load_split(3)`, `load_split(5)` dùng cho phân tích bổ sung. `"selected"` trỏ tới k=2 đặt trước. Báo cáo số truy vấn và số lượt đích giữ được theo [EDA](reports/EDA.md).
 
-Tra `vectors["emotion"][i]` và `vectors["summary"][i]` bằng chỉ số bài i sau khi kiểm tra mask tương ứng. Với lời bài hát dùng `lyrics[lyric_row[t]]` khi mã bài t có trong từ điển. `masks["lyrics"]` theo thứ tự danh mục. Bài thiếu vector cần dùng đặc trưng khác. Các loại vector có cùng số chiều nhưng chưa được căn chỉnh để so trực tiếp.
+Tra `vectors["emotion"][i]` và `vectors["summary"][i]` bằng chỉ số bài i sau khi kiểm tra mask tương ứng. Với lời bài hát dùng `vectors["lyrics"][i]` khi mask tương ứng là True. `masks["lyrics"]` theo thứ tự danh mục. Bài thiếu vector cần dùng đặc trưng khác. Các loại vector có cùng số chiều nhưng chưa được căn chỉnh để so trực tiếp.
 
 Thông tin hiển thị lấy từ tracks và page_url nếu có. Dùng demo_90_10.json cho danh sách demo. Khi cần nhãn đã rà, nối language_review.csv theo track_id và đọc review_language. Bài ngoài bảng chưa qua đợt rà này.
 
 ## Metadata
 
 Thời lượng tính bằng giây. Ô trống là thiếu thông tin. Xem duration_basis để biết nguồn. Với url_basis bằng video_id, liên kết dẫn tới YouTube theo mã video của Huấn. Nếu chỉ hiển thị Zing, lọc url_basis bằng zing. Ẩn nút nghe khi thiếu page_url. Hiển thị “Chưa rõ nghệ sĩ” khi thiếu artist và không dùng giá trị này để tính tương đồng. duplicate_group dùng để rà các bản trùng tên, không thay track_id trong đánh giá.
+
+## Đồng bộ theo bài hát
+
+Mỗi dòng trong `data/processed/id_map.csv` ứng với một song_id. Hàm `song_index(tracks)` nhận mã chính, mã Huấn và mã Zing cũ trong aliases.csv. Giữ nguyên phân biệt chữ hoa và chữ thường. Dùng cùng chỉ số i cho tracks[i], vectors[k][i], masks[k][i] và cột train[:, i]. Giá trị mask False biểu thị thiếu đặc trưng. Không dùng hàng 0 như dữ liệu thật.
+
+Khi có file của Huấn, gọi `load_catalog(audio_csv="SongFeatures.csv")`. Chỉ nạp hàng success có mã khớp. Kiểm tra `masks["audio"].sum()` để biết độ phủ. Thứ tự 28 cột nằm trong AUDIO_COLUMNS. Đây là giá trị thô, chỉ học chuẩn hóa từ bài có âm thanh trong train. Hiện chưa có file âm thanh này trong Git.
+
+237 bài có cả hai mã. 1.968 bài riêng của Huấn vẫn có thể được gợi ý bằng nội dung, chưa có tương tác train. Không ghép thêm theo tên bài hoặc tự tạo lượt nghe.
