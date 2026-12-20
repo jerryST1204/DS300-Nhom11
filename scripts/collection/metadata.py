@@ -41,12 +41,9 @@ def apply_snapshot():
     p=ROOT/'data/processed'
     tracks=list(csv.DictReader((p/'tracks.csv').open(encoding='utf8',newline='')))
     full = ROOT / 'source/song_metadata.jsonl'
-    snapshot = full if full.exists() else ROOT / 'source/metadata_sample.jsonl'
-    sample = {r['track_id']: r for r in lines(snapshot)}
+    sample = {r['track_id']: r for r in lines(full)}
     eligible = {r['track_id'] for r in tracks if r['url_basis'] == 'zing'}
-    assert sample and sample.keys() <= eligible
-    if full.exists():
-        assert sample.keys() == eligible
+    assert sample.keys() == eligible
     genres={'nhac_trinh':'Nhạc Trịnh','tru_tinh':'Nhạc Trữ Tình','cach_mang':'Nhạc Cách Mạng','rap_viet':'Rap Việt','rock_viet':'Rock Việt'}
     changed=0
     for r in tracks:
@@ -57,7 +54,7 @@ def apply_snapshot():
      r['artist_normalized']=', '.join(names.values())
      changed+=r['artist_normalized']!=r['artist']
      row=sample.get(r['track_id'],{})
-     tags=list(dict.fromkeys(t.strip() for t in row.get('genre',[]) if t.strip() and t.strip()!='Việt Nam'))
+     tags=list(dict.fromkeys(t.strip() for t in row.get('genre',[]) if t.strip() and t.strip() not in {'Việt Nam','Âu Mỹ','Hàn Quốc','Hoa Ngữ','Pháp','Myanmar'}))
      r['genre']=' | '.join(tags)
      r['genre_basis']='zing' if tags else ''
      if r['url_basis']=='local_segment':
@@ -81,8 +78,10 @@ if __name__ == "__main__":
         pool = [r for r in csv.DictReader(f) if r["url_basis"] == "zing"]
     source = ROOT / "source/song_metadata.jsonl"
     checkpoint = WORK / "song_metadata.jsonl"
-    original = source if source.exists() else ROOT / "source/metadata_sample.jsonl"
-    saved = {r["track_id"]: r for r in lines(original) + lines(checkpoint)}
+    saved = {r["track_id"]: r for r in lines(source)}
+    for r in lines(checkpoint):
+        if r["genre"] or r["year"] or r["track_id"] not in saved:
+            saved[r["track_id"]] = r
     with checkpoint.open("a", encoding="utf8") as out, ThreadPoolExecutor(3) as workers:
         for attempt in range(2):
             todo = [r for r in pool if r["track_id"] not in saved or

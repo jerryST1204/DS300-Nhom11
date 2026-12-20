@@ -64,8 +64,16 @@ Dữ liệu 22.050 Hz gồm tempo, 12 chroma, 13 MFCC, spectral centroid và zer
 
 Dùng scripts/build.py để dựng lại từ source/audio.csv và data/processed/audio_ids.csv. Bản nguồn rút gọn chỉ giữ mã Zing, thông tin kỹ thuật và đặc trưng cho các bài khớp. Muốn nhập lại từ CSV gốc, chạy scripts/collection/resolve_audio.py rồi scripts/collection/import_audio.py với đường dẫn CSV làm đối số từ thư mục gốc, sau đó dựng và kiểm tra lại. Kết quả tra cứu trực tuyến có thể thay đổi.
 
-## Thử nghiệm metadata theo bài hát
+## Metadata theo bài hát
 
-Chuẩn hóa 2.748 dòng nghệ sĩ thay đổi cách viết, giữ nguyên cột gốc và 38 bài thiếu tên. Lấy 200 bài Zing ngẫu nhiên với seed 42 trong 28.663 bài có URL Zing. Sau kiểm tra ID và bỏ nhãn quốc gia Việt Nam, có 177 bài có nhãn thể loại hoặc chủ đề và 186 bài có năm công bố. Thêm 229 nhãn thể loại theo thư mục Huấn, tổng cộng 406 bài có genre. Chạy `python -B scripts/collection/metadata.py --apply` để áp dụng lại bản chụp source/metadata_sample.jsonl rồi chạy build và validate.
+Đã chuẩn hóa cách viết nghệ sĩ trên 2.748 dòng. Đợt thu ngày 20/12/2026 bao phủ 28.663 URL bài hát Zing, gồm 200 bài thử ban đầu. Thu theo mã bài, không sử dụng danh sách playlist hay đáp án test. Sau khi thử lại, 2.170 bài không trả về dữ liệu phù hợp. Trong 26.493 bài có năm công bố, 813 bài chỉ có nhãn khu vực hoặc quốc gia. Đã loại các nhãn này khỏi genre.
+
+| Trường | Số bài trên 30.633 | Độ phủ |
+|---|---:|---:|
+| Thể loại hoặc chủ đề | 25.909 | 84,58% |
+| Năm công bố | 26.493 | 86,49% |
+| Có cả hai | 25.680 | 83,83% |
+
+Thể loại gồm 25.680 bài từ Zing và 229 bài theo thư mục của Huấn. Các nhãn có thể gồm chủ đề như Tết. Năm lấy từ datePublished trong khoảng 2010–2026, chưa xác minh năm phát hành gốc. Giữ trống khi thiếu bằng chứng. Để dựng lại, chạy `python -B scripts/collection/metadata.py --apply` từ bản chụp `source/song_metadata.jsonl`, sau đó chạy build và validate.
 
 Với phép kiểm tra Emotion trên 176 playlist validation, bootstrap 10.000 lần theo playlist cho khoảng 95% của chênh lệch cosine là [0,0087, 0,0250]. Khoảng này chỉ phản ánh mẫu cặp bài đã chọn, chưa xác minh cảm xúc bằng nhãn độc lập.
