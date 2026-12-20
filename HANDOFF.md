@@ -1,14 +1,60 @@
-# Bàn giao TV1 · V6
+# Bàn giao dữ liệu V6 từ TV1 cho TV2
+
+**TV2 có thể bắt đầu ngay với Full.** Việc đầu tiên là chạy kiểm tra dữ liệu, viết quy trình đánh giá trên validation và chạy Most Popular làm mốc so sánh. Ba việc này cùng Item-KNN và ALS chỉ cần ma trận tương tác.
 
 **TV1 sẽ tiếp tục bổ sung Genre (`genre`) và Release Year (`release_year`) sau khi bàn giao.** Bản hiện tại mới có dữ liệu cho một phần danh mục. TV2 có thể bắt đầu ngay và cần xử lý được các ô trống. Đợt cập nhật này sẽ giữ nguyên mã bài hát, các tập train/validation/test và cách gọi `load_data.py`.
 
-## Quy tắc đánh giá đã chốt
+## 1. Nhận dữ liệu và chạy thử
+
+Dùng Python 3.11 trở lên. Nếu đã có bản V6, vào thư mục dự án và chạy từ dòng cài thư viện. Khi clone mới, dùng các lệnh sau.
+
+```sh
+git clone --branch tv1-data-v4 https://github.com/jerryST1204/DS300-Nhom11.git
+cd DS300-Nhom11
+python -m pip install -r requirements.txt
+python -B scripts/validate.py
+python -B load_data.py
+git rev-parse HEAD
+```
+
+Kiểm tra hai dòng PASS và kích thước train Full `(3285, 30633)`. Lưu mã commit cùng kết quả từng lần chạy. Có thể tạo nhánh riêng bằng `git switch -c tv2-models`. Dữ liệu đã được dựng sẵn. Không cần thu lại dữ liệu, chạy Ollama hay tải MP3.
+
+## 2. Phân công trong thời gian bàn giao
+
+| TV1 tiếp tục làm | TV2 có thể làm song song |
+|---|---|
+| Bổ sung thể loại và năm công bố, thống kê độ phủ | Viết hàm đánh giá và chạy Most Popular |
+| Hoàn thiện biểu đồ EDA và phần dữ liệu trong báo cáo ACL | Triển khai Item-KNN và Implicit ALS |
+| Kiểm chứng Emotion, thử nhãn Mood nếu còn thời gian | Thử Content Cosine, Two-Tower và kết hợp kết quả |
+
+TV1 giữ nguyên `track_id`, `song_id`, thứ tự 30.633 bài, ma trận tương tác, các tập chia, truy vấn, embedding hiện có và giao diện `load_data.py`. Bản bàn giao ban đầu có 406 bài có thể loại và 186 bài có năm công bố. Mood chưa có trong dữ liệu bàn giao.
+
+**Khi TV1 thông báo đã cập nhật**, lưu các thay đổi đang làm trên nhánh riêng rồi chạy `git fetch origin`, xem `git diff HEAD...origin/tv1-data-v4 --stat` và dùng `git merge origin/tv1-data-v4` để nhận bản cập nhật. Chạy lại kiểm tra, ghi mã commit mới. Mô hình chỉ dùng ma trận tương tác có thể giữ nguyên khi tập chia không đổi. Mô hình dùng trường vừa cập nhật cần dựng lại đặc trưng và đánh giá lại trên validation trước khi chốt.
+
+## 3. Lộ trình đề xuất cho TV2
+
+| Thứ tự | Phương pháp | Đầu vào và việc cần làm |
+|---|---|---|
+| M0 | Most Popular | Xếp hạng theo số playlist train chứa bài |
+| M1 | Item-KNN | Tính độ tương đồng giữa các cột train, tổng hợp từ bài đầu vào |
+| M2 | Implicit ALS | Học vector bài từ train, suy ra vector playlist mới chỉ từ các bài đầu vào |
+| M3 | Content Cosine | Tính cosine riêng cho mỗi loại vector khả dụng rồi kết hợp điểm |
+| M4 | Two-Tower dựa trên nội dung | Học biểu diễn cho nhóm bài đầu vào và bài ứng viên từ đặc trưng nội dung, tạo cặp học từ train |
+| M5–M6 | Hybrid RRF, sau đó thử MMR | Gộp danh sách xếp hạng rồi đo đánh đổi giữa độ chính xác và đa dạng |
+
+M1–M4 tương ứng bốn nhóm phương pháp của môn học. Đây là danh sách cần triển khai. TV1 bàn giao dữ liệu và bộ đọc. Đầu ra tầng 1 dự kiến gồm tối đa 100 mã bài duy nhất kèm điểm và thứ hạng để TV3 xếp hạng lại.
+
+## 4. Quy tắc đánh giá đã chốt
 
 Chạy `python -B scripts/validate.py` trước khi huấn luyện và trước khi đánh giá cuối. Lệnh này đối chiếu mã playlist, thứ tự, đầu vào và đáp án của 158 truy vấn Full với bản V6 tại `01ec8dd`, kể cả khi đã tạo lại manifest. Nếu sai lệch, dừng đánh giá và kiểm tra lại bản dữ liệu.
 
 Dùng 3.285 playlist train để học và 341 truy vấn validation để chọn mô hình, tham số và điểm dừng. Lưu cấu hình đã chọn trước khi tính điểm trên 158 truy vấn test. Giữ nguyên bộ truy vấn cho mọi phương pháp, kể cả khi một phương pháp không gợi ý được bài nào. Không dùng điểm test để chỉnh lại cấu hình.
 
-Dùng duy nhất `load_data.py`. Huấn luyện lại từ đầu vì các playlist đã được chia lại. Không ghép ma trận hay mô hình đã huấn luyện từ phiên bản trước.
+Ưu tiên Recall@100 cho tầng tìm ứng viên. Báo cáo thêm Recall@10, NDCG@10, Hit Rate@10, độ phủ danh mục và thời gian phản hồi. Tính trung bình các chỉ số xếp hạng theo từng truy vấn. Truy vấn không có gợi ý nhận điểm 0. So sánh trên cùng tập ứng viên Full và cùng quy tắc loại bài đầu vào. Khi thử bỏ từng loại đặc trưng, chọn cấu hình trên validation.
+
+## 5. Đọc dữ liệu
+
+Dùng `load_data.py`. Khi chuyển từ bản trước V6, huấn luyện lại từ đầu vì các playlist đã được chia lại. Không ghép ma trận hay mô hình đã huấn luyện từ phiên bản trước.
 
 ```python
 from load_data import load_catalog, load_split, song_index
@@ -17,7 +63,6 @@ tracks, vectors, masks = load_catalog()
 matrices, playlist_ids, queries = load_split()
 train = matrices["train"]
 validation = [q for q in queries if q["split"] == "val"]
-test = [q for q in queries if q["split"] == "test"]
 song_id = song_index(tracks)
 i = song_id[validation[0]["seed_ids"][0]]
 features = {k: v[i] for k, v in vectors.items() if masks[k][i]}
@@ -33,7 +78,19 @@ Tra `vectors["emotion"][i]` và `vectors["summary"][i]` bằng chỉ số bài i
 
 Thông tin hiển thị lấy từ tracks và page_url nếu có. Dùng demo_90_10.json cho danh sách demo. Khi cần nhãn đã rà, nối language_review.csv theo track_id và đọc review_language. Bài ngoài bảng chưa qua đợt rà này.
 
-## Metadata
+## 6. Độ phủ và giới hạn cần báo cáo
+
+| Dữ liệu | Phạm vi sử dụng |
+|---|---|
+| Train Full | 70.549 cặp, 25.476 bài có tương tác, 13.099 bài chỉ xuất hiện một lần (51,42%) |
+| Test Full | 158 playlist, 3 bài đầu vào mỗi playlist, 2.876 lượt đáp án. Có 65 lượt chưa gặp trong train (2,26%) |
+| Emotion | 30.633 bài, 1.024 chiều. Chưa có xác nhận cảm xúc độc lập |
+| Audio | 4.880 bài, 28 chiều. Có 49 truy vấn test thiếu audio ở toàn bộ đầu vào |
+| Lyrics và Summary | Lần lượt 2.186 và 2.193 bài, mỗi loại 1.024 chiều. Có 129 truy vấn test thiếu lyrics ở toàn bộ đầu vào |
+
+Full là holdout nội bộ trên danh mục cố định. Playlist phản ánh sự đồng xuất hiện, chưa chứng minh lịch sử nghe cá nhân. Cách chọn nguồn ban đầu có dùng thống kê tổng hợp. Không suy rộng kết quả sang nguồn độc lập. Tỷ lệ 90/10 Việt–Anh chỉ áp dụng cho demo. Xem [EDA](reports/EDA.md), [thống kê từng tập](reports/stats.json) và [quy trình thu thập](source/README.md).
+
+## 7. Metadata
 
 Thời lượng tính bằng giây. Ô trống là thiếu thông tin. Xem duration_basis để biết nguồn. Với url_basis bằng video_id, liên kết dẫn tới YouTube theo mã video của Huấn. Nếu chỉ hiển thị Zing, lọc url_basis bằng zing. Ẩn nút nghe khi thiếu page_url. Hiển thị “Chưa rõ nghệ sĩ” khi thiếu artist và không dùng giá trị này để tính tương đồng. duplicate_group dùng để rà các bản trùng tên, không thay track_id trong đánh giá.
 
