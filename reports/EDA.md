@@ -27,3 +27,9 @@ Warm giữ bài có ít nhất hai playlist train. K-core lặp loại bài và 
 Đợt rà đầu ưu tiên 600 bài ít tương tác có nhãn tạm. Đợt sau lấy 3.000 bài nhãn tạm khác theo thứ tự băm mã. Dấu tiếng Việt và từ tiếng Anh thường gặp hỗ trợ nhãn gốc của 2.184 bài. Có 1.414 bài thiếu bằng chứng và 2 bài có tín hiệu trái nhãn gốc. Cả 1.416 trường hợp được ghi unknown trong bảng rà tự động. Chưa có xác nhận thủ công cho toàn bộ mẫu.
 
 Vector 1.024 chiều gồm emotion cho 30.633 bài, summary cho 2.193 bài và BGE-M3 từ phần lời công khai cho 2.186 bài (7,14%). Lời cần ít nhất 40 từ, dùng tối đa 6.000 ký tự. Chỉ lưu vector và tín hiệu tổng hợp. Xem [số liệu máy đọc được](stats.json).
+
+## Kiểm tra test độc lập ngày 20/12/2026
+
+Đối chiếu 100 sitemap playlist chính thức của Zing với 12.252 mã trong bản chụp trước. Trong 12.262 liên kết hiện tại có 23 mã mới. Đã đọc cả trang web và di động. Sau ánh xạ vào danh mục V6, 21 playlist khớp 0 bài, meChill khớp 1 và HepiHepi khớp 3. Không có playlist đủ 3 bài đầu vào và ít nhất 1 đáp án. Chưa thể đo cold-start hoặc độ đa dạng trên test độc lập. Giữ nguyên 158 truy vấn nội bộ.
+
+Xem [kết quả từng playlist](../source/external/audit.jsonl). Chạy `python -B scripts/external.py` để kiểm tra lại bản chụp. Thêm `--refresh` để kiểm tra mã mới so với bản chụp đã lưu. Kết quả tạm trong `.work/`. Mã được đối chiếu với bản chụp cũ và nguồn đã dùng. Kiểm tra Jaccard trên bài đã ánh xạ với cả ba tập và các playlist mới được giữ, loại từ 0,9. Chỉ dùng các trang công khai. Tập rỗng chưa đủ điều kiện đánh giá.
