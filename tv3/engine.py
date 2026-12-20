@@ -1,6 +1,7 @@
 """One shared M6 engine. Create a new conversation for each listener."""
 from time import perf_counter
 from tv3.rerank import ollama, rerank
+from tv3.scoring import MODELS, blend, request_scores, score_pool
 from threadpoolctl import threadpool_limits
 from tv2.recommender import MusicRecommender
 from tv3.conversation import Conversation
@@ -23,7 +24,13 @@ def shortlist(candidates, state, finder):
 
 
 class MusicEngine:
-    def __init__(self):
+    def __init__(self, *, score_model=None, alpha=.5):
+        if score_model is not None and score_model not in MODELS:
+            raise ValueError("Unsupported local scoring model")
+        if not 0 <= alpha <= 1:
+            raise ValueError("Alpha must be in [0,1]")
+        self.score_model = score_model
+        self.alpha = alpha
         self.finder = SeedFinder()
         self.model = MusicRecommender()
 
@@ -47,13 +54,26 @@ class MusicEngine:
             return result
         raw, pool = self.retrieve(state)
         before = perf_counter()
-        ranked, reason = rerank(pool, state, generate)
+        scores = None
+        if self.score_model is None:
+            ranked, reason = rerank(pool, state, generate)
+        elif self.alpha == 1 or generate is None:
+            ranked, reason = pool, "disabled"
+        else:
+            seeds = [self.model.metadata(code) for code in state["seed_ids"]]
+            scores, reason = score_pool(pool, state, seeds, self.score_model,
+                                        request_scores if generate is ollama else generate)
+            positions = blend([r["rank"] for r in pool], scores, self.alpha)
+            ranked = [pool[i] for i in positions]
+            result.update(score_model=self.score_model, alpha=self.alpha)
         end = perf_counter()
         if trace is not None:
             trace.update(m6=[r["track_id"] for r in raw], pool=[r["track_id"] for r in pool],
                          retrieval_ms=round((before-start)*1000, 2),
                          rerank_ms=round((end-before)*1000, 2))
-        result["mode"] = "M8" if not reason else "M7"
+        if trace is not None and scores is not None:
+            trace["scores"] = scores
+        result["mode"] = "M7" if reason else ("M9" if scores is not None else "M8")
         result["fallback"] = reason
         result["items"] = [self.explain(row, i, state) for i, row in enumerate(ranked[:10], 1)]
         if len(ranked) < 10:

@@ -42,3 +42,20 @@ class TestEngine(unittest.TestCase):
         empty = self.engine.reply(session, "sau 2098", generate=None)
         self.assertEqual(empty["status"], "shortfall")
         self.assertFalse(empty["items"])
+
+    def test_scored_reply(self):
+        from tv3.scoring import SMALL, KEYS
+        import json
+        from unittest.mock import patch
+        with patch.object(self.engine, "score_model", SMALL), patch.object(self.engine, "alpha", .25):
+            trace = {}
+            r = self.engine.reply(self.engine.session(), "Z6ZZACB6",
+                generate=lambda prompt,n,model: json.dumps({k:9 if k=="T" else 0 for k in KEYS[:n]}),
+                trace=trace)
+            self.assertEqual(r["mode"], "M9")
+            self.assertEqual(r["items"][0]["track_id"], trace["pool"][-1])
+            self.assertEqual(trace["scores"][-1], 9)
+            r = self.engine.reply(self.engine.session(), "Z6ZZACB6",generate=lambda *_:"{}",trace=trace)
+            self.assertEqual(r["mode"], "M7")
+            self.assertEqual([x["track_id"] for x in r["items"]],trace["pool"][:10])
+            self.assertNotIn("scores",trace)
