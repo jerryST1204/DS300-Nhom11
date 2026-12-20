@@ -46,6 +46,8 @@ class MusicEngine:
 
     def reply(self, session, text, *, generate=ollama, trace=None):
         """Return one JSON-compatible turn. Pass generate=None for M7."""
+        if trace is not None:
+            trace.clear()
         start = perf_counter()
         state = session.turn(text)
         result = dict(**state, version_label=self.model.version_label, items=[],

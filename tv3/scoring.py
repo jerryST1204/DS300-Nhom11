@@ -46,6 +46,13 @@ def request_scores(prompt, n, model):
     return response["response"]
 
 
+def unique_object(entries):
+    mapping = dict(entries)
+    if len(mapping) != len(entries):
+        raise ValueError("Repeated key")
+    return mapping
+
+
 def score_pool(pool, state, seeds, model, generate=request_scores):
     if model not in MODELS:
         raise ValueError("Unknown local model")
@@ -54,12 +61,9 @@ def score_pool(pool, state, seeds, model, generate=request_scores):
     if len(pool) < 2:
         return None, "insufficient_candidates"
     try:
-        pairs = json.loads(generate(prompt_for(pool, state, seeds), len(pool), model),
-                           object_pairs_hook=lambda entries: entries if len(dict(entries)) == len(entries) else None)
-        if not isinstance(pairs, list) or not all(isinstance(p, tuple) for p in pairs):
-            return None, "invalid_scores"
-        mapping = dict(pairs)
-        if set(mapping) != set(KEYS[:len(pool)]):
+        mapping = json.loads(generate(prompt_for(pool, state, seeds), len(pool), model),
+                             object_pairs_hook=unique_object)
+        if not isinstance(mapping, dict) or set(mapping) != set(KEYS[:len(pool)]):
             return None, "invalid_scores"
         scores = [mapping[k] for k in KEYS[:len(pool)]]
     except TimeoutError:
@@ -70,8 +74,7 @@ def score_pool(pool, state, seeds, model, generate=request_scores):
         return None, "connection"
     except (ValueError, KeyError, TypeError, AttributeError, RecursionError):
         return None, "invalid_json"
-    if (not isinstance(scores, list) or len(scores) != len(pool)
-            or any(type(x) is not int or not 0 <= x <= 9 for x in scores)):
+    if any(type(x) is not int or not 0 <= x <= 9 for x in scores):
         return None, "invalid_scores"
     return scores, None
 
