@@ -6,35 +6,47 @@ Sản phẩm là một module Python nhận câu tiếng Việt, trạng thái p
 
 - [x] Làm trên nhánh riêng từ origin/tv2-models (mốc dd6bf90). Giữ nguyên V6, trọng số, cấu hình và Test TV2. Đọc tv2/docs/handoff_tv3.md.
 - [x] Chạy các lệnh bên dưới. Xác định LLM có thể gọi, giới hạn tài nguyên và thời gian phản hồi. Không ghi khóa vào mã hay nhật ký. Nếu chưa có LLM, tiếp tục phần độc lập và ghi rõ phần chưa kiểm chứng.
-- [x] Chốt trước bộ 30 tình huống và tiêu chí ở mục 5. Dùng ví dụ khác để phát triển.
+- [x] Chốt trước bộ 30 tình huống và tiêu chí ở mục 8. Dùng ví dụ khác để phát triển.
 
 ### Kết quả Phase 1
 
 Python 3.14.5, pip check, V6, tv2.verify, 45 kiểm thử đơn vị, kiểm thử tích hợp và suggest có giải thích đều đạt. Recall@100 trên 341 truy vấn Validation là 58,79% với M6 và 59,68% với biến thể metadata. Giữ M6 mặc định.
 
-Ollama qwen2.5:3b trên RTX 3050 Ti 4 GB quá hạn 90 giây ở lượt thử đầu. Thử CPU với yêu cầu JSON ngắn hơn thành công hai lần, tổng 6,11 giây (nạp 5,02 giây) và 0,59 giây khi đã nạp. Ưu tiên CPU cho lần thử Phase 4. Cần đo lại với 20 ứng viên thật.
+Ollama qwen2.5:3b trên RTX 3050 Ti 4 GB quá hạn 90 giây ở lượt thử đầu. Thử CPU với yêu cầu JSON ngắn hơn thành công hai lần, tổng 6,11 giây (nạp 5,02 giây) và 0,59 giây khi đã nạp. Ưu tiên CPU cho lần thử Phase 6. Cần đo lại với 20 ứng viên thật.
 
 [30 ca đã chốt](tv3/tests/cases.csv) gồm 6 nhóm. Dấu | tách lượt, mã bài đứng riêng là đầu vào đã chọn. Ca 27–30 giả lập lỗi theo cột expected. Đã kiểm tra số lượng, nhóm và mã bài tham chiếu. Chưa chạy trên TV3.
 
-## 2. Hiểu câu tiếng Việt và tìm bài mẫu · 90 phút
+## 2. Hiểu truy vấn tiếng Việt · hoàn thành
 
-- [ ] Chuẩn hóa Unicode, dấu tiếng Việt, đ/Đ và bí danh. Tìm theo tên bài và nghệ sĩ trên Full. Ưu tiên khớp chính xác, hỏi lại khi trùng tên.
-- [ ] Tách điều kiện bắt buộc, phủ định và sở thích mềm. Hỗ trợ nghệ sĩ, thể loại, ngôn ngữ, năm công bố trên Zing. Mở rộng cách diễn đạt thành từ khóa đối chiếu được với catalog. Mood thử nghiệm chỉ là tín hiệu mềm.
+- [x] Dùng một đối tượng `MusicNLU` từ `tv3.nlu` cho nhiều lượt. `parse(text)` trả dict chuyển được sang JSON. Từ điển V6, Unicode và regex chạy cục bộ. `parse(text, use_llm=True)` chỉ gọi Ollama khi không nhận diện được ý định và thuộc tính. Lỗi thì hỏi lại.
+- [x] Tách tên bài, nghệ sĩ, nghệ sĩ tương tự, ý định, điều kiện bắt buộc, sở thích mềm, phủ định và xung đột cơ bản. Ngôn ngữ là danh sách. Năm tính cả hai biên sau khi quy đổi. Mood và bối cảnh là tín hiệu mềm.
+- [x] `python -B -X utf8 -m unittest discover -s tv3/tests` đạt 12/12. Kiểm tra phát triển riêng, chưa dùng 30 ca cuối. Cách diễn đạt ngoài từ điển có thể bị bỏ sót. Chưa đo độ chính xác tổng quát.
+
+## 3. Semantic Expansion và Seed Retrieval
+
+- [ ] Ánh xạ tên, bí danh và track ID tới catalog, xử lý tên gần đúng và hỏi lại khi trùng. Mở rộng ngữ nghĩa, thử BGE-M3 nếu phù hợp.
 - [ ] Nếu chưa có mã bài, đề xuất tối đa 3 bài khớp để xác nhận. Nếu chỉ có tâm trạng và thiếu bằng chứng, hỏi thêm nghệ sĩ hoặc bài mẫu. Không truyền danh sách rỗng cho M6.
 
-## 3. Quản lý hội thoại và lấy ứng viên · 60 phút
+## 4. Quản lý hội thoại
 
 - [ ] Giữ trạng thái riêng từng phiên. Hỗ trợ đổi sở thích, bỏ thể loại, thích, bỏ qua, yêu cầu thêm và đặt lại. Phân biệt yêu cầu thay thế với bổ sung. Hỏi lại nếu có mâu thuẫn.
+
+## 5. Lấy và lọc ứng viên
+
 - [ ] Khởi tạo MusicRecommender() một lần. Gọi suggest(seed_ids, top_k=100, explain=True). Giữ rank M6, reason, evidence và version_label. Không sắp lại theo điểm MMR.
 - [ ] Loại bài mẫu, trùng, bị chặn, đã xuất hiện khi yêu cầu thêm và bài không xác minh được điều kiện bắt buộc. Nếu thiếu 10 bài, trả ít hơn và đề nghị nới điều kiện.
 
-## 4. Xếp hạng lại bằng LLM có ràng buộc · 90 phút
+## 6. Xếp hạng lại bằng LLM có ràng buộc · 90 phút
 
 - [ ] Chọn tối đa 20 bài đầu sau lọc. Chỉ gửi yêu cầu liên quan và metadata cần thiết. LLM trả thứ tự ID dạng JSON. Kiểm tra đúng kiểu, đủ ID, không trùng, không ngoài danh sách.
 - [ ] Lấy Top 10, gắn lại metadata từ catalog. Giải thích riêng bằng chứng M6 và điều kiện khớp ở TV3. Không suy diễn cảm xúc hoặc lý do thiếu căn cứ.
 - [ ] Nếu quá hạn, lỗi kết nối, sai cấu trúc hay sai ID, dùng thứ tự M6 sau lọc. Ghi nguyên nhân và chế độ. Kiểm thử bằng phản hồi giả tách biệt với lượt gọi thật.
 
-## 5. Đánh giá và chốt mô hình · 90–120 phút
+## 7. Giải thích
+
+- [ ] Đối chiếu bằng chứng M6 và điều kiện TV3, giữ hai thứ hạng và chuẩn hóa JSON.
+
+## 8. Đánh giá và chốt mô hình · 90–120 phút
 
 - [ ] Mỗi nhóm 5 tình huống gồm tên bài, không dấu hoặc trùng tên, không có bài mẫu, nhiều lượt, phủ định hoặc mâu thuẫn, lỗi hoặc ngoài danh mục. Đặt trước điều kiện mong đợi, trường hợp cần hỏi lại và trường hợp hợp lệ khi trả rỗng.
 - [ ] So sánh M6 gốc, M6 sau lọc và M6 sau lọc có LLM với cùng seed và tập ứng viên ban đầu. Đánh giá riêng bước tìm seed. Để đo riêng tác động LLM, so sánh trên cùng danh sách tối đa 20 bài sau lọc.
