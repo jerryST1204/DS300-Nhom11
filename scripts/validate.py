@@ -4,6 +4,7 @@ import csv
 import hashlib
 import json
 import sys
+from collections import defaultdict
 from pathlib import Path
 
 import numpy as np
@@ -82,6 +83,31 @@ def check(root):
     ix = {t: i for i, t in enumerate(ids)}
     assert all(int(t["song_id"]) == j for j, t in enumerate(tracks))
     demo = read(p / "demo_90_10.json")
+    with (p / "demo_tracks.csv").open(encoding="utf8", newline="") as f:
+        assert list(csv.DictReader(f)) == [tracks[ix[t]] for t in demo]
+    groups_by_name = defaultdict(list)
+    for row in tracks:
+        duration = row["duration"]
+        assert (duration == "") == (row["duration_basis"] == "unknown")
+        if duration:
+            assert np.isfinite(float(duration)) and float(duration) > 0
+        if row["url_basis"] == "video_id":
+            assert row["page_url"] == "https://www.youtube.com/watch?v=" + row["huan_id"]
+        elif row["url_basis"] == "unavailable":
+            assert row["source"] == "zing" and not row["page_url"]
+        elif row["url_basis"] == "local_segment":
+            assert row["source"] == "huan" and not row["page_url"]
+        else:
+            assert row["url_basis"] == "zing" and row["page_url"].startswith("https://zingmp3.vn/")
+        if row["artist"]:
+            groups_by_name[row["title"].strip().casefold(), row["artist"].strip().casefold()].append(row)
+    for group in groups_by_name.values():
+        expected = group[0]["track_id"] if len(group) > 1 else ""
+        assert all(r["duplicate_group"] == expected for r in group)
+    with (root / "reports/artist_review.csv").open(encoding="utf8", newline="") as f:
+        assert {r["track_id"] for r in csv.DictReader(f)} == {r["track_id"] for r in tracks if not r["artist"]}
+    with (root / "reports/duplicate_review.csv").open(encoding="utf8", newline="") as f:
+        assert {r["track_id"] for r in csv.DictReader(f)} == {r["track_id"] for r in tracks if r["duplicate_group"]}
     assert len(set(demo)) == len(demo) > 0 and sum(
         tracks[ix[i]]["language"] == "en" for i in demo
     ) * 10 == len(demo)

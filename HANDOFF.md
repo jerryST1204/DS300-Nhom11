@@ -30,3 +30,7 @@ Full dùng chung để so sánh các mô hình. `load_split("warm")` và `load_s
 Tra `vectors["emotion"][i]` và `vectors["summary"][i]` bằng chỉ số bài i sau khi kiểm tra mask tương ứng. Với lời bài hát dùng `lyrics[lyric_row[t]]` khi mã bài t có trong từ điển. `masks["lyrics"]` theo thứ tự danh mục. Bài thiếu vector cần dùng đặc trưng khác. Các loại vector có cùng số chiều nhưng chưa được căn chỉnh để so trực tiếp.
 
 Thông tin hiển thị lấy từ tracks và page_url nếu có. Dùng demo_90_10.json cho danh sách demo. Khi cần nhãn đã rà, nối language_review.csv theo track_id và đọc review_language. Bài ngoài bảng chưa qua đợt rà này.
+
+## Metadata
+
+Thời lượng tính bằng giây. Ô trống là thiếu thông tin. Xem duration_basis để biết nguồn. Với url_basis bằng video_id, liên kết dẫn tới YouTube theo mã video của Huấn. Nếu chỉ hiển thị Zing, lọc url_basis bằng zing. Ẩn nút nghe khi thiếu page_url. Hiển thị “Chưa rõ nghệ sĩ” khi thiếu artist và không dùng giá trị này để tính tương đồng. duplicate_group dùng để rà các bản trùng tên, không thay track_id trong đánh giá.
