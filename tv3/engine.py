@@ -6,6 +6,7 @@ from threadpoolctl import threadpool_limits
 from tv2.recommender import MusicRecommender
 from tv3.conversation import Conversation
 from tv3.seeds import SeedFinder, matches
+from tv3.catalog_retrieval import extend
 
 
 def shortlist(candidates, state, finder):
@@ -42,7 +43,7 @@ class MusicEngine:
             return [], []
         with threadpool_limits(limits=1, user_api="blas"):
             rows = self.model.suggest(state["seed_ids"], top_k=100, explain=True)
-        return rows, shortlist(rows, state, self.finder)
+        return rows, extend(rows, state, self.finder, self.model, max(20, state.get("quantity", 10)))
 
     def reply(self, session, text, *, generate=ollama, trace=None):
         """Return one JSON-compatible turn. Pass generate=None for M7."""
@@ -55,9 +56,15 @@ class MusicEngine:
         if state["status"] != "ready":
             return result
         raw, pool = self.retrieve(state)
+        # The rerankers accept at most 20 candidates. Larger requests use M7.
+        rerankable = len(pool) <= 20
         before = perf_counter()
         scores = None
-        if self.score_model is None:
+        if not rerankable:
+            ranked, reason = pool, "rerank_limit"
+        elif any(r.get("candidate_source") == "catalog" for r in pool):
+            ranked, reason = pool, "catalog_fallback"
+        elif self.score_model is None:
             ranked, reason = rerank(pool, state, generate)
         elif self.alpha == 1 or generate is None:
             ranked, reason = pool, "disabled"
@@ -77,8 +84,9 @@ class MusicEngine:
             trace["scores"] = scores
         result["mode"] = "M7" if reason else ("M9" if scores is not None else "M8")
         result["fallback"] = reason
-        result["items"] = [self.explain(row, i, state) for i, row in enumerate(ranked[:10], 1)]
-        if len(ranked) < 10:
+        quantity = state.get("quantity", 10)
+        result["items"] = [self.explain(row, i, state) for i, row in enumerate(ranked[:quantity], 1)]
+        if len(ranked) < quantity:
             result["status"] = "shortfall"
             result["message"] = f"Chỉ tìm được {len(ranked)} bài trong nhóm ứng viên. Bạn muốn nới điều kiện nào?"
         session.record([r["track_id"] for r in result["items"]])

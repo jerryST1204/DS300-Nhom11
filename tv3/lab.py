@@ -1,0 +1,272 @@
+"""Local-only HTTP interface for the DS300 model laboratory."""
+import argparse
+import ctypes
+import json
+import os
+import secrets
+import shutil
+import subprocess
+import time
+from functools import lru_cache
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
+from threading import RLock
+from urllib.parse import urlsplit
+from urllib.request import urlopen
+
+from tv3.engine import MusicEngine
+from tv3.nlu import words
+from tv3.profile import Profile
+from tv3.rerank import ollama
+from tv3.semantic import semantic_search
+
+ROOT = Path(__file__).resolve().parent
+LOCK = RLock()
+SESSIONS = {}
+START = time.perf_counter()
+ENGINE = None
+INIT_MS = None
+
+
+def engine():
+    global ENGINE, INIT_MS
+    if ENGINE is None:
+        ENGINE = MusicEngine()
+        INIT_MS = round((time.perf_counter()-START)*1000)
+    return ENGINE
+
+
+def session(token):
+    if token not in SESSIONS:
+        if len(SESSIONS) >= 100:
+            SESSIONS.pop(next(iter(SESSIONS)))
+        e = engine()
+        SESSIONS[token] = (e.session(), Profile(e), [])
+    return SESSIONS[token]
+
+
+def catalog_row(code):
+    e = engine()
+    return e.model.metadata(e.finder.canonical(code))
+
+
+def health():
+    try:
+        with urlopen("http://127.0.0.1:11434/api/tags", timeout=2) as f:
+            models = [x["name"] for x in json.load(f)["models"]]
+    except (OSError, ValueError, KeyError):
+        models = []
+    gpu = None
+    if shutil.which("nvidia-smi"):
+        try:
+            gpu = subprocess.check_output(["nvidia-smi", "--query-gpu=name,memory.total,memory.used",
+                                           "--format=csv,noheader"], timeout=3, text=True).strip()
+        except (OSError, subprocess.SubprocessError):
+            pass
+    return dict(dataset="V6", catalog_size=len(engine().finder.rows), model_loaded=True,
+                init_ms=INIT_MS, ollama=bool(models), models=models, gpu=gpu,
+                cpu=os.environ.get("PROCESSOR_IDENTIFIER", "unknown"),
+                memory_bytes=memory_bytes(), sessions=len(SESSIONS), semantic="BGE-M3 khi bật",
+                cache="RAM", default="M8 (có thể tắt LLM)")
+
+
+def memory_bytes():
+    if os.name == "nt":
+        class Memory(ctypes.Structure):
+            _fields_ = [("length", ctypes.c_ulong), ("load", ctypes.c_ulong)] + [
+                (k, ctypes.c_ulonglong) for k in ("total", "avail", "page_total", "page_avail",
+                                                    "virtual_total", "virtual_avail", "extended")]
+        m = Memory()
+        m.length = ctypes.sizeof(m)
+        if ctypes.windll.kernel32.GlobalMemoryStatusEx(ctypes.byref(m)):
+            return dict(total=m.total, available=m.avail)
+    return None
+
+
+def search(query, filters, semantic=False):
+    from tv3.seeds import matches
+    from difflib import SequenceMatcher
+    e = engine()
+    q = words(query)
+    if len(q) > 200:
+        raise ValueError("Từ khóa quá dài.")
+    rows = [r for r in e.finder.rows if matches(r, filters)]
+    def score(r):
+        text = words(r["title"] + " " + r["artist"])
+        if not q:
+            return r["support"]
+        if q in text:
+            return 2 + len(q)/max(len(text), 1)
+        return SequenceMatcher(None, q, text).ratio()
+    rows.sort(key=score, reverse=True)
+    rows = [r for r in rows[:100] if not q or score(r) >= .25]
+    if semantic:
+        ids = semantic_search(e.finder, query, 100)
+        allowed = {r["track_id"] for r in rows}
+        rows = [e.finder.rows[e.finder.lookup[x]] for x in ids if x in allowed]
+    return [catalog_row(r["track_id"]) for r in rows[:30]]
+
+
+@lru_cache(maxsize=1)
+def models():
+    from load_data import load_catalog, load_split
+    from tv2.final_eval import build_models
+    from tv2.verify import frozen_settings
+    from tv2.precompute import load_collaborative
+    from threadpoolctl import threadpool_limits
+    tracks, vectors, masks = load_catalog()
+    ids = [t["track_id"] for t in tracks]
+    settings = frozen_settings()
+    with threadpool_limits(limits=1, user_api="blas"):
+        pair = load_collaborative(ids, settings)
+        model, _ = build_models(settings, load_split()[0]["train"], ids, vectors, masks, collaborative=pair)
+    return model
+
+
+def compare(seeds, names, k):
+    from tv2.evaluator import top_100
+    if not 1 <= k <= 100 or not seeds or len(seeds) > 3:
+        raise ValueError("Chọn 1–3 bài và Top K từ 1 đến 100.")
+    e = engine()
+    seeds = list(dict.fromkeys(e.finder.canonical(x) for x in seeds))
+    available = models()
+    output = {}
+    for name in names:
+        start = time.perf_counter()
+        if name in available:
+            from threadpoolctl import threadpool_limits
+            with threadpool_limits(limits=1, user_api="blas"):
+                raw = available[name](seeds)
+                rows = top_100(raw, seeds, e.model.catalog)
+            rows = [{**r, **catalog_row(r["track_id"])} for r in rows[:k]]
+        elif name in ("m7", "m8", "m9"):
+            from tv3.scoring import MODELS
+            state = dict(status="ready", seed_ids=seeds, excluded_ids=seeds, quantity=k,
+                         hard_constraints={}, soft_preferences={}, similar_artists=[])
+            _, rows = e.retrieve(state)
+            if name != "m7":
+                from tv3.rerank import rerank
+                from tv3.scoring import score_pool, blend
+                if name == "m8":
+                    rows, _ = rerank(rows, state)
+                else:
+                    scores, _ = score_pool(rows, state, [catalog_row(s) for s in seeds], MODELS[1])
+                    rows = [rows[i] for i in blend([r["rank"] or 101 for r in rows], scores, .75)]
+            rows = rows[:k]
+        else:
+            raise ValueError("Model không hợp lệ.")
+        output[name] = dict(ms=round((time.perf_counter()-start)*1000, 1), rows=rows)
+    return output
+
+
+def evaluation():
+    folder = ROOT / "results"
+    data = {}
+    for rel in ("phase9_v2/summary.json", "relevance_v1_scores.json", "live_v1.json"):
+        p = folder / rel
+        if p.exists():
+            raw = json.loads(p.read_text(encoding="utf8"))
+            data[rel] = {k: raw[k] for k in ("summary", "differences", "overall") if k in raw}
+    return data
+
+
+def dispatch(body):
+    token = body.get("session", "")
+    if not isinstance(token, str) or len(token) != 32 or not token.isalnum():
+        raise ValueError("Phiên không hợp lệ.")
+    c, profile, history = session(token)
+    action = body.get("action")
+    if action == "health":
+        return health()
+    if action == "search":
+        return search(str(body.get("query", "")), body.get("filters", {}), bool(body.get("semantic")))
+    if action == "chat":
+        query = body.get("query", "")
+        trace = {}
+        start = time.perf_counter()
+        reply = engine().reply(c, query, generate=ollama if body.get("llm") else None, trace=trace)
+        trace.update(raw_query=query, normalized_query=words(query), status=reply["status"],
+                     hard_constraints=reply["hard_constraints"], soft_preferences=reply["soft_preferences"],
+                     seed_ids=reply["seed_ids"], fallback=reply["fallback"], mode=reply["mode"],
+                     total_ms=round((time.perf_counter()-start)*1000, 1))
+        history.append(dict(query=query, status=reply["status"], mode=reply["mode"]))
+        del history[:-100]
+        return dict(reply=reply, trace=trace, history=history)
+    if action == "event":
+        profile.event(body["id"], body["kind"])
+        return dict(liked=sorted(profile.liked), disliked=sorted(profile.disliked))
+    if action == "playlist":
+        return profile.generate(body.get("seeds", []), body.get("count", 10))
+    if action == "edit":
+        return profile.edit(body["id"], bool(body.get("add")))
+    if action == "next":
+        return profile.next(body["id"])
+    if action == "profile":
+        return dict(liked=sorted(profile.liked), disliked=sorted(profile.disliked),
+                    events=profile.events, playlist=profile.playlist)
+    if action == "reset":
+        c.reset()
+        profile.reset()
+        history.clear()
+        return dict(ok=True)
+    if action == "compare":
+        return compare(body.get("seeds", []), body.get("models", ["m6", "m7"]), int(body.get("k", 10)))
+    if action == "evaluation":
+        return evaluation()
+    raise ValueError("Thao tác không hợp lệ.")
+
+
+class Handler(BaseHTTPRequestHandler):
+    def send(self, status, content, mime):
+        self.send_response(status)
+        self.send_header("Content-Type", mime)
+        self.send_header("Content-Length", str(len(content)))
+        self.send_header("Cache-Control", "no-store")
+        self.send_header("X-Content-Type-Options", "nosniff")
+        self.end_headers()
+        self.wfile.write(content)
+
+    def do_GET(self):
+        if self.path != "/":
+            self.send(404, b"Not found", "text/plain")
+            return
+        self.send(200, (ROOT / "lab.html").read_bytes(), "text/html; charset=utf-8")
+
+    def do_POST(self):
+        try:
+            if self.path != "/api" or self.headers.get_content_type() != "application/json":
+                raise ValueError("Yêu cầu không hợp lệ.")
+            origin = self.headers.get("Origin")
+            if origin and urlsplit(origin).netloc != self.headers.get("Host"):
+                raise ValueError("Origin không hợp lệ.")
+            size = int(self.headers.get("Content-Length", "0"))
+            if not 0 < size <= 16384:
+                raise ValueError("Dữ liệu quá lớn.")
+            body = json.loads(self.rfile.read(size))
+            if not isinstance(body, dict):
+                raise ValueError("JSON không hợp lệ.")
+            with LOCK:
+                result = dispatch(body)
+            self.send(200, json.dumps(result, ensure_ascii=False, allow_nan=False).encode(), "application/json; charset=utf-8")
+        except (ValueError, KeyError, TypeError, OSError, RuntimeError) as exc:
+            self.send(400, json.dumps(dict(error=str(exc)), ensure_ascii=False).encode(), "application/json; charset=utf-8")
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--port", type=int, default=8765)
+    args = parser.parse_args()
+    server = ThreadingHTTPServer(("127.0.0.1", args.port), Handler)
+    print(f"DS300 Music Recommendation Lab http://127.0.0.1:{args.port}", flush=True)
+    try:
+        server.serve_forever()
+    except KeyboardInterrupt:
+        pass
+    finally:
+        server.server_close()
+
+
+if __name__ == "__main__":
+    main()
+
+

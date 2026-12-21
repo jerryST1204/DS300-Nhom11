@@ -1,0 +1,56 @@
+"""Additional catalog retrieval and evidence-based preference scoring for TV3."""
+from heapq import nlargest
+from tv3.nlu import words
+from tv3.seeds import matches
+
+
+def preference(row, state):
+    soft = state["soft_preferences"]
+    score, evidence = [], {}
+    for key, actual in (("artists", row["artists"]), ("genres", row["genres"]), ("language", row["language"])):
+        wanted = soft.get(key, [])
+        if wanted:
+            if key == "artists":
+                wanted = list(map(words, wanted))
+            evidence[key] = float(bool(set(wanted) & actual))
+    if "year_min" in soft or "year_max" in soft:
+        evidence["year"] = float(bool(row["year"]) and soft.get("year_min", 0) <= row["year"] <= soft.get("year_max", 9999))
+    if soft.get("mood") and row["mood"]:
+        evidence["mood_weak"] = float(row["mood"] in soft["mood"])
+    if state.get("similar_artists"):
+        evidence["artist_similarity"] = float(bool(row["artists"] & set(map(words, state["similar_artists"]))))
+    return (sum(evidence.values()) / len(evidence) if evidence else 0.0), evidence
+
+
+def extend(raw, state, finder, model, limit=100):
+    """Search the full catalog when M6 cannot supply enough verified candidates."""
+    excluded = set(state["excluded_ids"]) | set(state["seed_ids"])
+    seen = set(excluded)
+    rows = []
+    for r in raw:
+        code = r["track_id"]
+        if code in seen:
+            continue
+        seen.add(code)
+        data = finder.rows[finder.lookup[code]]
+        if matches(data, state["hard_constraints"]):
+            score, evidence = preference(data, state)
+            rows.append({**r, "candidate_source": "m6", "preference_score": score, "preference_evidence": evidence})
+    if len(rows) < limit:
+        def eligible():
+            for data in finder.rows:
+                code = data["track_id"]
+                if code in seen or not matches(data, state["hard_constraints"]):
+                    continue
+                score, evidence = preference(data, state)
+                yield (score, data["support"], code, evidence)
+        for score, support, code, evidence in nlargest(limit-len(rows), eligible(), key=lambda x: (x[0], x[1], x[2])):
+            rows.append({**model.metadata(code), "rank": None, "score": None,
+                         "reason": "Tìm từ danh mục theo điều kiện và mức xuất hiện trong playlist Train.",
+                         "evidence": {}, "candidate_source": "catalog", "preference_score": score,
+                         "preference_evidence": evidence})
+    # Preserve M6 ordering when there is no usable preference evidence.
+    if state["soft_preferences"] or state.get("similar_artists"):
+        rows.sort(key=lambda r: -(0.65 * r["preference_score"] +
+                    0.35 * (1 / (1 + (r["rank"] or 101)))))
+    return rows[:limit]

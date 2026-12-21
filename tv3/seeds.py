@@ -6,7 +6,8 @@ from difflib import get_close_matches
 from heapq import nlargest
 
 from load_data import BASE, load_split, song_index
-from tv3.nlu import MusicNLU, TRACKS, words
+from tv3.nlu import MusicNLU, TRACKS, words, fold
+from tv3.controls import controls, version_matches
 
 GENRES = {"v pop": {"vpop", "pop"}, "pop pop ballad": {"pop", "ballad"},
           "rap hip hop": {"rap"}, "nhac tru tinh": {"tru_tinh"},
@@ -29,6 +30,9 @@ def genres(raw):
 
 
 def matches(row, filters):
+    for version in filters.get("exclude_versions", []):
+        if version_matches(row["title"], version):
+            return False
     for key in ("language", "genres", "artists"):
         allow, deny = filters.get(key), filters.get("exclude_" + key)
         if allow or deny:
@@ -72,11 +76,35 @@ class SeedFinder:
         return self.rows[self.lookup[code]]["track_id"]
 
     def parse(self, text):
+        ctl = controls(text)
         q = self.nlu.parse(text)
+        q["controls"] = ctl
+        normalized = words(text)
+        if re.search(r"\b(?:ca si|nghe si) (?:nu|nam)\b", normalized):
+            q["conflicts"].append("Dữ liệu chưa có giới tính nghệ sĩ để xác minh.")
+        # A named artist after a song title must actually perform that title.
+        if q["titles"]:
+            qualifier = re.search(r"\bcua (.+?)(?:[,;!?]|$)", fold(text))
+            if qualifier:
+                artist = words(re.split(r"\b(?:chi|khong|uu tien|sau|truoc)\b", qualifier[1])[0])
+                options = self.nlu.artists.get(artist)
+                if not options or not any(artist in self.rows[i]["artists"]
+                        for title in q["titles"] for i in self.by_title.get(words(title), [])):
+                    q["conflicts"].append("Không xác minh được nghệ sĩ của bài mẫu.")
+        if ctl["error"]:
+            q["conflicts"].append(ctl["error"])
+        if ctl["versions"]:
+            q["hard_constraints"]["exclude_versions"] = ctl["versions"]
+        if ctl.get("instrumental"):
+            q["hard_constraints"]["genres"] = ["instrumental"]
+        if ctl["blocked_titles"]:
+            q.update(intent="block_track", titles=[], hard_constraints={}, soft_preferences={})
         raw = text.strip()
         if raw in self.lookup:
             q.update(intent="recommend", seed_id=self.canonical(raw), titles=[],
                      hard_constraints={}, soft_preferences={}, similar_artists=[], conflicts=[])
+            return q
+        if q["intent"] == "block_track":
             return q
         if q["titles"] or q["intent"] not in ("recommend", "clarify") or q["conflicts"]:
             return q

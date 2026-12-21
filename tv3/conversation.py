@@ -33,11 +33,12 @@ class Conversation:
         self.hard, self.soft = {}, {}
         self.similar, self.seeds, self.pending, self.last = [], [], [], []
         self.seen, self.liked, self.blocked = set(), set(), set()
+        self.quantity = 10
 
     def output(self, status, message=""):
         return deepcopy(dict(status=status, message=message, seed_ids=self.seeds,
             hard_constraints=self.hard, soft_preferences=self.soft, similar_artists=self.similar,
-            choices=self.pending, liked_ids=sorted(self.liked),
+            choices=self.pending, quantity=self.quantity, liked_ids=sorted(self.liked),
             excluded_ids=sorted(self.seen | self.blocked | set(self.seeds))))
 
     def record(self, codes):
@@ -53,6 +54,16 @@ class Conversation:
     def turn(self, text):
         q = self.finder.parse(text)
         key = words(text)
+        ctl = q.get("controls", {})
+        if q["intent"] == "block_track":
+            titles = set(ctl["blocked_titles"])
+            from tv3.nlu import fold
+            ids = {r["track_id"] for r in self.finder.rows if fold(r["title"]) in titles or words(r["title"]) in titles}
+            if not ids:
+                return self.output("clarify", "Không tìm thấy bài cần chặn.")
+            self.blocked.update(ids)
+            self.seeds = [x for x in self.seeds if x not in ids]
+            return self.output("feedback", "Đã chặn bài hát.")
         if q["intent"] == "reset":
             self.reset()
             return self.output("reset")
@@ -87,7 +98,17 @@ class Conversation:
         # The artist qualifying a title identifies the seed, not every future recommendation.
         filters = q["hard_constraints"].copy()
         artist = filters.pop("artists", None) if q["titles"] else None
-        hard = merge(self.hard, filters, replace)
+        previous = deepcopy(self.hard)
+        if ctl.get("allow"):
+            for k, values in filters.items():
+                opposite = "exclude_" + k
+                previous[opposite] = [v for v in previous.get(opposite, []) if v not in values]
+            filters = {}
+        if ctl.get("add"):
+            for k, values in filters.items():
+                if isinstance(values, list):
+                    filters[k] = list(dict.fromkeys(previous.get(k, []) + values))
+        hard = merge(previous, filters, replace)
         soft = merge(self.soft, q["soft_preferences"], replace)
         for k in ("mood", "context"):
             if "exclude_" + k in q["soft_preferences"]:
@@ -115,6 +136,8 @@ class Conversation:
             if result["status"] == "clarify":
                 return self.output("clarify", "Bạn hãy chọn bài mẫu khác hoặc bổ sung thông tin.")
             self.seeds, self.pending = result["seed_ids"], result["choices"]
+        if ctl.get("quantity") is not None:
+            self.quantity = ctl["quantity"]
         self.hard, self.soft, self.similar = hard, soft, similar
         if self.pending:
             return self.output("confirm", "Bạn chọn bài nào để làm mẫu?")

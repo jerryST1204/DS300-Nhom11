@@ -15,7 +15,7 @@ class TestEngine(unittest.TestCase):
         state = c.turn("Z6ZZACB6")
         raw, pool = self.engine.retrieve(state)
         self.assertEqual(len(raw), 100)
-        self.assertEqual(pool, raw[:20])
+        self.assertEqual([r["track_id"] for r in pool], [r["track_id"] for r in raw[:20]])
         self.assertTrue(all(r["reason"] and r["evidence"] for r in pool))
         c.record([r["track_id"] for r in pool[:10]])
         state = c.turn("chỉ nhạc Việt sau 2015")
