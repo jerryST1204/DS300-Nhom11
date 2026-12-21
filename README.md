@@ -27,3 +27,34 @@ Nhánh bàn giao là `tv1-data`. TV2 bắt đầu với [HANDOFF.md](HANDOFF.md)
 | `scripts/collection/` | Công cụ thu thập và nhập dữ liệu nguồn |
 | `source/` | Bản chụp nguồn và kế hoạch lấy mẫu |
 | `reports/` | Báo cáo EDA, thống kê và các bảng trong `review/` |
+
+
+---
+
+# DS300 · Hệ khuyến nghị âm nhạc
+
+Dự án sử dụng dữ liệu ZingMP3 V6. Các thành phần dữ liệu và mô hình được tách theo nhóm thực hiện.
+
+- `data/` và `load_data.py` chứa dữ liệu V6 và giao diện đọc.
+- `tv2/` chứa mô hình truy xuất và xếp hạng M0–M6.
+- `tv3/` chứa hội thoại, bộ nhớ phiên, lọc điều kiện, tìm kiếm, playlist và thử nghiệm LLM.
+
+## Chạy thử TV3
+
+Dùng môi trường Python có các thư viện của `tv2/requirements-tested.txt`. Tại thư mục gốc, chạy `run_test_web.bat` trên Windows hoặc
+
+```powershell
+python -X utf8 -B -m tv3.lab
+```
+
+Mở [http://127.0.0.1:8765](http://127.0.0.1:8765). Xem [hướng dẫn kiểm thử](LOCAL_TEST_GUIDE.md) và [bàn giao TV3](tv3/README.md).
+
+## Kiểm thử
+
+```powershell
+python -X utf8 -B -m unittest discover -s tv3/tests
+python -X utf8 -B -m tv3.benchmark holdout
+```
+
+Kết quả TV3 được lưu trong [tv3/results](tv3/results/FINAL_AUDIT.md). Playlist Zing phản ánh sự đồng xuất hiện bài hát, chưa thể hiện lịch sử nghe cá nhân.
+

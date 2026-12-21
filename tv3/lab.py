@@ -295,9 +295,13 @@ class Handler(BaseHTTPRequestHandler):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--port", type=int, default=8765)
+    parser.add_argument("--open", action="store_true")
     args = parser.parse_args()
     server = LocalServer(("127.0.0.1", args.port), Handler)
     print(f"DS300 Music Recommendation Lab http://127.0.0.1:{args.port}", flush=True)
+    if args.open:
+        import webbrowser
+        webbrowser.open(f"http://127.0.0.1:{args.port}")
     try:
         server.serve_forever()
     except KeyboardInterrupt:

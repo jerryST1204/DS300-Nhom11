@@ -1,0 +1,13 @@
+phase,scope,elapsed_s,measurement
+10,Audit and benchmark,,Included in goal elapsed time
+11,NLU and memory,,Included in goal elapsed time
+12,Semantic retrieval,19.51,First BGE-M3 query including batch embedding
+13,Multi-channel retrieval,,Included in goal elapsed time
+14,Preference scoring,,Included in goal elapsed time
+15,Profiles and playlists,,Included in goal elapsed time
+16,Adaptive routing,,Included in goal elapsed time
+17,Local web,,Edge smoke test all seven tabs
+18,Operational evaluation,,See evaluation/operational_v2.json
+19,QA,,See regression/qa_v2.json and final suite
+20,Handoff,,Commit and push recorded in Git
+

@@ -112,3 +112,18 @@ Dùng artist_normalized để hiển thị tên đã chuẩn hóa Unicode NFC, k
 - Chèn `\input{reports/data_acl.tex}` vào phần nội dung báo cáo ACL tiếng Việt, dùng trình biên dịch hỗ trợ tiếng Việt.
 - [Mood thử nghiệm](reports/review/mood_pilot.csv) chỉ dùng cho phân tích. Không coi nhãn suy từ playlist train là cảm xúc đã xác minh. Các mô hình chính tiếp tục dùng Full.
 - Chạy `python -B scripts/eda.py` để dựng lại hình và nhãn. Chạy `python -B scripts/audit.py` để kiểm tra Emotion trên validation.
+
+
+---
+
+# Bàn giao TV3
+
+Nhánh `codex/tv3-model` chứa mô hình hội thoại và Web Local. Dữ liệu V6 và mã TV2 được giữ nguyên.
+
+- Chạy `run_test_web.bat` ở thư mục gốc, mở [localhost](http://127.0.0.1:8765).
+- Xem [hướng dẫn](LOCAL_TEST_GUIDE.md), [API TV3](tv3/README.md), [kết quả cuối](tv3/results/FINAL_AUDIT.md).
+- Dùng `MusicEngine(adaptive=True)` để định tuyến tùy chọn. Truyền `generate=None` để chạy offline. Mỗi người dùng cần một `engine.session()` riêng.
+- Mặc định ưu tiên kết quả xác định. Qwen và BGE-M3 cần Ollama local; khi thiếu Qwen, xếp hạng quay về kết quả xác định.
+- Xem `tv3/results/benchmark`, `regression`, `evaluation` và `bug_registry.csv` để kiểm tra từng lượt.
+- Giới hạn quan trọng gồm dữ liệu mood và ngôn ngữ chưa được xác minh đầy đủ, tìm kiếm ngữ nghĩa theo shortlist và thiếu đánh giá relevance của người nghe.
+

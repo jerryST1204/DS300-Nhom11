@@ -1,0 +1,10 @@
+id,severity,component,input,expected,actual,root_cause,location,fix,regression,status,commit
+TV3-101,P1,retrieval,Chỉ nghe nhạc của Mỹ Tâm,Có bài hợp lệ,0 bài,M6 giới hạn Top 100,tv3/catalog_retrieval.py,Tra danh mục khi thiếu,test_catalog_recovery.py,Fixed,beb735c
+TV3-102,P1,NLU,Nhạc Việt của ca sĩ nữ,Hỏi lại,Nhận CA là nghệ sĩ,Trùng từ khóa nghệ sĩ,tv3/seeds.py,Từ chối điều kiện chưa xác minh,test_phase20.py,Fixed,4bd15ec
+TV3-103,P1,NLU,Bước Qua Nhau của Nobody Unknown,Hỏi lại,Chọn bài sai,Bỏ qua tên nghệ sĩ,tv3/seeds.py,Kiểm tra cặp bài nghệ sĩ,test_phase20.py,Fixed,4bd15ec
+TV3-104,P1,conversation,Thêm cả tiếng Anh,Giữ Việt và thêm Anh,Thay thế ngôn ngữ,Không phân biệt ADD và REPLACE,tv3/conversation.py,Gộp điều kiện khi thêm,test_phase20.py,Fixed,4bd15ec
+TV3-105,P1,rerank,100 ứng viên,Giới hạn 20 cho M9,ValueError,Thiếu giới hạn sau mở rộng,tv3/engine.py,Giới hạn và fallback,test_engine.py,Fixed,beb735c
+TV3-106,P1,profile,Gợi ý bài tiếp theo,Không lặp bài vừa chọn,Lặp bài,Chưa lưu bài đã chọn,tv3/profile.py,Lưu trong phiên,test_phase20.py,Fixed,4bd15ec
+TV3-107,P2,web,Hai server cùng cổng,Một server,Phản hồi chập chờn,Windows cho phép tái sử dụng cổng,tv3/lab.py,Tắt tái sử dụng cổng,Edge smoke,Fixed,88b90a1
+TV3-108,P2,NLU,Nhạc rap Việt,Ngôn ngữ Việt,Thiếu nhãn,Alias chỉ nhận cụm nhạc Việt,tv3/nlu.py,Nhận alias ngôn ngữ,test adversarial,Fixed,4bd15ec
+

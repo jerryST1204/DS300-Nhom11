@@ -80,6 +80,12 @@ class SeedFinder:
         q = self.nlu.parse(text)
         q["controls"] = ctl
         normalized = words(text)
+        # Language adjectives may follow a genre, e.g. "nhạc rap Việt".
+        genre_language = re.search(r"\bnhac (?:rap|hip hop|rock|jazz|pop|indie|bolero|ballad|edm) (viet|anh)\b", normalized)
+        if genre_language:
+            language = "vi" if genre_language[1] == "viet" else "en"
+            if language not in q["hard_constraints"].get("language", []):
+                q["hard_constraints"].setdefault("language", []).append(language)
         if ctl.get("quantity") and re.fullmatch(r"(?:chi|lay|cho|goi y|them|tao playlist) \d+ (?:bai|ca khuc)", normalized):
             q.update(intent="update", titles=[])
         if re.search(r"\b(?:ca si|nghe si) (?:nu|nam)\b", normalized):

@@ -85,3 +85,25 @@ python -X utf8 -B -m tv2.recommender --explain
 - [x] Thêm seed và bằng chứng xếp hạng vào prompt. Dùng điểm theo khóa từng bài, kiểm tra miền và kết hợp thứ hạng M6.
 - [x] So sánh 0.5B với 3B, chọn alpha trên dev, khóa cấu hình, đánh giá 30 playlist giữ riêng cho TV3 và chạy 8 hội thoại.
 - [x] Lưu [kết quả](tv3/results/README.md) và [hướng dẫn chạy](tv3/README.md). Chưa chứng minh tăng NDCG@10 so với M7. M9 là lựa chọn thử nghiệm.
+
+
+---
+
+# TV3 · Trạng thái Phase 10–20
+
+| Phase | Kết quả |
+|---|---|
+| 10 | Benchmark 150 truy vấn, nhãn thủ công và tách nhóm dev/validation/holdout |
+| 11 | Bộ nhớ phiên, số lượng, thêm và cho phép lại điều kiện, loại bài, kiểm tra tên nghệ sĩ |
+| 12 | BGE-M3 local trên shortlist metadata, cache RAM, thử thực tế |
+| 13 | M6 giữ nguyên, tìm bổ sung danh mục và API kết hợp thứ hạng |
+| 14 | Chấm sở thích dựa trên metadata và nhãn mood yếu |
+| 15 | Hồ sơ phiên, phản hồi, playlist và bài tiếp theo |
+| 16 | Định tuyến tùy chọn theo truy vấn, fallback khi LLM lỗi |
+| 17 | Web local 7 tab, chạy bằng run_test_web.bat |
+| 18 | Đo vận hành và lưu kết quả Phase 9; chưa có nhãn người nghe cho đánh giá relevance mới |
+| 19 | Bộ đối kháng, hội thoại ngẫu nhiên, kiểm tra tách phiên và hồi quy |
+| 20 | Tài liệu, kết quả, kiểm tra Git và bàn giao |
+
+Xem [kết quả và giới hạn](tv3/results/FINAL_AUDIT.md), [hướng dẫn local](LOCAL_TEST_GUIDE.md). Mục tiêu nghiên cứu về cải thiện relevance của LLM còn cần đánh giá độc lập. Chưa triển khai sản phẩm production.
+
