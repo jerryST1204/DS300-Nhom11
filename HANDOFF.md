@@ -127,3 +127,6 @@ Nhánh `codex/tv3-model` chứa mô hình hội thoại và Web Local. Dữ li�
 - Xem `tv3/results/benchmark`, `regression`, `evaluation` và `bug_registry.csv` để kiểm tra từng lượt.
 - Giới hạn quan trọng gồm dữ liệu mood và ngôn ngữ chưa được xác minh đầy đủ, tìm kiếm ngữ nghĩa theo shortlist và thiếu đánh giá relevance của người nghe.
 
+## Bàn giao TV3 sau kiểm chứng
+
+Nhánh `codex/tv3-model` giữ nguyên dữ liệu V6 và API TV2. Chạy `run_test_web.bat` từ thư mục gốc. Xem [hướng dẫn local](LOCAL_TEST_GUIDE.md), [kiểm toán](tv3/results/FINAL_AUDIT.md) và [thiết kế đánh giá](tv3/results/RESEARCH_NOTES.md). M7 là mặc định. Hybrid, BGE và M8–M10 là tùy chọn thử nghiệm. Chưa có nhãn người nghe thực để xác nhận mức độ phù hợp cá nhân.

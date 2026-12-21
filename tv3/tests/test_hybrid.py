@@ -90,3 +90,23 @@ class TestHybrid(unittest.TestCase):
             MusicEngine(hybrid=True, score_model=MODEL)
         with self.assertRaises(ValueError):
             MusicEngine(hybrid=True, contextual=True)
+
+    def test_skip_is_distinct_from_dislike(self):
+        from tv3.profile import Profile
+        p = Profile(self.e)
+        code = "Z6ZZACB6"
+        p.event(code, "skip")
+        self.assertIn(code, p.skipped)
+        self.assertNotIn(code, p.disliked)
+        p.event(code, "like")
+        self.assertNotIn(code, p.skipped)
+        self.assertIn(code, p.liked)
+
+    def test_hybrid_cold_start_has_metadata_channel(self):
+        trace = {}
+        reply = self.e.reply(self.e.session(), "Gợi ý 3 bài nhạc Việt", generate=None, trace=trace)
+        self.assertEqual(reply["mode"], "TV3-hybrid")
+        self.assertEqual(len(reply["items"]), 3)
+        self.assertTrue(trace["channels"]["metadata"])
+        self.assertTrue(all("vi" in self.e.finder.rows[self.e.finder.lookup[r["track_id"]]]["language"]
+                            for r in reply["items"]))

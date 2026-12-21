@@ -7,4 +7,8 @@ TV3-105,P1,rerank,100 ứng viên,Giới hạn 20 cho M9,ValueError,Thiếu gi�
 TV3-106,P1,profile,Gợi ý bài tiếp theo,Không lặp bài vừa chọn,Lặp bài,Chưa lưu bài đã chọn,tv3/profile.py,Lưu trong phiên,test_phase20.py,Fixed,4bd15ec
 TV3-107,P2,web,Hai server cùng cổng,Một server,Phản hồi chập chờn,Windows cho phép tái sử dụng cổng,tv3/lab.py,Tắt tái sử dụng cổng,Edge smoke,Fixed,88b90a1
 TV3-108,P2,NLU,Nhạc rap Việt,Ngôn ngữ Việt,Thiếu nhãn,Alias chỉ nhận cụm nhạc Việt,tv3/nlu.py,Nhận alias ngôn ngữ,test adversarial,Fixed,4bd15ec
+TV3-109,P1,memory,Nhạc Việt sau 2015 rồi Không nghe jazz,Giữ điều kiện năm và ngôn ngữ,Mất ngữ cảnh,Cold start không lưu trạng thái danh mục,tv3/engine.py và tv3/conversation.py,Lưu điều kiện và trạng thái danh mục,test_category_memory_and_cold_profile,Fixed,39b73da
+TV3-110,P2,NLU,Bài hát Đừng Làm Trái Tim Anh Đau của Sơn Tùng M-TP,Hợp lệ bài có tiền tố nghệ sĩ,Hỏi lại,Không nhận diện tiền tố tên nghệ sĩ,tv3/seeds.py,Đối chiếu hậu tố tên bài và nghệ sĩ,test_title_qualified_by_artist_prefix,Fixed,39b73da
+TV3-111,P2,semantic,Tái sử dụng nhóm ứng viên,Cached document,Nhúng lại tài liệu trùng,Cache theo cả nhóm thay vì từng tài liệu,tv3/semantic.py,Lưu vector theo tài liệu giới hạn bộ nhớ,test_document_cache_reuses_overlap,Fixed,39b73da
+TV3-112,P2,profile,Bỏ qua một bài,Giảm ưu tiên tạm thời,Bị coi như không thích,Gộp skip và dislike,tv3/profile.py và tv3/lab.py,Tách sự kiện và dùng tín hiệu yếu,test_skip_is_distinct_from_dislike,Fixed,final commit
 

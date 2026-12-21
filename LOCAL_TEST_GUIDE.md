@@ -1,5 +1,11 @@
 # DS300 Music Recommendation Lab
 
+## Cấu hình hiện tại
+
+Chat mặc định dùng M7. Bật Hybrid TV3 để thử RRF nhiều kênh và BGE-M3 để bổ sung tìm kiếm ngữ nghĩa. BGE-M3 cần Ollama local và có thể chậm ở lần đầu. Bật Qwen để thử xếp hạng cho câu có sở thích mềm. Khi thiếu Ollama hoặc phản hồi lỗi, hệ thống dùng thứ tự dự phòng.
+
+Tab so sánh hỗ trợ M0–M10 và hybrid. M8–M10 dùng Ollama local, có giới hạn 20 ứng viên. Xem trường dự phòng khi so sánh. Trong Debug, mở từng mục để xem nguồn ứng viên, điểm, bộ lọc và phản hồi mô hình. Các thử nghiệm trên playlist là tín hiệu gián tiếp, xem [ghi chú nghiên cứu](tv3/results/RESEARCH_NOTES.md).
+
 ## Chạy trên Windows
 
 Mở thư mục gốc dự án và chạy `run_test_web.bat`. Hoặc chạy trong PowerShell

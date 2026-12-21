@@ -91,6 +91,10 @@ python -X utf8 -B -m tv2.recommender --explain
 
 # TV3 · Trạng thái Phase 10–20
 
+## Cập nhật kiểm chứng cuối
+
+Đã thêm đánh giá hybrid, bộ nhớ và M10 trên các tập riêng cho TV3. Kết quả không đủ chứng minh LLM cải thiện relevance. M7 tiếp tục là mặc định. Xem [kiểm toán cuối](tv3/results/FINAL_AUDIT.md) và [phương pháp](tv3/results/RESEARCH_NOTES.md).
+
 | Phase | Kết quả |
 |---|---|
 | 10 | Benchmark 150 truy vấn, nhãn thủ công và tách nhóm dev/validation/holdout |

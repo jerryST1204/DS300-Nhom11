@@ -1,0 +1,67 @@
+{
+  "verified_at_utc": "2026-12-21T04:18:00Z",
+  "suite_runs": [
+    {
+      "tests": 59,
+      "passed": 59
+    },
+    {
+      "tests": 60,
+      "passed": 60
+    }
+  ],
+  "qa_runs": [
+    {
+      "adversarial": 103,
+      "passed": 103,
+      "sessions": 50,
+      "sessions_passed": 50,
+      "isolation_errors": 0
+    },
+    {
+      "adversarial": 103,
+      "passed": 103,
+      "sessions": 50,
+      "sessions_passed": 50,
+      "isolation_errors": 0
+    }
+  ],
+  "benchmark": {
+    "dev": [
+      70,
+      70
+    ],
+    "validation": [
+      50,
+      50
+    ],
+    "holdout_before_fix": [
+      28,
+      30
+    ],
+    "holdout_diagnostic_after_fix": [
+      29,
+      30
+    ]
+  },
+  "operational": {
+    "cases": 30,
+    "p50_ms": 128.2,
+    "p95_ms": 590.42,
+    "invalid": 0,
+    "duplicates": 0,
+    "violations": 0,
+    "empty": 0,
+    "llm": false
+  },
+  "web": {
+    "edge_tabs": 7,
+    "javascript_errors": 0
+  },
+  "limitations": [
+    "Holdout diagnostic is no longer unseen",
+    "No human relevance labels",
+    "LLM latency exceeds 15 seconds on this machine",
+    "Phase-specific elapsed time was not fully instrumented"
+  ]
+}

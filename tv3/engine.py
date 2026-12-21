@@ -65,9 +65,8 @@ class MusicEngine:
         for source, ranks in source_ranks.items():
             channels[source] = [code for _, code in sorted(ranks)]
         if metadata:
-            channels["metadata"] = [r["track_id"] for r in cold_start(
-                state, self.finder, self.model, 20)] if (
-                    state["hard_constraints"] or state["soft_preferences"] or state.get("similar_artists")) else []
+            candidates = (cold_start(state, self.finder, self.model, 20) if state["seed_ids"] else pool)
+            channels["metadata"] = [r["track_id"] for r in candidates]
         fallback = None
         if semantic:
             from tv3.semantic import semantic_rank
@@ -114,7 +113,7 @@ class MusicEngine:
             return result
         channels = None
         semantic_error = None
-        if self.hybrid and state["seed_ids"]:
+        if self.hybrid:
             pool, channels, semantic_error = self.hybrid_retrieve(state, text, semantic=semantic)
             raw = [{"track_id": code} for code in channels["m6"]]
         else:
@@ -135,7 +134,7 @@ class MusicEngine:
             return response
         use_llm = generate is not None and (not self.adaptive or
                    route(state, True) == "semantic_preferences")
-        if self.hybrid and state["seed_ids"] and not use_llm:
+        if self.hybrid and not use_llm:
             ranked, reason = pool, "hybrid"
         elif not state["seed_ids"]:
             ranked, reason = pool, "cold_start"
@@ -197,7 +196,7 @@ class MusicEngine:
             trace.update(llm=llm_trace, route=route(state, generate is not None))
         if trace is not None and scores is not None:
             trace["scores"] = scores
-        result["mode"] = ("TV3-hybrid" if self.hybrid and state["seed_ids"] and reason
+        result["mode"] = ("TV3-hybrid" if self.hybrid and reason
                           else "M10" if self.contextual and not reason
                           else "M7" if reason else ("M9" if scores is not None else "M8"))
         result["fallback"] = reason

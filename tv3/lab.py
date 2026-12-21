@@ -202,7 +202,8 @@ def evaluation():
     for rel in ("benchmark/dev_post_v2.json", "benchmark/validation_post_v2.json",
                 "benchmark/holdout_post_v2.json", "evaluation/hybrid_holdout_v1_summary.json",
                 "evaluation/llm_new_dev_v1_summary.json", "evaluation/llm_new_validation_v1_summary.json",
-                "evaluation/llm_new_holdout_v1_summary.json", "evaluation/memory_v3.json"):
+                "evaluation/llm_new_holdout_v1_summary.json", "evaluation/context_holdout_v1_summary.json",
+                "evaluation/memory_v3.json", "evaluation/operational_v3.json"):
         p = folder / rel
         if p.exists():
             raw = json.loads(p.read_text(encoding="utf8"))
@@ -257,11 +258,13 @@ def dispatch(body):
         if body["kind"] == "like":
             c.liked.add(code)
             c.blocked.discard(code)
-        elif body["kind"] in ("dislike", "skip"):
+        elif body["kind"] == "dislike":
             c.blocked.add(code)
             c.liked.discard(code)
             c.seeds = [s for s in c.seeds if s != code]
-        return dict(liked=sorted(profile.liked), disliked=sorted(profile.disliked))
+        elif body["kind"] == "skip":
+            c.blocked.add(code)
+        return dict(liked=sorted(profile.liked), disliked=sorted(profile.disliked), skipped=sorted(profile.skipped))
     if action == "playlist":
         if body.get("query"):
             count = body.get("count", 10)
@@ -271,7 +274,7 @@ def dispatch(body):
             reply = engine().reply(request, f"Gợi ý {count} bài " + body["query"], generate=None)
             if reply["status"] != "ready":
                 raise ValueError(reply["message"] or "Hãy mô tả rõ thể loại hoặc ngôn ngữ.")
-            rows = [r for r in reply["items"] if r["track_id"] not in profile.disliked]
+            rows = [r for r in reply["items"] if r["track_id"] not in profile.disliked | profile.skipped]
             profile.playlist = [r["track_id"] for r in rows]
             return rows
         return profile.generate(body.get("seeds", []), body.get("count", 10))
@@ -280,7 +283,7 @@ def dispatch(body):
     if action == "next":
         return profile.next(body["id"])
     if action == "profile":
-        return dict(liked=sorted(profile.liked), disliked=sorted(profile.disliked),
+        return dict(liked=sorted(profile.liked), disliked=sorted(profile.disliked), skipped=sorted(profile.skipped),
                     events=profile.events, playlist=profile.playlist)
     if action == "reset":
         c.reset()

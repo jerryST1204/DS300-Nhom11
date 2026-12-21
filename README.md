@@ -58,3 +58,6 @@ python -X utf8 -B -m tv3.benchmark holdout
 
 Kết quả TV3 được lưu trong [tv3/results](tv3/results/FINAL_AUDIT.md). Playlist Zing phản ánh sự đồng xuất hiện bài hát, chưa thể hiện lịch sử nghe cá nhân.
 
+## TV3 Music Recommendation Lab
+
+Chạy `run_test_web.bat` để mở Web Local. Xem [hướng dẫn](LOCAL_TEST_GUIDE.md), [kiểm toán TV3](tv3/results/FINAL_AUDIT.md) và [bàn giao](HANDOFF.md). Mặc định dùng M7. Hybrid và LLM là các cấu hình thử nghiệm.

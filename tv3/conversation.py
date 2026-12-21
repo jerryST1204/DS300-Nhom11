@@ -148,6 +148,7 @@ class Conversation:
             return self.output("clarify", "Bạn muốn dùng bài nào làm mẫu?")
         if not explicit and not self.seeds and (hard or soft or similar) and re.search(r"\b(?:goi y|phat|tao playlist)\b", key):
             self.hard, self.soft, self.similar = hard, soft, similar
+            self.category = True
             if ctl.get("quantity") is not None:
                 self.quantity = ctl["quantity"]
             return self.output("ready")
