@@ -1,0 +1,102 @@
+{
+  "M7": {
+    "ndcg10": 0.43562654107259446,
+    "recall10": 0.30984544519364254,
+    "hr10": 0.9,
+    "precision10": 0.29,
+    "genre_count": 3.15,
+    "n": 20,
+    "coverage_tracks": 198,
+    "minus_M7_ndcg10": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "wins": 0,
+      "ties": 20,
+      "losses": 0
+    },
+    "fallbacks": 0
+  },
+  "fusion_no_metadata": {
+    "ndcg10": 0.4789314055091346,
+    "recall10": 0.35452611746255014,
+    "hr10": 0.85,
+    "precision10": 0.325,
+    "genre_count": 3.1,
+    "n": 20,
+    "coverage_tracks": 197,
+    "minus_M7_ndcg10": {
+      "mean": 0.04330486443654012,
+      "ci95": [
+        -0.02531244774362697,
+        0.12027996771881788
+      ],
+      "wins": 7,
+      "ties": 7,
+      "losses": 6
+    },
+    "fallbacks": 0
+  },
+  "fusion_no_preference": {
+    "ndcg10": 0.4541841264925539,
+    "recall10": 0.3309897028967238,
+    "hr10": 0.85,
+    "precision10": 0.315,
+    "genre_count": 2.95,
+    "n": 20,
+    "coverage_tracks": 196,
+    "minus_M7_ndcg10": {
+      "mean": 0.018557585419959464,
+      "ci95": [
+        -0.04428464652153191,
+        0.08620187905002034
+      ],
+      "wins": 7,
+      "ties": 6,
+      "losses": 7
+    },
+    "fallbacks": 0
+  },
+  "hybrid": {
+    "ndcg10": 0.44523766273534165,
+    "recall10": 0.33237486185541215,
+    "hr10": 0.8,
+    "precision10": 0.29,
+    "genre_count": 3.25,
+    "n": 20,
+    "coverage_tracks": 196,
+    "minus_M7_ndcg10": {
+      "mean": 0.009611121662747208,
+      "ci95": [
+        -0.07095999574185105,
+        0.09609397164488576
+      ],
+      "wins": 7,
+      "ties": 4,
+      "losses": 9
+    },
+    "fallbacks": 0
+  },
+  "hybrid_semantic": {
+    "ndcg10": 0.4399795575623509,
+    "recall10": 0.2240142210730446,
+    "hr10": 0.8,
+    "precision10": 0.4,
+    "genre_count": 2.2,
+    "n": 5,
+    "coverage_tracks": 50,
+    "minus_M7_ndcg10": {
+      "mean": -0.015739918746703087,
+      "ci95": [
+        -0.27028013586352945,
+        0.23880029837012326
+      ],
+      "wins": 3,
+      "ties": 0,
+      "losses": 2
+    },
+    "fallbacks": 0
+  }
+}

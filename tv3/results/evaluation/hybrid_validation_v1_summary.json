@@ -1,0 +1,82 @@
+{
+  "M7": {
+    "ndcg10": 0.34162170667002983,
+    "recall10": 0.1970264920706058,
+    "hr10": 0.7,
+    "precision10": 0.315,
+    "genre_count": 2.75,
+    "n": 20,
+    "coverage_tracks": 197,
+    "minus_M7_ndcg10": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "wins": 0,
+      "ties": 20,
+      "losses": 0
+    },
+    "fallbacks": 0
+  },
+  "fusion_no_metadata": {
+    "ndcg10": 0.3383322318752366,
+    "recall10": 0.19813222683763088,
+    "hr10": 0.7,
+    "precision10": 0.29,
+    "genre_count": 2.85,
+    "n": 20,
+    "coverage_tracks": 197,
+    "minus_M7_ndcg10": {
+      "mean": -0.0032894747947932075,
+      "ci95": [
+        -0.035280763831494165,
+        0.026048892872349565
+      ],
+      "wins": 6,
+      "ties": 10,
+      "losses": 4
+    },
+    "fallbacks": 0
+  },
+  "fusion_no_preference": {
+    "ndcg10": 0.35998076079200386,
+    "recall10": 0.2098492530329552,
+    "hr10": 0.7,
+    "precision10": 0.32,
+    "genre_count": 2.95,
+    "n": 20,
+    "coverage_tracks": 195,
+    "minus_M7_ndcg10": {
+      "mean": 0.018359054121974062,
+      "ci95": [
+        -0.02436948573880847,
+        0.06564274168631873
+      ],
+      "wins": 8,
+      "ties": 7,
+      "losses": 5
+    },
+    "fallbacks": 0
+  },
+  "hybrid": {
+    "ndcg10": 0.3294240438662018,
+    "recall10": 0.19991984040769004,
+    "hr10": 0.7,
+    "precision10": 0.28500000000000003,
+    "genre_count": 3.1,
+    "n": 20,
+    "coverage_tracks": 195,
+    "minus_M7_ndcg10": {
+      "mean": -0.012197662803828056,
+      "ci95": [
+        -0.0628960194348725,
+        0.04231299458179467
+      ],
+      "wins": 7,
+      "ties": 6,
+      "losses": 7
+    },
+    "fallbacks": 0
+  }
+}

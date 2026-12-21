@@ -6,7 +6,7 @@ from tv3.seeds import matches
 
 def preference(row, state):
     soft = state["soft_preferences"]
-    score, evidence = [], {}
+    evidence = {}
     for key, actual in (("artists", row["artists"]), ("genres", row["genres"]), ("language", row["language"])):
         wanted = soft.get(key, [])
         if wanted:
@@ -15,8 +15,14 @@ def preference(row, state):
             evidence[key] = float(bool(set(wanted) & actual))
     if "year_min" in soft or "year_max" in soft:
         evidence["year"] = float(bool(row["year"]) and soft.get("year_min", 0) <= row["year"] <= soft.get("year_max", 9999))
-    if soft.get("mood") and row["mood"]:
-        evidence["mood_weak"] = float(row["mood"] in soft["mood"])
+    moods = set(soft.get("mood", []))
+    contexts = {"study": "relaxing", "work": "relaxing", "sleep": "relaxing",
+                "rain": "sad", "exercise": "energetic", "party": "energetic",
+                "drive": "energetic", "wedding": "romantic", "night": "relaxing"}
+    moods.update(contexts[c] for c in soft.get("context", []) if c in contexts)
+    moods.difference_update(soft.get("exclude_mood", []))
+    if moods and row["mood"]:
+        evidence["mood_weak"] = float(row["mood"] in moods)
     if state.get("similar_artists"):
         evidence["artist_similarity"] = float(bool(row["artists"] & set(map(words, state["similar_artists"]))))
     return (sum(evidence.values()) / len(evidence) if evidence else 0.0), evidence
@@ -73,7 +79,7 @@ def cold_start(state, finder, model, limit=20):
 
 
 def fuse_channels(channels, state, finder, model, limit=20):
-    """Experimental reciprocal-rank fusion of actual channel IDs."""
+    """Fuse actual channel ranks and normalized preference evidence."""
     excluded = set(state["excluded_ids"]) | set(state["seed_ids"])
     evidence = {}
     for name, ids in channels.items():
@@ -87,12 +93,17 @@ def fuse_channels(channels, state, finder, model, limit=20):
             if matches(data, state["hard_constraints"]):
                 evidence.setdefault(code, {})[name] = rank
     rows = []
+    max_rrf = sum(1 / 61 for ids in channels.values() if ids) or 1
     for code, ranks in evidence.items():
         data = finder.rows[finder.lookup[code]]
         pref, facts = preference(data, state)
         rrf = sum(1 / (60 + r) for r in ranks.values())
-        rows.append({**model.metadata(code), "rank": None, "score": rrf,
+        normalized = rrf / max_rrf
+        # Fixed, interpretable baseline weights; no claim of optimality.
+        combined = .7 * normalized + .3 * pref if facts else normalized
+        rows.append({**model.metadata(code), "rank": None, "score": combined,
                      "candidate_source": "fusion", "reason": "Kết hợp thứ hạng từ các kênh tìm kiếm.",
-                     "evidence": {"channel_ranks": ranks}, "preference_score": pref,
+                     "evidence": {"channel_ranks": ranks, "rrf": rrf,
+                                  "rrf_normalized": normalized, "combined": combined}, "preference_score": pref,
                      "preference_evidence": facts})
-    return sorted(rows, key=lambda r: (r["preference_score"], r["score"]), reverse=True)[:limit]
+    return sorted(rows, key=lambda r: (-r["score"], r["track_id"]))[:limit]

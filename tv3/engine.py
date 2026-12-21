@@ -34,7 +34,7 @@ def shortlist(candidates, state, finder):
 
 
 class MusicEngine:
-    def __init__(self, *, score_model=None, alpha=.5, adaptive=False):
+    def __init__(self, *, score_model=None, alpha=.5, adaptive=False, hybrid=False):
         if score_model is not None and score_model not in MODELS:
             raise ValueError("Unsupported local scoring model")
         if not 0 <= alpha <= 1:
@@ -42,25 +42,38 @@ class MusicEngine:
         self.score_model = score_model
         self.alpha = alpha
         self.adaptive = adaptive
+        self.hybrid = hybrid
         self.finder = SeedFinder()
         self.model = MusicRecommender()
 
     def session(self):
         return Conversation(self.finder)
 
-    def hybrid_retrieve(self, state, query, *, semantic=False):
-        """Optional TV3 fusion; semantic inference stays local and may fail safely."""
+    def hybrid_retrieve(self, state, query, *, semantic=False, metadata=True, preferences=True):
+        """Fuse TV2 source ranks and a separate metadata channel without changing TV2."""
         raw, pool = self.retrieve(state)
-        channels = {"m6": [r["track_id"] for r in raw],
-                    "metadata": [r["track_id"] for r in pool if r.get("candidate_source") == "catalog"]}
+        channels = {"m6": [r["track_id"] for r in raw]}
+        source_ranks = {}
+        for row in raw:
+            for source, rank in row.get("evidence", {}).get("source_ranks", {}).items():
+                source_ranks.setdefault(source, []).append((rank, row["track_id"]))
+        for source, ranks in source_ranks.items():
+            channels[source] = [code for _, code in sorted(ranks)]
+        if metadata:
+            channels["metadata"] = [r["track_id"] for r in cold_start(
+                state, self.finder, self.model, 20)] if (
+                    state["hard_constraints"] or state["soft_preferences"] or state.get("similar_artists")) else []
         fallback = None
         if semantic:
-            from tv3.semantic import semantic_search
+            from tv3.semantic import semantic_rank
             try:
-                channels["semantic"] = semantic_search(self.finder, query, 20)
+                candidates = list(dict.fromkeys(code for ids in channels.values() for code in ids))[:128]
+                channels["semantic"] = semantic_rank(self.finder, candidates, query)[:20]
             except (OSError, ValueError, KeyError):
                 fallback = "semantic_unavailable"
-        rows = fuse_channels(channels, state, self.finder, self.model)
+        scoring_state = state if preferences else dict(state, soft_preferences={}, similar_artists=[])
+        rows = fuse_channels(channels, scoring_state, self.finder, self.model,
+                             max(20, state.get("quantity", 10)))
         return rows, channels, fallback
 
     def retrieve(self, state):
@@ -72,7 +85,7 @@ class MusicEngine:
             rows = self.model.suggest(state["seed_ids"], top_k=100, explain=True)
         return rows, extend(rows, state, self.finder, self.model, max(20, state.get("quantity", 10)))
 
-    def reply(self, session, text, *, generate=ollama, trace=None):
+    def reply(self, session, text, *, generate=ollama, trace=None, semantic=False):
         """Return one JSON-compatible turn. Pass generate=None for M7."""
         if trace is not None:
             trace.clear()
@@ -89,15 +102,29 @@ class MusicEngine:
                       mode="dialogue", fallback=None)
         if state["status"] != "ready":
             return result
-        raw, pool = self.retrieve(state)
+        channels = None
+        semantic_error = None
+        if self.hybrid and state["seed_ids"]:
+            pool, channels, semantic_error = self.hybrid_retrieve(state, text, semantic=semantic)
+            raw = [{"track_id": code} for code in channels["m6"]]
+        else:
+            raw, pool = self.retrieve(state)
         # The rerankers accept at most 20 candidates. Larger requests use M7.
         rerankable = len(pool) <= 20
         before = perf_counter()
         scores = None
-        if not state["seed_ids"]:
+        use_llm = generate is not None and (not self.adaptive or
+                   route(state, True) == "semantic_preferences")
+        if self.hybrid and state["seed_ids"] and not use_llm:
+            ranked, reason = pool, "hybrid"
+        elif not state["seed_ids"]:
             ranked, reason = pool, "cold_start"
         elif not rerankable:
             ranked, reason = pool, "rerank_limit"
+        elif self.hybrid:
+            # M9 expects original M6 ranks; fusion has its own evidence.
+            ranked, reason = rerank(pool[:20], state, generate)
+            ranked += pool[20:]
         elif any(r.get("candidate_source") == "catalog" for r in pool):
             ranked, reason = pool, "catalog_fallback"
         elif self.adaptive and route(state, generate is not None) == "simple_query":
@@ -124,9 +151,12 @@ class MusicEngine:
                          intent=state["status"], excluded_ids=state["excluded_ids"],
                          retrieval_ms=round((before-start)*1000, 2),
                          rerank_ms=round((end-before)*1000, 2))
+            if channels is not None:
+                trace.update(channels=channels, semantic_fallback=semantic_error)
         if trace is not None and scores is not None:
             trace["scores"] = scores
-        result["mode"] = "M7" if reason else ("M9" if scores is not None else "M8")
+        result["mode"] = ("TV3-hybrid" if self.hybrid and state["seed_ids"] and reason == "hybrid"
+                          else "M7" if reason else ("M9" if scores is not None else "M8"))
         result["fallback"] = reason
         quantity = state.get("quantity", 10)
         result["items"] = [self.explain(row, i, state) for i, row in enumerate(ranked[:quantity], 1)]

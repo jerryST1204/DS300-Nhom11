@@ -1,7 +1,4 @@
 """Session-only feedback and playlist generation using the recommendation engine."""
-from tv3.nlu import words
-
-
 class Profile:
     def __init__(self, engine):
         self.engine = engine
@@ -32,11 +29,10 @@ class Profile:
         ids = list(dict.fromkeys([*(self.engine.finder.canonical(x) for x in seeds), *sorted(self.liked)]))[:3]
         if not ids:
             raise ValueError("Hãy chọn ít nhất một bài mẫu.")
-        from tv3.catalog_retrieval import extend
         state = dict(status="ready", seed_ids=ids, excluded_ids=list(self.disliked | set(ids)),
                      hard_constraints={}, soft_preferences={}, similar_artists=[])
-        raw, _ = self.engine.retrieve(state)
-        rows = extend(raw, state, self.engine.finder, self.engine.model, max(count, 20))
+        state["quantity"] = count
+        _, rows = self.engine.retrieve(state)
         self.playlist = [r["track_id"] for r in rows[:count]]
         return rows[:count]
 

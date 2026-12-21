@@ -25,6 +25,7 @@ LOCK = RLock()
 SESSIONS = {}
 START = time.perf_counter()
 ENGINE = None
+HYBRID = None
 INIT_MS = None
 
 
@@ -34,6 +35,15 @@ def engine():
         ENGINE = MusicEngine(adaptive=True)
         INIT_MS = round((time.perf_counter()-START)*1000)
     return ENGINE
+
+
+def hybrid_engine():
+    global HYBRID
+    if HYBRID is None:
+        from copy import copy
+        HYBRID = copy(engine())
+        HYBRID.hybrid = True
+    return HYBRID
 
 
 def session(token):
@@ -200,7 +210,12 @@ def dispatch(body):
         query = body.get("query", "")
         trace = {}
         start = time.perf_counter()
-        reply = engine().reply(c, query, generate=ollama if body.get("llm") else None, trace=trace)
+        # Share the same catalog and conversation state across routing choices.
+        e = engine()
+        if body.get("hybrid"):
+            e = hybrid_engine()
+        reply = e.reply(c, query, generate=ollama if body.get("llm") else None,
+                        trace=trace, semantic=bool(body.get("semantic")))
         trace.update(raw_query=query, normalized_query=words(query), status=reply["status"],
                      hard_constraints=reply["hard_constraints"], soft_preferences=reply["soft_preferences"],
                      seed_ids=reply["seed_ids"], fallback=reply["fallback"], mode=reply["mode"],
