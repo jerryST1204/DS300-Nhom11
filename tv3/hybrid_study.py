@@ -81,7 +81,7 @@ def summarize(path):
         metrics["n"] = len(subset)
         metrics["coverage_tracks"] = len({x for r in subset for x in r["rankings"][name][:10]})
         metrics["minus_M7_ndcg10"] = paired([r["metrics"][name]["ndcg10"] for r in subset],
-                                            [r["metrics"]["M7"]["ndcg10"] for r in subset])
+                                            [r["metrics"]["M7"]["ndcg10"] for r in subset], seed=3010)
         metrics["fallbacks"] = sum(name in r["failures"] for r in subset)
         out[name] = metrics
     return out

@@ -9,9 +9,9 @@ from tv2.evaluator import ndcg_at_k, recall_at_k, hit_rate_at_k
 from tv3.relevance import ROOT, sample
 
 
-def paired(a, b):
+def paired(a, b, seed=3008):
     delta = np.asarray(a, float) - np.asarray(b, float)
-    rng = np.random.default_rng(3008)
+    rng = np.random.default_rng(seed)
     draws = rng.choice(delta, (10000, len(delta)), replace=True).mean(axis=1)
     return dict(mean=float(delta.mean()), ci95=np.percentile(draws, [2.5, 97.5]).tolist(),
                 wins=int((delta > 0).sum()), ties=int((delta == 0).sum()), losses=int((delta < 0).sum()))

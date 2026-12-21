@@ -1,0 +1,245 @@
+{
+  "split": "holdout",
+  "total": 30,
+  "passed": 28,
+  "families": {
+    "title": {
+      "total": 10,
+      "pass": 9
+    },
+    "conflict": {
+      "total": 10,
+      "pass": 10
+    },
+    "slang": {
+      "total": 10,
+      "pass": 9
+    }
+  },
+  "cases": [
+    {
+      "family": "title",
+      "query": "Bước Qua Nhau của Vũ.",
+      "expected": "T=Bước Qua Nhau",
+      "errors": {},
+      "ms": 4.099
+    },
+    {
+      "family": "title",
+      "query": "Bài hát Em Gái Mưa",
+      "expected": "T=Em Gái Mưa",
+      "errors": {},
+      "ms": 0.154
+    },
+    {
+      "family": "title",
+      "query": "Tìm bài Nỗi Buồn Gác Trọ",
+      "expected": "T=Nỗi Buồn Gác Trọ",
+      "errors": {},
+      "ms": 0.126
+    },
+    {
+      "family": "title",
+      "query": "Bài hát Đừng Làm Trái Tim Anh Đau của Sơn Tùng M-TP",
+      "expected": "T=Đừng Làm Trái Tim Anh Đau",
+      "errors": {
+        "X": {
+          "expected": null,
+          "actual": [
+            "Không xác minh được nghệ sĩ của bài mẫu."
+          ]
+        }
+      },
+      "ms": 0.433
+    },
+    {
+      "family": "title",
+      "query": "Bước Qua Nhau của Nobody Unknown",
+      "expected": "X=conflict",
+      "errors": {},
+      "ms": 0.172
+    },
+    {
+      "family": "title",
+      "query": "Bước Qua Nhau của Mỹ Tâm",
+      "expected": "X=conflict",
+      "errors": {},
+      "ms": 0.231
+    },
+    {
+      "family": "title",
+      "query": "Nhạc Việt của ca sĩ nữ",
+      "expected": "X=conflict",
+      "errors": {},
+      "ms": 0.297
+    },
+    {
+      "family": "title",
+      "query": "Nhạc Việt của ca sĩ nam",
+      "expected": "X=conflict",
+      "errors": {},
+      "ms": 0.225
+    },
+    {
+      "family": "title",
+      "query": "Bai hat Buoc Qua Nhau cua Vu",
+      "expected": "T=Bước Qua Nhau",
+      "errors": {},
+      "ms": 0.242
+    },
+    {
+      "family": "title",
+      "query": "Bài hát Nỗi Buồn Gác Trọ của Lệ Quyên",
+      "expected": "T=Nỗi Buồn Gác Trọ",
+      "errors": {},
+      "ms": 0.412
+    },
+    {
+      "family": "conflict",
+      "query": "Chỉ rock nhưng không rock",
+      "expected": "X=conflict",
+      "errors": {},
+      "ms": 0.409
+    },
+    {
+      "family": "conflict",
+      "query": "Sau 2019 trước 2016",
+      "expected": "X=conflict",
+      "errors": {},
+      "ms": 0.159
+    },
+    {
+      "family": "conflict",
+      "query": "Chỉ nhạc Việt nhưng không nhạc Việt",
+      "expected": "X=conflict",
+      "errors": {},
+      "ms": 0.219
+    },
+    {
+      "family": "conflict",
+      "query": "Chỉ jazz nhưng tránh jazz",
+      "expected": "X=conflict",
+      "errors": {},
+      "ms": 0.112
+    },
+    {
+      "family": "conflict",
+      "query": "Chỉ rap nhưng không rap",
+      "expected": "X=conflict",
+      "errors": {},
+      "ms": 0.096
+    },
+    {
+      "family": "conflict",
+      "query": "Chỉ tiếng Anh nhưng không tiếng Anh",
+      "expected": "X=conflict",
+      "errors": {},
+      "ms": 0.118
+    },
+    {
+      "family": "conflict",
+      "query": "Chỉ pop nhưng tránh pop",
+      "expected": "X=conflict",
+      "errors": {},
+      "ms": 0.088
+    },
+    {
+      "family": "conflict",
+      "query": "Từ 2021 đến 2010",
+      "expected": "X=conflict",
+      "errors": {},
+      "ms": 0.08
+    },
+    {
+      "family": "conflict",
+      "query": "Chỉ nghe Mỹ Tâm nhưng không nghe Mỹ Tâm",
+      "expected": "X=conflict",
+      "errors": {},
+      "ms": 0.163
+    },
+    {
+      "family": "conflict",
+      "query": "Chỉ nhạc Anh không nhạc Anh",
+      "expected": "X=conflict",
+      "errors": {},
+      "ms": 0.105
+    },
+    {
+      "family": "slang",
+      "query": "nhac viet de hoc bai",
+      "expected": "H.language=vi;S.context=study",
+      "errors": {},
+      "ms": 0.11
+    },
+    {
+      "family": "slang",
+      "query": "nhac rap viet sau 2020",
+      "expected": "H.genres=rap;H.year_min=2021",
+      "errors": {
+        "H.language": {
+          "expected": null,
+          "actual": [
+            "vi"
+          ]
+        }
+      },
+      "ms": 0.102
+    },
+    {
+      "family": "slang",
+      "query": "nhac buon luc troi mua",
+      "expected": "S.mood=sad;S.context=rain",
+      "errors": {},
+      "ms": 0.095
+    },
+    {
+      "family": "slang",
+      "query": "Nhạc chill để làm việc",
+      "expected": "S.mood=relaxing;S.context=work",
+      "errors": {},
+      "ms": 0.103
+    },
+    {
+      "family": "slang",
+      "query": "Nhạc gym tập gym",
+      "expected": "S.context=exercise",
+      "errors": {},
+      "ms": 0.075
+    },
+    {
+      "family": "slang",
+      "query": "Nhạc Vpop năm 2018",
+      "expected": "H.genres=vpop;H.year_min=2018;H.year_max=2018",
+      "errors": {},
+      "ms": 0.087
+    },
+    {
+      "family": "slang",
+      "query": "Nhạc hip hop tiếng Anh",
+      "expected": "H.genres=rap;H.language=en",
+      "errors": {},
+      "ms": 0.092
+    },
+    {
+      "family": "slang",
+      "query": "Lo fi để học bài",
+      "expected": "H.genres=lofi;S.context=study",
+      "errors": {},
+      "ms": 0.087
+    },
+    {
+      "family": "slang",
+      "query": "Nhạc RNB sau 2010",
+      "expected": "H.genres=rnb;H.year_min=2011",
+      "errors": {},
+      "ms": 0.079
+    },
+    {
+      "family": "slang",
+      "query": "Nhạc tru tinh trước 2000",
+      "expected": "H.genres=tru_tinh;H.year_max=1999",
+      "errors": {},
+      "ms": 0.107
+    }
+  ]
+}

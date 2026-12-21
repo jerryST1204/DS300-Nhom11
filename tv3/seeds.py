@@ -75,11 +75,22 @@ class SeedFinder:
             raise ValueError("Mã bài hát không thuộc V6.")
         return self.rows[self.lookup[code]]["track_id"]
 
+    def title_indices(self, title):
+        key = words(title)
+        if key in self.by_title:
+            return self.by_title[key]
+        # Some catalog entries prefix the artist to the title.
+        return [i for name, indices in self.by_title.items() if name.endswith(" " + key)
+                for i in indices]
+
     def parse(self, text):
         ctl = controls(text)
         q = self.nlu.parse(text)
         q["controls"] = ctl
         normalized = words(text)
+        if q["titles"] and "cua" in normalized.split():
+            artists = q["hard_constraints"].pop("artists", [])
+            q["seed_artists"] = artists
         # Language adjectives may follow a genre, e.g. "nhạc rap Việt".
         genre_language = re.search(r"\bnhac (?:rap|hip hop|rock|jazz|pop|indie|bolero|ballad|edm) (viet|anh)\b", normalized)
         if genre_language:
@@ -97,7 +108,7 @@ class SeedFinder:
                 artist = words(re.split(r"\b(?:chi|khong|uu tien|sau|truoc)\b", qualifier[1])[0])
                 options = self.nlu.artists.get(artist)
                 if not options or not any(artist in self.rows[i]["artists"]
-                        for title in q["titles"] for i in self.by_title.get(words(title), [])):
+                        for title in q["titles"] for i in self.title_indices(title)):
                     q["conflicts"].append("Không xác minh được nghệ sĩ của bài mẫu.")
         if ctl["error"]:
             q["conflicts"].append(ctl["error"])
@@ -143,16 +154,21 @@ class SeedFinder:
                 return {"status": "ready", "choices": [], "seed_ids": [code]}
             return {"status": "clarify", "choices": [], "seed_ids": []}
         hard, soft = q["hard_constraints"], q["soft_preferences"]
+        if q.get("seed_artists"):
+            hard = dict(hard, artists=q["seed_artists"])
         requested = set(map(words, q["titles"]))
         exact = requested.intersection(self.by_title)
         similar = set(map(words, q["similar_artists"]))
         moods = set(soft.get("mood", []))
         moods.update(EXPAND[x] for x in [*moods, *soft.get("context", [])] if x in EXPAND)
         moods.difference_update(soft.get("exclude_mood", []))
+        qualified = set()
         if requested:
+            qualified = {i for key in requested for i in self.title_indices(key)}
             names = exact or {s for key in requested if 5 <= len(key) <= 100
                               for s in get_close_matches(key, self.by_title, n=3, cutoff=.86)}
-            pool = (self.rows[i] for name in sorted(names) for i in self.by_title[name])
+            pool = (self.rows[i] for i in sorted(qualified or
+                    {i for name in names for i in self.by_title[name]}))
         elif hard or similar or moods or soft.get("genres") or soft.get("artists") or soft.get("language"):
             pool = self.rows
         else:
@@ -173,7 +189,7 @@ class SeedFinder:
             return True
 
         top = nlargest(3, (r for r in pool if eligible(r)), key=rank)
-        if exact and len(top) == 1:
+        if qualified and len(top) == 1:
             return {"status": "ready", "seed_ids": [top[0]["track_id"]], "choices": []}
         return {"status": "confirm" if top else "clarify", "seed_ids": [],
                 "choices": [{k: r[k] for k in ("track_id", "title", "artist")} for r in top]}

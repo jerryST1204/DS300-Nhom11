@@ -47,12 +47,13 @@ def hybrid_engine():
 
 
 def session(token):
-    if token not in SESSIONS:
-        if len(SESSIONS) >= 100:
-            SESSIONS.pop(next(iter(SESSIONS)))
-        e = engine()
-        SESSIONS[token] = (e.session(), Profile(e), [])
-    return SESSIONS[token]
+    with LOCK:
+        if token not in SESSIONS:
+            if len(SESSIONS) >= 100:
+                SESSIONS.pop(next(iter(SESSIONS)))
+            e = engine()
+            SESSIONS[token] = (e.session(), Profile(e), [], RLock())
+        return SESSIONS[token]
 
 
 def catalog_row(code):
@@ -73,11 +74,18 @@ def health():
                                            "--format=csv,noheader"], timeout=3, text=True).strip()
         except (OSError, subprocess.SubprocessError):
             pass
+    try:
+        import psutil
+        cpu_usage = psutil.cpu_percent(interval=None)
+        process_memory = psutil.Process().memory_info().rss
+    except ImportError:
+        cpu_usage = process_memory = None
     return dict(dataset="V6", catalog_size=len(engine().finder.rows), model_loaded=True,
                 init_ms=INIT_MS, ollama=bool(models), models=models, gpu=gpu,
                 cpu=os.environ.get("PROCESSOR_IDENTIFIER", "unknown"),
+                cpu_percent=cpu_usage, process_memory_bytes=process_memory,
                 memory_bytes=memory_bytes(), sessions=len(SESSIONS), semantic="BGE-M3 khi bật",
-                cache="RAM", default="M8 (có thể tắt LLM)")
+                cache="RAM", default="M7 / M6 khi đơn giản")
 
 
 def memory_bytes():
@@ -146,13 +154,14 @@ def compare(seeds, names, k):
     output = {}
     for name in names:
         start = time.perf_counter()
+        fallback = None
         if name in available:
             from threadpoolctl import threadpool_limits
             with threadpool_limits(limits=1, user_api="blas"):
                 raw = available[name](seeds)
                 rows = top_100(raw, seeds, e.model.catalog)
             rows = [{**r, **catalog_row(r["track_id"])} for r in rows[:k]]
-        elif name in ("m7", "m8", "m9"):
+        elif name in ("m7", "m8", "m9", "m10"):
             from tv3.scoring import MODELS
             state = dict(status="ready", seed_ids=seeds, excluded_ids=seeds, quantity=k,
                          hard_constraints={}, soft_preferences={}, similar_artists=[])
@@ -160,15 +169,25 @@ def compare(seeds, names, k):
             if name != "m7" and len(rows) <= 20 and all(r["rank"] is not None for r in rows):
                 from tv3.rerank import rerank
                 from tv3.scoring import score_pool, blend
-                if name == "m8":
-                    rows, _ = rerank(rows, state)
+                if name == "m10":
+                    from tv3.context_rerank import contextual_rerank
+                    rows, fallback = contextual_rerank(rows, state, [catalog_row(s) for s in seeds])
+                elif name == "m8":
+                    rows, fallback = rerank(rows, state)
                 else:
-                    scores, _ = score_pool(rows, state, [catalog_row(s) for s in seeds], MODELS[1])
+                    scores, fallback = score_pool(rows, state, [catalog_row(s) for s in seeds], MODELS[1])
                     rows = [rows[i] for i in blend([r["rank"] or 101 for r in rows], scores, .75)]
+            elif name != "m7":
+                fallback = "rerank_limit_or_catalog"
+            rows = rows[:k]
+        elif name == "hybrid":
+            state = dict(status="ready", seed_ids=seeds, excluded_ids=seeds, quantity=k,
+                         hard_constraints={}, soft_preferences={}, similar_artists=[])
+            rows, _, fallback = e.hybrid_retrieve(state, "", semantic=False)
             rows = rows[:k]
         else:
             raise ValueError("Model không hợp lệ.")
-        output[name] = dict(ms=round((time.perf_counter()-start)*1000, 1), rows=rows)
+        output[name] = dict(ms=round((time.perf_counter()-start)*1000, 1), rows=rows, fallback=fallback)
     return output
 
 
@@ -180,13 +199,22 @@ def evaluation():
         if p.exists():
             raw = json.loads(p.read_text(encoding="utf8"))
             data[rel] = {k: raw[k] for k in ("summary", "differences", "overall") if k in raw}
-    for rel in ("benchmark/dev_locked.json", "benchmark/validation_locked.json",
-                "benchmark/holdout_locked.json"):
+    for rel in ("benchmark/dev_post_v2.json", "benchmark/validation_post_v2.json",
+                "benchmark/holdout_post_v2.json", "evaluation/hybrid_holdout_v1_summary.json",
+                "evaluation/llm_new_dev_v1_summary.json", "evaluation/llm_new_validation_v1_summary.json",
+                "evaluation/llm_new_holdout_v1_summary.json", "evaluation/memory_v3.json"):
         p = folder / rel
         if p.exists():
             raw = json.loads(p.read_text(encoding="utf8"))
-            data[rel] = {k: raw[k] for k in ("split", "total", "passed", "families")}
-    for rel in ("regression/qa_v2.json",):
+            data[rel] = ({k: raw[k] for k in ("split", "total", "passed", "families")}
+                         if "split" in raw else ({k:v for k,v in raw.items() if k != "cases"}
+                                                 if "cases" in raw else raw))
+    import csv
+    with (folder / "bug_registry.csv").open(encoding="utf8", newline="") as f:
+        bugs = list(csv.DictReader(f))
+    data["Bug registry"] = dict(total=len(bugs), by_severity={
+        s:sum(b["severity"] == s for b in bugs) for s in ("P0", "P1", "P2", "P3")})
+    for rel in ("regression/qa_final2.json",):
         p = folder / rel
         if p.exists():
             raw = json.loads(p.read_text(encoding="utf8"))
@@ -200,7 +228,7 @@ def dispatch(body):
     token = body.get("session", "")
     if not isinstance(token, str) or len(token) != 32 or not token.isalnum():
         raise ValueError("Phiên không hợp lệ.")
-    c, profile, history = session(token)
+    c, profile, history, _ = session(token)
     action = body.get("action")
     if action == "health":
         return health()
@@ -300,7 +328,11 @@ class Handler(BaseHTTPRequestHandler):
             body = json.loads(self.rfile.read(size))
             if not isinstance(body, dict):
                 raise ValueError("JSON không hợp lệ.")
-            with LOCK:
+            token = body.get("session", "")
+            if not isinstance(token, str) or len(token) != 32 or not token.isalnum():
+                raise ValueError("Phiên không hợp lệ.")
+            # Serialize turns within a session while allowing other sessions to proceed.
+            with session(token)[3]:
                 result = dispatch(body)
             self.send(200, json.dumps(result, ensure_ascii=False, allow_nan=False).encode(), "application/json; charset=utf-8")
         except (ValueError, KeyError, TypeError, OSError, RuntimeError) as exc:

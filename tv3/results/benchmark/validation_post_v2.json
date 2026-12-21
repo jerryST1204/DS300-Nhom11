@@ -1,0 +1,379 @@
+{
+  "split": "validation",
+  "total": 50,
+  "passed": 50,
+  "families": {
+    "mixed": {
+      "total": 10,
+      "pass": 10
+    },
+    "version": {
+      "total": 10,
+      "pass": 10
+    },
+    "context2": {
+      "total": 10,
+      "pass": 10
+    },
+    "combo2": {
+      "total": 10,
+      "pass": 10
+    },
+    "operation": {
+      "total": 10,
+      "pass": 10
+    }
+  },
+  "cases": [
+    {
+      "family": "mixed",
+      "query": "Nhạc Việt rap sau 2020",
+      "expected": "H.language=vi;H.genres=rap;H.year_min=2021",
+      "errors": {},
+      "ms": 3.704
+    },
+    {
+      "family": "mixed",
+      "query": "Jazz tiếng Anh trước 2010",
+      "expected": "H.genres=jazz;H.language=en;H.year_max=2009",
+      "errors": {},
+      "ms": 0.242
+    },
+    {
+      "family": "mixed",
+      "query": "Chỉ bolero Việt từ 2000",
+      "expected": "H.genres=bolero;H.language=vi;H.year_min=2000",
+      "errors": {},
+      "ms": 0.224
+    },
+    {
+      "family": "mixed",
+      "query": "Nhạc rock vui",
+      "expected": "H.genres=rock;S.mood=happy",
+      "errors": {},
+      "ms": 0.135
+    },
+    {
+      "family": "mixed",
+      "query": "Nhạc indie để học bài",
+      "expected": "H.genres=indie;S.context=study",
+      "errors": {},
+      "ms": 0.293
+    },
+    {
+      "family": "mixed",
+      "query": "Nhạc pop không rap",
+      "expected": "H.genres=pop;H.exclude_genres=rap",
+      "errors": {},
+      "ms": 0.439
+    },
+    {
+      "family": "mixed",
+      "query": "Nhạc Việt nhẹ nhàng để học bài",
+      "expected": "H.language=vi;S.mood=gentle;S.context=study",
+      "errors": {},
+      "ms": 0.416
+    },
+    {
+      "family": "mixed",
+      "query": "EDM cho buổi tiệc",
+      "expected": "H.genres=edm;S.context=party",
+      "errors": {},
+      "ms": 0.166
+    },
+    {
+      "family": "mixed",
+      "query": "Ballad sau 2019 không rock",
+      "expected": "H.genres=ballad;H.year_min=2020;H.exclude_genres=rock",
+      "errors": {},
+      "ms": 0.341
+    },
+    {
+      "family": "mixed",
+      "query": "Nhạc tiếng Anh buồn trước 2000",
+      "expected": "H.language=en;S.mood=sad;H.year_max=1999",
+      "errors": {},
+      "ms": 0.305
+    },
+    {
+      "family": "version",
+      "query": "Nhạc Việt không remix",
+      "expected": "H.language=vi;H.exclude_versions=remix",
+      "errors": {},
+      "ms": 0.212
+    },
+    {
+      "family": "version",
+      "query": "Nhạc Anh không cover",
+      "expected": "H.language=en;H.exclude_versions=cover",
+      "errors": {},
+      "ms": 0.21
+    },
+    {
+      "family": "version",
+      "query": "Nhạc pop tránh live",
+      "expected": "H.genres=pop;H.exclude_versions=live",
+      "errors": {},
+      "ms": 0.201
+    },
+    {
+      "family": "version",
+      "query": "Nhạc indie không acoustic",
+      "expected": "H.genres=indie;H.exclude_versions=acoustic",
+      "errors": {},
+      "ms": 0.231
+    },
+    {
+      "family": "version",
+      "query": "Nhạc Việt không có lời",
+      "expected": "H.language=vi;H.genres=instrumental",
+      "errors": {},
+      "ms": 0.25
+    },
+    {
+      "family": "version",
+      "query": "Nhạc không lời để học bài",
+      "expected": "H.genres=instrumental;S.context=study",
+      "errors": {},
+      "ms": 0.291
+    },
+    {
+      "family": "version",
+      "query": "Chỉ 3 bài nhạc Việt",
+      "expected": "H.language=vi;Q=3",
+      "errors": {},
+      "ms": 0.53
+    },
+    {
+      "family": "version",
+      "query": "Cho 5 bài jazz",
+      "expected": "H.genres=jazz;Q=5",
+      "errors": {},
+      "ms": 0.2
+    },
+    {
+      "family": "version",
+      "query": "Gợi ý 20 bài nhạc rap",
+      "expected": "H.genres=rap;Q=20",
+      "errors": {},
+      "ms": 0.239
+    },
+    {
+      "family": "version",
+      "query": "Chỉ 1 bài bolero",
+      "expected": "H.genres=bolero;Q=1",
+      "errors": {},
+      "ms": 0.193
+    },
+    {
+      "family": "context2",
+      "query": "Nhạc nghe lúc đi ngủ",
+      "expected": "S.context=sleep",
+      "errors": {},
+      "ms": 0.213
+    },
+    {
+      "family": "context2",
+      "query": "Nhạc nghe đêm khuya",
+      "expected": "S.context=night",
+      "errors": {},
+      "ms": 0.23
+    },
+    {
+      "family": "context2",
+      "query": "Nhạc cho đám cưới",
+      "expected": "S.context=wedding",
+      "errors": {},
+      "ms": 0.168
+    },
+    {
+      "family": "context2",
+      "query": "Nhạc để chạy bộ buổi sáng",
+      "expected": "S.context=exercise",
+      "errors": {},
+      "ms": 0.179
+    },
+    {
+      "family": "context2",
+      "query": "Nhạc nhẹ nhàng lúc trời mưa",
+      "expected": "S.mood=gentle;S.context=rain",
+      "errors": {},
+      "ms": 0.23
+    },
+    {
+      "family": "context2",
+      "query": "Nhạc sôi động để tổ chức tiệc",
+      "expected": "S.mood=energetic;S.context=party",
+      "errors": {},
+      "ms": 0.256
+    },
+    {
+      "family": "context2",
+      "query": "Nhạc cho buổi tiệc tiếng Việt",
+      "expected": "S.context=party;H.language=vi",
+      "errors": {},
+      "ms": 0.349
+    },
+    {
+      "family": "context2",
+      "query": "Nhạc nghe lúc lái xe",
+      "expected": "S.context=drive",
+      "errors": {},
+      "ms": 0.219
+    },
+    {
+      "family": "context2",
+      "query": "Nhạc thư giãn để ngủ",
+      "expected": "S.mood=relaxing;S.context=sleep",
+      "errors": {},
+      "ms": 0.242
+    },
+    {
+      "family": "context2",
+      "query": "Nhạc để làm việc sau 2010",
+      "expected": "S.context=work;H.year_min=2011",
+      "errors": {},
+      "ms": 0.261
+    },
+    {
+      "family": "combo2",
+      "query": "Ưu tiên jazz và nhạc Việt",
+      "expected": "S.genres=jazz;H.language=vi",
+      "errors": {},
+      "ms": 0.461
+    },
+    {
+      "family": "combo2",
+      "query": "Ưu tiên bài trước 2015",
+      "expected": "S.year_max=2014",
+      "errors": {},
+      "ms": 0.241
+    },
+    {
+      "family": "combo2",
+      "query": "Ưu tiên nghệ sĩ Mỹ Tâm",
+      "expected": "S.artists=Mỹ Tâm",
+      "errors": {},
+      "ms": 0.537
+    },
+    {
+      "family": "combo2",
+      "query": "Nhạc của Đen Vâu không rap",
+      "expected": "H.artists=Đen Vâu;H.exclude_genres=rap",
+      "errors": {},
+      "ms": 0.477
+    },
+    {
+      "family": "combo2",
+      "query": "Chỉ nghe pop từ 2010 đến 2020",
+      "expected": "H.genres=pop;H.year_min=2010;H.year_max=2020",
+      "errors": {},
+      "ms": 0.271
+    },
+    {
+      "family": "combo2",
+      "query": "Nhạc Anh tránh bolero",
+      "expected": "H.language=en;H.exclude_genres=bolero",
+      "errors": {},
+      "ms": 0.223
+    },
+    {
+      "family": "combo2",
+      "query": "Nhạc Việt không nghe jazz và rock",
+      "expected": "H.language=vi;H.exclude_genres=jazz,rock",
+      "errors": {},
+      "ms": 0.252
+    },
+    {
+      "family": "combo2",
+      "query": "Nhạc buồn trước 2010",
+      "expected": "S.mood=sad;H.year_max=2009",
+      "errors": {},
+      "ms": 0.143
+    },
+    {
+      "family": "combo2",
+      "query": "Nhạc indie vui sau 2018",
+      "expected": "H.genres=indie;S.mood=happy;H.year_min=2019",
+      "errors": {},
+      "ms": 0.166
+    },
+    {
+      "family": "combo2",
+      "query": "Nhạc của Lệ Quyên trước 2020",
+      "expected": "H.artists=Lệ Quyên;H.year_max=2019",
+      "errors": {},
+      "ms": 0.348
+    },
+    {
+      "family": "operation",
+      "query": "Gợi ý 0 bài nhạc Việt",
+      "expected": "X=conflict",
+      "errors": {},
+      "ms": 0.275
+    },
+    {
+      "family": "operation",
+      "query": "Cho 101 bài jazz",
+      "expected": "X=conflict",
+      "errors": {},
+      "ms": 0.176
+    },
+    {
+      "family": "operation",
+      "query": "Chỉ 100 bài nhạc Việt",
+      "expected": "H.language=vi;Q=100",
+      "errors": {},
+      "ms": 0.222
+    },
+    {
+      "family": "operation",
+      "query": "Chỉ 15 bài bolero",
+      "expected": "H.genres=bolero;Q=15",
+      "errors": {},
+      "ms": 0.185
+    },
+    {
+      "family": "operation",
+      "query": "Nhạc tiếng Việt tránh cover",
+      "expected": "H.language=vi;H.exclude_versions=cover",
+      "errors": {},
+      "ms": 0.233
+    },
+    {
+      "family": "operation",
+      "query": "Nhạc jazz không live",
+      "expected": "H.genres=jazz;H.exclude_versions=live",
+      "errors": {},
+      "ms": 0.193
+    },
+    {
+      "family": "operation",
+      "query": "Nhạc không lời cho buổi tiệc",
+      "expected": "H.genres=instrumental;S.context=party",
+      "errors": {},
+      "ms": 0.29
+    },
+    {
+      "family": "operation",
+      "query": "Nhạc acoustic để học bài",
+      "expected": "H.genres=acoustic;S.context=study",
+      "errors": {},
+      "ms": 0.232
+    },
+    {
+      "family": "operation",
+      "query": "Nhạc trước 1990",
+      "expected": "H.year_max=1989",
+      "errors": {},
+      "ms": 0.152
+    },
+    {
+      "family": "operation",
+      "query": "Ưu tiên nhạc sau 2021",
+      "expected": "S.year_min=2022",
+      "errors": {},
+      "ms": 0.228
+    }
+  ]
+}

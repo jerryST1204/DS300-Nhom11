@@ -34,6 +34,8 @@ class Conversation:
         self.similar, self.seeds, self.pending, self.last = [], [], [], []
         self.seen, self.liked, self.blocked = set(), set(), set()
         self.quantity = 10
+        self.history = []
+        self.category = False
 
     def output(self, status, message=""):
         return deepcopy(dict(status=status, message=message, seed_ids=self.seeds,
@@ -52,6 +54,21 @@ class Conversation:
         self.seen.update(ids)
 
     def turn(self, text):
+        key = words(text) if isinstance(text, str) else ""
+        if re.fullmatch(r"(?:hoan tac|quay lai|undo)(?: mot buoc)?", key):
+            if not self.history:
+                return self.output("clarify", "Chưa có thao tác để hoàn tác.")
+            snapshot = self.history.pop()
+            self.__dict__.update(snapshot)
+            return self.output("feedback", "Đã hoàn tác lượt trước.")
+        snapshot = {k: deepcopy(v) for k, v in self.__dict__.items() if k not in ("finder", "history")}
+        result = self._turn(text)
+        if result["status"] not in ("clarify", "confirm", "reset"):
+            self.history.append(snapshot)
+            self.history = self.history[-20:]
+        return result
+
+    def _turn(self, text):
         q = self.finder.parse(text)
         key = words(text)
         ctl = q.get("controls", {})
@@ -97,7 +114,7 @@ class Conversation:
         replace = bool(re.search(r"\b(doi sang|thay bang|chuyen sang)\b", key))
         # The artist qualifying a title identifies the seed, not every future recommendation.
         filters = q["hard_constraints"].copy()
-        artist = filters.pop("artists", None) if q["titles"] else None
+        artist = q.get("seed_artists") or (filters.pop("artists", None) if q["titles"] else None)
         previous = deepcopy(self.hard)
         if ctl.get("allow"):
             for k, values in filters.items():
@@ -119,7 +136,7 @@ class Conversation:
                     for k in ("artists", "genres", "language"))):
             return self.output("clarify", "Yêu cầu mới xung đột với điều kiện đang giữ.")
         explicit = q.get("seed_id") or q["titles"]
-        if not explicit and q["intent"] == "clarify" and not (self.seeds and ctl.get("quantity")):
+        if not explicit and q["intent"] == "clarify" and not ((self.seeds or self.category) and ctl.get("quantity")):
             return self.output("clarify", "Bạn có thể nói rõ tên bài hoặc nghệ sĩ không?")
         if (not explicit and not self.seeds and not hard and not similar
                 and set(soft) == {"mood"} and not re.search(r"\b(nhac|nghe|bai|goi y)\b", key)):
@@ -134,13 +151,15 @@ class Conversation:
             if ctl.get("quantity") is not None:
                 self.quantity = ctl["quantity"]
             return self.output("ready")
-        if explicit or not self.seeds or q["similar_artists"]:
+        if explicit or (not self.seeds and not self.category) or q["similar_artists"]:
             query = dict(q, hard_constraints=({"artists": artist} if artist else {}) if explicit else hard,
                          soft_preferences=soft, similar_artists=similar)
             result = self.finder.find(query, self.blocked if explicit else self.blocked | self.seen)
             if result["status"] == "clarify":
                 return self.output("clarify", "Bạn hãy chọn bài mẫu khác hoặc bổ sung thông tin.")
             self.seeds, self.pending = result["seed_ids"], result["choices"]
+        if explicit or q["similar_artists"]:
+            self.category = False
         if ctl.get("quantity") is not None:
             self.quantity = ctl["quantity"]
         self.hard, self.soft, self.similar = hard, soft, similar

@@ -95,7 +95,7 @@ class MusicNLU:
             return " titleplaceholder "
 
         text = re.sub(r'["“]([^"”]+)["”]', title, text)
-        raw = re.sub(r"artisttoken\d+", "", fold(re.sub(r"\b(?:đúng|dùng|đứng)\b", " ", text, flags=re.I)))
+        raw = fold(text)
         normalized = words(text)
         intent = next((k for k, v in INTENTS.items() if re.search(r"\b(?:" + v + r")\b", normalized)), None)
         if intent == "reset" and not re.fullmatch(r"(?:hay |vui long )?(?:dat lai|lam lai tu dau|xoa lich su)(?: di| nhe| nha)?", normalized):
@@ -104,6 +104,11 @@ class MusicNLU:
         first = re.split(r"[,;!?]", raw, maxsplit=1)[0]
         part = re.sub(r"^(?:(?:toi )?muon nghe |cho toi nghe |nghe )?(?:bai hat |bai |ca khuc )?", "", first)
         candidate = words(part.split(" cua ")[0])
+        if not out["titles"] and re.match(r"^(?:tim|cho toi tim) (?:bai hat|bai|ca khuc) ", first):
+            literal = re.sub(r"^(?:tim|cho toi tim) (?:bai hat|bai|ca khuc) ", "", first).split(" cua ")[0]
+            if words(literal) in self.titles:
+                out["titles"] = sorted(self.titles[words(literal)])
+                raw = raw.replace(literal, " titleplaceholder ", 1)
         if " cua " in first and re.match(r"^(?:bai hat|bai|ca khuc) ", first) and candidate and not out["titles"]:
             literal = re.split(r"\s+của\s+|\s+cua\s+", text, flags=re.I)[0]
             literal = re.sub(r"^(?:bài hát|bai hat|bài|bai|ca khúc|ca khuc) ", "", literal, flags=re.I)

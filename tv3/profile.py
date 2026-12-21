@@ -26,15 +26,38 @@ class Profile:
     def generate(self, seeds=(), count=10):
         if type(count) is not int or not 1 <= count <= 100:
             raise ValueError("Số bài phải từ 1 đến 100.")
-        ids = list(dict.fromkeys([*(self.engine.finder.canonical(x) for x in seeds), *sorted(self.liked)]))[:3]
-        if not ids:
-            raise ValueError("Hãy chọn ít nhất một bài mẫu.")
+        recent = [e["track_id"] for e in reversed(self.events)
+                  if e["kind"] == "like" and e["track_id"] in self.liked]
+        ids = list(dict.fromkeys([*(self.engine.finder.canonical(x) for x in seeds), *recent]))[:3]
         state = dict(status="ready", seed_ids=ids, excluded_ids=list(self.disliked | set(ids)),
-                     hard_constraints={}, soft_preferences={}, similar_artists=[])
-        state["quantity"] = count
+                     hard_constraints={}, soft_preferences={}, similar_artists=[], quantity=count)
         _, rows = self.engine.retrieve(state)
+        rows = self.personalize(rows)
         self.playlist = [r["track_id"] for r in rows[:count]]
         return rows[:count]
+
+    def personalize(self, rows):
+        """Use observed session feedback as weak evidence for genre and artist affinity."""
+        finder = self.engine.finder
+        def data(code):
+            return finder.rows[finder.lookup[code]]
+        positive = [data(x) for x in self.liked]
+        negative = [data(x) for x in self.disliked]
+        if not positive and not negative:
+            return rows
+        def similarity(a, b):
+            parts = []
+            for key in ("artists", "genres", "language"):
+                if a[key] and b[key]:
+                    parts.append(len(a[key] & b[key]) / len(a[key] | b[key]))
+            return sum(parts)/len(parts) if parts else 0
+        def affinity(row):
+            item = data(row["track_id"])
+            pos = max((similarity(item, p) for p in positive), default=0)
+            neg = max((similarity(item, n) for n in negative), default=0)
+            return pos - neg
+        # Stable ties retain the retrieval order.
+        return sorted(rows, key=affinity, reverse=True)
 
     def edit(self, code, add):
         code = self.engine.finder.canonical(code)
@@ -45,11 +68,13 @@ class Profile:
         return self.playlist
 
     def next(self, code):
+        code = self.engine.finder.canonical(code)
         self.event(code, "play")
         state = dict(status="ready", seed_ids=[code],
                      excluded_ids=list(self.disliked | self.played | {code}),
                      hard_constraints={}, soft_preferences={}, similar_artists=[])
         _, rows = self.engine.retrieve(state)
+        rows = self.personalize(rows)
         self.played.update(r["track_id"] for r in rows[:1])
         return rows[:1]
 

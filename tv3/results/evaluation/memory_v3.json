@@ -1,0 +1,513 @@
+{
+  "scope": "Hand-labelled synthetic dialogue constraints; no listener relevance labels",
+  "n": 20,
+  "memory_pass": 20,
+  "no_memory_pass": 8,
+  "cases": [
+    {
+      "turns": [
+        "Chỉ tiếng Việt",
+        "Không nghe rap"
+      ],
+      "expected": {
+        "language": "vi",
+        "exclude_genre": "rap"
+      },
+      "catalog_matches": 28016,
+      "memory": {
+        "count": 10,
+        "satisfied": 10,
+        "status": "ready",
+        "pass_": true,
+        "ms": 729.91
+      },
+      "no_memory": {
+        "count": 10,
+        "satisfied": 10,
+        "status": "ready",
+        "pass_": true,
+        "ms": 851.0
+      }
+    },
+    {
+      "turns": [
+        "Chỉ tiếng Anh",
+        "Không nghe jazz"
+      ],
+      "expected": {
+        "language": "en",
+        "exclude_genre": "jazz"
+      },
+      "catalog_matches": 617,
+      "memory": {
+        "count": 10,
+        "satisfied": 10,
+        "status": "ready",
+        "pass_": true,
+        "ms": 167.11
+      },
+      "no_memory": {
+        "count": 10,
+        "satisfied": 0,
+        "status": "ready",
+        "pass_": false,
+        "ms": 494.3
+      }
+    },
+    {
+      "turns": [
+        "Nhạc Việt sau 2015",
+        "Tránh rock"
+      ],
+      "expected": {
+        "language": "vi",
+        "year_min": 2016,
+        "exclude_genre": "rock"
+      },
+      "catalog_matches": 21180,
+      "memory": {
+        "count": 10,
+        "satisfied": 10,
+        "status": "ready",
+        "pass_": true,
+        "ms": 724.6
+      },
+      "no_memory": {
+        "count": 10,
+        "satisfied": 10,
+        "status": "ready",
+        "pass_": true,
+        "ms": 836.5
+      }
+    },
+    {
+      "turns": [
+        "Nhạc Anh trước 2010",
+        "Không bolero"
+      ],
+      "expected": {
+        "language": "en",
+        "year_max": 2009,
+        "exclude_genre": "bolero"
+      },
+      "catalog_matches": 0,
+      "memory": {
+        "count": 0,
+        "satisfied": 0,
+        "status": "shortfall",
+        "pass_": true,
+        "ms": 175.46
+      },
+      "no_memory": {
+        "count": 10,
+        "satisfied": 0,
+        "status": "ready",
+        "pass_": false,
+        "ms": 583.11
+      }
+    },
+    {
+      "turns": [
+        "Chỉ tiếng Việt",
+        "Thêm cả tiếng Anh"
+      ],
+      "expected": {
+        "languages": [
+          "vi",
+          "en"
+        ]
+      },
+      "catalog_matches": 30633,
+      "memory": {
+        "count": 10,
+        "satisfied": 10,
+        "status": "ready",
+        "pass_": true,
+        "ms": 721.75
+      },
+      "no_memory": {
+        "count": 10,
+        "satisfied": 10,
+        "status": "ready",
+        "pass_": true,
+        "ms": 627.41
+      }
+    },
+    {
+      "turns": [
+        "Chỉ tiếng Việt",
+        "Đổi sang tiếng Anh"
+      ],
+      "expected": {
+        "language": "en"
+      },
+      "catalog_matches": 617,
+      "memory": {
+        "count": 10,
+        "satisfied": 10,
+        "status": "ready",
+        "pass_": true,
+        "ms": 432.64
+      },
+      "no_memory": {
+        "count": 10,
+        "satisfied": 10,
+        "status": "ready",
+        "pass_": true,
+        "ms": 626.56
+      }
+    },
+    {
+      "turns": [
+        "Nhạc rap sau 2020",
+        "Không nghe Đen Vâu"
+      ],
+      "expected": {
+        "genre": "rap",
+        "year_min": 2021,
+        "exclude_artist": "đen vâu"
+      },
+      "catalog_matches": 1656,
+      "memory": {
+        "count": 10,
+        "satisfied": 10,
+        "status": "ready",
+        "pass_": true,
+        "ms": 277.26
+      },
+      "no_memory": {
+        "count": 10,
+        "satisfied": 0,
+        "status": "ready",
+        "pass_": false,
+        "ms": 1901.84
+      }
+    },
+    {
+      "turns": [
+        "Nhạc jazz trước 2000",
+        "Nhẹ nhàng hơn"
+      ],
+      "expected": {
+        "genre": "jazz",
+        "year_max": 1999
+      },
+      "catalog_matches": 0,
+      "memory": {
+        "count": 0,
+        "satisfied": 0,
+        "status": "shortfall",
+        "pass_": true,
+        "ms": 260.24
+      },
+      "no_memory": {
+        "count": 10,
+        "satisfied": 0,
+        "status": "ready",
+        "pass_": false,
+        "ms": 476.21
+      }
+    },
+    {
+      "turns": [
+        "Nhạc Việt không rap",
+        "Giờ nghe rap cũng được"
+      ],
+      "expected": {
+        "language": "vi",
+        "allowed_genre": "rap"
+      },
+      "catalog_matches": 30016,
+      "memory": {
+        "count": 10,
+        "satisfied": 10,
+        "status": "ready",
+        "pass_": true,
+        "ms": 675.54
+      },
+      "no_memory": {
+        "count": 10,
+        "satisfied": 10,
+        "status": "ready",
+        "pass_": true,
+        "ms": 937.49
+      }
+    },
+    {
+      "turns": [
+        "Nhạc Anh không rock",
+        "Đổi sang nhạc Việt"
+      ],
+      "expected": {
+        "language": "vi",
+        "exclude_genre": "rock"
+      },
+      "catalog_matches": 29608,
+      "memory": {
+        "count": 10,
+        "satisfied": 10,
+        "status": "ready",
+        "pass_": true,
+        "ms": 400.45
+      },
+      "no_memory": {
+        "count": 10,
+        "satisfied": 10,
+        "status": "ready",
+        "pass_": true,
+        "ms": 633.88
+      }
+    },
+    {
+      "turns": [
+        "Nhạc Việt trước 2000",
+        "Không nghe jazz"
+      ],
+      "expected": {
+        "language": "vi",
+        "year_max": 1999,
+        "exclude_genre": "jazz"
+      },
+      "catalog_matches": 0,
+      "memory": {
+        "count": 0,
+        "satisfied": 0,
+        "status": "shortfall",
+        "pass_": true,
+        "ms": 405.94
+      },
+      "no_memory": {
+        "count": 10,
+        "satisfied": 0,
+        "status": "ready",
+        "pass_": false,
+        "ms": 646.76
+      }
+    },
+    {
+      "turns": [
+        "Nhạc của Mỹ Tâm",
+        "Chỉ 3 bài"
+      ],
+      "expected": {
+        "artist": "mỹ tâm",
+        "count": 3
+      },
+      "catalog_matches": 36,
+      "memory": {
+        "count": 3,
+        "satisfied": 3,
+        "status": "ready",
+        "pass_": true,
+        "ms": 943.41
+      },
+      "no_memory": {
+        "count": 0,
+        "satisfied": 0,
+        "status": "clarify",
+        "pass_": false,
+        "ms": 616.19
+      }
+    },
+    {
+      "turns": [
+        "Nhạc của Đen Vâu",
+        "Sau 2015"
+      ],
+      "expected": {
+        "artist": "đen vâu",
+        "year_min": 2016
+      },
+      "catalog_matches": 0,
+      "memory": {
+        "count": 0,
+        "satisfied": 0,
+        "status": "shortfall",
+        "pass_": true,
+        "ms": 828.06
+      },
+      "no_memory": {
+        "count": 10,
+        "satisfied": 0,
+        "status": "ready",
+        "pass_": false,
+        "ms": 1030.86
+      }
+    },
+    {
+      "turns": [
+        "Nhạc bolero",
+        "Trước 2010"
+      ],
+      "expected": {
+        "genre": "bolero",
+        "year_max": 2009
+      },
+      "catalog_matches": 0,
+      "memory": {
+        "count": 0,
+        "satisfied": 0,
+        "status": "shortfall",
+        "pass_": true,
+        "ms": 201.23
+      },
+      "no_memory": {
+        "count": 0,
+        "satisfied": 0,
+        "status": "shortfall",
+        "pass_": true,
+        "ms": 352.64
+      }
+    },
+    {
+      "turns": [
+        "Nhạc indie",
+        "Không nghe pop"
+      ],
+      "expected": {
+        "genre": "indie",
+        "exclude_genre": "pop"
+      },
+      "catalog_matches": 0,
+      "memory": {
+        "count": 0,
+        "satisfied": 0,
+        "status": "shortfall",
+        "pass_": true,
+        "ms": 270.93
+      },
+      "no_memory": {
+        "count": 10,
+        "satisfied": 0,
+        "status": "ready",
+        "pass_": false,
+        "ms": 442.6
+      }
+    },
+    {
+      "turns": [
+        "Nhạc Việt",
+        "Chỉ 5 bài"
+      ],
+      "expected": {
+        "language": "vi",
+        "count": 5
+      },
+      "catalog_matches": 30016,
+      "memory": {
+        "count": 5,
+        "satisfied": 5,
+        "status": "ready",
+        "pass_": true,
+        "ms": 752.71
+      },
+      "no_memory": {
+        "count": 0,
+        "satisfied": 0,
+        "status": "clarify",
+        "pass_": false,
+        "ms": 547.88
+      }
+    },
+    {
+      "turns": [
+        "Nhạc Anh",
+        "Chỉ 1 bài"
+      ],
+      "expected": {
+        "language": "en",
+        "count": 1
+      },
+      "catalog_matches": 617,
+      "memory": {
+        "count": 1,
+        "satisfied": 1,
+        "status": "ready",
+        "pass_": true,
+        "ms": 182.66
+      },
+      "no_memory": {
+        "count": 0,
+        "satisfied": 0,
+        "status": "clarify",
+        "pass_": false,
+        "ms": 125.24
+      }
+    },
+    {
+      "turns": [
+        "Nhạc rock từ 2010",
+        "Không nghe rap"
+      ],
+      "expected": {
+        "genre": "rock",
+        "year_min": 2010,
+        "exclude_genre": "rap"
+      },
+      "catalog_matches": 379,
+      "memory": {
+        "count": 10,
+        "satisfied": 10,
+        "status": "ready",
+        "pass_": true,
+        "ms": 228.36
+      },
+      "no_memory": {
+        "count": 10,
+        "satisfied": 0,
+        "status": "ready",
+        "pass_": false,
+        "ms": 615.33
+      }
+    },
+    {
+      "turns": [
+        "Nhạc Việt",
+        "Không nghe Mỹ Tâm"
+      ],
+      "expected": {
+        "language": "vi",
+        "exclude_artist": "mỹ tâm"
+      },
+      "catalog_matches": 29980,
+      "memory": {
+        "count": 10,
+        "satisfied": 10,
+        "status": "ready",
+        "pass_": true,
+        "ms": 1246.69
+      },
+      "no_memory": {
+        "count": 10,
+        "satisfied": 10,
+        "status": "ready",
+        "pass_": true,
+        "ms": 1667.76
+      }
+    },
+    {
+      "turns": [
+        "Nhạc jazz",
+        "Ưu tiên sau 2010"
+      ],
+      "expected": {
+        "genre": "jazz"
+      },
+      "catalog_matches": 0,
+      "memory": {
+        "count": 0,
+        "satisfied": 0,
+        "status": "shortfall",
+        "pass_": true,
+        "ms": 206.1
+      },
+      "no_memory": {
+        "count": 10,
+        "satisfied": 0,
+        "status": "ready",
+        "pass_": false,
+        "ms": 421.39
+      }
+    }
+  ]
+}
