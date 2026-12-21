@@ -4,7 +4,7 @@
 
 Nhánh `codex/tv3-model`, giữ nguyên V6 và TV2. Các kiểm thử chạy trên Python 3.14 tại máy Windows. Xem `phase_timing_v2.csv` cho thời gian và `bug_registry.csv` cho lỗi đã ghi nhận.
 
-- Bộ kiểm thử Python đạt 50/50 trước sửa hai alias ngôn ngữ cuối. Chạy lại toàn bộ trước khi chốt.
+- Hai vòng kiểm thử Python cuối đều đạt 50/50. Xem final_metrics.json.
 - Benchmark NLU có 150 truy vấn gán nhãn thủ công theo nhóm. Bản khóa dev đạt 70/70, validation 47/50, holdout 25/30. Nhãn holdout được giữ nguyên. Đây là bài kiểm tra phân tích câu, chưa đo mức độ người nghe thích kết quả.
 - QA đối kháng ban đầu 76/103 với bộ chấm chặt. Sau sửa bộ chấm theo nhãn từng điều kiện và sửa mã, bản cuối đạt 103/103, 50/50 phiên và 10 phiên độc lập. Xem `regression/qa_final2.json`.
 - Web mở bằng Edge, chat hiển thị 10 thẻ, cả 7 tab mở được và không có lỗi JavaScript. Các API search, compare, playlist, next, health và evaluation đã được gọi thực tế.
