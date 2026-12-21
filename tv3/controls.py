@@ -5,8 +5,8 @@ from tv3.nlu import fold, words
 
 def controls(text):
     raw = fold(text)
-    result = dict(quantity=None, blocked_titles=[], versions=[], allow=[], add=[], remove=[], error=None)
-    count = re.search(r"\b(?:chi|lay|goi y|them|tao(?: playlist)?)\s+(\d+)\s*(?:bai|ca khuc)\b", raw)
+    result = dict(quantity=None, blocked_titles=[], versions=[], allow=False, add=False, remove=False, error=None)
+    count = re.search(r"\b(?:chi|lay|cho|goi y|them|tao(?: playlist)?)\s+(\d+)\s*(?:bai|ca khuc)\b", raw)
     if count:
         n = int(count[1])
         if not 1 <= n <= 100:
@@ -21,7 +21,7 @@ def controls(text):
     neg = re.search(r"(?:dung (?:goi y|phat)|khong (?:goi y|phat)) (?:bai(?: hat)? )?[\u0022“]?(.+?)[\u0022”]?$", raw)
     if neg and re.search(r"\bbai(?: hat)?\b", neg[0]):
         result["blocked_titles"].append(neg[1].strip(' "“”'))
-    if re.search(r"\b(?:them ca|them nua|ca ca)\b", raw):
+    if re.search(r"\b(?:them ca|them nua|ca ca|ca .+ cung)\b", raw):
         result["add"] = True
     if re.search(r"\b(?:cung duoc|cho phep|duoc tro lai)\b", raw):
         result["allow"] = True

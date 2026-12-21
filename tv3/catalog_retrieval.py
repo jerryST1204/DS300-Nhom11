@@ -54,3 +54,19 @@ def extend(raw, state, finder, model, limit=100):
         rows.sort(key=lambda r: -(0.65 * r["preference_score"] +
                     0.35 * (1 / (1 + (r["rank"] or 101)))))
     return rows[:limit]
+
+
+def cold_start(state, finder, model, limit=20):
+    """Rank verifiable catalog items using train support and supplied preferences."""
+    excluded = set(state["excluded_ids"]) | set(state["seed_ids"])
+    def eligible():
+        for data in finder.rows:
+            if data["track_id"] in excluded or not matches(data, state["hard_constraints"]):
+                continue
+            score, evidence = preference(data, state)
+            yield (score, data["support"], data["track_id"], evidence)
+    return [{**model.metadata(code), "rank": None, "score": None,
+             "reason": "Chọn theo điều kiện và mức xuất hiện trong playlist Train.",
+             "evidence": {}, "candidate_source": "catalog", "preference_score": score,
+             "preference_evidence": evidence}
+            for score, _, code, evidence in nlargest(limit, eligible(), key=lambda x: (x[0], x[1], x[2]))]

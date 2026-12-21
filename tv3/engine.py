@@ -6,7 +6,7 @@ from threadpoolctl import threadpool_limits
 from tv2.recommender import MusicRecommender
 from tv3.conversation import Conversation
 from tv3.seeds import SeedFinder, matches
-from tv3.catalog_retrieval import extend
+from tv3.catalog_retrieval import extend, cold_start
 
 
 def shortlist(candidates, state, finder):
@@ -39,8 +39,10 @@ class MusicEngine:
         return Conversation(self.finder)
 
     def retrieve(self, state):
-        if state["status"] != "ready" or not state["seed_ids"]:
+        if state["status"] != "ready":
             return [], []
+        if not state["seed_ids"]:
+            return [], cold_start(state, self.finder, self.model, max(20, state.get("quantity", 10)))
         with threadpool_limits(limits=1, user_api="blas"):
             rows = self.model.suggest(state["seed_ids"], top_k=100, explain=True)
         return rows, extend(rows, state, self.finder, self.model, max(20, state.get("quantity", 10)))
@@ -60,7 +62,9 @@ class MusicEngine:
         rerankable = len(pool) <= 20
         before = perf_counter()
         scores = None
-        if not rerankable:
+        if not state["seed_ids"]:
+            ranked, reason = pool, "cold_start"
+        elif not rerankable:
             ranked, reason = pool, "rerank_limit"
         elif any(r.get("candidate_source") == "catalog" for r in pool):
             ranked, reason = pool, "catalog_fallback"

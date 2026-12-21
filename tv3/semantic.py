@@ -22,14 +22,17 @@ def vectors(documents):
     return embed(list(documents))
 
 
-def semantic_search(finder, query, limit=20):
+def semantic_search(finder, query, limit=20, allowed=None):
     # Lexical metadata shortlist keeps local CPU inference bounded.
     terms = set(words(query).split())
     def doc(row):
         return " | ".join([row["title"], row["artist"], ", ".join(sorted(row["genres"])),
                            row["mood"] or ""])
-    rows = sorted(finder.rows, key=lambda r: (len(terms & set(words(doc(r)).split())), r["support"]),
+    candidates = (r for r in finder.rows if allowed is None or r["track_id"] in allowed)
+    rows = sorted(candidates, key=lambda r: (len(terms & set(words(doc(r)).split())), r["support"]),
                   reverse=True)[:128]
+    if not rows:
+        return []
     q = embed([query])[0]
     docs = tuple(doc(r) for r in rows)
     scores = np.concatenate([vectors(docs[i:i+32]) @ q for i in range(0, len(docs), 32)])

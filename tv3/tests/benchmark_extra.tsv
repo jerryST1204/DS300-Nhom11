@@ -1,0 +1,12 @@
+# Additional independently specified scenarios
+operation|Gợi ý 0 bài nhạc Việt|X=conflict
+operation|Cho 101 bài jazz|X=conflict
+operation|Chỉ 100 bài nhạc Việt|H.language=vi;Q=100
+operation|Chỉ 15 bài bolero|H.genres=bolero;Q=15
+operation|Nhạc tiếng Việt tránh cover|H.language=vi;H.exclude_versions=cover
+operation|Nhạc jazz không live|H.genres=jazz;H.exclude_versions=live
+operation|Nhạc không lời cho buổi tiệc|H.genres=instrumental;S.context=party
+operation|Nhạc acoustic để học bài|H.genres=acoustic;S.context=study
+operation|Nhạc trước 1990|H.year_max=1989
+operation|Ưu tiên nhạc sau 2021|S.year_min=2022
+

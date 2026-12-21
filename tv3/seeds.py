@@ -95,6 +95,9 @@ class SeedFinder:
             q["conflicts"].append(ctl["error"])
         if ctl["versions"]:
             q["hard_constraints"]["exclude_versions"] = ctl["versions"]
+            if "acoustic" in ctl["versions"]:
+                q["hard_constraints"]["exclude_genres"] = [
+                    g for g in q["hard_constraints"].get("exclude_genres", []) if g != "acoustic"]
         if ctl.get("instrumental"):
             q["hard_constraints"]["genres"] = ["instrumental"]
         if ctl["blocked_titles"]:

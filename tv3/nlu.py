@@ -17,7 +17,7 @@ def words(text):
 
 
 TERMS = {
-    "language": {"vi": "nhac viet|tieng viet|viet nam", "en": "nhac anh|tieng anh|au my"},
+    "language": {"vi": "nhac viet|tieng viet|viet nam|viet", "en": "nhac anh|tieng anh|au my"},
     "genres": {"rap": "rap viet|rap|hip hop", "vpop": "v pop|vpop", "pop": "pop",
                "rock": "rock", "edm": "edm", "bolero": "bolero", "indie": "indie",
                "rnb": "r b|rnb", "ballad": "ballad", "jazz": "jazz", "lofi": "lo fi|lofi",
@@ -26,14 +26,17 @@ TERMS = {
     "mood": {"sad": "buon|tam trang|sau lang", "gentle": "nhe nhang|em diu",
              "happy": "vui ve|vui", "relaxing": "chill|thu gian", "energetic": "soi dong",
              "nostalgic": "hoai niem", "romantic": "lang man"},
-    "context": {"study": "hoc bai|hoc tap", "work": "lam viec", "rain": "troi mua|ngay mua",
-                "sleep": "di ngu|de ngu", "exercise": "tap gym|chay bo", "drive": "lai xe"},
+    "context": {"study": "hoc bai|hoc tap", "work": "lam viec|deadline", "rain": "troi mua|ngay mua|luc mua",
+                "sleep": "di ngu|de ngu", "exercise": "tap gym|chay bo|tap the duc",
+                "drive": "lai xe|di phuot", "party": "buoi tiec|to chuc tiec|di tiec",
+                "wedding": "dam cuoi", "night": "dem khuya"},
 }
 ALIASES = {alias: (key, value) for key, group in TERMS.items()
            for value, names in group.items() for alias in names.split("|")}
 YEAR = r"(?:19|20)\d{2}"
 TOKEN = re.compile(
     rf"\b(?:(?:tu )?(?:nam )?{YEAR} (?:den|toi) (?:nam )?{YEAR}|"
+    rf"{YEAR} tro (?:di|ve truoc)|"
     rf"(?:sau|truoc|tu|den|nam) (?:nam )?{YEAR}(?: tro (?:di|ve truoc))?|"
     r"khong chi|khong phai|khong loi|khong muon nghe|khong thich|khong|dung|loai tru|loai bo|loai bai|loai ca si|loai nghe si|bo qua|bo|tranh|"
     r"uu tien|ngoai tru|neu co the|bat buoc|chi|nhung|thay bang|giong|tuong tu|"
@@ -130,10 +133,14 @@ class MusicNLU:
         stream = " ".join(tokens)
         last = 0
         for m in TOKEN.finditer(stream):
+            if mode == "soft" and re.search(r"\bva nhac\b", stream[last:m.start()]):
+                mode = "hard"
             if mode == "exclude" and re.search(r"\b(?:muon|thich|con|ma|van|hay nghe)\b", stream[last:m.start()]):
                 mode = "hard"
             last = m.end()
             term = m[0]
+            if mode == "soft" and term.startswith("nhac ") and re.search(r"\bva\s*$", stream[:m.start()]):
+                mode = "hard"
             if term in {"uu tien", "neu co the"}:
                 mode = "soft"
             elif term in {"giong", "tuong tu"}:

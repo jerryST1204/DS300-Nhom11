@@ -1,0 +1,142 @@
+# family|query|expected (H hard, S soft, X conflict, T title)
+language|Nhạc Việt|H.language=vi
+language|Tìm bài tiếng Anh|H.language=en
+language|Chỉ nghe tiếng Việt|H.language=vi
+language|Cho mình nhạc Âu Mỹ|H.language=en
+language|Không nghe nhạc Anh|H.exclude_language=en
+language|Nhạc tiếng Việt không tiếng Anh|H.language=vi;H.exclude_language=en
+language|Nhạc tiếng Anh nhưng không tiếng Việt|H.language=en;H.exclude_language=vi
+language|nhac viet nhe|H.language=vi
+language|Find nhạc Việt|H.language=vi
+language|Ưu tiên tiếng Anh|S.language=en
+genre|Cho tôi rap|H.genres=rap
+genre|Tìm nhạc bolero|H.genres=bolero
+genre|Chỉ nghe jazz|H.genres=jazz
+genre|Tuyển tập nhạc rock|H.genres=rock
+genre|Nhạc indie đi|H.genres=indie
+genre|Tôi muốn nghe EDM|H.genres=edm
+genre|Cho vài bản ballad|H.genres=ballad
+genre|Nhạc R&B|H.genres=rnb
+genre|Nhạc dân ca|H.genres=dan_ca
+genre|Nhạc không lời|H.genres=instrumental
+negation|Tránh rap và jazz|H.exclude_genres=rap,jazz
+negation|Không nghe rock|H.exclude_genres=rock
+negation|Bỏ bolero|H.exclude_genres=bolero
+negation|Không nghe jazz mà thích pop|H.exclude_genres=jazz;H.genres=pop
+negation|Không thích EDM|H.exclude_genres=edm
+negation|Loại trừ nhạc rap|H.exclude_genres=rap
+negation|Nhạc Việt không nghe rock|H.language=vi;H.exclude_genres=rock
+negation|Chỉ pop nhưng không jazz|H.genres=pop;H.exclude_genres=jazz
+negation|Không nghe nhạc của Đen Vâu|H.exclude_artists=Đen Vâu
+negation|Loại bài của Mỹ Tâm|H.exclude_artists=Mỹ Tâm
+year|Bài năm 2008|H.year_min=2008;H.year_max=2008
+year|Nhạc trước 2010|H.year_max=2009
+year|Nhạc sau 2020|H.year_min=2021
+year|Nhạc từ 2015|H.year_min=2015
+year|Nhạc đến 2005|H.year_max=2005
+year|Từ năm 1998 đến 2003|H.year_min=1998;H.year_max=2003
+year|Nhạc năm 2022|H.year_min=2022;H.year_max=2022
+year|Bài 2010 trở về trước|H.year_max=2010
+year|Nhạc Việt sau 2015|H.language=vi;H.year_min=2016
+year|Ưu tiên bài sau 2018|S.year_min=2019
+mood|Nhạc buồn|S.mood=sad
+mood|Nhạc vui vẻ|S.mood=happy
+mood|Nhạc nhẹ nhàng|S.mood=gentle
+mood|Nhạc sôi động|S.mood=energetic
+mood|Nhạc hoài niệm|S.mood=nostalgic
+mood|Nhạc lãng mạn|S.mood=romantic
+mood|Chill chút đi|S.mood=relaxing
+mood|Nhạc tâm trạng cho tôi|S.mood=sad
+mood|Buồn và nhẹ nhàng|S.mood=sad,gentle
+mood|Nhạc vui nhưng không buồn|S.mood=happy;S.exclude_mood=sad
+context|Nhạc để học bài|S.context=study
+context|Nhạc để làm việc|S.context=work
+context|Nhạc chạy bộ|S.context=exercise
+context|Nhạc tập gym|S.context=exercise
+context|Nhạc lái xe|S.context=drive
+context|Nhạc đi phượt|S.context=drive
+context|Nhạc nghe lúc trời mưa|S.context=rain
+context|Nhạc nghe lúc mưa|S.context=rain
+context|Nhạc để ngủ|S.context=sleep
+context|Nhạc tiếng Anh cho buổi tiệc|H.language=en;S.context=party
+mixed|Nhạc Việt rap sau 2020|H.language=vi;H.genres=rap;H.year_min=2021
+mixed|Jazz tiếng Anh trước 2010|H.genres=jazz;H.language=en;H.year_max=2009
+mixed|Chỉ bolero Việt từ 2000|H.genres=bolero;H.language=vi;H.year_min=2000
+mixed|Nhạc rock vui|H.genres=rock;S.mood=happy
+mixed|Nhạc indie để học bài|H.genres=indie;S.context=study
+mixed|Nhạc pop không rap|H.genres=pop;H.exclude_genres=rap
+mixed|Nhạc Việt nhẹ nhàng để học bài|H.language=vi;S.mood=gentle;S.context=study
+mixed|EDM cho buổi tiệc|H.genres=edm;S.context=party
+mixed|Ballad sau 2019 không rock|H.genres=ballad;H.year_min=2020;H.exclude_genres=rock
+mixed|Nhạc tiếng Anh buồn trước 2000|H.language=en;S.mood=sad;H.year_max=1999
+artist|Nhạc của Mỹ Tâm|H.artists=Mỹ Tâm
+artist|Chỉ nghe Đen Vâu|H.artists=Đen Vâu
+artist|Nhạc của Sơn Tùng M-TP|H.artists=Sơn Tùng M-TP
+artist|Cho tôi bài của Vũ.|H.artists=Vũ.
+artist|Ưu tiên nhạc của Mỹ Tâm|S.artists=Mỹ Tâm
+artist|Nhạc của Lệ Quyên|H.artists=Lệ Quyên
+artist|Nhạc của Hà Anh Tuấn|H.artists=Hà Anh Tuấn
+artist|Không nghe nhạc của Mỹ Tâm|H.exclude_artists=Mỹ Tâm
+artist|Nhạc của Đen Vâu sau 2015|H.artists=Đen Vâu;H.year_min=2016
+artist|Nhạc của Vũ. để học bài|H.artists=Vũ.;S.context=study
+title|Bước Qua Nhau của Vũ.|T=Bước Qua Nhau
+title|Bài hát Em Gái Mưa|T=Em Gái Mưa
+title|Tìm bài Nỗi Buồn Gác Trọ|T=Nỗi Buồn Gác Trọ
+title|Bài hát Đừng Làm Trái Tim Anh Đau của Sơn Tùng M-TP|T=Đừng Làm Trái Tim Anh Đau
+title|Bước Qua Nhau của Nobody Unknown|X=conflict
+title|Bước Qua Nhau của Mỹ Tâm|X=conflict
+title|Nhạc Việt của ca sĩ nữ|X=conflict
+title|Nhạc Việt của ca sĩ nam|X=conflict
+title|Bai hat Buoc Qua Nhau cua Vu|T=Bước Qua Nhau
+title|Bài hát Nỗi Buồn Gác Trọ của Lệ Quyên|T=Nỗi Buồn Gác Trọ
+version|Nhạc Việt không remix|H.language=vi;H.exclude_versions=remix
+version|Nhạc Anh không cover|H.language=en;H.exclude_versions=cover
+version|Nhạc pop tránh live|H.genres=pop;H.exclude_versions=live
+version|Nhạc indie không acoustic|H.genres=indie;H.exclude_versions=acoustic
+version|Nhạc Việt không có lời|H.language=vi;H.genres=instrumental
+version|Nhạc không lời để học bài|H.genres=instrumental;S.context=study
+version|Chỉ 3 bài nhạc Việt|H.language=vi;Q=3
+version|Cho 5 bài jazz|H.genres=jazz;Q=5
+version|Gợi ý 20 bài nhạc rap|H.genres=rap;Q=20
+version|Chỉ 1 bài bolero|H.genres=bolero;Q=1
+conflict|Chỉ rock nhưng không rock|X=conflict
+conflict|Sau 2019 trước 2016|X=conflict
+conflict|Chỉ nhạc Việt nhưng không nhạc Việt|X=conflict
+conflict|Chỉ jazz nhưng tránh jazz|X=conflict
+conflict|Chỉ rap nhưng không rap|X=conflict
+conflict|Chỉ tiếng Anh nhưng không tiếng Anh|X=conflict
+conflict|Chỉ pop nhưng tránh pop|X=conflict
+conflict|Từ 2021 đến 2010|X=conflict
+conflict|Chỉ nghe Mỹ Tâm nhưng không nghe Mỹ Tâm|X=conflict
+conflict|Chỉ nhạc Anh không nhạc Anh|X=conflict
+slang|nhac viet de hoc bai|H.language=vi;S.context=study
+slang|nhac rap viet sau 2020|H.genres=rap;H.year_min=2021
+slang|nhac buon luc troi mua|S.mood=sad;S.context=rain
+slang|Nhạc chill để làm việc|S.mood=relaxing;S.context=work
+slang|Nhạc gym tập gym|S.context=exercise
+slang|Nhạc Vpop năm 2018|H.genres=vpop;H.year_min=2018;H.year_max=2018
+slang|Nhạc hip hop tiếng Anh|H.genres=rap;H.language=en
+slang|Lo fi để học bài|H.genres=lofi;S.context=study
+slang|Nhạc RNB sau 2010|H.genres=rnb;H.year_min=2011
+slang|Nhạc tru tinh trước 2000|H.genres=tru_tinh;H.year_max=1999
+context2|Nhạc nghe lúc đi ngủ|S.context=sleep
+context2|Nhạc nghe đêm khuya|S.context=night
+context2|Nhạc cho đám cưới|S.context=wedding
+context2|Nhạc để chạy bộ buổi sáng|S.context=exercise
+context2|Nhạc nhẹ nhàng lúc trời mưa|S.mood=gentle;S.context=rain
+context2|Nhạc sôi động để tổ chức tiệc|S.mood=energetic;S.context=party
+context2|Nhạc cho buổi tiệc tiếng Việt|S.context=party;H.language=vi
+context2|Nhạc nghe lúc lái xe|S.context=drive
+context2|Nhạc thư giãn để ngủ|S.mood=relaxing;S.context=sleep
+context2|Nhạc để làm việc sau 2010|S.context=work;H.year_min=2011
+combo2|Ưu tiên jazz và nhạc Việt|S.genres=jazz;H.language=vi
+combo2|Ưu tiên bài trước 2015|S.year_max=2014
+combo2|Ưu tiên nghệ sĩ Mỹ Tâm|S.artists=Mỹ Tâm
+combo2|Nhạc của Đen Vâu không rap|H.artists=Đen Vâu;H.exclude_genres=rap
+combo2|Chỉ nghe pop từ 2010 đến 2020|H.genres=pop;H.year_min=2010;H.year_max=2020
+combo2|Nhạc Anh tránh bolero|H.language=en;H.exclude_genres=bolero
+combo2|Nhạc Việt không nghe jazz và rock|H.language=vi;H.exclude_genres=jazz,rock
+combo2|Nhạc buồn trước 2010|S.mood=sad;H.year_max=2009
+combo2|Nhạc indie vui sau 2018|H.genres=indie;S.mood=happy;H.year_min=2019
+combo2|Nhạc của Lệ Quyên trước 2020|H.artists=Lệ Quyên;H.year_max=2019
+

@@ -98,12 +98,15 @@ def search(query, filters, semantic=False):
         if q in text:
             return 2 + len(q)/max(len(text), 1)
         return SequenceMatcher(None, q, text).ratio()
-    rows.sort(key=score, reverse=True)
-    rows = [r for r in rows[:100] if not q or score(r) >= .25]
     if semantic:
-        ids = semantic_search(e.finder, query, 100)
+        if not query.strip():
+            raise ValueError("Nhập truy vấn cho tìm kiếm ngữ nghĩa.")
         allowed = {r["track_id"] for r in rows}
+        ids = semantic_search(e.finder, query, 100, allowed=allowed)
         rows = [e.finder.rows[e.finder.lookup[x]] for x in ids if x in allowed]
+    else:
+        rows.sort(key=score, reverse=True)
+        rows = [r for r in rows[:100] if not q or score(r) >= .25]
     return [catalog_row(r["track_id"]) for r in rows[:30]]
 
 
@@ -216,6 +219,11 @@ def dispatch(body):
     raise ValueError("Thao tác không hợp lệ.")
 
 
+class LocalServer(ThreadingHTTPServer):
+    allow_reuse_address = False
+    daemon_threads = True
+
+
 class Handler(BaseHTTPRequestHandler):
     def send(self, status, content, mime):
         self.send_response(status)
@@ -256,7 +264,7 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--port", type=int, default=8765)
     args = parser.parse_args()
-    server = ThreadingHTTPServer(("127.0.0.1", args.port), Handler)
+    server = LocalServer(("127.0.0.1", args.port), Handler)
     print(f"DS300 Music Recommendation Lab http://127.0.0.1:{args.port}", flush=True)
     try:
         server.serve_forever()

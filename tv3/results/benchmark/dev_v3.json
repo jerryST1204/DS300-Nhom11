@@ -1,0 +1,527 @@
+{
+  "split": "dev",
+  "total": 70,
+  "passed": 70,
+  "families": {
+    "language": {
+      "total": 10,
+      "pass": 10
+    },
+    "genre": {
+      "total": 10,
+      "pass": 10
+    },
+    "negation": {
+      "total": 10,
+      "pass": 10
+    },
+    "year": {
+      "total": 10,
+      "pass": 10
+    },
+    "mood": {
+      "total": 10,
+      "pass": 10
+    },
+    "context": {
+      "total": 10,
+      "pass": 10
+    },
+    "artist": {
+      "total": 10,
+      "pass": 10
+    }
+  },
+  "cases": [
+    {
+      "family": "language",
+      "query": "Nhạc Việt",
+      "expected": "H.language=vi",
+      "errors": {},
+      "ms": 5.583
+    },
+    {
+      "family": "language",
+      "query": "Tìm bài tiếng Anh",
+      "expected": "H.language=en",
+      "errors": {},
+      "ms": 0.246
+    },
+    {
+      "family": "language",
+      "query": "Chỉ nghe tiếng Việt",
+      "expected": "H.language=vi",
+      "errors": {},
+      "ms": 0.212
+    },
+    {
+      "family": "language",
+      "query": "Cho mình nhạc Âu Mỹ",
+      "expected": "H.language=en",
+      "errors": {},
+      "ms": 0.22
+    },
+    {
+      "family": "language",
+      "query": "Không nghe nhạc Anh",
+      "expected": "H.exclude_language=en",
+      "errors": {},
+      "ms": 0.451
+    },
+    {
+      "family": "language",
+      "query": "Nhạc tiếng Việt không tiếng Anh",
+      "expected": "H.language=vi;H.exclude_language=en",
+      "errors": {},
+      "ms": 0.271
+    },
+    {
+      "family": "language",
+      "query": "Nhạc tiếng Anh nhưng không tiếng Việt",
+      "expected": "H.language=en;H.exclude_language=vi",
+      "errors": {},
+      "ms": 0.318
+    },
+    {
+      "family": "language",
+      "query": "nhac viet nhe",
+      "expected": "H.language=vi",
+      "errors": {},
+      "ms": 0.145
+    },
+    {
+      "family": "language",
+      "query": "Find nhạc Việt",
+      "expected": "H.language=vi",
+      "errors": {},
+      "ms": 0.15
+    },
+    {
+      "family": "language",
+      "query": "Ưu tiên tiếng Anh",
+      "expected": "S.language=en",
+      "errors": {},
+      "ms": 0.194
+    },
+    {
+      "family": "genre",
+      "query": "Cho tôi rap",
+      "expected": "H.genres=rap",
+      "errors": {},
+      "ms": 0.153
+    },
+    {
+      "family": "genre",
+      "query": "Tìm nhạc bolero",
+      "expected": "H.genres=bolero",
+      "errors": {},
+      "ms": 0.173
+    },
+    {
+      "family": "genre",
+      "query": "Chỉ nghe jazz",
+      "expected": "H.genres=jazz",
+      "errors": {},
+      "ms": 0.164
+    },
+    {
+      "family": "genre",
+      "query": "Tuyển tập nhạc rock",
+      "expected": "H.genres=rock",
+      "errors": {},
+      "ms": 0.194
+    },
+    {
+      "family": "genre",
+      "query": "Nhạc indie đi",
+      "expected": "H.genres=indie",
+      "errors": {},
+      "ms": 0.17
+    },
+    {
+      "family": "genre",
+      "query": "Tôi muốn nghe EDM",
+      "expected": "H.genres=edm",
+      "errors": {},
+      "ms": 0.18
+    },
+    {
+      "family": "genre",
+      "query": "Cho vài bản ballad",
+      "expected": "H.genres=ballad",
+      "errors": {},
+      "ms": 0.19
+    },
+    {
+      "family": "genre",
+      "query": "Nhạc R&B",
+      "expected": "H.genres=rnb",
+      "errors": {},
+      "ms": 0.156
+    },
+    {
+      "family": "genre",
+      "query": "Nhạc dân ca",
+      "expected": "H.genres=dan_ca",
+      "errors": {},
+      "ms": 0.156
+    },
+    {
+      "family": "genre",
+      "query": "Nhạc không lời",
+      "expected": "H.genres=instrumental",
+      "errors": {},
+      "ms": 0.187
+    },
+    {
+      "family": "negation",
+      "query": "Tránh rap và jazz",
+      "expected": "H.exclude_genres=rap,jazz",
+      "errors": {},
+      "ms": 0.211
+    },
+    {
+      "family": "negation",
+      "query": "Không nghe rock",
+      "expected": "H.exclude_genres=rock",
+      "errors": {},
+      "ms": 0.185
+    },
+    {
+      "family": "negation",
+      "query": "Bỏ bolero",
+      "expected": "H.exclude_genres=bolero",
+      "errors": {},
+      "ms": 0.143
+    },
+    {
+      "family": "negation",
+      "query": "Không nghe jazz mà thích pop",
+      "expected": "H.exclude_genres=jazz;H.genres=pop",
+      "errors": {},
+      "ms": 0.281
+    },
+    {
+      "family": "negation",
+      "query": "Không thích EDM",
+      "expected": "H.exclude_genres=edm",
+      "errors": {},
+      "ms": 0.167
+    },
+    {
+      "family": "negation",
+      "query": "Loại trừ nhạc rap",
+      "expected": "H.exclude_genres=rap",
+      "errors": {},
+      "ms": 0.2
+    },
+    {
+      "family": "negation",
+      "query": "Nhạc Việt không nghe rock",
+      "expected": "H.language=vi;H.exclude_genres=rock",
+      "errors": {},
+      "ms": 0.265
+    },
+    {
+      "family": "negation",
+      "query": "Chỉ pop nhưng không jazz",
+      "expected": "H.genres=pop;H.exclude_genres=jazz",
+      "errors": {},
+      "ms": 0.244
+    },
+    {
+      "family": "negation",
+      "query": "Không nghe nhạc của Đen Vâu",
+      "expected": "H.exclude_artists=Đen Vâu",
+      "errors": {},
+      "ms": 0.528
+    },
+    {
+      "family": "negation",
+      "query": "Loại bài của Mỹ Tâm",
+      "expected": "H.exclude_artists=Mỹ Tâm",
+      "errors": {},
+      "ms": 0.428
+    },
+    {
+      "family": "year",
+      "query": "Bài năm 2008",
+      "expected": "H.year_min=2008;H.year_max=2008",
+      "errors": {},
+      "ms": 0.153
+    },
+    {
+      "family": "year",
+      "query": "Nhạc trước 2010",
+      "expected": "H.year_max=2009",
+      "errors": {},
+      "ms": 0.151
+    },
+    {
+      "family": "year",
+      "query": "Nhạc sau 2020",
+      "expected": "H.year_min=2021",
+      "errors": {},
+      "ms": 0.15
+    },
+    {
+      "family": "year",
+      "query": "Nhạc từ 2015",
+      "expected": "H.year_min=2015",
+      "errors": {},
+      "ms": 0.143
+    },
+    {
+      "family": "year",
+      "query": "Nhạc đến 2005",
+      "expected": "H.year_max=2005",
+      "errors": {},
+      "ms": 0.189
+    },
+    {
+      "family": "year",
+      "query": "Từ năm 1998 đến 2003",
+      "expected": "H.year_min=1998;H.year_max=2003",
+      "errors": {},
+      "ms": 0.229
+    },
+    {
+      "family": "year",
+      "query": "Nhạc năm 2022",
+      "expected": "H.year_min=2022;H.year_max=2022",
+      "errors": {},
+      "ms": 0.204
+    },
+    {
+      "family": "year",
+      "query": "Bài 2010 trở về trước",
+      "expected": "H.year_max=2010",
+      "errors": {},
+      "ms": 0.245
+    },
+    {
+      "family": "year",
+      "query": "Nhạc Việt sau 2015",
+      "expected": "H.language=vi;H.year_min=2016",
+      "errors": {},
+      "ms": 0.225
+    },
+    {
+      "family": "year",
+      "query": "Ưu tiên bài sau 2018",
+      "expected": "S.year_min=2019",
+      "errors": {},
+      "ms": 0.263
+    },
+    {
+      "family": "mood",
+      "query": "Nhạc buồn",
+      "expected": "S.mood=sad",
+      "errors": {},
+      "ms": 0.179
+    },
+    {
+      "family": "mood",
+      "query": "Nhạc vui vẻ",
+      "expected": "S.mood=happy",
+      "errors": {},
+      "ms": 0.225
+    },
+    {
+      "family": "mood",
+      "query": "Nhạc nhẹ nhàng",
+      "expected": "S.mood=gentle",
+      "errors": {},
+      "ms": 0.226
+    },
+    {
+      "family": "mood",
+      "query": "Nhạc sôi động",
+      "expected": "S.mood=energetic",
+      "errors": {},
+      "ms": 0.241
+    },
+    {
+      "family": "mood",
+      "query": "Nhạc hoài niệm",
+      "expected": "S.mood=nostalgic",
+      "errors": {},
+      "ms": 0.206
+    },
+    {
+      "family": "mood",
+      "query": "Nhạc lãng mạn",
+      "expected": "S.mood=romantic",
+      "errors": {},
+      "ms": 0.2
+    },
+    {
+      "family": "mood",
+      "query": "Chill chút đi",
+      "expected": "S.mood=relaxing",
+      "errors": {},
+      "ms": 0.219
+    },
+    {
+      "family": "mood",
+      "query": "Nhạc tâm trạng cho tôi",
+      "expected": "S.mood=sad",
+      "errors": {},
+      "ms": 0.282
+    },
+    {
+      "family": "mood",
+      "query": "Buồn và nhẹ nhàng",
+      "expected": "S.mood=sad,gentle",
+      "errors": {},
+      "ms": 0.269
+    },
+    {
+      "family": "mood",
+      "query": "Nhạc vui nhưng không buồn",
+      "expected": "S.mood=happy;S.exclude_mood=sad",
+      "errors": {},
+      "ms": 0.348
+    },
+    {
+      "family": "context",
+      "query": "Nhạc để học bài",
+      "expected": "S.context=study",
+      "errors": {},
+      "ms": 0.225
+    },
+    {
+      "family": "context",
+      "query": "Nhạc để làm việc",
+      "expected": "S.context=work",
+      "errors": {},
+      "ms": 0.219
+    },
+    {
+      "family": "context",
+      "query": "Nhạc chạy bộ",
+      "expected": "S.context=exercise",
+      "errors": {},
+      "ms": 0.17
+    },
+    {
+      "family": "context",
+      "query": "Nhạc tập gym",
+      "expected": "S.context=exercise",
+      "errors": {},
+      "ms": 0.18
+    },
+    {
+      "family": "context",
+      "query": "Nhạc lái xe",
+      "expected": "S.context=drive",
+      "errors": {},
+      "ms": 0.176
+    },
+    {
+      "family": "context",
+      "query": "Nhạc đi phượt",
+      "expected": "S.context=drive",
+      "errors": {},
+      "ms": 0.149
+    },
+    {
+      "family": "context",
+      "query": "Nhạc nghe lúc trời mưa",
+      "expected": "S.context=rain",
+      "errors": {},
+      "ms": 0.2
+    },
+    {
+      "family": "context",
+      "query": "Nhạc nghe lúc mưa",
+      "expected": "S.context=rain",
+      "errors": {},
+      "ms": 0.167
+    },
+    {
+      "family": "context",
+      "query": "Nhạc để ngủ",
+      "expected": "S.context=sleep",
+      "errors": {},
+      "ms": 0.139
+    },
+    {
+      "family": "context",
+      "query": "Nhạc tiếng Anh cho buổi tiệc",
+      "expected": "H.language=en;S.context=party",
+      "errors": {},
+      "ms": 0.259
+    },
+    {
+      "family": "artist",
+      "query": "Nhạc của Mỹ Tâm",
+      "expected": "H.artists=Mỹ Tâm",
+      "errors": {},
+      "ms": 0.199
+    },
+    {
+      "family": "artist",
+      "query": "Chỉ nghe Đen Vâu",
+      "expected": "H.artists=Đen Vâu",
+      "errors": {},
+      "ms": 0.241
+    },
+    {
+      "family": "artist",
+      "query": "Nhạc của Sơn Tùng M-TP",
+      "expected": "H.artists=Sơn Tùng M-TP",
+      "errors": {},
+      "ms": 0.41
+    },
+    {
+      "family": "artist",
+      "query": "Cho tôi bài của Vũ.",
+      "expected": "H.artists=Vũ.",
+      "errors": {},
+      "ms": 0.423
+    },
+    {
+      "family": "artist",
+      "query": "Ưu tiên nhạc của Mỹ Tâm",
+      "expected": "S.artists=Mỹ Tâm",
+      "errors": {},
+      "ms": 0.3
+    },
+    {
+      "family": "artist",
+      "query": "Nhạc của Lệ Quyên",
+      "expected": "H.artists=Lệ Quyên",
+      "errors": {},
+      "ms": 0.47
+    },
+    {
+      "family": "artist",
+      "query": "Nhạc của Hà Anh Tuấn",
+      "expected": "H.artists=Hà Anh Tuấn",
+      "errors": {},
+      "ms": 0.366
+    },
+    {
+      "family": "artist",
+      "query": "Không nghe nhạc của Mỹ Tâm",
+      "expected": "H.exclude_artists=Mỹ Tâm",
+      "errors": {},
+      "ms": 0.275
+    },
+    {
+      "family": "artist",
+      "query": "Nhạc của Đen Vâu sau 2015",
+      "expected": "H.artists=Đen Vâu;H.year_min=2016",
+      "errors": {},
+      "ms": 0.258
+    },
+    {
+      "family": "artist",
+      "query": "Nhạc của Vũ. để học bài",
+      "expected": "H.artists=Vũ.;S.context=study",
+      "errors": {},
+      "ms": 0.265
+    }
+  ]
+}
