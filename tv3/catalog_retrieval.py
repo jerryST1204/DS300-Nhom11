@@ -70,3 +70,29 @@ def cold_start(state, finder, model, limit=20):
              "evidence": {}, "candidate_source": "catalog", "preference_score": score,
              "preference_evidence": evidence}
             for score, _, code, evidence in nlargest(limit, eligible(), key=lambda x: (x[0], x[1], x[2]))]
+
+
+def fuse_channels(channels, state, finder, model, limit=20):
+    """Experimental reciprocal-rank fusion of actual channel IDs."""
+    excluded = set(state["excluded_ids"]) | set(state["seed_ids"])
+    evidence = {}
+    for name, ids in channels.items():
+        seen = set()
+        for rank, code in enumerate(ids, 1):
+            code = finder.canonical(code)
+            if code in seen or code in excluded:
+                continue
+            seen.add(code)
+            data = finder.rows[finder.lookup[code]]
+            if matches(data, state["hard_constraints"]):
+                evidence.setdefault(code, {})[name] = rank
+    rows = []
+    for code, ranks in evidence.items():
+        data = finder.rows[finder.lookup[code]]
+        pref, facts = preference(data, state)
+        rrf = sum(1 / (60 + r) for r in ranks.values())
+        rows.append({**model.metadata(code), "rank": None, "score": rrf,
+                     "candidate_source": "fusion", "reason": "Kết hợp thứ hạng từ các kênh tìm kiếm.",
+                     "evidence": {"channel_ranks": ranks}, "preference_score": pref,
+                     "preference_evidence": facts})
+    return sorted(rows, key=lambda r: (r["preference_score"], r["score"]), reverse=True)[:limit]

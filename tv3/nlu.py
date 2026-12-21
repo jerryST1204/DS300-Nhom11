@@ -86,6 +86,9 @@ class MusicNLU:
         out = dict(intent="recommend", titles=[], similar_artists=[], hard_constraints={},
                    soft_preferences={}, conflicts=[], source="rules")
         hard, soft = out["hard_constraints"], out["soft_preferences"]
+        if re.search(r"\b(?:thoi tiet|phuong trinh|tich phan|may bay|tinh thue|dinh luat|nau nhu the nao|hoc phi|ty gia|tai lieu lich su)\b", words(text)):
+            out["intent"] = "clarify"
+            return out
 
         def title(match):
             out["titles"].append(match[1])
@@ -95,6 +98,8 @@ class MusicNLU:
         raw = re.sub(r"artisttoken\d+", "", fold(re.sub(r"\b(?:đúng|dùng|đứng)\b", " ", text, flags=re.I)))
         normalized = words(text)
         intent = next((k for k, v in INTENTS.items() if re.search(r"\b(?:" + v + r")\b", normalized)), None)
+        if intent == "reset" and not re.fullmatch(r"(?:hay |vui long )?(?:dat lai|lam lai tu dau|xoa lich su)(?: di| nhe| nha)?", normalized):
+            intent = None
         # Protect known titles before interpreting embedded words as constraints.
         first = re.split(r"[,;!?]", raw, maxsplit=1)[0]
         part = re.sub(r"^(?:(?:toi )?muon nghe |cho toi nghe |nghe )?(?:bai hat |bai |ca khuc )?", "", first)

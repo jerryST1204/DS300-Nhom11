@@ -80,6 +80,8 @@ class SeedFinder:
         q = self.nlu.parse(text)
         q["controls"] = ctl
         normalized = words(text)
+        if ctl.get("quantity") and re.fullmatch(r"(?:chi|lay|cho|goi y|them|tao playlist) \d+ (?:bai|ca khuc)", normalized):
+            q.update(intent="update", titles=[])
         if re.search(r"\b(?:ca si|nghe si) (?:nu|nam)\b", normalized):
             q["conflicts"].append("Dữ liệu chưa có giới tính nghệ sĩ để xác minh.")
         # A named artist after a song title must actually perform that title.

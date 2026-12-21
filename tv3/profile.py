@@ -9,6 +9,7 @@ class Profile:
 
     def reset(self):
         self.liked, self.disliked, self.events, self.playlist = set(), set(), [], []
+        self.played = set()
 
     def event(self, code, kind):
         code = self.engine.finder.canonical(code)
@@ -22,6 +23,8 @@ class Profile:
         elif kind in ("dislike", "skip"):
             self.disliked.add(code)
             self.liked.discard(code)
+        elif kind in ("play", "complete"):
+            self.played.add(code)
 
     def generate(self, seeds=(), count=10):
         if type(count) is not int or not 1 <= count <= 100:
@@ -47,5 +50,10 @@ class Profile:
 
     def next(self, code):
         self.event(code, "play")
-        return self.generate([code], 1)
+        state = dict(status="ready", seed_ids=[code],
+                     excluded_ids=list(self.disliked | self.played | {code}),
+                     hard_constraints={}, soft_preferences={}, similar_artists=[])
+        _, rows = self.engine.retrieve(state)
+        self.played.update(r["track_id"] for r in rows[:1])
+        return rows[:1]
 

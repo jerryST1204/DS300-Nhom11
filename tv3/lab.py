@@ -31,7 +31,7 @@ INIT_MS = None
 def engine():
     global ENGINE, INIT_MS
     if ENGINE is None:
-        ENGINE = MusicEngine()
+        ENGINE = MusicEngine(adaptive=True)
         INIT_MS = round((time.perf_counter()-START)*1000)
     return ENGINE
 
@@ -147,7 +147,7 @@ def compare(seeds, names, k):
             state = dict(status="ready", seed_ids=seeds, excluded_ids=seeds, quantity=k,
                          hard_constraints={}, soft_preferences={}, similar_artists=[])
             _, rows = e.retrieve(state)
-            if name != "m7":
+            if name != "m7" and len(rows) <= 20 and all(r["rank"] is not None for r in rows):
                 from tv3.rerank import rerank
                 from tv3.scoring import score_pool, blend
                 if name == "m8":
@@ -170,6 +170,19 @@ def evaluation():
         if p.exists():
             raw = json.loads(p.read_text(encoding="utf8"))
             data[rel] = {k: raw[k] for k in ("summary", "differences", "overall") if k in raw}
+    for rel in ("benchmark/dev_locked.json", "benchmark/validation_locked.json",
+                "benchmark/holdout_locked.json"):
+        p = folder / rel
+        if p.exists():
+            raw = json.loads(p.read_text(encoding="utf8"))
+            data[rel] = {k: raw[k] for k in ("split", "total", "passed", "families")}
+    for rel in ("regression/qa_v2.json",):
+        p = folder / rel
+        if p.exists():
+            raw = json.loads(p.read_text(encoding="utf8"))
+            data[rel] = dict(adversarial=len(raw["adversarial"]),
+                adversarial_pass=sum(not x["errors"] for x in raw["adversarial"]),
+                sessions=len(raw["sessions"]), session_pass=sum(not x["errors"] for x in raw["sessions"]))
     return data
 
 
@@ -197,8 +210,27 @@ def dispatch(body):
         return dict(reply=reply, trace=trace, history=history)
     if action == "event":
         profile.event(body["id"], body["kind"])
+        code = engine().finder.canonical(body["id"])
+        if body["kind"] == "like":
+            c.liked.add(code)
+            c.blocked.discard(code)
+        elif body["kind"] in ("dislike", "skip"):
+            c.blocked.add(code)
+            c.liked.discard(code)
+            c.seeds = [s for s in c.seeds if s != code]
         return dict(liked=sorted(profile.liked), disliked=sorted(profile.disliked))
     if action == "playlist":
+        if body.get("query"):
+            count = body.get("count", 10)
+            if type(count) is not int or not 1 <= count <= 100:
+                raise ValueError("Số bài phải từ 1 đến 100.")
+            request = engine().session()
+            reply = engine().reply(request, f"Gợi ý {count} bài " + body["query"], generate=None)
+            if reply["status"] != "ready":
+                raise ValueError(reply["message"] or "Hãy mô tả rõ thể loại hoặc ngôn ngữ.")
+            rows = [r for r in reply["items"] if r["track_id"] not in profile.disliked]
+            profile.playlist = [r["track_id"] for r in rows]
+            return rows
         return profile.generate(body.get("seeds", []), body.get("count", 10))
     if action == "edit":
         return profile.edit(body["id"], bool(body.get("add")))

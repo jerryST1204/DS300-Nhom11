@@ -119,7 +119,7 @@ class Conversation:
                     for k in ("artists", "genres", "language"))):
             return self.output("clarify", "Yêu cầu mới xung đột với điều kiện đang giữ.")
         explicit = q.get("seed_id") or q["titles"]
-        if not explicit and q["intent"] == "clarify":
+        if not explicit and q["intent"] == "clarify" and not (self.seeds and ctl.get("quantity")):
             return self.output("clarify", "Bạn có thể nói rõ tên bài hoặc nghệ sĩ không?")
         if (not explicit and not self.seeds and not hard and not similar
                 and set(soft) == {"mood"} and not re.search(r"\b(nhac|nghe|bai|goi y)\b", key)):

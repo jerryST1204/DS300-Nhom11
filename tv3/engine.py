@@ -6,7 +6,16 @@ from threadpoolctl import threadpool_limits
 from tv2.recommender import MusicRecommender
 from tv3.conversation import Conversation
 from tv3.seeds import SeedFinder, matches
-from tv3.catalog_retrieval import extend, cold_start
+from tv3.catalog_retrieval import extend, cold_start, fuse_channels
+
+
+def route(state, enabled):
+    """Use the optional LLM only for requests with semantic preferences."""
+    if not enabled:
+        return "disabled"
+    if state.get("soft_preferences") or state.get("similar_artists"):
+        return "semantic_preferences"
+    return "simple_query"
 
 
 def shortlist(candidates, state, finder):
@@ -25,18 +34,34 @@ def shortlist(candidates, state, finder):
 
 
 class MusicEngine:
-    def __init__(self, *, score_model=None, alpha=.5):
+    def __init__(self, *, score_model=None, alpha=.5, adaptive=False):
         if score_model is not None and score_model not in MODELS:
             raise ValueError("Unsupported local scoring model")
         if not 0 <= alpha <= 1:
             raise ValueError("Alpha must be in [0,1]")
         self.score_model = score_model
         self.alpha = alpha
+        self.adaptive = adaptive
         self.finder = SeedFinder()
         self.model = MusicRecommender()
 
     def session(self):
         return Conversation(self.finder)
+
+    def hybrid_retrieve(self, state, query, *, semantic=False):
+        """Optional TV3 fusion; semantic inference stays local and may fail safely."""
+        raw, pool = self.retrieve(state)
+        channels = {"m6": [r["track_id"] for r in raw],
+                    "metadata": [r["track_id"] for r in pool if r.get("candidate_source") == "catalog"]}
+        fallback = None
+        if semantic:
+            from tv3.semantic import semantic_search
+            try:
+                channels["semantic"] = semantic_search(self.finder, query, 20)
+            except (OSError, ValueError, KeyError):
+                fallback = "semantic_unavailable"
+        rows = fuse_channels(channels, state, self.finder, self.model)
+        return rows, channels, fallback
 
     def retrieve(self, state):
         if state["status"] != "ready":
@@ -53,6 +78,13 @@ class MusicEngine:
             trace.clear()
         start = perf_counter()
         state = session.turn(text)
+        # A category request can start a session without requiring a seed choice.
+        if state["status"] == "confirm" and not state["seed_ids"]:
+            parsed = self.finder.parse(text)
+            if not parsed["titles"] and not parsed["similar_artists"] and (
+                    parsed["hard_constraints"] or parsed["soft_preferences"]):
+                session.pending = []
+                state = session.output("ready")
         result = dict(**state, version_label=self.model.version_label, items=[],
                       mode="dialogue", fallback=None)
         if state["status"] != "ready":
@@ -68,6 +100,8 @@ class MusicEngine:
             ranked, reason = pool, "rerank_limit"
         elif any(r.get("candidate_source") == "catalog" for r in pool):
             ranked, reason = pool, "catalog_fallback"
+        elif self.adaptive and route(state, generate is not None) == "simple_query":
+            ranked, reason = pool, "simple_query"
         elif self.score_model is None:
             ranked, reason = rerank(pool, state, generate)
         elif self.alpha == 1 or generate is None:
@@ -82,6 +116,12 @@ class MusicEngine:
         end = perf_counter()
         if trace is not None:
             trace.update(m6=[r["track_id"] for r in raw], pool=[r["track_id"] for r in pool],
+                         candidates=[dict(id=r["track_id"], source=r.get("candidate_source"),
+                             rank=r.get("rank"), preference=r.get("preference_score"),
+                             evidence=r.get("preference_evidence")) for r in pool],
+                         filtered_out=[dict(id=r["track_id"], reason="excluded" if r["track_id"] in state["excluded_ids"]
+                             else "hard_constraints") for r in raw if r["track_id"] not in {p["track_id"] for p in pool}],
+                         intent=state["status"], excluded_ids=state["excluded_ids"],
                          retrieval_ms=round((before-start)*1000, 2),
                          rerank_ms=round((end-before)*1000, 2))
         if trace is not None and scores is not None:
@@ -94,6 +134,8 @@ class MusicEngine:
             result["status"] = "shortfall"
             result["message"] = f"Chỉ tìm được {len(ranked)} bài trong nhóm ứng viên. Bạn muốn nới điều kiện nào?"
         session.record([r["track_id"] for r in result["items"]])
+        if trace is not None:
+            trace["final"] = [r["track_id"] for r in result["items"]]
         return result
 
     def explain(self, row, position, state):

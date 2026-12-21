@@ -29,7 +29,7 @@ def cases(split):
                     yield family, query, labels
 
 
-def evaluate(finder, query, labels):
+def evaluate(finder, query, labels, *, partial=False):
     q = finder.parse(query)
     fields = {}
     for prefix, key in (("H", "hard_constraints"), ("S", "soft_preferences")):
@@ -63,6 +63,8 @@ def evaluate(finder, query, labels):
             errors[key] = dict(expected=value, actual=actual)
     # Unexpected hard/soft constraints change behavior and are also counted.
     for key, value in fields.items():
+        if partial:
+            continue
         if key.startswith(("H.", "S.")) and key not in expected and value:
             errors[key] = dict(expected=None, actual=value)
     if q["conflicts"] and "X" not in expected:

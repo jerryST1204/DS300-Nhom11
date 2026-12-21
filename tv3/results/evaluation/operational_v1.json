@@ -1,0 +1,311 @@
+{
+  "scope": "Synthetic operational scenarios; no human relevance labels; LLM disabled",
+  "p50_ms": 78.79,
+  "p95_ms": 272.65,
+  "cases": [
+    {
+      "seed": null,
+      "query": "Gợi ý 5 bài nhạc Việt",
+      "status": "ready",
+      "count": 5,
+      "invalid": 0,
+      "duplicates": 0,
+      "violations": 0,
+      "ms": 111.65
+    },
+    {
+      "seed": null,
+      "query": "Gợi ý 5 bài nhạc Anh",
+      "status": "ready",
+      "count": 5,
+      "invalid": 0,
+      "duplicates": 0,
+      "violations": 0,
+      "ms": 31.42
+    },
+    {
+      "seed": null,
+      "query": "Nhạc Việt không nghe rap",
+      "status": "confirm",
+      "count": 0,
+      "invalid": 0,
+      "duplicates": 0,
+      "violations": 0,
+      "ms": 119.71
+    },
+    {
+      "seed": null,
+      "query": "Nhạc Anh không nghe jazz",
+      "status": "confirm",
+      "count": 0,
+      "invalid": 0,
+      "duplicates": 0,
+      "violations": 0,
+      "ms": 31.06
+    },
+    {
+      "seed": null,
+      "query": "Nhạc Việt để học bài",
+      "status": "confirm",
+      "count": 0,
+      "invalid": 0,
+      "duplicates": 0,
+      "violations": 0,
+      "ms": 130.2
+    },
+    {
+      "seed": null,
+      "query": "Nhạc Anh cho buổi tiệc",
+      "status": "confirm",
+      "count": 0,
+      "invalid": 0,
+      "duplicates": 0,
+      "violations": 0,
+      "ms": 32.83
+    },
+    {
+      "seed": null,
+      "query": "Nhạc Việt sau 2015",
+      "status": "confirm",
+      "count": 0,
+      "invalid": 0,
+      "duplicates": 0,
+      "violations": 0,
+      "ms": 158.22
+    },
+    {
+      "seed": null,
+      "query": "Nhạc Việt không remix",
+      "status": "confirm",
+      "count": 0,
+      "invalid": 0,
+      "duplicates": 0,
+      "violations": 0,
+      "ms": 384.3
+    },
+    {
+      "seed": null,
+      "query": "Nhạc của Mỹ Tâm",
+      "status": "confirm",
+      "count": 0,
+      "invalid": 0,
+      "duplicates": 0,
+      "violations": 0,
+      "ms": 162.31
+    },
+    {
+      "seed": null,
+      "query": "Nhạc của Đen Vâu",
+      "status": "confirm",
+      "count": 0,
+      "invalid": 0,
+      "duplicates": 0,
+      "violations": 0,
+      "ms": 169.94
+    },
+    {
+      "seed": "Z6ZZACB6",
+      "query": "Gợi ý 5 bài nhạc Việt",
+      "status": "ready",
+      "count": 5,
+      "invalid": 0,
+      "duplicates": 0,
+      "violations": 0,
+      "ms": 51.44
+    },
+    {
+      "seed": "Z6ZZACB6",
+      "query": "Gợi ý 5 bài nhạc Anh",
+      "status": "ready",
+      "count": 5,
+      "invalid": 0,
+      "duplicates": 0,
+      "violations": 0,
+      "ms": 79.89
+    },
+    {
+      "seed": "Z6ZZACB6",
+      "query": "Nhạc Việt không nghe rap",
+      "status": "ready",
+      "count": 10,
+      "invalid": 0,
+      "duplicates": 0,
+      "violations": 0,
+      "ms": 52.65
+    },
+    {
+      "seed": "Z6ZZACB6",
+      "query": "Nhạc Anh không nghe jazz",
+      "status": "ready",
+      "count": 10,
+      "invalid": 0,
+      "duplicates": 0,
+      "violations": 0,
+      "ms": 80.31
+    },
+    {
+      "seed": "Z6ZZACB6",
+      "query": "Nhạc Việt để học bài",
+      "status": "ready",
+      "count": 10,
+      "invalid": 0,
+      "duplicates": 0,
+      "violations": 0,
+      "ms": 53.09
+    },
+    {
+      "seed": "Z6ZZACB6",
+      "query": "Nhạc Anh cho buổi tiệc",
+      "status": "ready",
+      "count": 10,
+      "invalid": 0,
+      "duplicates": 0,
+      "violations": 0,
+      "ms": 85.03
+    },
+    {
+      "seed": "Z6ZZACB6",
+      "query": "Nhạc Việt sau 2015",
+      "status": "ready",
+      "count": 10,
+      "invalid": 0,
+      "duplicates": 0,
+      "violations": 0,
+      "ms": 60.13
+    },
+    {
+      "seed": "Z6ZZACB6",
+      "query": "Nhạc Việt không remix",
+      "status": "ready",
+      "count": 10,
+      "invalid": 0,
+      "duplicates": 0,
+      "violations": 0,
+      "ms": 62.02
+    },
+    {
+      "seed": "Z6ZZACB6",
+      "query": "Nhạc của Mỹ Tâm",
+      "status": "ready",
+      "count": 10,
+      "invalid": 0,
+      "duplicates": 0,
+      "violations": 0,
+      "ms": 219.05
+    },
+    {
+      "seed": "Z6ZZACB6",
+      "query": "Nhạc của Đen Vâu",
+      "status": "ready",
+      "count": 10,
+      "invalid": 0,
+      "duplicates": 0,
+      "violations": 0,
+      "ms": 211.03
+    },
+    {
+      "seed": "Z860A6I9",
+      "query": "Gợi ý 5 bài nhạc Việt",
+      "status": "ready",
+      "count": 5,
+      "invalid": 0,
+      "duplicates": 0,
+      "violations": 0,
+      "ms": 42.47
+    },
+    {
+      "seed": "Z860A6I9",
+      "query": "Gợi ý 5 bài nhạc Anh",
+      "status": "ready",
+      "count": 5,
+      "invalid": 0,
+      "duplicates": 0,
+      "violations": 0,
+      "ms": 72.49
+    },
+    {
+      "seed": "Z860A6I9",
+      "query": "Nhạc Việt không nghe rap",
+      "status": "ready",
+      "count": 10,
+      "invalid": 0,
+      "duplicates": 0,
+      "violations": 0,
+      "ms": 43.55
+    },
+    {
+      "seed": "Z860A6I9",
+      "query": "Nhạc Anh không nghe jazz",
+      "status": "ready",
+      "count": 10,
+      "invalid": 0,
+      "duplicates": 0,
+      "violations": 0,
+      "ms": 79.08
+    },
+    {
+      "seed": "Z860A6I9",
+      "query": "Nhạc Việt để học bài",
+      "status": "ready",
+      "count": 10,
+      "invalid": 0,
+      "duplicates": 0,
+      "violations": 0,
+      "ms": 47.15
+    },
+    {
+      "seed": "Z860A6I9",
+      "query": "Nhạc Anh cho buổi tiệc",
+      "status": "ready",
+      "count": 10,
+      "invalid": 0,
+      "duplicates": 0,
+      "violations": 0,
+      "ms": 78.51
+    },
+    {
+      "seed": "Z860A6I9",
+      "query": "Nhạc Việt sau 2015",
+      "status": "ready",
+      "count": 10,
+      "invalid": 0,
+      "duplicates": 0,
+      "violations": 0,
+      "ms": 44.78
+    },
+    {
+      "seed": "Z860A6I9",
+      "query": "Nhạc Việt không remix",
+      "status": "ready",
+      "count": 10,
+      "invalid": 0,
+      "duplicates": 0,
+      "violations": 0,
+      "ms": 57.68
+    },
+    {
+      "seed": "Z860A6I9",
+      "query": "Nhạc của Mỹ Tâm",
+      "status": "ready",
+      "count": 10,
+      "invalid": 0,
+      "duplicates": 0,
+      "violations": 0,
+      "ms": 276.19
+    },
+    {
+      "seed": "Z860A6I9",
+      "query": "Nhạc của Đen Vâu",
+      "status": "ready",
+      "count": 10,
+      "invalid": 0,
+      "duplicates": 0,
+      "violations": 0,
+      "ms": 268.32
+    }
+  ],
+  "violations": 0,
+  "invalid": 0,
+  "duplicates": 0,
+  "empty": 8
+}
