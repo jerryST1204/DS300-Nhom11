@@ -1,19 +1,18 @@
-# DS300 · Kế hoạch nhóm
+# Kế hoạch triển khai hệ khuyến nghị
 
-Hệ khuyến nghị nhạc Việt qua hội thoại tiếng Việt. Nhóm sử dụng dữ liệu Zing MP3 và thông tin bổ sung từ Huấn.
+## Kiến trúc
 
-## TV1 · Dữ liệu
+| Tầng | Chức năng | Mã nguồn |
+|---|---|---|
+| Hiểu yêu cầu | Phân tích tiếng Việt bằng quy tắc, lưu ngữ cảnh | `music_conversation/nlu.py`, `conversation.py`, `seeds.py` |
+| Khuyến nghị | Truy xuất bằng các phương pháp cộng tác và nội dung, kết hợp và cân bằng đa dạng | `music_recommendation/models/`, `recommender.py` |
+| Hoàn thiện | Lọc điều kiện, loại trùng, ưu tiên sở thích, giải thích | `music_conversation/catalog_retrieval.py`, `engine.py` |
 
-Đã chốt V6. Xem [bàn giao](HANDOFF.md) và [báo cáo](reports/EDA.md). Full dùng holdout nội bộ, chưa có test độc lập từ nguồn mới.
+## Công việc còn lại
 
-## TV2 · Tầng khuyến nghị
+- Kiểm tra dữ liệu và hồ sơ thực nghiệm bằng các lệnh trong [HANDOFF.md](HANDOFF.md).
+- Đối chiếu số liệu báo cáo với `music_recommendation/results/test/full_test.json`.
+- Kiểm tra Web và chuẩn bị ví dụ hội thoại cho buổi bảo vệ.
+- Hoàn thiện báo cáo ACL tiếng Việt và slide theo yêu cầu học phần.
 
-Dùng Full để đánh giá, Warm cho lọc cộng tác. Triển khai các phương pháp lọc cộng tác, dựa trên nội dung và kết hợp. Chọn tham số bằng validation, khóa tham số trước khi đánh giá test. Báo cáo độ phủ khi dùng Warm và so sánh tối thiểu bốn phương pháp.
-
-## TV3 · Demo và tổng hợp
-
-Tích hợp kết quả TV2 với giao diện hội thoại. Hiển thị bài hát, nghệ sĩ, liên kết Zing khi có và lý do gợi ý. Tổng hợp kết quả đánh giá và báo cáo.
-
-## Báo cáo và seminar
-
-Mỗi người viết phần mình phụ trách. Báo cáo cuối theo mẫu ACL bằng tiếng Việt, tối đa 9 trang nội dung chính. Seminar chuẩn bị 10–15 slide, trình bày và hỏi đáp trong 20 phút. Xác nhận lịch và quy mô nhóm với giảng viên.
+Luồng chính không dùng LLM. Giữ nguyên tập chia và hồ sơ Test đã khóa khi trình bày số liệu.
