@@ -1,25 +1,121 @@
-\section{Phân tích chuyên sâu}
-\subsection{Tách vai trò đặc trưng giữa mô hình không học và có học}
-Phát hiện trung tâm của thực nghiệm là \textit{Audio Features} và \textit{Lyrics Embedding} \textbf{làm suy giảm} hiệu năng ở \textit{Content Cosine} (không học), nhưng lại \textbf{gia tăng} hiệu năng ở \textit{Two-Tower} (có học). Nguyên nhân đến từ bản chất của không gian đặc trưng: 28 chỉ số âm học thô (tempo, chroma, MFCC) dễ kéo hai bài khác hẳn ca sĩ hoặc ngôn ngữ lại gần nhau, trong khi lời bài hát Việt có nhiều chủ đề giao thoa. Khi cộng tuyến tính trực tiếp vào phép so khớp cố định, hai nguồn này làm pha loãng tín hiệu nghệ sĩ, thể loại và năm phát hành vốn sắc nét nhất trong Song Text và Metadata Summary --- khiến Recall@100 toàn \textit{pipeline} giảm từ 59,61\% xuống 58,30\% ($5\%/5\%$) và xuống 54,47\% ($15\%/15\%$).
+\section{Phân tích Ablation, độ bền và kiểm thử}
+\label{sec:ablation}
 
-Trái lại, nhờ huấn luyện giám sát trên 70.549 cặp \textit{co-occurrence} mỗi vòng lặp, \textit{Two-Tower} học được phép chiếu phi tuyến 64 chiều có khả năng trích lọc tín hiệu phân biệt từ Audio/Lyrics và triệt tiêu nhiễu. Khi kết hợp cặp cờ nhị phân $[m_{\mathrm{audio}}, m_{\mathrm{lyrics}}]$, cấu hình 80/10/10 vượt bản chỉ dùng Song Text trên cả đánh giá đơn lẻ (NDCG@10 0,3512 so với 0,3341; Recall@100 45,63\% so với 44,52\%) lẫn toàn \textit{pipeline} (NDCG@10 0,4196 so với 0,4120; Recall@100 58,30\% so với 57,18\%). Do đó, việc tách riêng văn bản/metadata thuần cho \textit{Content Cosine} và đa phương thức \textit{Missing-Modality} cho \textit{Two-Tower} là một lựa chọn kiến trúc hiệu quả và có cơ sở thực nghiệm vững chắc.
+\subsection{RQ3: Vai trò đặc trưng giữa Content Cosine và Two-Tower}
+Sáu vòng \textit{hyperparameter sweep} chạy độc lập trên 341 truy vấn Validation (\nolinkurl{reports/full_28k/full_hyperparam_sweep.json}, 257,6 giây), tuyệt đối không chạm Test hay Fresh. Trong các vòng quét \textit{Two-Tower} và RRF ban đầu, \textit{Content Cosine} neo ở $L=A=0{,}05$ (\textit{pipeline} NDCG@10 0,4196); khi khóa tiếp $L=A=0{,}00$, hiệu năng cuối cùng trên Validation tăng lên 0,4209 và Recall@100 từ 58,30\% lên 59,60\%. Bảng~\ref{tab:ablation_content_tower} và Hình~\ref{fig:ablation} cho thấy tác động trái ngược của \textit{Audio}/\textit{Lyrics} giữa hai nhánh.
 
-\subsection{Tối ưu hóa RRF và cân bằng độ đa dạng với MMR}
-Trong khảo sát tham số $k \in \{10,20,40,60\}$ trên 341 truy vấn Validation, việc giảm $k$ từ 60 xuống 10 đẩy mạnh NDCG@10 từ 0,3944 lên 0,4198 ($+0{,}0254$) và Hit@10 từ 80,65\% lên 81,82\%, trong khi chỉ giảm nhẹ 0,21 điểm \% Recall@100 (58,53\% xuống 58,32\%). Điều này đặc biệt phù hợp với giao diện hội thoại vốn tập trung vào Top 5--10 bài mỗi lượt. Ở phép thử 6 bộ trọng số \texttt{[KNN, ALS, Content, Two-Tower]}, trọng số đều $[1,1,1,1]$ đạt cân bằng tối ưu giữa ba chỉ số (NDCG@10 0,4196, Recall@100 58,30\%, Hit@10 81,82\%); thiên lệch quá mạnh sang \textit{Collaborative Filtering} (\texttt{collab}: $[1{,}5;1{,}5;0{,}5;0{,}5]$) kéo NDCG@10 tụt xuống 0,3253, còn thiên lệch sang Two-Tower (\texttt{tower\_heavy}: $[0{,}8;0{,}8;1{,}0;1{,}4]$) chỉ nhỉnh $+0{,}0020$ NDCG@10 nhưng mất $-0{,}63$ điểm \% Recall@100 và $-2{,}05$ điểm \% Hit@10.
+\begin{table*}[t]
+\centering
+\setlength{\tabcolsep}{5pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llrrrrrr}
+\toprule
+Nhánh mô hình & Cấu hình trọng số & Std. N@10 & Std. R@100 & Std. HR@10 & Pipe. N@10 & Pipe. R@100 & Pipe. HR@10 \\
+\midrule
+Content Cosine & \textbf{L=0,00; A=0,00 (khóa)} & \textbf{0,3596} & 47,54\% & \textbf{62,46\%} & \textbf{0,4207} & \textbf{59,61\%} & 81,82\% \\
+Content Cosine & L=0,05; A=0,00 & 0,3590 & \textbf{47,62\%} & 61,00\% & 0,4202 & 59,52\% & 81,52\% \\
+Content Cosine & L=0,00; A=0,05 & 0,3470 & 45,65\% & 61,58\% & 0,4202 & 58,45\% & 81,52\% \\
+Content Cosine & L=0,05; A=0,05 & 0,3444 & 45,64\% & 61,00\% & 0,4196 & 58,30\% & 81,82\% \\
+Content Cosine & L=0,10; A=0,05 & 0,3410 & 45,53\% & 61,29\% & 0,4204 & 57,92\% & \textbf{82,11\%} \\
+Content Cosine & L=0,10; A=0,10 & 0,2842 & 37,25\% & 56,60\% & 0,3981 & 55,36\% & 80,06\% \\
+Content Cosine & L=0,15; A=0,15 & 0,2274 & 27,58\% & 51,91\% & 0,3702 & 54,47\% & 79,18\% \\
+\midrule
+Two-Tower & ST/A/L = 100/0/0 (không cờ) & 0,3341 & 44,52\% & 59,24\% & 0,4120 & 57,18\% & 81,52\% \\
+Two-Tower & \textbf{ST/A/L = 80/10/10 (khóa)} & 0,3512 & \textbf{45,63\%} & 63,93\% & \textbf{0,4196} & \textbf{58,30\%} & 81,82\% \\
+Two-Tower & ST/A/L = 70/15/15 & 0,3512 & 44,92\% & 64,52\% & 0,4169 & 57,85\% & 82,11\% \\
+Two-Tower & ST/A/L = 60/20/20 & 0,3520 & 44,71\% & 65,69\% & 0,4162 & 57,78\% & 82,11\% \\
+Two-Tower & ST/A/L = 60/30/10 & \textbf{0,3522} & 44,91\% & 64,22\% & 0,4184 & 57,76\% & \textbf{82,40\%} \\
+Two-Tower & ST/A/L = 60/10/30 & 0,3481 & 44,45\% & 65,69\% & 0,4123 & 57,73\% & \textbf{82,40\%} \\
+Two-Tower & ST/A/L = 40/30/30 & 0,3395 & 43,80\% & \textbf{65,98\%} & 0,4135 & 57,71\% & 81,82\% \\
+\bottomrule
+\end{tabular}}
+\caption{\textit{Ablation Study} cho \textit{Content Cosine} và \textit{Two-Tower} trên 341 truy vấn Validation (\textbf{Std.}: đơn lẻ; \textbf{Pipe.}: sau RRF+MMR, mốc $L=A=0{,}05$). In đậm giá trị cao nhất từng nhóm.}
+\label{tab:ablation_content_tower}
+\end{table*}
 
-Đối với MMR, Hình~\ref{fig:diversity} minh họa đường đánh đổi \textit{accuracy--diversity} giữa NDCG@10 và ILD@10 khi thay đổi $\lambda \in [0{,}50;\,1{,}00]$ (Recall@100 giữ nguyên 58,30\%). Khi hạ $\lambda$ từ 1,00 xuống 0,50, ILD@10 tăng mạnh từ 0,3496 lên 0,3687 nhưng NDCG@10 giảm $-0{,}0181$. Điểm khóa \textbf{$\lambda=0{,}90$} đem lại sự cân bằng lý tưởng: nâng ILD@10 lên 0,3519, đạt đỉnh Hit@10 (81,82\% so với 81,52\% khi tắt MMR) và chỉ đổi $-0{,}0015$ NDCG@10 --- đóng vai trò van chống lặp hiệu quả cho phiên hội thoại thực tế.
+\begin{figure*}[t]
+\centering
+\includegraphics[width=.94\textwidth]{figures/ablation.pdf}
+\caption{Khảo sát trọng số trên 341 truy vấn Validation. Trái: \textit{Content Cosine} suy giảm khi thêm âm thanh/lời thô. Phải: \textit{Two-Tower} đạt đỉnh toàn \textit{pipeline} ở cấu hình \textit{Missing-Modality} 80/10/10.}
+\label{fig:ablation}
+\end{figure*}
+
+Ở \textit{Content Cosine}, thêm 5\%/5\% \textit{Audio}/\textit{Lyrics} đã hạ Recall@100 toàn \textit{pipeline} từ 59,61\% xuống 58,30\%; tăng lên 15\%/15\% khiến NDCG@10 đơn lẻ sụt từ 0,3596 xuống 0,2274. Do không huấn luyện, 28 đặc trưng âm học thô dễ kéo gần các bài khác ca sĩ/ngôn ngữ, còn lời ballad Việt giàu từ vựng lặp lại làm loãng tín hiệu \textit{Song Text} và \textit{Metadata Summary}. Trái lại, ở \textit{Two-Tower}, bản thuần \textit{Song Text} (100/0/0) dừng ở \textit{loss} 3,6158 (so với $\approx 3{,}34$ ở các biến thể đa phương thức) và 0,4120 NDCG@10 \textit{pipeline}. Nhờ huấn luyện trên 70.549 cặp đồng xuất hiện/vòng kèm cặp cờ $\gamma=0{,}1$, \textbf{80/10/10} trích lọc được tín hiệu hữu ích và dẫn đầu toàn \textit{pipeline} (0,4196 NDCG@10, 58,30\% Recall@100).
+
+\subsection{Tối ưu hóa nhánh cộng tác, RRF và MMR}
+Trên 341 truy vấn Validation (\nolinkurl{full_hyperparam_sweep.json}), khảo sát nhánh \textit{Item-KNN} theo số láng giềng $k \in \{50, 100, 200, 400\}$ cho thấy NDCG@10 tăng từ 0,1365 ($k=50$, R@100 18,87\%) lên 0,1399 ($k=100$, 20,53\%) và 0,1402 ($k=200$, 21,22\%), sau đó gần như bão hòa tại $k=400$ (0,1402, 21,61\%); do đó chúng tôi khóa \textbf{$k=200$} để cân bằng độ chính xác và chi phí bộ nhớ. Ở nhánh \textit{Implicit ALS}, các cấu hình $f=32$ chỉ đạt NDCG@10 quanh 0,1289 ($\alpha=20$) đến 0,1296 ($\alpha=40$), trong khi nâng chiều tiềm ẩn lên $f=64$ đẩy lên 0,1425 ($\alpha=20$, R@100 22,94\%, HR@10 41,64\%), 0,1391 ($\alpha=40$, R@100 23,19\%, HR@10 \textbf{42,23\%}) và 0,1386 ($\alpha=80$, R@100 23,42\%, HR@10 41,94\%). Chúng tôi chọn \textbf{($f=64,\alpha=40$)} vì đạt đỉnh Hit@10 trên Validation và cải thiện Recall@100 với thời gian huấn luyện chỉ 9,0 giây. Bảng~\ref{tab:rrf_mmr_sweep}, Hình~\ref{fig:rrf_sweep} và Hình~\ref{fig:diversity} trình bày chi tiết khảo sát Tầng 3.
+
+\begin{table}[t]
+\centering
+\setlength{\tabcolsep}{4pt}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{llrrrr}
+\toprule
+Tham số & Cấu hình & N@10 & R@100 & HR@10 & ILD@10 \\
+\midrule
+RRF $k$ & \textbf{$k=10$ (khóa)} & \textbf{0,4198} & 58,32\% & 81,82\% & -- \\
+RRF $k$ & $k=20$ & 0,4194 & 58,34\% & \textbf{82,40\%} & -- \\
+RRF $k$ & $k=40$ & 0,4027 & 58,49\% & 81,23\% & -- \\
+RRF $k$ & $k=60$ & 0,3944 & \textbf{58,53\%} & 80,65\% & -- \\
+\midrule
+RRF weights & \textbf{equal [1,1,1,1]} & 0,4196 & \textbf{58,30\%} & 81,82\% & -- \\
+RRF weights & collab [1,5;1,5;0,5;0,5] & 0,3253 & 57,26\% & 70,09\% & -- \\
+RRF weights & als\_heavy [1,2;1,5;0,7;0,6] & 0,3391 & 58,05\% & 74,49\% & -- \\
+RRF weights & als\_tower [1,0;1,2;0,8;1,2] & 0,4095 & 58,11\% & \textbf{82,40\%} & -- \\
+RRF weights & tower\_heavy [0,8;0,8;1,0;1,4] & \textbf{0,4216} & 57,67\% & 79,77\% & -- \\
+RRF weights & content\_heavy [0,8;0,8;1,5;0,9] & 0,4183 & 57,51\% & 80,94\% & -- \\
+\midrule
+MMR $\lambda$ & $\lambda=1{,}00$ (tắt MMR) & \textbf{0,4211} & 58,30\% & 81,52\% & 0,3496 \\
+MMR $\lambda$ & $\lambda=0{,}95$ & 0,4202 & 58,30\% & 81,52\% & 0,3508 \\
+MMR $\lambda$ & \textbf{$\lambda=0{,}90$ (khóa)} & 0,4196 & 58,30\% & \textbf{81,82\%} & 0,3519 \\
+MMR $\lambda$ & $\lambda=0{,}80$ & 0,4178 & 58,30\% & \textbf{81,82\%} & 0,3544 \\
+MMR $\lambda$ & $\lambda=0{,}70$ & 0,4120 & 58,30\% & 81,52\% & 0,3581 \\
+MMR $\lambda$ & $\lambda=0{,}50$ & 0,4030 & 58,30\% & 81,52\% & \textbf{0,3687} \\
+\bottomrule
+\end{tabular}}
+\caption{Khảo sát tham số Tầng 3 trên 341 truy vấn Validation (\nolinkurl{selection_val.json}, \nolinkurl{full_hyperparam_sweep.json}). Trọng số RRF theo thứ tự \texttt{[KNN, ALS, CB, TT]}.}
+\label{tab:rrf_mmr_sweep}
+\end{table}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=.94\textwidth]{figures/rrf_sweep.pdf}
+\caption{Khảo sát RRF trên 341 Validation. Trái: quét $k \in \{10,20,40,60\}$ (NDCG@10 và Recall@100). Phải: sáu bộ trọng số hợp nhất bốn nguồn \texttt{[KNN, ALS, CB, TT]}.}
+\label{fig:rrf_sweep}
+\end{figure*}
+
+Giảm RRF $k$ từ 60 xuống 10 đẩy NDCG@10 tăng $+0{,}0254$ (0,3944 $\rightarrow$ 0,4198) và Hit@10 tăng $+1{,}17$ điểm \% trong khi chỉ đổi $-0{,}21$ điểm \% Recall@100. Về trọng số, thiên lệch cộng tác làm sụt NDCG@10 mạnh (\texttt{collab}: 0,3253), còn \texttt{tower\_heavy} nhỉnh $+0{,}0020$ NDCG@10 nhưng mất $-0{,}63$ điểm \% Recall@100 và $-2{,}05$ điểm \% Hit@10; do đó \textbf{trọng số đều $[1,1,1,1]$} cân bằng tốt nhất. Với MMR (Hình~\ref{fig:diversity}), \textbf{$\lambda=0{,}90$} nâng ILD@10 lên 0,3519, đạt đỉnh Hit@10 (81,82\%) và chỉ đổi $-0{,}0015$ NDCG@10 so với tắt MMR.
 
 \begin{figure}[t]
 \centering
-\includegraphics[width=.95\columnwidth]{figures/diversity.pdf}
-\caption{Đường đánh đổi giữa NDCG@10 và ILD@10 theo hệ số MMR $\lambda$ trên 341 truy vấn Validation.}
+\includegraphics[width=.96\columnwidth]{figures/diversity.pdf}
+\caption{Đánh đổi NDCG@10 và ILD@10 theo MMR $\lambda$ trên 341 truy vấn Validation (Recall@100 giữ nguyên 58,30\%).}
 \label{fig:diversity}
 \end{figure}
 
-\subsection{Khắc phục trade-off trên Frozen Fresh Test}
-Ưu điểm lớn nhất của VieMuse 28k thể hiện rõ trên 205 playlist \textit{Frozen Fresh Test}: so với phiên bản lọc cứng 12k trước đây vốn gặp sụt giảm Recall@100 ($-4{,}12$ điểm \% trên Test cũ và $-1{,}32$ điểm \% trên Fresh 160), kiến trúc \textit{Missing-Modality} trên toàn bộ 28.665 bài kết hợp \textit{Content Cosine} thuần văn bản đã \textbf{đảo chiều thành công} xu hướng này. Trên Fresh 205, VieMuse 28k tăng đồng thời cả NDCG@10 ($+0{,}0151$; KTC 95\% $[0{,}0001;\,0{,}0300]$), Recall@100 ($+0{,}08$ điểm \%), Hit@10 ($+0{,}98$ điểm \%), ILD@10 ($+0{,}0078$) lẫn Coverage@100 ($+0{,}44$ điểm \%).
+\subsection{RQ4: Độ nhạy $J<0{,}8$, phân tích lỗi và hội thoại}
+\label{sec:error_conv}
+\textbf{Độ nhạy loại trùng gần ($J<0{,}8$):} Khi loại toàn bộ 11 \textit{playlist} Test có $J\ge 0{,}80$ (còn 147 truy vấn), VieMuse vẫn vượt \textit{Text-Only Hybrid} $+0{,}0534$ NDCG@10 (CI 95\% $[0{,}0316;\,0{,}0769]$, 73 thắng / 44 hòa / 30 thua), $+2{,}72$ điểm \% Hit@10 và $+0{,}0112$ ILD@10, xác nhận lợi thế hiệu năng không bắt nguồn từ rò rỉ các cặp gần trùng.
 
-\subsection{Giới hạn nghiên cứu và khả năng tái lập}
-Để đánh giá khách quan, nghiên cứu ghi nhận ba giới hạn chính cần tiếp tục hoàn thiện: (1) benchmark \textit{offline} hiện sử dụng \textit{playlist co-occurrence} làm tín hiệu đại diện, cần bổ sung \textit{Blinded Human Evaluation} theo biểu mẫu chấm mù Top-10 thang 0/1/2 đã chuẩn bị sẵn; (2) thí điểm phân loại Mood với nhãn yếu trên hai lớp chính (\textit{buồn}, \textit{thư giãn}) mới dừng ở mức tham khảo phụ trợ; và (3) bộ NLU theo quy tắc chưa bao quát hết các diễn đạt tiếng lóng hoặc ẩn dụ ngoài từ điển.
+\textbf{Phân tích lỗi định lượng:} Thống kê các truy vấn thua (30/158 Test, 67/205 Fresh) và mức sụt nhẹ Recall@100 trên Test ($-0{,}69$ điểm \%, 14 thắng / 113 hòa / 31 thua) chỉ ra ba nguyên nhân cụ thể: (1) \textit{hiệu ứng cắt đuôi của RRF $k=10$}, khi hệ số làm mượt nhỏ ưu tiên đồng thuận Top đầu và đôi khi đẩy bài đích hạng trung (40--80) ra ngoài ngưỡng Top-100 --- khớp hoàn toàn xu hướng Recall@100 giảm nhẹ từ 58,53\% ($k=60$) xuống 58,32\% ($k=10$) trên Validation; (2) \textit{khuyết phương thức hoặc lời ca lặp lại}, khiến nhánh \textit{Two-Tower} 80/10/10 khó tạo khoảng cách rõ ở nhóm bài thiếu cả âm thanh lẫn lời hoặc ballad phổ thông; và (3) \textit{tín hiệu cộng tác trống ở bài Cold-start}, dù cơ chế \textit{Missing-Modality} đã giữ trọn 100\% danh mục 28.665 bài và đảo chiều thành công trên Fresh 205 ($+0{,}08$ điểm \% Recall@100, Coverage@100 42,65\%).
 
-Toàn bộ cấu hình khóa, script kiểm toán trùng lặp, kết quả \textit{hyperparameter sweep} và bảng điểm từng truy vấn đều được lưu trữ đầy đủ tại thư mục \nolinkurl{reports/full_28k/} để bảo đảm khả năng tái lập độc lập.
+\begin{table}[t]
+\centering
+\setlength{\tabcolsep}{4pt}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lrl}
+\toprule
+Nhóm kết quả lượt hội thoại & Số lượt & Hành vi xác minh \\
+\midrule
+Trả đủ gợi ý thỏa ràng buộc & 25 & Giữ \textit{Hard Constraints}, chống lặp \\
+Thông báo thiếu ứng viên hợp lệ & 10 & Báo rõ điều kiện nghẽn, không bịa bài \\
+Chủ động hỏi làm rõ ngữ cảnh & 5 & Đề xuất lựa chọn xác thực từ 28.665 bài \\
+\midrule
+\textbf{Tổng cộng (30 kịch bản)} & \textbf{40} & \textbf{Đạt 30/30 kịch bản kiểm thử} \\
+\bottomrule
+\end{tabular}}
+\caption{Tổng hợp kết quả kiểm thử chức năng hội thoại nhiều lượt trên ứng dụng Web demo vận hành cấu hình khóa VieMuse.}
+\label{tab:conv_tests}
+\end{table}
+
+\textbf{Kiểm thử hội thoại và tái lập:} Bảng~\ref{tab:conv_tests} tóm tắt kết quả xác minh luồng tương tác trên ứng dụng Web demo: hệ thống vượt trọn vẹn \textbf{30/30 kịch bản (40 lượt)}, kiểm soát chặt ràng buộc cứng, phủ định, chống lặp bài đã hiển thị và xử lý an toàn khi thiếu ứng viên hoặc thiếu dữ kiện đầu vào. Toàn bộ cấu hình khóa (\nolinkurl{serving.json}), kiểm toán Jaccard (\nolinkurl{jaccard_audit.json}), khảo sát siêu tham số (\nolinkurl{full_hyperparam_sweep.json}, \nolinkurl{selection_val.json}) và kết quả đánh giá cuối (\nolinkurl{final_locked_evaluation.json}, \nolinkurl{methods_comparison.json}) đều lưu trữ đầy đủ trong \nolinkurl{reports/full_28k/}.

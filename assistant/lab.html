@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>DS300 Music Recommendation Lab</title>
+<title>VieMuse — Hệ khuyến nghị nhạc Việt hội thoại</title>
 <style>
 :root{color-scheme:dark;--bg:#10121b;--panel:#1a1e2c;--line:#30364a;--text:#eef0fa;--muted:#a9b1c9;--accent:#8eabff;--green:#7ce6c2}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 system-ui,Segoe UI,sans-serif}header{padding:22px 5%;background:linear-gradient(110deg,#25244a,#17283c);border-bottom:1px solid var(--line)}h1,h2,h3,p{margin:0 0 12px}h1{font-size:26px;letter-spacing:-.8px}.muted,small{color:var(--muted)}nav{display:flex;gap:7px;flex-wrap:wrap;padding:16px 5%;border-bottom:1px solid var(--line)}button,input,select,textarea{font:inherit;color:var(--text);border:1px solid var(--line);border-radius:9px;background:#222738;padding:9px 13px}button{cursor:pointer}button:hover,button:focus-visible{border-color:var(--accent)}button.active,button.primary{background:#526fc5;color:white;border-color:#718fee}button:disabled{opacity:.5;cursor:wait}main{max-width:1400px;margin:auto;padding:22px 5% 60px}.panel{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:19px;margin-bottom:15px}.row{display:flex;gap:9px;align-items:center;flex-wrap:wrap}.grow{flex:1;min-width:180px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}.card{background:#202536;border:1px solid var(--line);border-radius:11px;padding:13px;margin:8px 0}.tag{color:var(--green);font-size:12px;border:1px solid #35584e;border-radius:20px;padding:3px 9px}.bubble{padding:12px 15px;margin:9px 0;border-radius:12px;background:#252b3e;white-space:pre-wrap}.user{background:#303e69;margin-left:12%}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#111521;padding:12px;border-radius:8px;font-size:12px;max-height:560px;overflow:auto}a{color:var(--accent)}#notice{color:#ffca85;min-height:24px}label{color:var(--muted)}[hidden]{display:none!important}.actions button{font-size:12px;padding:5px 9px}.metric{font-size:24px;color:var(--green)}.bar{height:8px;background:#708bee;border-radius:5px;margin:4px 0 12px}input[type=checkbox]{accent-color:#718fee}
@@ -16,7 +16,7 @@
 .actual{white-space:pre-line;margin:8px 0 14px}
 #examples{margin-top:12px}
 </style></head><body>
-<header><h1>♫ DS300 Music Recommendation Lab</h1><p class="muted">Phòng thử nghiệm mô hình · ZingMP3 · Chạy trên máy cá nhân</p></header>
+<header><h1>♫ VieMuse · Music Recommendation Lab</h1><p class="muted">28.665 bài ZingMP3 · Missing-Modality 80/10/10 → RRF (k=10) → MMR (λ=0,90) · Chạy trên máy cá nhân</p></header>
 <nav id="nav"></nav><main><div id="notice" role="status" aria-live="polite"></div><div id="view"></div></main>
 <script>
 const tabs=['AI Chat','Tìm nhạc','So sánh model','Playlist & cá nhân hóa','Debug','Đánh giá','Hệ thống'];
@@ -25,17 +25,17 @@ sessionStorage.setItem('ds300-session',token);
 let tab=0, history=[], selected=[], trace={}, playlist=[], busy=false, lastResults=[], lastQuery='', checks=['m6','m7'], options={understand:0,rank:0};
 const steps=[
  ['understand','1. Hiểu câu hỏi',[
-  ['Quy tắc tiếng Việt','Nhận diện tên bài, nghệ sĩ và điều kiện bằng từ điển.']]],
- ['find','2. Tìm bài hát',[
-  ['M6 · Cố định','Tìm tối đa 100 bài từ các mô hình RECOMMENDATION. Khi chưa có bài mẫu, tìm theo điều kiện trong danh mục.']]],
- ['rank','3. Sắp xếp kết quả',[
-  ['Lọc kết quả · M7','Áp dụng điều kiện và sở thích để sắp xếp bài phù hợp.']]]
+  ['Rule-based NLU & DST','Nhận diện bài mẫu, nghệ sĩ, Hard Constraints và Soft Preferences tiếng Việt.']]],
+ ['find','2. Truy xuất & xếp hạng',[
+  ['4 nguồn → RRF + MMR','Item-KNN, Implicit ALS, Content Cosine (50/50), Two-Tower (80/10/10) → RRF (k=10) → MMR (λ=0,90).']]],
+ ['rank','3. Lọc & phản hồi',[
+  ['Hard Constraints & Artist Diversification','Loại bài mẫu/đã xem/chặn, áp ràng buộc cứng và hạn chế lặp nghệ sĩ.']]]
 ];
 function describeRun(r,t){
- const lines=['Hiểu câu hỏi · Quy tắc tiếng Việt'];
+ const lines=['Hiểu câu hỏi · Rule-based NLU & DST'];
  if(!t.pool)return lines.concat('Chưa tìm hoặc xếp hạng bài hát.').join('\n');
- lines.push('Tìm bài · '+(t.m6.length?'M6':'Danh mục'));
- lines.push('Xếp hạng · M7');
+ lines.push('Truy xuất & xếp hạng · '+(t.m6.length?'Hybrid 4 nguồn (RRF k=10 + MMR λ=0,90)':'Lọc danh mục'));
+ lines.push('Lọc & phản hồi · Hard Constraints & Artist Diversification');
  return lines.join('\n');
 }
 const el=id=>document.getElementById(id);

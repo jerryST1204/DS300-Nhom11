@@ -50,8 +50,8 @@ vm_vals = [s[1]["metrics"]["VieMuse 28k"]["ndcg10"] for s in sets]
 x = np.arange(len(labels))
 w = 0.36
 fig, ax = plt.subplots(figsize=(3.75, 2.35))
-b1 = ax.bar(x - w / 2, v7_vals, w, label="V7 (đối chứng)", color=SLATE)
-b2 = ax.bar(x + w / 2, vm_vals, w, label="VieMuse 28k", color=BLUE)
+b1 = ax.bar(x - w / 2, v7_vals, w, label="Text-Only Hybrid", color=SLATE)
+b2 = ax.bar(x + w / 2, vm_vals, w, label="VieMuse", color=BLUE)
 for bars in (b1, b2):
     for bar in bars:
         h = bar.get_height()
@@ -189,15 +189,15 @@ panel(8.38, 0.28, 2.64, 4.15, "#FFF7ED", "#FED7AA", "TẦNG 3: PHẢN HỒI", "#
 
 # Tier 1 cards
 box(0.36, 2.48, 2.19, 1.22, "Yêu cầu tiếng Việt\nBài mẫu, điều kiện,\nngữ cảnh phiên", BLUE, 7.1)
-box(0.36, 0.72, 2.19, 1.26, "NLU quy tắc &\nDialogue State Tracking\n(ràng buộc cứng / mềm)", BLUE, 6.9)
+box(0.36, 0.72, 2.19, 1.26, "Rule-based NLU &\nDialogue State Tracking\n(Hard / Soft Constraints)", BLUE, 6.7)
 arrow(1.455, 2.42, 1.455, 2.04, "#2563EB")
 
 # Tier 2: 4 retrieval sources (left column inside panel 2)
 sources = [
-    ("Item-KNN (k=200)\nCF — bộ nhớ", 3.12),
-    ("Implicit ALS (64d, α=40)\nCF — mô hình", 2.26),
+    ("Item-KNN (k=200)\nMemory-based CF", 3.12),
+    ("Implicit ALS (64d, α=40)\nModel-based CF", 2.26),
     ("Content Cosine (50/50)\nSong Text + Summary", 1.40),
-    ("Two-Tower (80/10/10)\nMissing-Modality + mask", 0.54),
+    ("Two-Tower (80/10/10)\nSong Text + Audio + Lyrics", 0.54),
 ]
 for txt, yy in sources:
     box(3.26, yy, 2.24, 0.68, txt, TEAL, 6.75)
@@ -211,7 +211,7 @@ for _, yy in sources:
 arrow(6.90, 2.28, 6.90, 1.96, "#0F766E")
 
 # Tier 3 cards
-box(8.56, 2.48, 2.28, 1.22, "Lọc ràng buộc cứng,\nloại bài đã xem/chặn,\nđa dạng nghệ sĩ", ORANGE, 6.95)
+box(8.56, 2.48, 2.28, 1.22, "Lọc Hard Constraints,\nloại bài đã xem/chặn,\nArtist Diversification", ORANGE, 6.8)
 box(8.56, 0.72, 2.28, 1.26, "Danh sách gợi ý\nkèm giải thích bằng chứng\nhoặc hỏi làm rõ", ORANGE, 6.85)
 arrow(9.70, 2.42, 9.70, 2.04, "#C2410C")
 

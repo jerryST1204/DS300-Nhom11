@@ -75,12 +75,12 @@ def health():
     except ImportError:
         cpu_usage = process_memory = None
     manifest = json.loads((ROOT.parent / "data" / "manifest.json").read_text(encoding="utf8"))
-    return dict(dataset="VieMuse Audio + Lyrics 12k" if engine().model.multimodal_config else f"V{manifest['version']}", catalog_size=len(engine().finder.rows), model_loaded=True,
+    return dict(dataset=engine().model.version_label, catalog_size=len(engine().finder.rows), model_loaded=True,
                 init_ms=INIT_MS, gpu=gpu,
                 cpu=os.environ.get("PROCESSOR_IDENTIFIER", "unknown"),
                 cpu_percent=cpu_usage, process_memory_bytes=process_memory,
                 memory_bytes=memory_bytes(), sessions=len(SESSIONS),
-                cache="RAM", default="NLU quy tắc → M6 → M7")
+                cache="RAM", default="Rule-based NLU → Hybrid 4 nguồn (RRF k=10 + MMR λ=0,90) → Lọc hội thoại")
 
 
 def memory_bytes():

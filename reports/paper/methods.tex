@@ -1,61 +1,141 @@
-\section{Dữ liệu}
-\subsection{Catalog, phân vùng và kiểm toán rò rỉ}
-Dữ liệu được thu thập trực tiếp từ ZingMP3, bao gồm toàn bộ \textbf{28.665 bài hát} phục vụ bối cảnh nhạc Việt. Toàn bộ định danh bài hát và bí danh được chuẩn hóa về một khóa duy nhất, kiểm chứng tính toàn vẹn bằng mã băm SHA-256 trong \nolinkurl{data/manifest.json} và căn chỉnh chặt chẽ với ma trận tương tác cùng các tệp embedding.
+\section{Dữ liệu và kiểm toán rò rỉ}
+\label{sec:dataset}
 
-Phân vùng dữ liệu gốc chia theo mã playlist gồm \textbf{3.285} playlist Train, \textbf{341} truy vấn Validation và \textbf{158} truy vấn Test, trong đó ma trận nhị phân $R_{pi}=1$ nếu bài $i$ thuộc playlist $p$. Kết quả \textit{multi-threshold Jaccard audit} (\nolinkurl{reports/full_28k/jaccard_audit.json}) xác nhận \textbf{0 cặp trùng ID} giữa ba phân vùng và \textbf{0 cặp có Jaccard $\ge 0{,}9$} trên toàn danh mục 28.665 bài. Ở ngưỡng chặt hơn ($\ge 0{,}8$), có 7 cặp Train--Validation (cao nhất 0,8684) và 13 cặp Train--Test (cao nhất 0,8750, ứng với 11 playlist Test duy nhất được tách riêng phục vụ \textit{sensitivity analysis}).
+\subsection{Cấu trúc danh mục và kiểm toán Jaccard}
+Dữ liệu được thu thập công khai từ ZingMP3, chuẩn hóa về một khóa bài hát duy nhất và kiểm chứng SHA-256 trong \nolinkurl{data/manifest.json}. Phân vùng gốc (\nolinkurl{data/splits/full}) gồm \textbf{28.665 bài hát} và \textbf{3.784 \textit{playlist}}, biểu diễn bằng ma trận nhị phân thưa $R \in \{0,1\}^{P \times N}$ ($R_{pi}=1$ nếu bài $i$ thuộc \textit{playlist} $p$). Dữ liệu chia theo mã \textit{playlist} thành Train (3.285), Validation (341) và Test (158).
 
-\subsection{Đặc trưng đa phương thức và Missing-Modality}
-Bốn nhóm đặc trưng được chuẩn bị với độ phủ thực tế như sau:
+Ngoài tập gốc, chúng tôi khóa thêm \textbf{Frozen Fresh Test (205 \textit{playlist})} sàng lọc từ 2.711 URL ZingMP3 mới: 2.490 URL ngoài phạm vi hoặc lỗi phân tích, 14 \textit{playlist} dưới 4 bài và 2 \textit{playlist} bị loại do gần trùng ($J\ge 0{,}90$). Thứ tự 3 bài \textit{seed} của mọi truy vấn được cố định bằng băm SHA-256.
+
+\begin{table}[t]
+\centering
+\setlength{\tabcolsep}{4pt}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lrrr}
+\toprule
+Hạng mục kiểm toán & Train--Val & Train--Test & Val--Test \\
+\midrule
+Số lượng \textit{playlist} (gốc) & 3.285 / 341 & 3.285 / 158 & 341 / 158 \\
+Trùng mã \textit{playlist} (ID overlap) & 0 & 0 & 0 \\
+Cặp Jaccard $\ge 0{,}90$ & 0 & 0 & 0 \\
+Cặp Jaccard $\ge 0{,}80$ & 7 & 13$^\dagger$ & 0 \\
+Cặp Jaccard $\ge 0{,}70$ & 21 & 27 & 3 \\
+Jaccard tối đa quan sát & 0,8684 & 0,8750 & 0,7879 \\
+\bottomrule
+\end{tabular}}
+\caption{Kiểm toán trùng ID và \textit{multi-threshold Jaccard audit} trên 28.665 bài (\nolinkurl{reports/full_28k/jaccard_audit.json}). $^\dagger$Ứng với 11 \textit{playlist} Test duy nhất, tách riêng cho tập nhạy cảm $J<0{,}8$ (147 truy vấn).}
+\label{tab:dataset}
+\end{table}
+
+Với độ đo $J(A,B)=|A\cap B|/|A\cup B|$, Bảng~\ref{tab:dataset} xác nhận \textbf{0 cặp trùng ID} và \textbf{0 cặp $J\ge 0{,}90$}. Ở ngưỡng $J\ge 0{,}80$, có 7 cặp Train--Val (tối đa 0,8684), 0 cặp Val--Test (tối đa 0,7879) và 13 cặp Train--Test (tối đa 0,8750, trên 11 \textit{playlist} Test). Do đó, thực nghiệm báo cáo song song cả Test đầy đủ (158) lẫn tập nhạy cảm $J<0{,}8$ (147).
+
+\subsection{Đặc trưng đa phương thức}
+Danh mục 28.665 bài sở hữu bốn kênh đặc trưng có độ phủ thực tế khác biệt:
 \begin{itemize}
-\item \textbf{Song Text} (1.024 chiều, độ phủ \textbf{100\%} --- 28.665 bài): BGE-M3 mã hóa mẫu ``Bài hát: \{title\}. Ca sĩ: \{artist\}.'' (khóa lưu trữ tương thích ngược \texttt{emotion}, kèm bí danh \texttt{song\_text}).
-\item \textbf{Metadata Summary} (1.024 chiều, độ phủ \textbf{100\%} --- 28.665 bài): BGE-M3 mã hóa tổng hợp tên bài, nghệ sĩ, thể loại và năm phát hành.
-\item \textbf{Audio Features} (28 chiều, độ phủ \textbf{77,68\%} --- 22.267 bài): tempo, 12 hệ số chroma, 13 hệ số MFCC, \textit{spectral centroid} và \textit{zero-crossing rate}.
-\item \textbf{Lyrics Embedding} (1.024 chiều, độ phủ \textbf{50,91\%} --- 14.594 bài): BGE-M3 mã hóa lời bài hát khi khả dụng.
+\item \textbf{Song Text} (1.024D, \textbf{100\%} -- 28.665 bài): \textit{BGE-M3} \citep{chen2024} mã hóa chuỗi ``Bài hát: \{title\}. Ca sĩ: \{artist\}.'' (khóa lưu trữ \texttt{emotion}, bí danh \texttt{song\_text}).
+\item \textbf{Metadata Summary} (1.024D, \textbf{100\%} -- 28.665 bài): \textit{BGE-M3} mã hóa tên bài, nghệ sĩ, thể loại và năm phát hành.
+\item \textbf{Audio Features} (28D, \textbf{77,68\%} -- 22.267 bài): tempo, 12 chroma, 13 MFCC, \textit{spectral centroid} và \textit{zero-crossing rate}.
+\item \textbf{Lyrics Embedding} (1.024D, \textbf{50,91\%} -- 14.594 bài): \textit{BGE-M3} mã hóa lời bài hát khi khả dụng.
 \end{itemize}
-Thay vì cắt bỏ 55,60\% danh mục không có đủ Audio và Lyrics, VieMuse khai thác trọn vẹn 28.665 bài bằng cơ chế \textit{Missing-Modality} tích hợp trực tiếp trong nhánh \textit{Two-Tower}.
+Do chỉ có 12.728/28.665 bài (44,40\%) sở hữu đồng thời cả \textit{Audio Features} lẫn \textit{Lyrics Embedding}, việc giới hạn danh mục theo nhóm đủ phương thức sẽ làm mất 15.937 bài (55,60\% kho nhạc). Vì vậy, VieMuse giữ nguyên toàn bộ 28.665 bài bằng cơ chế xử lý \textit{missing-modality} trực tiếp.
 
-\section{Phương pháp}
-\subsection{NLU và Dialogue State Tracking}
-Tầng hội thoại dùng bộ phân tích quy tắc tiếng Việt (chuẩn hóa dấu, từ đồng nghĩa, nhận diện nghệ sĩ và tên bài) để trích xuất \textit{seed tracks}, thể loại, ngôn ngữ, năm phát hành, số lượng và mệnh đề phủ định. Bộ phân tích tách bạch \textbf{hard constraints} (ví dụ: ``nhạc Việt'', ``tránh rap'', ``sau 2020'') với \textbf{soft preferences} (tâm trạng, ngữ cảnh nghe).
+\section{Phương pháp đề xuất}
+\label{sec:methods}
 
-\textit{Dialogue State Tracking} duy trì trạng thái độc lập cho từng phiên, gồm \textit{seed}, ràng buộc hiện hành, danh sách bài đã hiển thị, bài thích và bài bị chặn. Khi người dùng yêu cầu thêm bài, hệ thống tự loại toàn bộ bài đã xuất hiện. Nếu tên bài mơ hồ hoặc thiếu dữ kiện, hệ thống chủ động yêu cầu làm rõ kèm các lựa chọn có thật trong \textit{catalog}.
+\subsection{Tầng 1: NLU và Dialogue State Tracking}
+Luồng mặc định dùng bộ phân tích quy tắc tiếng Việt (chuẩn hóa dấu, từ điển đồng nghĩa và ánh xạ tên bài/nghệ sĩ trong danh mục) để trích xuất tập trường có cấu trúc: \textit{seed tracks}, thể loại/chủ đề, ngôn ngữ, năm phát hành, số lượng bài yêu cầu, phiên bản cần tránh (như remix) và mệnh đề phủ định. Hệ thống tách rạch ròi hai lớp điều kiện: \textbf{Hard Constraints} (lọc bắt buộc trực tiếp trên \textit{metadata} ở Tầng 3, ví dụ ``chỉ nhạc Việt'', ``sau 2020'', ``tránh rap'') và \textbf{Soft Preferences} (tâm trạng hoặc ngữ cảnh nghe như ``nhẹ nhàng'', chỉ điều chỉnh nhẹ thứ tự xếp hạng mà không loại cứng ứng viên).
 
-\subsection{Collaborative Filtering}
-\textbf{Most Popular} xếp hạng theo số playlist Train chứa bài hát, vừa làm \textit{baseline} đối chứng không cần \textit{seed}, vừa hỗ trợ nhánh truy vấn hội thoại không nêu bài mẫu.
+Mô-đun \textit{Dialogue State Tracking} duy trì độc lập trạng thái từng phiên: tập \textit{seed} hiện hành, danh sách ràng buộc đang hiệu lực, các bài đã hiển thị, bài được thích và bài bị chặn. Khi người dùng yêu cầu thêm bài, hệ thống tự động loại toàn bộ lịch sử đã hiển thị; nếu tên bài mơ hồ hoặc thiếu dữ kiện, hệ thống chủ động đặt câu hỏi làm rõ kèm các lựa chọn xác thực từ kho 28.665 bài. Tầng LLM được tách biệt thành tùy chọn mở rộng ngoài luồng phục vụ mặc định nhằm đảm bảo độ trễ thấp, tính tất định và không phát sinh mã bài hát ảo giác.
 
-\textbf{Item-KNN} (\textit{memory-based}) đo tương đồng cosine giữa hai cột $r_i, r_j$ của ma trận $R$:
+\subsection{Tầng 2a: Collaborative Filtering}
+Nhánh cộng tác khai thác trực tiếp tín hiệu đồng xuất hiện (\textit{co-occurrence}) từ ma trận tương tác nhị phân $R \in \{0,1\}^{P \times N}$ trên tập huấn luyện 3.285 \textit{playlist}, gồm một điểm neo không cá nhân hóa và hai mô hình đối diện theo hướng bộ nhớ và hướng mô hình:
+
+\textbf{Most Popular (Non-personalized Baseline):} Xếp hạng bài hát giảm dần theo tổng số \textit{playlist} Train chứa bài hát đó. Phương pháp không sử dụng thông tin \textit{seed}, đóng vai trò điểm neo đối chứng tối thiểu trên \textit{benchmark} và là cơ chế dự phòng khi truy vấn hội thoại không chỉ định bài mẫu hay nghệ sĩ.
+
+\textbf{Item-KNN (Memory-based CF):} Đo mức độ đồng xuất hiện giữa hai bài hát $i$ và $j$ bằng độ tương đồng cosine trên hai cột nhị phân $r_i, r_j$ của ma trận Train:
 \begin{equation}
-\operatorname{cos}(i,j)=\frac{r_i^\top r_j}{\|r_i\|_2\|r_j\|_2}.
+\operatorname{cos}_{\mathrm{CF}}(i,j)=\frac{r_i^\top r_j}{\|r_i\|_2\,\|r_j\|_2}.
 \end{equation}
-Với mỗi \textit{seed}, mô hình tổng hợp điểm từ tối đa $k=200$ láng giềng có độ tương đồng dương.
+Với mỗi bài \textit{seed} $s \in \mathcal{S}$, hệ thống chọn tối đa $k_{\mathrm{KNN}}=200$ láng giềng có điểm tương đồng dương, cộng dồn điểm tương đồng cho từng ứng viên rồi chia chuẩn hóa theo độ dài cột $\|r_i\|_2$ nhằm giảm thiên lệch về các bài quá thịnh hành. Bài chưa từng xuất hiện trong Train có cột $r_i=\mathbf{0}$ nên không nhận điểm từ nhánh này.
 
-\textbf{Implicit ALS} (\textit{model-based}) học \textit{latent factors} 64 chiều với hệ số tin cậy $\alpha=40$, điều chuẩn $0{,}1$ và 10 vòng lặp. Quan sát có mặt trong playlist nhận độ tin cậy $1+\alpha$, còn ô trống nhận trọng số 1. Vector hồ sơ truy vấn được giải trực tiếp từ các \textit{seed} đã có tương tác trong Train.
-
-\subsection{Content-Based Filtering và Two-Tower}
-\textbf{Content Cosine} (\textit{memory-based}) tính trung bình vector của tập \textit{seed} và xếp hạng theo tương đồng cosine. Dựa trên thực nghiệm Validation 341 truy vấn, cấu hình khóa sử dụng thuần Song Text và Metadata Summary với trọng số $0{,}50/0{,}50$ ($w_{\mathrm{lyrics}}=0$, $w_{\mathrm{audio}}=0$):
+\textbf{Implicit ALS (Model-based CF):} Phân rã ma trận tương tác nhị phân thành hai ma trận biểu diễn tiềm ẩn $U \in \mathbb{R}^{P \times f}$ (\textit{playlist}) và $V \in \mathbb{R}^{N \times f}$ (bài hát) với số chiều $f=64$, hệ số tin cậy $\alpha=40$, điều chuẩn $\lambda_{\mathrm{reg}}=0{,}1$ và 10 vòng lặp tối ưu luân phiên. Theo khuôn khổ phản hồi ẩn \citep{depauw2024}, tương tác quan sát nhận trọng số tin cậy $c_{pi}=1+\alpha$, còn ô chưa quan sát nhận $c_{pi}=1$:
 \begin{equation}
-s_{\mathrm{CB}}(i)=\frac{\sum_{m\in A_i} w_m s_m(i)}{\sum_{m\in A_i} w_m},
+\begin{split}
+\min_{U,V}\sum_{p,i} &\, c_{pi}\big(R_{pi}-u_p^\top v_i\big)^2 \\
+&+ \lambda_{\mathrm{reg}}\big(\|u_p\|_2^2 + \|v_i\|_2^2\big).
+\end{split}
 \end{equation}
-với $A_i$ là tập nguồn đặc trưng khả dụng chung giữa ứng viên và nhóm \textit{seed}.
+Khi xử lý truy vấn mới gồm tập \textit{seed} $\mathcal{S}$, hệ thống thực hiện bước \textit{folding-in} để ước lượng nghiệm đóng cho vector hồ sơ $u_{\mathcal{S}}$ từ các vector bài hát khả dụng trong $V$, rồi chấm điểm ứng viên qua tích vô hướng $u_{\mathcal{S}}^\top v_i$.
 
-\textbf{Two-Tower} (\textit{model-based}) học hai phép chiếu phi tuyến ($\tanh$ và chuẩn hóa $L_2$) sang không gian 64 chiều từ vector đầu vào 2.078 chiều:
+\subsection{Tầng 2b: Content Cosine và Two-Tower}
+\textbf{Content Cosine (Memory-based CB):} Để tránh nhiễu từ đặc trưng âm học thô và lời bài hát đại trà trong phép đo không học, cấu hình khóa chỉ giữ \textit{Song Text} ($w_{\mathrm{st}}=0{,}50$) và \textit{Metadata Summary} ($w_{\mathrm{ms}}=0{,}50$), đặt trọng số \textit{Audio} và \textit{Lyrics} bằng 0. Điểm tương đồng của ứng viên $i$ được chuẩn hóa động theo tập kênh khả dụng $A_i$:
 \begin{equation}
-x_i = \big[\sqrt{0{,}8}\,e_i \;\|\; \sqrt{0{,}1}\,m^a_i a_i \;\|\; \sqrt{0{,}1}\,m^l_i l_i \;\|\; 0{,}1\,m^a_i \;\|\; 0{,}1\,m^l_i\big],
+s_{\mathrm{CB}}(i)=\frac{\sum_{m \in A_i} w_m\,s_m(i)}{\sum_{m \in A_i} w_m}.
 \end{equation}
-trong đó $e_i, a_i, l_i$ lần lượt là vector Song Text, Audio và Lyrics chuẩn hóa; $m^a_i, m^l_i \in \{0,1\}$ là hai cờ nhị phân độ phủ. Khi thiếu Audio hoặc Lyrics, khối tương ứng được điền 0 (\textit{zero-masking}) để mạng tự điều chỉnh theo cặp cờ nhị phân. Mô hình được huấn luyện bằng \textit{in-batch softmax loss} (che các bài cùng playlist khỏi mẫu âm) trên 70.549 cặp/vòng, kích thước lô 256, \textit{learning rate} 0,001, nhiệt độ 0,1, 5 vòng lặp và hạt giống 42.
 
-\subsection{Reciprocal Rank Fusion và MMR}
-Bốn nguồn \textit{Item-KNN}, \textit{Implicit ALS}, \textit{Content Cosine} và \textit{Two-Tower} được hợp nhất bằng \textit{Reciprocal Rank Fusion} \citep{bruch2024}:
+\textbf{Missing-Modality Two-Tower (Model-based):} Nhánh này áp dụng \textit{Zero-Imputation + Missingness Indicator} để tạo vector đầu vào 2.078D ($1.024+28+1.024+2$):
 \begin{equation}
-s_{\mathrm{RRF}}(i)=\sum_{m:\,i\in L_m}\frac{1}{k+\operatorname{rank}_m(i)}.
+\begin{split}
+\tilde{x}_i = \Big[&\sqrt{w_e}\,e_i \;\Big\|\; \sqrt{w_a}\,m_i^a a_i \\
+&\Big\|\; \sqrt{w_l}\,m_i^l l_i \;\Big\|\; \gamma m_i^a \;\Big\|\; \gamma m_i^l\Big],
+\end{split}
 \end{equation}
-Mỗi nguồn góp Top 100 ứng viên sau khi loại \textit{seed}; hệ thống sử dụng $k=10$ với trọng số đều $[1,1,1,1]$ và phá đồng hạng tất định theo mã bài chuẩn.
-
-Sau đó, \textit{Maximal Marginal Relevance} (MMR) tái xếp hạng Top 100 để cân bằng độ liên quan và độ mới:
+trong đó $m_i^a, m_i^l \in \{0,1\}$ là cờ nhị phân chỉ báo sự hiện diện của âm thanh và lời bài hát; trọng số khóa là $(w_e,w_a,w_l)=(0{,}8;\,0{,}1;\,0{,}1)$ và $\gamma=0{,}1$. Sau bước chuẩn hóa $L_2$ từng dòng $x_i = \tilde{x}_i / \|\tilde{x}_i\|_2$, hai tháp \textit{Query Tower} và \textit{Item Tower} học hai ma trận độc lập $W_q, W_i \in \mathbb{R}^{2.078 \times 64}$ (khởi tạo chung từ $\mathcal{N}(0,\,0{,}1^2)$, cập nhật tách biệt bằng Adam):
+\begin{align}
+q(\mathcal{S}) &= \mathrm{L2}\!\left(\tanh\!\left(W_q^\top\,\frac{1}{|\mathcal{S}|}\sum_{s \in \mathcal{S}} x_s\right)\right), \\
+z_i &= \mathrm{L2}\!\left(\tanh\!\left(W_i^\top x_i\right)\right), \\
+s_{\mathrm{TT}}(\mathcal{S},i) &= q(\mathcal{S})^\top z_i.
+\end{align}
+Hàm mất mát là \textit{in-batch softmax} (InfoNCE) có mặt nạ loại các bài cùng \textit{playlist} $\mathcal{P}_b$ khỏi tập mẫu âm giả:
 \begin{equation}
-\arg\max_{i \notin S}\Big[\lambda\,\hat{s}(i) - (1-\lambda)\max_{j \in S}\operatorname{sim}(i,j)\Big],
+\mathcal{L}_b = -\log\frac{e^{q_b^\top z_b / \tau}}{e^{q_b^\top z_b / \tau} + \sum_{j \notin \mathcal{P}_b} e^{q_b^\top z_j / \tau}}.
 \end{equation}
-trong đó $\hat{s}(i)$ là điểm RRF chuẩn hóa min--max, $\operatorname{sim}$ là cosine trên Song Text và $\lambda=0{,}90$. Do chỉ hoán vị 100 ứng viên sẵn có, Recall@100 và Coverage@100 được giữ nguyên.
+Cấu hình huấn luyện (\nolinkurl{train_and_eval_28k.py}): 70.549 cặp/vòng, 5 \textit{epoch}, lô 256, \textit{learning rate} 0,001, $\tau=0{,}1$, \texttt{seed=42}.
 
-\subsection{Hậu xử lý và Artist Diversification}
-Tầng cuối loại bỏ \textit{seed}, bài đã hiển thị/bị chặn và kiểm tra nghiêm ngặt \textit{hard constraints} trên \textit{metadata}. Khi người dùng không chỉ định nghệ sĩ cụ thể, nếu một nghệ sĩ chính đã xuất hiện 3 lần, bộ lọc sẽ tìm bài thay thế trong 4 vị trí kế tiếp nhằm tăng độ đa dạng nghệ sĩ \citep{jannach2023,liu2023}. Khi thiếu bài hợp lệ, hệ thống tự mở rộng tìm kiếm trong danh mục hoặc thông báo rõ điều kiện gây nghẽn để gợi ý nới lỏng.
+\subsection{Tầng 2c--3: RRF, MMR và lọc hội thoại}
+Bốn danh sách Top-100 $L_m$ (đã loại \textit{seed}) được hợp nhất bằng \textit{Reciprocal Rank Fusion} \citep{bruch2024} với trọng số đều $[1,1,1,1]$ và $k=10$ (phá đồng hạng tất định theo mã bài):
+\begin{equation}
+s_{\mathrm{RRF}}(i) = \sum_{m:\,i \in L_m} \frac{1}{k + \operatorname{rank}_m(i)}.
+\end{equation}
+
+Trên 100 ứng viên đầu sau RRF, \textit{Maximal Marginal Relevance} ($\lambda=0{,}90$) hoán vị danh sách dựa trên điểm chuẩn hóa min--max $\hat{s}_{\mathrm{RRF}}(i)$ và cosine \textit{Song Text} $\operatorname{cos}_{\mathrm{st}}$ \citep{jannach2023}:
+\begin{equation}
+\begin{split}
+\arg\max_{i \in C_{\mathrm{RRF}} \setminus S}\Big[&\lambda\,\hat{s}_{\mathrm{RRF}}(i) \\
+&- (1-\lambda)\max_{j \in S}\operatorname{cos}_{\mathrm{st}}(i,j)\Big].
+\end{split}
+\end{equation}
+Vì chỉ hoán vị Top-100, MMR giữ nguyên \texttt{Recall@100} và \texttt{Coverage@100}.
+
+Sau cùng, bộ lọc hội thoại loại bỏ bài mẫu, bài đã hiển thị và bài bị chặn để xác định tập ứng viên cuối cùng:
+\begin{equation}
+\begin{split}
+C_{\mathrm{final}} = C_{\mathrm{MMR}} \setminus \big(&\mathrm{Seeds} \cup \mathrm{Displayed} \\
+&\cup \mathrm{Blocked}\big).
+\end{split}
+\end{equation}
+Trên $C_{\mathrm{final}}$, hệ thống áp dụng \textit{Hard Constraints}/\textit{Soft Preferences} và cơ chế \textit{Artist Diversification}: khi người dùng không yêu cầu riêng một nghệ sĩ cụ thể, nếu một nghệ sĩ chính đã xuất hiện 3 lần, bộ lọc sẽ tìm ứng viên thay thế trong 4 vị trí kế tiếp gần nhất (và giữ ứng viên gốc nếu không còn lựa chọn thay thế hợp lệ). Khi danh sách sau lọc không đủ số lượng yêu cầu, hệ thống mở rộng tìm kiếm hoặc nêu rõ điều kiện gây nghẽn để đề xuất nới lỏng.
+
+\begin{table}[t]
+\centering
+\setlength{\tabcolsep}{4pt}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{ll}
+\toprule
+Thành phần & Cấu hình khóa (\nolinkurl{serving.json}) \\
+\midrule
+Danh mục hoạt động & 28.665 bài ZingMP3 (\texttt{full\_28665\_missing\_modality}) \\
+Item-KNN & Cosine nhị phân, $k_{\mathrm{KNN}}=200$ \\
+Implicit ALS & $f=64$, $\alpha=40$, $\lambda_{\mathrm{reg}}=0{,}1$, 10 vòng lặp \\
+Content Cosine & Song Text 50\%, Summary 50\%, Lyrics 0\%, Audio 0\% \\
+Two-Tower đầu vào & 2.078D ($1.024+28+1.024+2$), \texttt{weights}=[0,8; 0,1; 0,1], $\gamma=0{,}1$ \\
+Two-Tower huấn luyện & 64D, $\tanh$, Adam, \texttt{lr}=0,001, \texttt{batch}=256, $\tau=0{,}1$, 5 epoch, seed 42 \\
+RRF fusion & $k=10$, trọng số đều $[1,1,1,1]$, Top-100/nguồn \\
+MMR reranking & $\lambda=0{,}90$, tương đồng cosine trên Song Text \\
+Hậu xử lý hội thoại & Loại Seed/Displayed/Blocked, tối đa 3 bài/nghệ sĩ \\
+\bottomrule
+\end{tabular}}
+\caption{Tổng hợp toàn bộ siêu tham số phục vụ và huấn luyện đã khóa của VieMuse nhằm bảo đảm khả năng tái lập độc lập (theo chuẩn SIGIR/RecSys).}
+\label{tab:serving_cfg}
+\end{table}
+
+Bảng~\ref{tab:serving_cfg} tổng hợp toàn bộ siêu tham số khóa của hệ thống. Mỗi vòng huấn luyện \textit{Two-Tower} sử dụng đúng 70.549 cặp đồng xuất hiện trích xuất từ 3.285 \textit{playlist} Train (mỗi lượt xuất hiện làm bài đích đúng một lần và lấy ngẫu nhiên tối đa 3 bài khác cùng \textit{playlist} làm \textit{seed}), đảm bảo toàn bộ cấu hình từ dữ liệu đến suy luận đều có thể tái lập chính xác.

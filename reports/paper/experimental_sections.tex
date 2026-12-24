@@ -1,73 +1,80 @@
-\section{Thực nghiệm}
-\subsection{Thiết lập đánh giá}
-Bài toán \textit{offline benchmark} là \textit{Automatic Playlist Continuation} trên toàn bộ \textit{catalog} \textbf{28.665 bài}: mỗi truy vấn sử dụng 3 \textit{seed tracks} làm đầu vào và các bài còn lại trong playlist làm \textit{targets} (đã loại \textit{seed} khỏi kết quả). Để kiểm chứng toàn diện, chúng tôi đánh giá trên bốn tập:
+\section{Thực nghiệm và kết quả}
+\label{sec:experiments}
+
+\subsection{Giao thức đánh giá và câu hỏi nghiên cứu}
+Bài toán \textit{offline benchmark} tuân theo chuẩn \textit{Automatic Playlist Continuation} \citep{bendada2023} trên toàn bộ 28.665 bài hát: 3 bài \textit{seed} dự đoán phần còn lại của \textit{playlist} (loại trừ \textit{seed} khỏi Top-100). Mọi mô hình dùng chung danh mục, \textit{seed}, \textit{targets} và mã chấm điểm; siêu tham số được khóa hoàn toàn trên \textbf{Validation (341 truy vấn)} trước khi chấm Test và \textit{Frozen Fresh Test}. Thực nghiệm giải đáp bốn câu hỏi:
 \begin{itemize}
-\item \textbf{Validation (341 truy vấn)}: dùng cho lựa chọn siêu tham số và khóa cấu hình.
-\item \textbf{Test đầy đủ (158 truy vấn)}: toàn bộ truy vấn thuộc phân vùng Test gốc.
-\item \textbf{Test lọc Jaccard $<0{,}8$ (147 truy vấn)}: \textit{sensitivity analysis} loại bỏ 11 playlist Test có cặp Train/Test đạt Jaccard $\ge 0{,}8$.
-\item \textbf{Frozen Fresh Test (205 truy vấn)}: sàng lọc từ 2.711 URL playlist công khai ZingMP3 mới, loại các cặp trùng lặp Jaccard $\ge 0{,}9$ với dữ liệu gốc để giữ lại 205 playlist độc lập (2.490 URL ngoài phạm vi/không phân tích được, 14 danh sách dưới 4 bài, 2 danh sách \textit{near-duplicate}). Thứ tự chọn 3 \textit{seed} được cố định bằng băm SHA-256.
+\item \textbf{RQ1:} VieMuse vượt trội ra sao so với \textit{Most Popular} và từng mô hình CF/CB đơn lẻ?
+\item \textbf{RQ2:} Ưu thế so với \textit{Text-Only Hybrid} có ý nghĩa thống kê trên cả 4 tập đánh giá hay không?
+\item \textbf{RQ3:} Cơ chế nào khiến \textit{Audio}/\textit{Lyrics} giúp \textit{Two-Tower} nhưng gây nhiễu cho \textit{Content Cosine}, và tham số RRF/MMR nhạy ra sao?
+\item \textbf{RQ4:} Hệ thống thể hiện thế nào ở tập $J<0{,}8$, \textit{Cold-start}, phân tích lỗi và 30 kịch bản hội thoại?
 \end{itemize}
 
-Cấu hình \textbf{VieMuse 28k} được đối sánh công bằng trên cùng \textit{catalog} và tập \textit{targets} với phiên bản tiền nhiệm \textbf{V7} (cùng \textit{Item-KNN}, \textit{Implicit ALS} và MMR $\lambda=0{,}90$; nhưng V7 chưa tích hợp Audio, dùng Lyrics 10\% ở Content Cosine, dùng 100\% Song Text ở Two-Tower và đặt RRF $k=60$).
+Chúng tôi báo cáo đồng thời năm chỉ số: \textbf{NDCG@10}, \textbf{Recall@100}, \textbf{Hit@10}, \textbf{ILD@10} (khoảng cách cosine trung bình trên \textit{Song Text} trong Top-10) và \textbf{Coverage@100} (tỷ lệ bài duy nhất trên 28.665 bài). Độ bất định dùng \textbf{CI 95\% \textit{paired bootstrap}}; mức tăng chỉ có ý nghĩa thống kê khi khoảng không chứa $0$. Đối chứng lai \textbf{Text-Only Hybrid} dùng chung \textit{Item-KNN}, \textit{Implicit ALS} và MMR $\lambda=0{,}90$, nhưng không có \textit{Audio}, dùng \textit{Lyrics} 10\% ở \textit{Content Cosine}, 100\% \textit{Song Text} ở \textit{Two-Tower} và RRF $k=60$.
 
-\subsection{Độ đo đánh giá}
-Hệ thống được đánh giá song song trên hai nhóm độ đo \textit{accuracy} và \textit{beyond-accuracy}: \textbf{NDCG@10} (ưu tiên thứ hạng cao trong Top 10), \textbf{Recall@100} (tỷ lệ \textit{targets} nằm trong Top 100), \textbf{Hit@10} (tỷ lệ truy vấn trúng ít nhất một \textit{target} trong Top 10), \textbf{ILD@10} (\textit{Intra-List Diversity} tính bằng khoảng cách cosine trung bình trên Song Text) và \textbf{Coverage@100} (tỷ lệ bài hát khác nhau trong 28.665 bài xuất hiện ít nhất một lần). Độ bất định được ước lượng bằng KTC \textit{paired bootstrap} 95\%.
-
-\section{Kết quả thực nghiệm}
-\subsection{So sánh hiệu năng tổng thể}
-Bảng~\ref{tab:results} và Hình~\ref{fig:ranking} trình bày đối sánh cấu hình khóa \textbf{VieMuse 28k} với \textbf{V7} trên cả bốn tập đánh giá.
+\subsection{RQ1: Đối sánh bảy phương pháp trên Test đầy đủ}
+Bảng~\ref{tab:methods} tổng hợp kết quả bảy phương pháp trên 158 truy vấn Test đầy đủ (\nolinkurl{reports/full_28k/methods_comparison.json}).
 
 \begin{table*}[t]
 \centering
-\setlength{\tabcolsep}{5pt}
+\setlength{\tabcolsep}{6pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llrrrrr}
+\toprule
+Phương pháp & Họ mô hình & N@10 $\uparrow$ & R@100 $\uparrow$ & HR@10 $\uparrow$ & ILD@10 $\uparrow$ & Cov@100 $\uparrow$ \\
+\midrule
+Most Popular & Non-personalized Baseline & 0,0302 & 6,76\% & 17,09\% & \textbf{0,4234} & 0,36\% \\
+Implicit ALS ($f=64, \alpha=40$) & Model-based CF & 0,2143 & 34,61\% & 49,37\% & 0,3733 & 19,86\% \\
+Item-KNN ($k=200$) & Memory-based CF & 0,2242 & 31,61\% & 47,47\% & 0,3688 & 21,81\% \\
+Content Cosine (50/50) & Memory-based CB & 0,2946 & 41,74\% & 51,90\% & 0,3068 & 27,53\% \\
+Two-Tower (80/10/10) & Model-based Multimodal & 0,3002 & 42,76\% & 65,19\% & 0,3560 & \textbf{35,42\%} \\
+Text-Only Hybrid & Hybrid Baseline & 0,3571 & \textbf{59,36\%} & 74,05\% & 0,3603 & 31,53\% \\
+\textbf{VieMuse (RRF + MMR)} & \textbf{Hệ thống đề xuất} & \textbf{0,4185} & 58,66\% & \textbf{77,22\%} & 0,3718 & 31,71\% \\
+\bottomrule
+\end{tabular}}
+\caption{Đối sánh bảy phương pháp trên 158 truy vấn Test đầy đủ (28.665 bài). In đậm giá trị cao nhất từng cột. \textit{Most Popular} có ILD@10 cao do gợi ý lặp lại $\approx 102$ bài hit đa thể loại (Coverage 0,36\%).}
+\label{tab:methods}
+\end{table*}
+
+Điểm neo \textit{Most Popular} chỉ đạt NDCG@10 0,0302 và Coverage@100 0,36\% ($\approx 102$ bài), khẳng định không thể giải quyết bài toán cá nhân hóa phiên nghe. Hai nhánh \textit{Collaborative Filtering} cải thiện mạnh (\textit{Item-KNN} 0,2242 NDCG@10, 31,61\% Recall@100; \textit{Implicit ALS} 0,2143 NDCG@10 nhưng Recall@100 cao hơn ở 34,61\% và Hit@10 49,37\% nhờ không gian tiềm ẩn tổng quát hóa tốt hơn), song cả hai vẫn chịu giới hạn từ mật độ ma trận thưa và không thể bao phủ bài \textit{Cold-start}.
+
+Ở nhóm nội dung, \textbf{\textit{Two-Tower (80/10/10)}} là mô hình đơn lẻ mạnh nhất khi vượt \textit{Content Cosine (50/50)} trên toàn bộ năm chỉ số thực tế: NDCG@10 0,3002 (so với 0,2946), Recall@100 42,76\% (so với 41,74\%), Hit@10 65,19\% ($+13{,}29$ điểm \%), ILD@10 0,3560 (so với 0,3068) và đạt đỉnh Coverage@100 là \textbf{35,42\%}. Khi dung hòa bốn nguồn tín hiệu khác họ, \textit{Text-Only Hybrid} đẩy Recall@100 vọt lên 59,36\% ($+16{,}60$ điểm \% so với \textit{Two-Tower}) và NDCG@10 lên 0,3571. Khi thay thế bằng cơ chế \textit{Missing-Modality}, \textit{Content Cosine} sạch và RRF $k=10$, \textbf{VieMuse} tiếp tục nâng NDCG@10 lên \textbf{0,4185} ($+0{,}1183$ so với \textit{Two-Tower}) và Hit@10 lên \textbf{77,22\%}. Xu hướng tương tự giữ vững trên 341 truy vấn Validation: \textit{Most Popular} 0,0117 (2,79\% R@100), \textit{Implicit ALS} 0,1391 (23,19\%), \textit{Item-KNN} 0,1402 (21,22\%), \textit{Two-Tower} 0,3512 (45,63\%), \textit{Content Cosine} 0,3596 (47,54\%), \textit{Text-Only Hybrid} 0,3882 (59,76\%) và \textbf{VieMuse 0,4209} (59,60\%).
+
+\subsection{RQ2: Tổng quát hóa trên bốn tập đánh giá}
+Bảng~\ref{tab:results} và Hình~\ref{fig:ranking} trình bày đối sánh ghép cặp giữa \textbf{VieMuse} và \textbf{Text-Only Hybrid} (\nolinkurl{reports/full_28k/final_locked_evaluation.json}).
+
+\begin{table*}[t]
+\centering
+\setlength{\tabcolsep}{4.8pt}
 \resizebox{\textwidth}{!}{%
 \begin{tabular}{llrrrrrl}
 \toprule
-Tập đánh giá & Mô hình & N@10 & R@100 & HR@10 & ILD@10 & Cov@100 & $\Delta$ N@10 (KTC 95\%) \\
+Tập đánh giá & Mô hình & N@10 $\uparrow$ & R@100 $\uparrow$ & HR@10 $\uparrow$ & ILD@10 $\uparrow$ & Cov@100 $\uparrow$ & $\Delta$ N@10 (CI 95\%) [W/T/L] \\
 \midrule
-Validation (341) & V7 & 0,3882 & \textbf{59,76\%} & 78,89\% & 0,3410 & 55,81\% & -- \\
-Validation (341) & \textbf{VieMuse 28k} & \textbf{0,4209} & 59,60\% & \textbf{81,82\%} & \textbf{0,3509} & \textbf{56,22\%} & $+0{,}0327\ [0{,}0183;\,0{,}0475]$ \\
+Validation (341) & Text-Only Hybrid & 0,3882 & \textbf{59,76\%} & 78,89\% & 0,3410 & 55,81\% & -- \\
+Validation (341) & \textbf{VieMuse} & \textbf{0,4209} & 59,60\% & \textbf{81,82\%} & \textbf{0,3509} & \textbf{56,22\%} & $+0{,}0327\ [0{,}0183;\,0{,}0475]$ [158/89/94] \\
 \midrule
-Test đầy đủ (158) & V7 & 0,3571 & \textbf{59,36\%} & 74,05\% & 0,3603 & 31,53\% & -- \\
-Test đầy đủ (158) & \textbf{VieMuse 28k} & \textbf{0,4185} & 58,66\% & \textbf{77,22\%} & \textbf{0,3718} & \textbf{31,71\%} & $+0{,}0614\ [0{,}0396;\,0{,}0841]$ \\
+Test đầy đủ (158) & Text-Only Hybrid & 0,3571 & \textbf{59,36\%} & 74,05\% & 0,3603 & 31,53\% & -- \\
+Test đầy đủ (158) & \textbf{VieMuse} & \textbf{0,4185} & 58,66\% & \textbf{77,22\%} & \textbf{0,3718} & \textbf{31,71\%} & $+0{,}0614\ [0{,}0396;\,0{,}0841]$ [83/45/30] \\
 \midrule
-Test lọc J$<0{,}8$ (147) & V7 & 0,3427 & \textbf{56,85\%} & 72,79\% & 0,3591 & 30,96\% & -- \\
-Test lọc J$<0{,}8$ (147) & \textbf{VieMuse 28k} & \textbf{0,3961} & 56,39\% & \textbf{75,51\%} & \textbf{0,3703} & \textbf{31,12\%} & $+0{,}0534\ [0{,}0316;\,0{,}0769]$ \\
+Test $J<0{,}8$ (147) & Text-Only Hybrid & 0,3427 & \textbf{56,85\%} & 72,79\% & 0,3591 & 30,96\% & -- \\
+Test $J<0{,}8$ (147) & \textbf{VieMuse} & \textbf{0,3961} & 56,39\% & \textbf{75,51\%} & \textbf{0,3703} & \textbf{31,12\%} & $+0{,}0534\ [0{,}0316;\,0{,}0769]$ [73/44/30] \\
 \midrule
-Fresh đóng băng (205) & V7 & 0,4326 & 60,22\% & 86,34\% & 0,3204 & 42,22\% & -- \\
-Fresh đóng băng (205) & \textbf{VieMuse 28k} & \textbf{0,4477} & \textbf{60,31\%} & \textbf{87,32\%} & \textbf{0,3282} & \textbf{42,65\%} & $+0{,}0151\ [0{,}0001;\,0{,}0300]$ \\
+Frozen Fresh (205) & Text-Only Hybrid & 0,4326 & 60,22\% & 86,34\% & 0,3204 & 42,22\% & -- \\
+Frozen Fresh (205) & \textbf{VieMuse} & \textbf{0,4477} & \textbf{60,31\%} & \textbf{87,32\%} & \textbf{0,3282} & \textbf{42,65\%} & $+0{,}0151\ [0{,}0001;\,0{,}0300]$ [99/39/67] \\
 \bottomrule
 \end{tabular}}
-\caption{So sánh cấu hình khóa VieMuse 28k và V7 trên toàn bộ danh mục 28.665 bài. In đậm giá trị tốt hơn trong từng cặp.}
+\caption{So sánh ghép cặp \textbf{VieMuse} vs. \textbf{Text-Only Hybrid} trên bốn tập đánh giá (28.665 bài). \textbf{[W/T/L]}: thắng/hòa/thua theo NDCG@10. In đậm giá trị tốt hơn trong từng cặp.}
 \label{tab:results}
 \end{table*}
 
 \begin{figure}[t]
 \centering
-\includegraphics[width=.95\columnwidth]{figures/retrieval.pdf}
-\caption{So sánh NDCG@10 giữa V7 và VieMuse 28k trên bốn tập đánh giá.}
+\includegraphics[width=.96\columnwidth]{figures/retrieval.pdf}
+\caption{So sánh NDCG@10 giữa Text-Only Hybrid và VieMuse trên bốn tập đánh giá.}
 \label{fig:ranking}
 \end{figure}
 
-VieMuse 28k đạt mức tăng \textbf{có ý nghĩa thống kê} về NDCG@10 trên toàn bộ bốn tập (mọi KTC 95\% đều nằm hoàn toàn trên 0): $+0{,}0327$ trên Validation (158 thắng, 89 hòa, 94 thua), $+0{,}0614$ trên Test đầy đủ (83 thắng, 45 hòa, 30 thua), $+0{,}0534$ trên Test lọc Jaccard $<0{,}8$ (73 thắng, 44 hòa, 30 thua) và $+0{,}0151$ trên Fresh đóng băng (99 thắng, 39 hòa, 67 thua). Đặc biệt, trên 205 playlist \textit{Frozen Fresh Test}, VieMuse 28k thắng trọn vẹn V7 ở \textbf{cả năm độ đo}: NDCG@10, Recall@100 ($+0{,}08$ điểm \%), Hit@10 ($+0{,}98$ điểm \%), ILD@10 ($+0{,}0078$) và Coverage@100 ($+0{,}44$ điểm \%).
+Mức tăng NDCG@10 của VieMuse \textbf{có ý nghĩa thống kê trên 4/4 tập} (mọi CI 95\% đều dương): $+0{,}0327$ trên Validation ($+8{,}4\%$), $+0{,}0614$ trên Test đầy đủ ($+17{,}2\%$), $+0{,}0534$ trên Test $J<0{,}8$ ($+15{,}6\%$) và $+0{,}0151$ trên \textit{Frozen Fresh Test} ($+3{,}5\%$). Đáng chú ý, trên 205 \textit{playlist} mới đóng băng, VieMuse thắng đồng thời \textbf{5/5 chỉ số}: NDCG@10 ($+0{,}0151$), Recall@100 ($+0{,}08$ điểm \%, CI 95\% $[-0{,}66;\,+0{,}85]$), Hit@10 ($+0{,}98$ điểm \%, CI 95\% $[-1{,}95;\,+3{,}90]$), ILD@10 ($+0{,}0078$) và Coverage@100 ($+0{,}44$ điểm \%).
 
-\subsection{Hyperparameter Sweep và Ablation trên Validation}
-Toàn bộ siêu tham số được khảo sát độc lập trên 341 truy vấn Validation (\nolinkurl{full_hyperparam_sweep.json}) trước khi khóa cấu hình. Hình~\ref{fig:ablation} tóm tắt kết quả nổi bật cho hai nhánh nội dung:
-
-\begin{figure*}[t]
-\centering
-\includegraphics[width=.92\textwidth]{figures/ablation.pdf}
-\caption{Kết quả khảo sát trọng số trên 341 truy vấn Validation (28.665 bài). Trái: \textit{Content Cosine} đạt hiệu năng \textit{pipeline} tốt nhất khi tắt Audio/Lyrics ($0/0$). Phải: \textit{Two-Tower} đạt đỉnh với tổ hợp đa phương thức 80/10/10 kèm cờ nhị phân độ phủ.}
-\label{fig:ablation}
-\end{figure*}
-
-\begin{itemize}
-\item \textbf{Content Cosine}: cấu hình thuần Song Text và Summary ($L=0{,}00, A=0{,}00$) dẫn đầu cả đánh giá đơn lẻ (NDCG@10 0,3596, Recall@100 47,54\%) lẫn toàn \textit{pipeline} (NDCG@10 0,4207, Recall@100 59,61\%), vượt trội mức 0,4196 và 58,30\% khi thêm Audio/Lyrics 5\%/5\%. Tăng Audio lên 10\% khiến điểm đơn lẻ tụt xuống 0,2907.
-\item \textbf{Two-Tower (7 bộ trọng số, seed 42, 5 epochs)}: cấu hình \textbf{80/10/10} có cờ độ phủ thắng toàn diện trên \textit{pipeline} (NDCG@10 0,4196, Recall@100 58,30\% tại mốc đối chứng $L=A=0{,}05$), vượt rõ mô hình chỉ dùng Song Text (0,4120 và 57,18\%) cùng các cấu hình tăng mạnh Audio/Lyrics như 60/20/20 (0,4162) và 40/30/30 (0,4135).
-\item \textbf{Item-KNN và Implicit ALS}: \textbf{KNN $k=200$} đạt đỉnh NDCG@10 đơn lẻ 0,1402 (Recall@100 21,22\%); \textbf{ALS ($f=64, \alpha=40$)} đạt Hit@10 cao nhất 42,23\% (NDCG@10 0,1391, Recall@100 23,19\%). Dù điểm đơn lẻ thấp hơn nhánh nội dung trên tập 28k giàu bài \textit{cold-start}, hai nhánh cộng tác đóng góp tín hiệu \textit{co-occurrence} thiết yếu giúp nâng mạnh hiệu năng sau hợp nhất RRF.
-\end{itemize}
-
-\subsection{Cold-start và kiểm thử hội thoại}
-Với cơ chế \textit{Missing-Modality} trên toàn bộ 28.665 bài, các bài hát chưa xuất hiện trong Train vẫn được gợi ý trực tiếp nhờ Content Cosine và Two-Tower. Trong các đợt đối chứng \textit{Cold-start} mở rộng trước đó trên tập con 12k, hệ thống đạt Recall@100 36,67\% trên 13 truy vấn nội bộ và đạt tới 63,06\% cùng 51,11\% trên hai đợt playlist mới có bài đích \textit{Cold-start} (111 và 9 truy vấn).
-
-Ở tầng tương tác hội thoại, ứng dụng Web demo vượt trọn vẹn \textbf{30/30 kịch bản kiểm thử (40 lượt)} bao gồm lọc \textit{hard constraints}, phủ định, điều chỉnh số lượng, duy trì \textit{session state}, chống lặp bài đã hiển thị, báo thiếu bài có kiểm chứng và yêu cầu làm rõ khi thiếu dữ kiện (25 lượt trả đủ gợi ý, 10 lượt báo thiếu hợp lệ và 5 lượt hỏi làm rõ).
+Trên Test đầy đủ, Recall@100 giảm nhẹ $-0{,}69$ điểm \% (CI 95\% $[-1{,}35;\,-0{,}03]$) nhưng được bù đắp bởi $+0{,}0614$ NDCG@10, $+3{,}16$ điểm \% Hit@10 và $+0{,}0116$ ILD@10 --- đánh đổi tối ưu cho giao diện hội thoại Top-10. Trên Validation và Test $J<0{,}8$, mức chênh Recall@100 ($-0{,}16$ và $-0{,}46$ điểm \%) có CI 95\% cắt qua 0. Lưu ý các nghiên cứu APC quốc tế \citep{bendada2023} thường đánh giá Top-500 với nhiều \textit{seed}, nên đối sánh công bằng phải giữ cùng vũ trụ ứng viên, \textit{seed} và \textit{targets}.

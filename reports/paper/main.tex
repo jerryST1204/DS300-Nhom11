@@ -6,7 +6,7 @@
 \IfFontExistsTF{Times New Roman}{\setmainfont{Times New Roman}}{%
   \IfFontExistsTF{TeX Gyre Termes}{\setmainfont{TeX Gyre Termes}}{\setmainfont{lmroman10-regular.otf}}%
 }
-\usepackage{microtype,graphicx,booktabs,amsmath,url}
+\usepackage{microtype,graphicx,booktabs,amsmath,amssymb,url,array,multirow}
 \emergencystretch=1.5em
 \renewcommand{\abstractname}{Tóm tắt}
 \AtBeginDocument{\renewcommand{\figurename}{Hình}\renewcommand{\tablename}{Bảng}\renewcommand{\refname}{Tài liệu tham khảo}}
@@ -14,29 +14,29 @@
 \patchcmd{\thebibliography}{References\@mkboth}{Tài liệu tham khảo\@mkboth}{}{}
 \makeatother
 
-\title{VieMuse: Hệ khuyến nghị nhạc Việt theo hội thoại\\với kiến trúc đa phương thức xử lý Missing-Modality}
+\title{VieMuse: Hệ khuyến nghị âm nhạc hội thoại tiếng Việt\\với kiến trúc đa phương thức xử lý Missing-Modality}
 \author{\begin{tabular}{ccc}
 Huỳnh Khánh Hưng & Lê Phong Phú & Phạm Ngọc Huấn \\
 \texttt{24520590@gm.uit.edu.vn} & \texttt{24521355@gm.uit.edu.vn} & \texttt{24520581@gm.uit.edu.vn} \\
-\multicolumn{3}{c}{Khoa Khoa học và Kỹ thuật Thông tin} \\
-\multicolumn{3}{c}{Đại học Công nghệ Thông tin, ĐHQG-HCM, TP. Hồ Chí Minh, Việt Nam}
+\multicolumn{3}{c}{Khoa Khoa học và Kỹ thuật Thông tin, Đại học Công nghệ Thông tin, ĐHQG-HCM} \\
+\multicolumn{3}{c}{Lớp DS300.R11 -- Nhóm 11 \quad|\quad GVHD: Th.S Huỳnh Văn Tín}
 \end{tabular}}
 
 \begin{document}
 \maketitle
 
 \begin{abstract}
-Chúng tôi đề xuất \textbf{VieMuse}, một hệ khuyến nghị nhạc Việt theo hội thoại tiếng Việt (\textit{Conversational Music Recommendation}) hoạt động trên toàn bộ \textit{catalog} 28.665 bài hát từ ZingMP3. Để bảo toàn độ phủ danh mục khi đặc trưng âm thanh và lời bài hát bị khuyết thiếu không đồng đều, VieMuse thiết kế cơ chế \textit{Missing-Modality} với cờ nhị phân độ phủ tại nhánh \textit{Two-Tower} đa phương thức (Song Text 80\%, Audio 10\%, Lyrics 10\%), đồng thời tách riêng nhánh \textit{Content Cosine} thuần văn bản và \textit{metadata} (Song Text 50\%, Metadata Summary 50\%) nhằm loại bỏ nhiễu từ đặc trưng âm học cấp thấp. Bốn nguồn \textit{retrieval} gồm \textit{Item-KNN}, \textit{Implicit ALS}, \textit{Content Cosine} và \textit{Two-Tower} được hợp nhất bằng \textit{Reciprocal Rank Fusion} ($k=10$), tái xếp hạng bằng \textit{Maximal Marginal Relevance} ($\lambda=0{,}90$) và lọc ràng buộc theo trạng thái hội thoại. Trên 158 truy vấn Test nội bộ đầy đủ, VieMuse đạt NDCG@10 0,4185 và Recall@100 58,66\%, vượt rõ đối chứng V7 $+0{,}0614$ NDCG@10 (KTC \textit{paired bootstrap} 95\% $[0{,}0396;\,0{,}0841]$). Đáng chú ý, trên 205 playlist ZingMP3 mới đóng băng (\textit{Frozen Fresh Test}), VieMuse vượt V7 đồng thời trên \textbf{cả năm độ đo}: NDCG@10 0,4477 ($+0{,}0151$; KTC 95\% $[0{,}0001;\,0{,}0300]$), Recall@100 60,31\%, Hit@10 87,32\%, ILD@10 0,3282 và Coverage@100 42,65\%. Bên cạnh đó, ứng dụng demo Web vượt trọn vẹn 30 kịch bản kiểm thử chức năng (40 lượt hội thoại).
+Trong bài toán \textit{Conversational Music Recommendation} cho nhạc Việt, hệ thống phải đồng thời hiểu yêu cầu hội thoại nhiều lượt, bảo toàn độ phủ danh mục khi đặc trưng âm thanh và lời bài hát bị khuyết thiếu không đồng đều, và kiểm soát chặt \textit{Hard Constraints}. Chúng tôi đề xuất \textbf{VieMuse}, một kiến trúc khuyến nghị ba tầng vận hành trên toàn bộ danh mục 28.665 bài hát và 3.784 \textit{playlist} công khai từ ZingMP3. VieMuse tách biệt vai trò đặc trưng giữa mô hình không học và có học: nhánh \textit{Content Cosine} giữ thuần văn bản và \textit{metadata} (Song Text 50\%, Metadata Summary 50\%) để loại bỏ nhiễu từ đặc trưng âm học thô, trong khi nhánh \textit{Two-Tower} tích hợp cơ chế \textit{Zero-Imputation kết hợp Missingness Indicator} (2.078 chiều chiếu xuống 64 chiều; trọng số Song Text 80\%, Audio 10\%, Lyrics 10\%). Bốn nguồn truy xuất (\textit{Item-KNN}, \textit{Implicit ALS}, \textit{Content Cosine}, \textit{Two-Tower}) được hợp nhất bằng \textit{Reciprocal Rank Fusion} ($k=10$), tái xếp hạng bằng \textit{Maximal Marginal Relevance} ($\lambda=0{,}90$) và hậu xử lý theo trạng thái hội thoại xác định. Trên 158 truy vấn Test đầy đủ, VieMuse đạt NDCG@10 là 0,4185 và Recall@100 là 58,66\%, vượt đối chứng \textit{Text-Only Hybrid} $+0{,}0614$ NDCG@10 ($+17{,}2\%$ tương đối; CI 95\% $[0{,}0396;\,0{,}0841]$). Trên 205 \textit{playlist} \textit{Frozen Fresh Test} độc lập, VieMuse vượt \textit{Text-Only Hybrid} trên cả năm chỉ số: NDCG@10 0,4477 ($+0{,}0151$; CI 95\% $[0{,}0001;\,0{,}0300]$), Recall@100 60,31\%, Hit@10 87,32\%, ILD@10 0,3282 và Coverage@100 42,65\%. Thực nghiệm được thực hiện dưới giao thức \textit{offline playlist proxy}, đi kèm ứng dụng Web vượt trọn vẹn 30 kịch bản kiểm thử hội thoại (40 lượt).
 \end{abstract}
 
-\noindent\textbf{Từ khóa:} Music Recommendation, Collaborative Filtering, Content-Based Filtering, Conversational Recommendation, Missing Modality, Vietnamese Music.
+\noindent\textbf{Từ khóa:} Conversational Music Recommendation, Collaborative Filtering, Content-Based Filtering, Two-Tower, Missing Modality, Rank Fusion, Vietnamese Music.
 
 \input{background}
 
 \begin{figure*}[t]
 \centering
-\includegraphics[width=.92\textwidth]{figures/architecture.pdf}
-\caption{Kiến trúc ba tầng của VieMuse 28k. Tầng 1 phân tích yêu cầu tiếng Việt và quản lý trạng thái phiên; Tầng 2 thực hiện \textit{multi-source retrieval} trên toàn bộ 28.665 bài, hợp nhất bằng RRF và tái xếp hạng bằng MMR; Tầng 3 áp dụng \textit{hard constraints}, đa dạng hóa nghệ sĩ và sinh phản hồi kèm bằng chứng.}
+\includegraphics[width=.94\textwidth]{figures/architecture.pdf}
+\caption{Kiến trúc tổng thể ba tầng của VieMuse. Tầng 1 thực hiện hiểu ngôn ngữ tự nhiên tiếng Việt và duy trì \textit{Dialogue State Tracking} với tách biệt \textit{Hard Constraints} và \textit{Soft Preferences}. Tầng 2 thực thi truy xuất bốn nguồn (\textit{Item-KNN}, \textit{Implicit ALS}, \textit{Content Cosine}, \textit{Missing-Modality Two-Tower}) trên toàn bộ 28.665 bài hát, hợp nhất thứ hạng bằng \textit{Reciprocal Rank Fusion} ($k=10$) và tái xếp hạng đa dạng bằng \textit{Maximal Marginal Relevance} ($\lambda=0{,}90$). Tầng 3 lọc ràng buộc hội thoại, loại bài đã xem/chặn, áp dụng \textit{Artist Diversification} và trả kết quả kèm giải thích bằng chứng hoặc hỏi làm rõ.}
 \label{fig:architecture}
 \end{figure*}
 
