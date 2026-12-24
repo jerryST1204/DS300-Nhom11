@@ -1,0 +1,20 @@
+{
+  "checked": 100,
+  "catalog_lyrics": 3186,
+  "eligible": 22505,
+  "statuses": {
+    "success": 88,
+    "no_valid_lyrics": 12
+  },
+  "min_support": 8,
+  "max_support": 9,
+  "seconds": 310.59,
+  "valid_per_hour": 1020.0,
+  "if_8h_more": 11434,
+  "remaining_hours": {
+    "10000": 6.59,
+    "12000": 8.55
+  },
+  "old_id_overlap": 0,
+  "vector_dimension": 1024
+}

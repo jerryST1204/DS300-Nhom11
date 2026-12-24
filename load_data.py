@@ -17,7 +17,11 @@ def read(path):
 class ShardedVectors:
     """Read row-aligned NumPy shards from ordinary Git files."""
     def __init__(self, root, name):
-        self.parts = [np.load(p, mmap_mode='r') for p in sorted(root.glob(name + '.*.npy'))]
+        paths = sorted(root.glob(name + '.*.npy'))
+        if root.resolve() == (BASE / 'embeddings').resolve():
+            manifest = read(BASE / 'manifest.json')['sha256']
+            paths = [p for p in paths if p.relative_to(BASE.parent).as_posix() in manifest]
+        self.parts = [np.load(p, mmap_mode='r') for p in paths]
         if not self.parts:
             raise FileNotFoundError(name)
         self.ends = np.cumsum([len(p) for p in self.parts])
@@ -133,6 +137,8 @@ def load_catalog(audio_csv=None):
         masks["audio"] = np.load(root / "audio_mask.npy")
     else:
         vectors["audio"], masks["audio"] = load_audio(audio_csv, lookup, len(tracks))
+    vectors["song_text"] = vectors["emotion"]
+    masks["song_text"] = masks["emotion"]
     return tracks, vectors, masks
 
 

@@ -1,0 +1,7 @@
+{
+  "lyrics_weight": 0.1,
+  "lyrics_catalog": "expanded",
+  "emotion_weight": 0.45,
+  "summary_weight": 0.45,
+  "selection": "Validation RRF+MMR NDCG@10; missing features renormalized"
+}

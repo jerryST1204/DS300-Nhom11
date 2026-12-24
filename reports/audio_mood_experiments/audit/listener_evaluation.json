@@ -1,0 +1,151 @@
+{
+  "filled": 100,
+  "valid": 86,
+  "excluded": [
+    {
+      "id": "Z8BEB0Z7",
+      "unsupported": [
+        "warm"
+      ]
+    },
+    {
+      "id": "ZWA09EZ8",
+      "unsupported": [
+        "warm"
+      ]
+    },
+    {
+      "id": "ZWAFZB9B",
+      "unsupported": [
+        "epic"
+      ]
+    },
+    {
+      "id": "Z8U78ZOB",
+      "unsupported": [
+        "epic"
+      ]
+    },
+    {
+      "id": "ZWZDW8CU",
+      "unsupported": [
+        "epic"
+      ]
+    },
+    {
+      "id": "ZWZDW8IA",
+      "unsupported": [
+        "epic",
+        "warm"
+      ]
+    },
+    {
+      "id": "ZW78U67A",
+      "unsupported": [
+        "warm"
+      ]
+    },
+    {
+      "id": "Z8WOOCOD",
+      "unsupported": [
+        "warm"
+      ]
+    },
+    {
+      "id": "ZWB08UOB",
+      "unsupported": [
+        "warm"
+      ]
+    },
+    {
+      "id": "ZW6I0UF9",
+      "unsupported": [
+        "warm"
+      ]
+    },
+    {
+      "id": "Z7IDA0UU",
+      "unsupported": [
+        "warm"
+      ]
+    },
+    {
+      "id": "Z8C0AIA0",
+      "unsupported": [
+        "warm"
+      ]
+    },
+    {
+      "id": "ZW679E0Z",
+      "unsupported": [
+        "warm"
+      ]
+    },
+    {
+      "id": "ZWZC0BDZ",
+      "unsupported": [
+        "warm"
+      ]
+    }
+  ],
+  "support": {
+    "sad": 48,
+    "happy": 14,
+    "chill": 32,
+    "energetic": 17,
+    "nostalgic": 31,
+    "romantic": 22,
+    "tense": 0,
+    "solemn": 0
+  },
+  "scores": {
+    "previous": {
+      "top2": {
+        "micro": 0.5297619047619048,
+        "macro_supported": 0.48110283156840605,
+        "macro8": 0.36082712367630454
+      },
+      "top3": {
+        "micro": 0.5260663507109005,
+        "macro_supported": 0.48697017627408123,
+        "macro8": 0.3652276322055609
+      }
+    },
+    "calibration_only": {
+      "top2": {
+        "micro": 0.47023809523809523,
+        "macro_supported": 0.5010414830673023,
+        "macro8": 0.3757811123004767
+      },
+      "top3": {
+        "micro": 0.5071090047393365,
+        "macro_supported": 0.5539905832852773,
+        "macro8": 0.415492937463958
+      }
+    },
+    "descriptions_only": {
+      "top2": {
+        "micro": 0.5714285714285714,
+        "macro_supported": 0.523303746954565,
+        "macro8": 0.3924778102159238
+      },
+      "top3": {
+        "micro": 0.5545023696682464,
+        "macro_supported": 0.5501087997548174,
+        "macro8": 0.4125815998161131
+      }
+    },
+    "combined": {
+      "top2": {
+        "micro": 0.47619047619047616,
+        "macro_supported": 0.5040687369760704,
+        "macro8": 0.37805155273205276
+      },
+      "top3": {
+        "micro": 0.4976303317535545,
+        "macro_supported": 0.5421583470743636,
+        "macro8": 0.4066187603057727
+      }
+    }
+  }
+}

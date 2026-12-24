@@ -1,0 +1,20 @@
+{
+  "inputs": {
+    "manifest": "c2a27c81640d98c8e5d66163fb1f03f195267eb58337af9d04550fb9ba4ccaf0",
+    "lock": "568481b85c97f724dc602e8fa6402a0715ba72388e13003b1608ea4cdf25eac7",
+    "k": 200,
+    "factors": 64,
+    "als": {
+      "alpha": 40,
+      "regularization": 0.1,
+      "iterations": 10,
+      "seed": 42
+    },
+    "code": {
+      "models/item_knn.py": "195340d1420b9ed3a33d405b4f9a98a1bfd7e7f169caeeed5a3c1354e9f862e2",
+      "models/als.py": "de75a55771a506d1c94bef8472fe5c21a71b2304027aa3d392fde1ccecb35f14",
+      "precompute.py": "368e92b3569c96bb02b2fe4a249f2f7386c921e26c5955d6d388e7b0a672f47f"
+    }
+  },
+  "sha256": "f20564a9aa2291e992dcb48caaa6874789c0c502297a497b5ad2c82543f1c638"
+}

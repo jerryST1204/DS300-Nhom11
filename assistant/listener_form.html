@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chấm mức phù hợp âm nhạc</title>
+<style>
+body{font:16px system-ui;max-width:850px;margin:2rem auto;padding:0 1rem;color:#202631}button,select,input{font:inherit;padding:.5rem}article{padding:.8rem;border-bottom:1px solid #ddd}label{display:block;margin:.5rem 0}a{color:#175da8}.controls{position:sticky;top:0;background:white;padding:.7rem 0;border-bottom:1px solid #ccc}small{color:#555}
+</style>
+<h1>Đánh giá mức phù hợp</h1>
+<p>Tham gia tự nguyện. Chọn mã bất kỳ, không nhập tên thật. Nghe các bài mẫu và từng bài gợi ý, sau đó chấm mức phù hợp với các bài mẫu.</p>
+<p>0 Không phù hợp · 1 Hơi phù hợp · 2 Khá phù hợp · 3 Rất phù hợp. Nếu không nghe được, bỏ qua cả lượt và ghi nhận lý do riêng.</p>
+<div class="controls">
+<label>Mã người chấm <input id="listener" maxlength="30" placeholder="VD L01"></label>
+<label>Nhóm <select id="query"></select></label>
+<button id="save">Tải CSV các nhóm đã chấm</button> <button id="reset">Bắt đầu người chấm mới</button> <small id="progress" aria-live="polite"></small>
+</div>
+<h2 id="seeds"></h2><main id="items"></main>
+<script>
+const rows=__ROWS__, seeds=__SEEDS__, groups=new Map(), ratings=new Map();
+for(const r of rows){if(!groups.has(r.query_id))groups.set(r.query_id,[]);groups.get(r.query_id).push(r)}
+const el=id=>document.getElementById(id), query=el('query');
+const storageKey='ds300-listener-v1:'+rows.map(r=>r.query_id).filter((v,i,a)=>a.indexOf(v)===i).join(',');
+try{const saved=JSON.parse(localStorage.getItem(storageKey)||'{}');for(const [k,v] of saved.ratings||[])ratings.set(k,v);el('listener').value=saved.listener||''}catch{}
+function persist(){try{localStorage.setItem(storageKey,JSON.stringify({listener:el('listener').value,ratings:[...ratings]}))}catch{}}
+el('listener').oninput=persist;
+el('reset').onclick=()=>{if(!confirm('Đã tải CSV cần giữ? Xóa điểm đang nhập trên trình duyệt?'))return;ratings.clear();el('listener').value='';persist();render()};
+for(const [i,id] of [...groups.keys()].entries()){const o=document.createElement('option');o.value=id;o.textContent='Nhóm '+(i+1);query.append(o)}
+function progress(){el('progress').textContent=ratings.size+' / '+rows.length+' bài đã chấm'}
+function render(){const group=groups.get(query.value);if(!group)return;const heading=el('seeds');heading.replaceChildren('Bài mẫu: ');for(const seed of seeds[query.value]){const a=document.createElement('a');a.textContent=seed.title+' – '+seed.artist;a.href=seed.url;a.target='_blank';a.rel='noopener noreferrer';heading.append(a,' · ')}const main=el('items');main.replaceChildren();
+for(const r of group){const a=document.createElement('article'),link=document.createElement('a');link.textContent=r.title+' – '+r.artist;link.href=r.url;link.target='_blank';link.rel='noopener noreferrer';a.append(link);const label=document.createElement('label');label.textContent='Mức phù hợp ';const s=document.createElement('select');for(const v of ['','0','1','2','3']){const o=document.createElement('option');o.value=v;o.textContent=v||'Chưa chấm';s.append(o)}const key=r.query_id+'|'+r.track_id;s.value=ratings.get(key)||'';s.onchange=()=>{if(s.value==='')ratings.delete(key);else ratings.set(key,s.value);persist();progress()};label.append(s);a.append(label);main.append(a)}progress()}
+query.onchange=render;
+el('save').onclick=()=>{const listener=el('listener').value.trim();if(!listener){alert('Nhập mã người chấm.');return}const complete=new Set([...groups].filter(([id,rs])=>rs.every(r=>ratings.has(id+'|'+r.track_id))).map(([id])=>id));if(!complete.size){alert('Cần chấm đủ ít nhất một nhóm.');return}
+const fields=['listener','query_id','seed_tracks','track_id','title','artist','url','rating'];const quote=v=>'"'+String(v??'').replaceAll('"','""')+'"';const csv=[fields.join(','),...rows.filter(r=>complete.has(r.query_id)).map(r=>fields.map(k=>quote(k==='listener'?listener:k==='rating'?ratings.get(r.query_id+'|'+r.track_id):r[k])).join(','))].join('\r\n');const url=URL.createObjectURL(new Blob(['\ufeff'+csv],{type:'text/csv;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download='ratings_'+listener.replace(/[^a-z0-9_-]/gi,'_')+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)};
+render();
+</script></html>

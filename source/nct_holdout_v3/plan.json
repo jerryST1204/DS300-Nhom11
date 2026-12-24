@@ -1,0 +1,1372 @@
+{
+  "seed": "ds300-nct-holdout-3",
+  "date": "2026-12-21",
+  "rule": "40 IDs per genre, public pages 1–5, excluding v2 plan",
+  "urls": [
+    {
+      "id": "0BhTAwGtGS2G",
+      "genre": "pop-moi",
+      "url": "https://www.nhaccuatui.com/playlist/tyrthoven-beathoven-ft-tyr.0BhTAwGtGS2G.html"
+    },
+    {
+      "id": "0KG652WUCCLu",
+      "genre": "nhac-tre-moi",
+      "url": "https://www.nhaccuatui.com/playlist/top-songs-dinh-uyen-dinh-uyen.0KG652WUCCLu.html"
+    },
+    {
+      "id": "0e6Nqzs6O9js",
+      "genre": "rbhip-hoprap-moi",
+      "url": "https://www.nhaccuatui.com/playlist/no-808s-single-a-boogie-wit-da-hoodie-ft-vory.0e6Nqzs6O9js.html"
+    },
+    {
+      "id": "0fpY5Dr9EGr9",
+      "genre": "nhac-trinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/ca-si-tre-hat-nhac-trinh-various-artists.0fpY5Dr9EGr9.html"
+    },
+    {
+      "id": "16cr3wYki6m5",
+      "genre": "tien-chien-moi",
+      "url": "https://www.nhaccuatui.com/playlist/ngay-ve-anh-tho.16cr3wYki6m5.html"
+    },
+    {
+      "id": "19C7XeilELF9",
+      "genre": "rbhip-hoprap-moi",
+      "url": "https://www.nhaccuatui.com/playlist/yllom-ep-guzior.19C7XeilELF9.html"
+    },
+    {
+      "id": "1GyLN4kSMdZS",
+      "genre": "pop-moi",
+      "url": "https://www.nhaccuatui.com/playlist/danger-men-working-kate-gulbrandsen.1GyLN4kSMdZS.html"
+    },
+    {
+      "id": "1IgatBCOK7Pr",
+      "genre": "nhac-trinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/rieng-cho-mot-nguoi-tinh-khuc-trinh-cong-son-pham-anh-duy.1IgatBCOK7Pr.html"
+    },
+    {
+      "id": "1PZVLD0sNRo2",
+      "genre": "tru-tinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/chuyen-xe-mien-tay-various-artists.1PZVLD0sNRo2.html"
+    },
+    {
+      "id": "1qQ4woOJIRA4",
+      "genre": "rbhip-hoprap-moi",
+      "url": "https://www.nhaccuatui.com/playlist/errybody-hates-90-enphamus.1qQ4woOJIRA4.html"
+    },
+    {
+      "id": "27QXTrHiCAml",
+      "genre": "rap-viet-moi",
+      "url": "https://www.nhaccuatui.com/playlist/mixtape-love-stories-surass-ft-foxley-ft-quadra-ft-minh-thuan-tre-ft-chowder-ft-q1-ft-phuong-quyen.27QXTrHiCAml.html"
+    },
+    {
+      "id": "2mwTdzeMnpmr",
+      "genre": "nhac-tre-moi",
+      "url": "https://www.nhaccuatui.com/playlist/top-songs-osad-osad.2mwTdzeMnpmr.html"
+    },
+    {
+      "id": "31nnnX44R1hT",
+      "genre": "tien-chien-moi",
+      "url": "https://www.nhaccuatui.com/playlist/20th-ben-thanh-audio-videos-anniversary-cd-4-various-artists.31nnnX44R1hT.html"
+    },
+    {
+      "id": "3fnKAyImIUp3",
+      "genre": "nhac-tre-moi",
+      "url": "https://www.nhaccuatui.com/playlist/v-pop-hot-trend-hom-nay-various-artists.3fnKAyImIUp3.html"
+    },
+    {
+      "id": "4545wOTnYFhC",
+      "genre": "rock-viet-moi",
+      "url": "https://www.nhaccuatui.com/playlist/20-ep-nhung-dua-tre.4545wOTnYFhC.html"
+    },
+    {
+      "id": "4VbCHjjBzywH",
+      "genre": "rap-viet-moi",
+      "url": "https://www.nhaccuatui.com/playlist/rap-life-vol-5-various-artists.4VbCHjjBzywH.html"
+    },
+    {
+      "id": "4XBfycXpFiG3",
+      "genre": "tru-tinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/chut-ky-niem-buon-various-artists.4XBfycXpFiG3.html"
+    },
+    {
+      "id": "4cUvGJCE7V2s",
+      "genre": "rbhip-hoprap-moi",
+      "url": "https://www.nhaccuatui.com/playlist/no-sidewalks-feat-the-perez-boys-swetz.4cUvGJCE7V2s.html"
+    },
+    {
+      "id": "4dyEhKPQyy4d",
+      "genre": "tru-tinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/lien-khuc-tru-tinh-bolero-hay-nhat-various-artists.4dyEhKPQyy4d.html"
+    },
+    {
+      "id": "5DRLVbZHMgUB",
+      "genre": "tien-chien-moi",
+      "url": "https://www.nhaccuatui.com/playlist/muon-noi-cung-em-doi-loi-triu-men-various-artists.5DRLVbZHMgUB.html"
+    },
+    {
+      "id": "5liIERNJzRQ5",
+      "genre": "nhac-tre-moi",
+      "url": "https://www.nhaccuatui.com/playlist/dung-di-dau-nhe-single-bao-kun.5liIERNJzRQ5.html"
+    },
+    {
+      "id": "61zgmyDCNEcn",
+      "genre": "pop-moi",
+      "url": "https://www.nhaccuatui.com/playlist/-.61zgmyDCNEcn.html"
+    },
+    {
+      "id": "6CWeWjTq72Pu",
+      "genre": "pop-moi",
+      "url": "https://www.nhaccuatui.com/playlist/amenasireli-harut-arshakyan.6CWeWjTq72Pu.html"
+    },
+    {
+      "id": "72iI4I2TxFeL",
+      "genre": "rock-viet-moi",
+      "url": "https://www.nhaccuatui.com/playlist/rung-dom-dom-the-cassette.72iI4I2TxFeL.html"
+    },
+    {
+      "id": "7N413jVRRhHO",
+      "genre": "nhac-trinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/tinh-khuc-trinh-cong-son-vol8-various-artists.7N413jVRRhHO.html"
+    },
+    {
+      "id": "7V5Q1NoLZ6jw",
+      "genre": "nhac-trinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/niu-tay-nghin-trung-tk-trinh-cong-son-hong-nhung.7V5Q1NoLZ6jw.html"
+    },
+    {
+      "id": "7cy1LwbdVdC6",
+      "genre": "rbhip-hoprap-moi",
+      "url": "https://www.nhaccuatui.com/playlist/sandmann-yakama.7cy1LwbdVdC6.html"
+    },
+    {
+      "id": "7fJYyQ1IMSoA",
+      "genre": "rbhip-hoprap-moi",
+      "url": "https://www.nhaccuatui.com/playlist/new-rap-2023-various-artists.7fJYyQ1IMSoA.html"
+    },
+    {
+      "id": "7sdvoccMFs2d",
+      "genre": "rock-viet-moi",
+      "url": "https://www.nhaccuatui.com/playlist/rock-viet-tap-5-rock-viet.7sdvoccMFs2d.html"
+    },
+    {
+      "id": "7tUH8NnHVW7Z",
+      "genre": "nhac-tre-moi",
+      "url": "https://www.nhaccuatui.com/playlist/stormy-land-ep-mikayni.7tUH8NnHVW7Z.html"
+    },
+    {
+      "id": "7vCa06kQC1Kh",
+      "genre": "rap-viet-moi",
+      "url": "https://www.nhaccuatui.com/playlist/up-in-the-hills-single-prettyxix-ft-kim-chi-sun-ft-sol7.7vCa06kQC1Kh.html"
+    },
+    {
+      "id": "80rWoXjznLzv",
+      "genre": "nhac-tre-moi",
+      "url": "https://www.nhaccuatui.com/playlist/hit-moi-day-roi-various-artists.80rWoXjznLzv.html"
+    },
+    {
+      "id": "87Ll2Wn42O1D",
+      "genre": "rbhip-hoprap-moi",
+      "url": "https://www.nhaccuatui.com/playlist/live-in-this-vibe-feat-khethi-samba-monexus.87Ll2Wn42O1D.html"
+    },
+    {
+      "id": "8GTz3NJUofu3",
+      "genre": "rbhip-hoprap-moi",
+      "url": "https://www.nhaccuatui.com/playlist/elipsa-haju.8GTz3NJUofu3.html"
+    },
+    {
+      "id": "8Ihijv7D2Jvs",
+      "genre": "nhac-trinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/o-tro-ha-le.8Ihijv7D2Jvs.html"
+    },
+    {
+      "id": "8RtIEUIMqa0Q",
+      "genre": "pop-moi",
+      "url": "https://www.nhaccuatui.com/playlist/bawaal-lagelu-shyam-ji-yadav.8RtIEUIMqa0Q.html"
+    },
+    {
+      "id": "8VYghl1vnrbd",
+      "genre": "nhac-tre-moi",
+      "url": "https://www.nhaccuatui.com/playlist/music-home-mua-2-so-6-thanh-lam.8VYghl1vnrbd.html"
+    },
+    {
+      "id": "9Hv5DQge5zD8",
+      "genre": "nhac-tre-moi",
+      "url": "https://www.nhaccuatui.com/playlist/yeu-duong-gi-tam-nay-various-artists.9Hv5DQge5zD8.html"
+    },
+    {
+      "id": "9QsTd5c8BKAv",
+      "genre": "pop-moi",
+      "url": "https://www.nhaccuatui.com/playlist/orice-pana-la-ea-elsen-pro.9QsTd5c8BKAv.html"
+    },
+    {
+      "id": "9kskmOYQ0YdC",
+      "genre": "rbhip-hoprap-moi",
+      "url": "https://www.nhaccuatui.com/playlist/movimenta-gostoso-dj-gbr-ft-mc-pedrinho-ft-dogbeat.9kskmOYQ0YdC.html"
+    },
+    {
+      "id": "9uxglKKsGUUB",
+      "genre": "tru-tinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/nhac-tru-tinh-cung-nghe-si-tre-various-artists.9uxglKKsGUUB.html"
+    },
+    {
+      "id": "AGxozqVpEarF",
+      "genre": "rbhip-hoprap-moi",
+      "url": "https://www.nhaccuatui.com/playlist/kiyoti-remastered-maj.AGxozqVpEarF.html"
+    },
+    {
+      "id": "AXDYjiSPop2I",
+      "genre": "nhac-tre-moi",
+      "url": "https://www.nhaccuatui.com/playlist/thong-dong-ma-hat-thuy-chi.AXDYjiSPop2I.html"
+    },
+    {
+      "id": "Adq2cvbJ1Ygu",
+      "genre": "rbhip-hoprap-moi",
+      "url": "https://www.nhaccuatui.com/playlist/the-dubmaster-the-essential-anthology-dennis-bovell.Adq2cvbJ1Ygu.html"
+    },
+    {
+      "id": "Aifh1MZJGjVh",
+      "genre": "rbhip-hoprap-moi",
+      "url": "https://www.nhaccuatui.com/playlist/bulletproof-berwyn.Aifh1MZJGjVh.html"
+    },
+    {
+      "id": "AjYIzJuEKgPv",
+      "genre": "pop-moi",
+      "url": "https://www.nhaccuatui.com/playlist/mor-jaan-pareshan-raheli-pawan-sharma.AjYIzJuEKgPv.html"
+    },
+    {
+      "id": "BIrNDhBwx2ql",
+      "genre": "tru-tinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/du-co-nhu-the-naoem-van-yeu-various-artists.BIrNDhBwx2ql.html"
+    },
+    {
+      "id": "BJHe6yAfIXA4",
+      "genre": "tru-tinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/ly-ca-phe-sang-va-ban-tinh-ca-da-cu-various-artists.BJHe6yAfIXA4.html"
+    },
+    {
+      "id": "BPKlSIJ3jOHK",
+      "genre": "tru-tinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/nhac-tru-tinh-chan-dong-trieu-trai-tim-various-artists.BPKlSIJ3jOHK.html"
+    },
+    {
+      "id": "BWDVrQJPGP03",
+      "genre": "nhac-trinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/cho-doi-chut-on-various-artists.BWDVrQJPGP03.html"
+    },
+    {
+      "id": "CA9CsAx3S34T",
+      "genre": "pop-moi",
+      "url": "https://www.nhaccuatui.com/playlist/talkavat-eliyirsn-remix-vqar-bilcri.CA9CsAx3S34T.html"
+    },
+    {
+      "id": "CImYxvg1R0sE",
+      "genre": "tru-tinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/thanh-pho-buon-various-artists.CImYxvg1R0sE.html"
+    },
+    {
+      "id": "CSrtZbuzPa7l",
+      "genre": "pop-moi",
+      "url": "https://www.nhaccuatui.com/playlist/yava-yava-izzt-barov.CSrtZbuzPa7l.html"
+    },
+    {
+      "id": "CjPzkGUVCVr1",
+      "genre": "rap-viet-moi",
+      "url": "https://www.nhaccuatui.com/playlist/nhac-v-rap-hot-thang-122022-various-artists.CjPzkGUVCVr1.html"
+    },
+    {
+      "id": "CzJrEM1j5dHQ",
+      "genre": "nhac-trinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/trinh-cong-son-various-artists.CzJrEM1j5dHQ.html"
+    },
+    {
+      "id": "DSt3gD1oxnpi",
+      "genre": "pop-moi",
+      "url": "https://www.nhaccuatui.com/playlist/-tina-korn.DSt3gD1oxnpi.html"
+    },
+    {
+      "id": "DeuGkRKIU8KV",
+      "genre": "rbhip-hoprap-moi",
+      "url": "https://www.nhaccuatui.com/playlist/i-guess-its-love-the-kid-laroi.DeuGkRKIU8KV.html"
+    },
+    {
+      "id": "DmnCx1EuikQo",
+      "genre": "nhac-trinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/xin-tra-no-nguoi-ca-khuc-trinh-cong-son-various-artists.DmnCx1EuikQo.html"
+    },
+    {
+      "id": "E6TlcDhLvjzB",
+      "genre": "nhac-tre-moi",
+      "url": "https://www.nhaccuatui.com/playlist/top-songs-thuy-tien-thuy-tien.E6TlcDhLvjzB.html"
+    },
+    {
+      "id": "EClRiJ5h9ews",
+      "genre": "pop-moi",
+      "url": "https://www.nhaccuatui.com/playlist/-.EClRiJ5h9ews.html"
+    },
+    {
+      "id": "EIf279QpsUia",
+      "genre": "rock-viet-moi",
+      "url": "https://www.nhaccuatui.com/playlist/pick-the-cassette.EIf279QpsUia.html"
+    },
+    {
+      "id": "ESPEW5n2Ky7G",
+      "genre": "nhac-tre-moi",
+      "url": "https://www.nhaccuatui.com/playlist/nhung-sang-tac-hay-nhat-cua-chau-dang-khoa-chau-dang-khoa-ft-various-artists.ESPEW5n2Ky7G.html"
+    },
+    {
+      "id": "Ec1ayGDRiGSt",
+      "genre": "nhac-trinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/nhac-trinh-hay-nhat-various-artists.Ec1ayGDRiGSt.html"
+    },
+    {
+      "id": "Eo8xfJFpTwqq",
+      "genre": "rock-viet-moi",
+      "url": "https://www.nhaccuatui.com/playlist/nhung-ban-nhac-rock-viet-nam-hay-nhat-various-artists.Eo8xfJFpTwqq.html"
+    },
+    {
+      "id": "EsifNczsToN0",
+      "genre": "tien-chien-moi",
+      "url": "https://www.nhaccuatui.com/playlist/mot-thoang-que-huong-thanh-lan.EsifNczsToN0.html"
+    },
+    {
+      "id": "FUIZEmp7LyL6",
+      "genre": "rap-viet-moi",
+      "url": "https://www.nhaccuatui.com/playlist/gv2r-production-mixtape-various-artists.FUIZEmp7LyL6.html"
+    },
+    {
+      "id": "FbSnYYYk06JS",
+      "genre": "rock-viet-moi",
+      "url": "https://www.nhaccuatui.com/playlist/mad-tears-wont-fall-monocycle.FbSnYYYk06JS.html"
+    },
+    {
+      "id": "Fm68vLLPvbv4",
+      "genre": "nhac-trinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/du-muc-trinh-cong-son.Fm68vLLPvbv4.html"
+    },
+    {
+      "id": "FsPyuW09Gs8N",
+      "genre": "pop-moi",
+      "url": "https://www.nhaccuatui.com/playlist/ohi-ke-bhukh-ba-raj-deewana.FsPyuW09Gs8N.html"
+    },
+    {
+      "id": "GJ2mKSns1uuS",
+      "genre": "nhac-tre-moi",
+      "url": "https://www.nhaccuatui.com/playlist/nghe-thuat-cua-gai-single-ung-dai-ve-ft-lk-lil-knight.GJ2mKSns1uuS.html"
+    },
+    {
+      "id": "GL6M9p6wKQIi",
+      "genre": "rock-viet-moi",
+      "url": "https://www.nhaccuatui.com/playlist/chuyen-chang-mun-go-mun-go.GL6M9p6wKQIi.html"
+    },
+    {
+      "id": "GOqRDq0KbwNf",
+      "genre": "tru-tinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/tuyen-tap-nhung-bai-hat-tru-tinh-hay-vol-1-various-artists.GOqRDq0KbwNf.html"
+    },
+    {
+      "id": "GPMslYRWFgSW",
+      "genre": "nhac-tre-moi",
+      "url": "https://www.nhaccuatui.com/playlist/khoi-single-ha-le.GPMslYRWFgSW.html"
+    },
+    {
+      "id": "H97yjK3xCKil",
+      "genre": "rap-viet-moi",
+      "url": "https://www.nhaccuatui.com/playlist/rap-xuan-2020-various-artists.H97yjK3xCKil.html"
+    },
+    {
+      "id": "HHEYrzarxz7Z",
+      "genre": "rock-viet-moi",
+      "url": "https://www.nhaccuatui.com/playlist/tho4i-ep-thoai-004.HHEYrzarxz7Z.html"
+    },
+    {
+      "id": "HPJ4LBIm2c3d",
+      "genre": "nhac-trinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/mot-doi-lan-dan-cd4-trinh-cong-son-various-artists.HPJ4LBIm2c3d.html"
+    },
+    {
+      "id": "HkHdeYUyygNq",
+      "genre": "rap-viet-moi",
+      "url": "https://www.nhaccuatui.com/playlist/talk-to-you-single-justatee-ft-bueno-ft-mra-ft-ellian-ft-mr-t.HkHdeYUyygNq.html"
+    },
+    {
+      "id": "Ho0p8dnsv2OP",
+      "genre": "nhac-trinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/chut-buon-nhac-trinh-various-artists.Ho0p8dnsv2OP.html"
+    },
+    {
+      "id": "I9I2xDeN9YjZ",
+      "genre": "tru-tinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/nhac-tru-tinh-nghe-that-nao-long-various-artists.I9I2xDeN9YjZ.html"
+    },
+    {
+      "id": "IBhXBp8c8BAJ",
+      "genre": "nhac-trinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/mot-chut-nhac-trinh-various-artists.IBhXBp8c8BAJ.html"
+    },
+    {
+      "id": "IO4o8TEfTuVX",
+      "genre": "nhac-trinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/bai-hat-nhac-trinh-hay-nhat-various-artists.IO4o8TEfTuVX.html"
+    },
+    {
+      "id": "IgjgZAu11AQ5",
+      "genre": "rap-viet-moi",
+      "url": "https://www.nhaccuatui.com/playlist/can-bang-single-pjnboys.IgjgZAu11AQ5.html"
+    },
+    {
+      "id": "IqvIJQK7g5U7",
+      "genre": "rbhip-hoprap-moi",
+      "url": "https://www.nhaccuatui.com/playlist/lucky-man-swiss.IqvIJQK7g5U7.html"
+    },
+    {
+      "id": "ItmX0whcysik",
+      "genre": "tru-tinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/ngheo-dau-phai-la-cai-toi-various-artists.ItmX0whcysik.html"
+    },
+    {
+      "id": "J7tyXjeeISKd",
+      "genre": "rock-viet-moi",
+      "url": "https://www.nhaccuatui.com/playlist/tuyen-tap-ca-khuc-hay-nhat-cua-buc-tuong-2013-buc-tuong.J7tyXjeeISKd.html"
+    },
+    {
+      "id": "JFu62hphyeaw",
+      "genre": "rock-viet-moi",
+      "url": "https://www.nhaccuatui.com/playlist/hit-cu-rock-viet-various-artists.JFu62hphyeaw.html"
+    },
+    {
+      "id": "JV7znGgODib5",
+      "genre": "nhac-trinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/tinh-khuc-trinh-cong-son-ngo-thuy-mien-khanh-ngoc.JV7znGgODib5.html"
+    },
+    {
+      "id": "Jqtsd3cbphad",
+      "genre": "nhac-tre-moi",
+      "url": "https://www.nhaccuatui.com/playlist/tu-hat-ep-thanh-tram-tre.Jqtsd3cbphad.html"
+    },
+    {
+      "id": "K3SZVHmDEnz7",
+      "genre": "tru-tinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/con-do-que-huong-various-artists.K3SZVHmDEnz7.html"
+    },
+    {
+      "id": "KWEr0QeiLtPc",
+      "genre": "rbhip-hoprap-moi",
+      "url": "https://www.nhaccuatui.com/playlist/pretty-in-defense-dayyani.KWEr0QeiLtPc.html"
+    },
+    {
+      "id": "KrIoxOqxPlxg",
+      "genre": "rap-viet-moi",
+      "url": "https://www.nhaccuatui.com/playlist/nam-lay-ban-tay-em-various-artists.KrIoxOqxPlxg.html"
+    },
+    {
+      "id": "KvJ8LpiGCSEq",
+      "genre": "pop-moi",
+      "url": "https://www.nhaccuatui.com/playlist/without-you-planeta-nou.KvJ8LpiGCSEq.html"
+    },
+    {
+      "id": "KvSnqNdBFSCJ",
+      "genre": "tru-tinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/album-vu-lan-bao-hieu-thanh-xuan-cua-me-la-con-vu-hoang-ft-thach-thao.KvSnqNdBFSCJ.html"
+    },
+    {
+      "id": "L1KUJ7gkb2B9",
+      "genre": "tru-tinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/tho-nhac-giao-duyen-1-various-artists.L1KUJ7gkb2B9.html"
+    },
+    {
+      "id": "L3Vs3Me7g8z4",
+      "genre": "rock-viet-moi",
+      "url": "https://www.nhaccuatui.com/playlist/we-are-unstoppable-single-tuan-khanh-ft-blacka-viet-nam-ft-triple-d.L3Vs3Me7g8z4.html"
+    },
+    {
+      "id": "LHAv21dPv0n9",
+      "genre": "tru-tinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/loi-tinh-buon-various-artists.LHAv21dPv0n9.html"
+    },
+    {
+      "id": "LrNyAtqACYmR",
+      "genre": "nhac-tre-moi",
+      "url": "https://www.nhaccuatui.com/playlist/2-5-single-young-h-ft-tao-ft-solbass-ft-chiulinh.LrNyAtqACYmR.html"
+    },
+    {
+      "id": "LuUmMaY7014A",
+      "genre": "tru-tinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/huong-thang-gieng-various-artists.LuUmMaY7014A.html"
+    },
+    {
+      "id": "LxouuoAQwMZs",
+      "genre": "rap-viet-moi",
+      "url": "https://www.nhaccuatui.com/playlist/v-pop-2020-rap-viet-show-various-artists.LxouuoAQwMZs.html"
+    },
+    {
+      "id": "M26XkYOAQ7yw",
+      "genre": "nhac-trinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/tinh-khuc-trinh-cong-son-vol6-various-artists.M26XkYOAQ7yw.html"
+    },
+    {
+      "id": "MFXeVWbFXrgR",
+      "genre": "rap-viet-moi",
+      "url": "https://www.nhaccuatui.com/playlist/yeu-xa-single-nhu-hexi.MFXeVWbFXrgR.html"
+    },
+    {
+      "id": "MJhLRYu3uChz",
+      "genre": "rbhip-hoprap-moi",
+      "url": "https://www.nhaccuatui.com/playlist/his-majesty-is-coming-the-in-crowd.MJhLRYu3uChz.html"
+    },
+    {
+      "id": "NEHID8dBRobk",
+      "genre": "nhac-trinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/chieu-mot-minh-qua-pho-various-artists.NEHID8dBRobk.html"
+    },
+    {
+      "id": "NIiZ1z9KJ4jh",
+      "genre": "rock-viet-moi",
+      "url": "https://www.nhaccuatui.com/playlist/back-to-2010-pb-live-band.NIiZ1z9KJ4jh.html"
+    },
+    {
+      "id": "NJJXaEaHE7V5",
+      "genre": "tru-tinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/troi-trong-various-artists.NJJXaEaHE7V5.html"
+    },
+    {
+      "id": "NMPn9KtZI6Al",
+      "genre": "tien-chien-moi",
+      "url": "https://www.nhaccuatui.com/playlist/noi-long-nguoi-di-anh-tho.NMPn9KtZI6Al.html"
+    },
+    {
+      "id": "NNVPIt2WHk65",
+      "genre": "nhac-tre-moi",
+      "url": "https://www.nhaccuatui.com/playlist/neu-nhu-anh-den-studio-session-1-single-van-mai-huong.NNVPIt2WHk65.html"
+    },
+    {
+      "id": "OU7HuQ55U8kq",
+      "genre": "rock-viet-moi",
+      "url": "https://www.nhaccuatui.com/playlist/dat-me-1996-atomega.OU7HuQ55U8kq.html"
+    },
+    {
+      "id": "OiR9fzbIPggk",
+      "genre": "tru-tinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/pho-khuya-various-artists.OiR9fzbIPggk.html"
+    },
+    {
+      "id": "OorjprjAEuv3",
+      "genre": "nhac-tre-moi",
+      "url": "https://www.nhaccuatui.com/playlist/nguoi-anh-chua-tung-quen-single-trung-quan.OorjprjAEuv3.html"
+    },
+    {
+      "id": "PAjivkiy2NGx",
+      "genre": "nhac-trinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/soi-da-cung-can-co-nhau-various-artists.PAjivkiy2NGx.html"
+    },
+    {
+      "id": "PBMBrOtPCTam",
+      "genre": "rbhip-hoprap-moi",
+      "url": "https://www.nhaccuatui.com/playlist/live-at-radio-city-music-hall-2003-expanded-20th-anniversary-edition-the-last-concert-luther-vandross.PBMBrOtPCTam.html"
+    },
+    {
+      "id": "PBRttrmOLMt6",
+      "genre": "rbhip-hoprap-moi",
+      "url": "https://www.nhaccuatui.com/playlist/xterminator-presents-mlk-dub-various-artists.PBRttrmOLMt6.html"
+    },
+    {
+      "id": "PnyTZ2J0OQz9",
+      "genre": "pop-moi",
+      "url": "https://www.nhaccuatui.com/playlist/baibil-ka-bachan-nirala-hai-sunil-raja.PnyTZ2J0OQz9.html"
+    },
+    {
+      "id": "QOtt1WRYtpYF",
+      "genre": "tru-tinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/goi-em-la-doa-hoa-sau-do-tung-lam.QOtt1WRYtpYF.html"
+    },
+    {
+      "id": "Qewmyd3py0lZ",
+      "genre": "tru-tinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/collection-3-bao-nguyen.Qewmyd3py0lZ.html"
+    },
+    {
+      "id": "QlOB4dQpY7dM",
+      "genre": "nhac-trinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/ca-dao-me-dam-vinh-hung.QlOB4dQpY7dM.html"
+    },
+    {
+      "id": "QxtwnmUdQxfC",
+      "genre": "rbhip-hoprap-moi",
+      "url": "https://www.nhaccuatui.com/playlist/la-raza-rare-chicano-oldies-1961-1972-various-artists.QxtwnmUdQxfC.html"
+    },
+    {
+      "id": "RHdch8UZdHu6",
+      "genre": "rock-viet-moi",
+      "url": "https://www.nhaccuatui.com/playlist/loi-trai-tim-2013-k300.RHdch8UZdHu6.html"
+    },
+    {
+      "id": "RV4Iu2n0JqY4",
+      "genre": "rap-viet-moi",
+      "url": "https://www.nhaccuatui.com/playlist/phuot-various-artists.RV4Iu2n0JqY4.html"
+    },
+    {
+      "id": "RgEq1rfjCqnS",
+      "genre": "nhac-tre-moi",
+      "url": "https://www.nhaccuatui.com/playlist/tinh-yeu-sai-loi-single-link-link.RgEq1rfjCqnS.html"
+    },
+    {
+      "id": "RvYQkVC6p9QI",
+      "genre": "tru-tinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/nhung-ban-nhac-tru-tinh-nghe-la-thay-hay-various-artists.RvYQkVC6p9QI.html"
+    },
+    {
+      "id": "SGCa6H8PBYYg",
+      "genre": "pop-moi",
+      "url": "https://www.nhaccuatui.com/playlist/najariya-na-lage-shivani-singh.SGCa6H8PBYYg.html"
+    },
+    {
+      "id": "SfAedZZw2UQl",
+      "genre": "rock-viet-moi",
+      "url": "https://www.nhaccuatui.com/playlist/set-danh-ngang-troi-hac-san.SfAedZZw2UQl.html"
+    },
+    {
+      "id": "ShClU3TTbcQe",
+      "genre": "rock-viet-moi",
+      "url": "https://www.nhaccuatui.com/playlist/giac-mo-hon-tan-single-cu-minh-rock-ft-phuoc-lion.ShClU3TTbcQe.html"
+    },
+    {
+      "id": "SwgeniNiyxcs",
+      "genre": "rock-viet-moi",
+      "url": "https://www.nhaccuatui.com/playlist/quay-ve-day-phuong-thanh.SwgeniNiyxcs.html"
+    },
+    {
+      "id": "T0wOCzFYwHmH",
+      "genre": "nhac-tre-moi",
+      "url": "https://www.nhaccuatui.com/playlist/top-songs-van-mai-huong-van-mai-huong.T0wOCzFYwHmH.html"
+    },
+    {
+      "id": "THwa50PMlNKI",
+      "genre": "tien-chien-moi",
+      "url": "https://www.nhaccuatui.com/playlist/yeu-tung-duong-ft-thanh-lam.THwa50PMlNKI.html"
+    },
+    {
+      "id": "TN7XqmYYASsE",
+      "genre": "nhac-trinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/nhac-trinh-ve-nguoi-phu-nu-various-artists.TN7XqmYYASsE.html"
+    },
+    {
+      "id": "TgjZPnB7tkLx",
+      "genre": "pop-moi",
+      "url": "https://www.nhaccuatui.com/playlist/certain-things-sped-up-james-arthur-ft-chasing-grace-ft-sped-up-slowed.TgjZPnB7tkLx.html"
+    },
+    {
+      "id": "TqBn5q0PqMPP",
+      "genre": "tien-chien-moi",
+      "url": "https://www.nhaccuatui.com/playlist/suoi-mo-various-artists.TqBn5q0PqMPP.html"
+    },
+    {
+      "id": "TsKepype1FN2",
+      "genre": "tien-chien-moi",
+      "url": "https://www.nhaccuatui.com/playlist/lo-chuyen-do-nhac-tien-chien-mai-huong.TsKepype1FN2.html"
+    },
+    {
+      "id": "TzWoCMdVKAAq",
+      "genre": "pop-moi",
+      "url": "https://www.nhaccuatui.com/playlist/alive-vincenzo.TzWoCMdVKAAq.html"
+    },
+    {
+      "id": "UnPwxUjADtkH",
+      "genre": "nhac-trinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/loi-ca-con-mai-tuyen-tap-trinh-cong-son-hay-nhat-various-artists.UnPwxUjADtkH.html"
+    },
+    {
+      "id": "V2VkCQYHw2qF",
+      "genre": "nhac-tre-moi",
+      "url": "https://www.nhaccuatui.com/playlist/top-songs-rum-rum.V2VkCQYHw2qF.html"
+    },
+    {
+      "id": "VP95oaDvlqgN",
+      "genre": "pop-moi",
+      "url": "https://www.nhaccuatui.com/playlist/o-yar-gelir-elsen-pro.VP95oaDvlqgN.html"
+    },
+    {
+      "id": "VxM4wHtHiqZe",
+      "genre": "nhac-tre-moi",
+      "url": "https://www.nhaccuatui.com/playlist/nguoi-den-sau-thay-em-single-hoa-minzy.VxM4wHtHiqZe.html"
+    },
+    {
+      "id": "WV4pUcgMaPXf",
+      "genre": "rap-viet-moi",
+      "url": "https://www.nhaccuatui.com/playlist/huyen-thoai-rap-viet-various-artists.WV4pUcgMaPXf.html"
+    },
+    {
+      "id": "WWxmikUxXeeD",
+      "genre": "nhac-trinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/nhac-trinh-cong-son-moi-ngay-toi-chon-mot-niem-vui-various-artists.WWxmikUxXeeD.html"
+    },
+    {
+      "id": "WYJLUjhb5UGV",
+      "genre": "rock-viet-moi",
+      "url": "https://www.nhaccuatui.com/playlist/loi-trai-tim-k300.WYJLUjhb5UGV.html"
+    },
+    {
+      "id": "WaMkiUPkU91B",
+      "genre": "nhac-tre-moi",
+      "url": "https://www.nhaccuatui.com/playlist/giao-lo-thoi-gian-tap-11-luu-bich-ft-vicky-nhung.WaMkiUPkU91B.html"
+    },
+    {
+      "id": "WmhAVMkpqIIF",
+      "genre": "tien-chien-moi",
+      "url": "https://www.nhaccuatui.com/playlist/nhung-tinh-khuc-nhac-tien-chien-noi-bat-various-artists.WmhAVMkpqIIF.html"
+    },
+    {
+      "id": "WomG6q9I0La0",
+      "genre": "rbhip-hoprap-moi",
+      "url": "https://www.nhaccuatui.com/playlist/efekt-porozumienia-chada.WomG6q9I0La0.html"
+    },
+    {
+      "id": "WrMFyLmDWWnO",
+      "genre": "rbhip-hoprap-moi",
+      "url": "https://www.nhaccuatui.com/playlist/float-feat-seun-kuti-egypt-80-janelle-monae.WrMFyLmDWWnO.html"
+    },
+    {
+      "id": "XBfLQJ7v3lGR",
+      "genre": "rap-viet-moi",
+      "url": "https://www.nhaccuatui.com/playlist/nhac-rap-cang-nghe-cang-nghien-various-artists.XBfLQJ7v3lGR.html"
+    },
+    {
+      "id": "XETUiUCsjLYc",
+      "genre": "rock-viet-moi",
+      "url": "https://www.nhaccuatui.com/playlist/rock-buon-various-artists.XETUiUCsjLYc.html"
+    },
+    {
+      "id": "XY8scETKN1sK",
+      "genre": "pop-moi",
+      "url": "https://www.nhaccuatui.com/playlist/throw-theme-song-from-fix-my-life-the-freshman.XY8scETKN1sK.html"
+    },
+    {
+      "id": "XYj5lT5PIBYV",
+      "genre": "pop-moi",
+      "url": "https://www.nhaccuatui.com/playlist/-.XYj5lT5PIBYV.html"
+    },
+    {
+      "id": "Xv96vmEgc7a7",
+      "genre": "pop-moi",
+      "url": "https://www.nhaccuatui.com/playlist/kim-n-gnay-ibrahimli.Xv96vmEgc7a7.html"
+    },
+    {
+      "id": "Y4d4wAYEmKxx",
+      "genre": "rbhip-hoprap-moi",
+      "url": "https://www.nhaccuatui.com/playlist/dayedreaming-nnena.Y4d4wAYEmKxx.html"
+    },
+    {
+      "id": "Y9z6NTFcjPKB",
+      "genre": "pop-moi",
+      "url": "https://www.nhaccuatui.com/playlist/samrat-rehim-huseynov.Y9z6NTFcjPKB.html"
+    },
+    {
+      "id": "YSd9uVB6BApl",
+      "genre": "rap-viet-moi",
+      "url": "https://www.nhaccuatui.com/playlist/manbo-ep-manbo.YSd9uVB6BApl.html"
+    },
+    {
+      "id": "YurtIS1CqVyf",
+      "genre": "rbhip-hoprap-moi",
+      "url": "https://www.nhaccuatui.com/playlist/fin-chase-aaron.YurtIS1CqVyf.html"
+    },
+    {
+      "id": "Yy1aYSprNAOq",
+      "genre": "tru-tinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/bolero-nhung-ngay-mua-various-artists.Yy1aYSprNAOq.html"
+    },
+    {
+      "id": "ZTx8UV2qnlmh",
+      "genre": "tru-tinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/mot-thoang-hoai-niem-various-artists.ZTx8UV2qnlmh.html"
+    },
+    {
+      "id": "a4OFUJrXL7dr",
+      "genre": "rap-viet-moi",
+      "url": "https://www.nhaccuatui.com/playlist/tro-choi-cua-dinh-menh-various-artists.a4OFUJrXL7dr.html"
+    },
+    {
+      "id": "a5ZQilEgUK2L",
+      "genre": "pop-moi",
+      "url": "https://www.nhaccuatui.com/playlist/-tsoy.a5ZQilEgUK2L.html"
+    },
+    {
+      "id": "aALivviHcnfQ",
+      "genre": "rap-viet-moi",
+      "url": "https://www.nhaccuatui.com/playlist/say-em-la-chinh-various-artists.aALivviHcnfQ.html"
+    },
+    {
+      "id": "aCsulkpavEcD",
+      "genre": "rock-viet-moi",
+      "url": "https://www.nhaccuatui.com/playlist/tro-ve-buon-lang-xua-minh-chi.aCsulkpavEcD.html"
+    },
+    {
+      "id": "aX8s33yqMS0p",
+      "genre": "pop-moi",
+      "url": "https://www.nhaccuatui.com/playlist/sawatin-ke-jhota-ukhar-lem-sabita-yadav.aX8s33yqMS0p.html"
+    },
+    {
+      "id": "bk6bjA1Urzr4",
+      "genre": "pop-moi",
+      "url": "https://www.nhaccuatui.com/playlist/daha-n-gzlysn-vfa-rifova.bk6bjA1Urzr4.html"
+    },
+    {
+      "id": "boCQ0D5OwkUl",
+      "genre": "tien-chien-moi",
+      "url": "https://www.nhaccuatui.com/playlist/mong-duoi-hoa-elvis-phuong.boCQ0D5OwkUl.html"
+    },
+    {
+      "id": "cHSO4XC56cyT",
+      "genre": "nhac-tre-moi",
+      "url": "https://www.nhaccuatui.com/playlist/future-v-pop-2022-various-artists.cHSO4XC56cyT.html"
+    },
+    {
+      "id": "chPVVTxxzBxT",
+      "genre": "rock-viet-moi",
+      "url": "https://www.nhaccuatui.com/playlist/we-are-pak-2012-pak-band.chPVVTxxzBxT.html"
+    },
+    {
+      "id": "dF2FVmdGnvdL",
+      "genre": "tien-chien-moi",
+      "url": "https://www.nhaccuatui.com/playlist/tuyen-tap-ca-khuc-hay-nhat-cua-van-cao-2013-various-artists.dF2FVmdGnvdL.html"
+    },
+    {
+      "id": "dMy6yGhrNlIs",
+      "genre": "tien-chien-moi",
+      "url": "https://www.nhaccuatui.com/playlist/tinh-khuc-nhac-tien-chien-bat-hu-various-artists.dMy6yGhrNlIs.html"
+    },
+    {
+      "id": "dNMWP52zMSs8",
+      "genre": "rap-viet-moi",
+      "url": "https://www.nhaccuatui.com/playlist/ta-di-tim-ta-various-artists.dNMWP52zMSs8.html"
+    },
+    {
+      "id": "dnH2HyFI5BQt",
+      "genre": "tien-chien-moi",
+      "url": "https://www.nhaccuatui.com/playlist/thu-tinh-khong-goi-tuyet-pham-tinh-khuc-bao-yen-bao-yen.dnH2HyFI5BQt.html"
+    },
+    {
+      "id": "eB6MDQZkKChn",
+      "genre": "rap-viet-moi",
+      "url": "https://www.nhaccuatui.com/playlist/vi-anh-den-sau-mini-album-honor.eB6MDQZkKChn.html"
+    },
+    {
+      "id": "eCIfulLrjP36",
+      "genre": "tien-chien-moi",
+      "url": "https://www.nhaccuatui.com/playlist/ban-tinh-oi-quan-ho-bac-ninh-thuy-huong-nsut.eCIfulLrjP36.html"
+    },
+    {
+      "id": "eDZaYIAlxyoq",
+      "genre": "pop-moi",
+      "url": "https://www.nhaccuatui.com/playlist/geclrim-haram-zeynb-hsni.eDZaYIAlxyoq.html"
+    },
+    {
+      "id": "f4nA0DzcG7SN",
+      "genre": "tien-chien-moi",
+      "url": "https://www.nhaccuatui.com/playlist/thu-quyen-ru-tinh-khuc-vuot-thoi-gian-various-artists.f4nA0DzcG7SN.html"
+    },
+    {
+      "id": "fD4sjsfRRSkG",
+      "genre": "pop-moi",
+      "url": "https://www.nhaccuatui.com/playlist/things-change-deluxe-edition-s-x.fD4sjsfRRSkG.html"
+    },
+    {
+      "id": "fszDmFGiekwg",
+      "genre": "rap-viet-moi",
+      "url": "https://www.nhaccuatui.com/playlist/nhac-v-rap-hot-thang-052022-various-artists.fszDmFGiekwg.html"
+    },
+    {
+      "id": "gFhmRBxZJBvt",
+      "genre": "nhac-tre-moi",
+      "url": "https://www.nhaccuatui.com/playlist/vang-bong-nguoi-thieu-nu-khanh-vy-tk.gFhmRBxZJBvt.html"
+    },
+    {
+      "id": "gUinAHR55hqa",
+      "genre": "rock-viet-moi",
+      "url": "https://www.nhaccuatui.com/playlist/sos-da-vang.gUinAHR55hqa.html"
+    },
+    {
+      "id": "ghDc826aBUjZ",
+      "genre": "rap-viet-moi",
+      "url": "https://www.nhaccuatui.com/playlist/doi-cho-mong-nho-nqp.ghDc826aBUjZ.html"
+    },
+    {
+      "id": "gjKBXJpzvfhv",
+      "genre": "rap-viet-moi",
+      "url": "https://www.nhaccuatui.com/playlist/hallelujah-datmaniac.gjKBXJpzvfhv.html"
+    },
+    {
+      "id": "gsYTHdnhNr8T",
+      "genre": "tien-chien-moi",
+      "url": "https://www.nhaccuatui.com/playlist/50-tinh-khuc-tien-chien-bat-hu-1-various-artists.gsYTHdnhNr8T.html"
+    },
+    {
+      "id": "hBas9nPhkaBJ",
+      "genre": "tru-tinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/ru-lai-cau-ho-various-artists.hBas9nPhkaBJ.html"
+    },
+    {
+      "id": "hDaLOAl9m5k1",
+      "genre": "tru-tinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/nguoi-yeu-toi-dau-roi-various-artists.hDaLOAl9m5k1.html"
+    },
+    {
+      "id": "hKPLF5R73pXp",
+      "genre": "rbhip-hoprap-moi",
+      "url": "https://www.nhaccuatui.com/playlist/ludo-challenge-illusion.hKPLF5R73pXp.html"
+    },
+    {
+      "id": "iWsCBCsB0Yvq",
+      "genre": "nhac-trinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/tinh-khuc-trinh-cong-son-vol-8-various-artists.iWsCBCsB0Yvq.html"
+    },
+    {
+      "id": "iYYqPQMLhkdq",
+      "genre": "tru-tinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/thuan-vo-thuan-chong-mai-le-quyen.iYYqPQMLhkdq.html"
+    },
+    {
+      "id": "j1A1nYvTA1Hz",
+      "genre": "nhac-tre-moi",
+      "url": "https://www.nhaccuatui.com/playlist/chi-con-nhung-mua-nho-acoustic-anh-quan-idol.j1A1nYvTA1Hz.html"
+    },
+    {
+      "id": "j1Bbllr7U5If",
+      "genre": "tru-tinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/trong-giac-mo-em-thuy-nga-cd-621-various-artists.j1Bbllr7U5If.html"
+    },
+    {
+      "id": "j7yq2sgfG2Ds",
+      "genre": "nhac-tre-moi",
+      "url": "https://www.nhaccuatui.com/playlist/nhung-sang-tac-hay-nhat-cua-nguyen-phuc-thien-nguyen-phuc-thien-ft-various-artists.j7yq2sgfG2Ds.html"
+    },
+    {
+      "id": "jEiLak8lPPhV",
+      "genre": "nhac-trinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/anh-nen-va-ban-be-trinh-cong-son.jEiLak8lPPhV.html"
+    },
+    {
+      "id": "jFwXJpiFv7Qp",
+      "genre": "nhac-tre-moi",
+      "url": "https://www.nhaccuatui.com/playlist/buong-tay-nhau-roi-single-yen-riboxom.jFwXJpiFv7Qp.html"
+    },
+    {
+      "id": "jmyHerqUpDWZ",
+      "genre": "nhac-trinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/coi-rieng-mang-dau-an-trinh-cong-son-trinh-cong-son.jmyHerqUpDWZ.html"
+    },
+    {
+      "id": "k4aICVZaTQq8",
+      "genre": "nhac-tre-moi",
+      "url": "https://www.nhaccuatui.com/playlist/top-songs-will-365-will-365.k4aICVZaTQq8.html"
+    },
+    {
+      "id": "k8VCU4OdrNYu",
+      "genre": "nhac-trinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/tinh-khuc-trinh-cong-son-vol-6-various-artists.k8VCU4OdrNYu.html"
+    },
+    {
+      "id": "kEPrh3kQh7Wl",
+      "genre": "rock-viet-moi",
+      "url": "https://www.nhaccuatui.com/playlist/beginning-of-the-end-2011-omerta-band.kEPrh3kQh7Wl.html"
+    },
+    {
+      "id": "kFxZPD3yawC0",
+      "genre": "nhac-tre-moi",
+      "url": "https://www.nhaccuatui.com/playlist/bai-hat-yeu-thich-thang-102022-various-artists.kFxZPD3yawC0.html"
+    },
+    {
+      "id": "kdbMK2VtwwQk",
+      "genre": "rock-viet-moi",
+      "url": "https://www.nhaccuatui.com/playlist/into-the-o-oringchains.kdbMK2VtwwQk.html"
+    },
+    {
+      "id": "l96peDgkCm06",
+      "genre": "rap-viet-moi",
+      "url": "https://www.nhaccuatui.com/playlist/nhac-rap-viet-nghe-khi-ve-dem-various-artists.l96peDgkCm06.html"
+    },
+    {
+      "id": "l9fvFeTQOGuu",
+      "genre": "rap-viet-moi",
+      "url": "https://www.nhaccuatui.com/playlist/v-rap-dinh-nhat-vol-2-various-artists.l9fvFeTQOGuu.html"
+    },
+    {
+      "id": "lJz0hpf3cZ1F",
+      "genre": "tien-chien-moi",
+      "url": "https://www.nhaccuatui.com/playlist/bang-nhac-tieng-thuy-duong-1-nhac-truoc-1975-various-artists.lJz0hpf3cZ1F.html"
+    },
+    {
+      "id": "lLQTVNzw381u",
+      "genre": "pop-moi",
+      "url": "https://www.nhaccuatui.com/playlist/-.lLQTVNzw381u.html"
+    },
+    {
+      "id": "lSyfU9Sg3fub",
+      "genre": "tien-chien-moi",
+      "url": "https://www.nhaccuatui.com/playlist/dong-thoi-gian-2013-le-quyen.lSyfU9Sg3fub.html"
+    },
+    {
+      "id": "lgdZJ8TYQNnZ",
+      "genre": "tru-tinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/nguyen-uoc-dem-noel-quach-tuan-du.lgdZJ8TYQNnZ.html"
+    },
+    {
+      "id": "ljIEo1xgexcl",
+      "genre": "rbhip-hoprap-moi",
+      "url": "https://www.nhaccuatui.com/playlist/mama-kamelen.ljIEo1xgexcl.html"
+    },
+    {
+      "id": "m4Rg8YWaEURZ",
+      "genre": "nhac-tre-moi",
+      "url": "https://www.nhaccuatui.com/playlist/rap-viet-mua-3-2023---tap-4-rap-viet.m4Rg8YWaEURZ.html"
+    },
+    {
+      "id": "mDvPlbTdtRsj",
+      "genre": "tien-chien-moi",
+      "url": "https://www.nhaccuatui.com/playlist/nhung-ca-khuc-tien-chien-bat-hu-various-artists.mDvPlbTdtRsj.html"
+    },
+    {
+      "id": "mP4sPG1B1nZe",
+      "genre": "rap-viet-moi",
+      "url": "https://www.nhaccuatui.com/playlist/underground-viet-quay-tung-noc-various-artists.mP4sPG1B1nZe.html"
+    },
+    {
+      "id": "mPmQLsjKN1wc",
+      "genre": "rbhip-hoprap-moi",
+      "url": "https://www.nhaccuatui.com/playlist/drip-serum-single-triple-t.mPmQLsjKN1wc.html"
+    },
+    {
+      "id": "mT6LBV5ipJPa",
+      "genre": "tru-tinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/cho-em-tren-loi-xua-le-anh-dung.mT6LBV5ipJPa.html"
+    },
+    {
+      "id": "mcWlO7rkb2d2",
+      "genre": "pop-moi",
+      "url": "https://www.nhaccuatui.com/playlist/pichkari-se-war-devara-shivani-singh.mcWlO7rkb2d2.html"
+    },
+    {
+      "id": "n4ezR4WYGdDg",
+      "genre": "pop-moi",
+      "url": "https://www.nhaccuatui.com/playlist/house-on-fire-jonah-blacksmith.n4ezR4WYGdDg.html"
+    },
+    {
+      "id": "n5KUdyTMTHCy",
+      "genre": "nhac-tre-moi",
+      "url": "https://www.nhaccuatui.com/playlist/nhac-viet-hot-thang-022022-various-artists.n5KUdyTMTHCy.html"
+    },
+    {
+      "id": "ngwoH91RHCN9",
+      "genre": "rap-viet-moi",
+      "url": "https://www.nhaccuatui.com/playlist/rap-viet-khi-phai-dep-len-tieng-various-artists.ngwoH91RHCN9.html"
+    },
+    {
+      "id": "nrvIZfkoJlOO",
+      "genre": "rap-viet-moi",
+      "url": "https://www.nhaccuatui.com/playlist/chill-voi-rap-viet-vol-1-various-artists.nrvIZfkoJlOO.html"
+    },
+    {
+      "id": "nx2SrDLo2ggD",
+      "genre": "tien-chien-moi",
+      "url": "https://www.nhaccuatui.com/playlist/chieu-vang-nhac-tien-chien-various-artists.nx2SrDLo2ggD.html"
+    },
+    {
+      "id": "nzTJeEbSCYwp",
+      "genre": "nhac-tre-moi",
+      "url": "https://www.nhaccuatui.com/playlist/gala-nhac-viet-tap-9-sofia-ep-gala-nhac-viet.nzTJeEbSCYwp.html"
+    },
+    {
+      "id": "oE5RS3p8jPc8",
+      "genre": "rap-viet-moi",
+      "url": "https://www.nhaccuatui.com/playlist/rap-life-vol-6-various-artists.oE5RS3p8jPc8.html"
+    },
+    {
+      "id": "oHSeWC2mfo5p",
+      "genre": "pop-moi",
+      "url": "https://www.nhaccuatui.com/playlist/kona-pichkariya-se-ayetaiu-tora-maja-ge-chhaudi-manoj-lal-yadav.oHSeWC2mfo5p.html"
+    },
+    {
+      "id": "ocI8H1IWDvoU",
+      "genre": "nhac-trinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/tinh-khuc-trinh-cong-son-various-artists.ocI8H1IWDvoU.html"
+    },
+    {
+      "id": "osb3bGmsxSdk",
+      "genre": "tru-tinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/bolero-tinh-ca-ve-mua-phan-2-various-artists.osb3bGmsxSdk.html"
+    },
+    {
+      "id": "p2Y40YhWKp90",
+      "genre": "tien-chien-moi",
+      "url": "https://www.nhaccuatui.com/playlist/nhac-tien-chien-song-ca-hay-nhat-various-artists.p2Y40YhWKp90.html"
+    },
+    {
+      "id": "pF6hMwpqb1Qv",
+      "genre": "tien-chien-moi",
+      "url": "https://www.nhaccuatui.com/playlist/nhac-vang-song-ca-hay-nhat-cua-tuan-vu-giao-linh-truoc-1975-tuan-vu-ft-giao-linh.pF6hMwpqb1Qv.html"
+    },
+    {
+      "id": "pVV1c5DEvxuD",
+      "genre": "pop-moi",
+      "url": "https://www.nhaccuatui.com/playlist/ill-be-there-nasya.pVV1c5DEvxuD.html"
+    },
+    {
+      "id": "pnGrnHEdkXFI",
+      "genre": "rbhip-hoprap-moi",
+      "url": "https://www.nhaccuatui.com/playlist/meds-taliwhoah.pnGrnHEdkXFI.html"
+    },
+    {
+      "id": "purmosZW7XVF",
+      "genre": "tru-tinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/mong-mot-nam-moi-binh-an-nhac-xuan-tru-tinh-hay-nhat-various-artists.purmosZW7XVF.html"
+    },
+    {
+      "id": "qK1oW6OoBysK",
+      "genre": "tru-tinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/si-tinh-chu-dung-luy-tinh-various-artists.qK1oW6OoBysK.html"
+    },
+    {
+      "id": "qNCRVim6sP3M",
+      "genre": "rap-viet-moi",
+      "url": "https://www.nhaccuatui.com/playlist/den-khi-nao-single-jc-hung-ft-yanbi.qNCRVim6sP3M.html"
+    },
+    {
+      "id": "qlMAGpBxSPys",
+      "genre": "tien-chien-moi",
+      "url": "https://www.nhaccuatui.com/playlist/nhung-tinh-khuc-tien-chien-6-various-artists.qlMAGpBxSPys.html"
+    },
+    {
+      "id": "qwXyWbyP5kGn",
+      "genre": "rap-viet-moi",
+      "url": "https://www.nhaccuatui.com/playlist/ngao-nghe-yeu-em-various-artists.qwXyWbyP5kGn.html"
+    },
+    {
+      "id": "r0Jgal3DEkQb",
+      "genre": "rbhip-hoprap-moi",
+      "url": "https://www.nhaccuatui.com/playlist/comme-hier-driks.r0Jgal3DEkQb.html"
+    },
+    {
+      "id": "r0jb28UDDcYy",
+      "genre": "tien-chien-moi",
+      "url": "https://www.nhaccuatui.com/playlist/cung-dan-xua-tinh-khuc-van-cao-various-artists.r0jb28UDDcYy.html"
+    },
+    {
+      "id": "r2pDk6PWaqIv",
+      "genre": "nhac-tre-moi",
+      "url": "https://www.nhaccuatui.com/playlist/da-den-luc-ep-satila-hong-vinh.r2pDk6PWaqIv.html"
+    },
+    {
+      "id": "rOAs77LFimBo",
+      "genre": "rap-viet-moi",
+      "url": "https://www.nhaccuatui.com/playlist/yeu-la-dien-various-artists.rOAs77LFimBo.html"
+    },
+    {
+      "id": "rfDGO18BGECZ",
+      "genre": "nhac-tre-moi",
+      "url": "https://www.nhaccuatui.com/playlist/top-songs-hien-thuc-hien-thuc.rfDGO18BGECZ.html"
+    },
+    {
+      "id": "rfvu3U5tHfsI",
+      "genre": "nhac-trinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/moc-quynh-lo-thuy.rfvu3U5tHfsI.html"
+    },
+    {
+      "id": "rhMl1v63aFyC",
+      "genre": "tru-tinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/ve-thoi-thuong-nho-que-huong-various-artists.rhMl1v63aFyC.html"
+    },
+    {
+      "id": "rvsK1QbGXC4o",
+      "genre": "rock-viet-moi",
+      "url": "https://www.nhaccuatui.com/playlist/rock-the-nation-tim-den-nhau-2008-various-artists.rvsK1QbGXC4o.html"
+    },
+    {
+      "id": "rww2QMfvBUhj",
+      "genre": "nhac-tre-moi",
+      "url": "https://www.nhaccuatui.com/playlist/anh-met-roi-acoustic-anh-quan-idol.rww2QMfvBUhj.html"
+    },
+    {
+      "id": "sOlknjb8AhRM",
+      "genre": "pop-moi",
+      "url": "https://www.nhaccuatui.com/playlist/mile-khatir-maiyat-par-aa-jaiha-kanhaiya-raj.sOlknjb8AhRM.html"
+    },
+    {
+      "id": "scKl23R7lmsb",
+      "genre": "rock-viet-moi",
+      "url": "https://www.nhaccuatui.com/playlist/minh-la-cua-nhau-den-bao-gio-minh-dinh.scKl23R7lmsb.html"
+    },
+    {
+      "id": "sltryxfwbuhj",
+      "genre": "nhac-tre-moi",
+      "url": "https://www.nhaccuatui.com/playlist/ung-dai-ve-single-ung-dai-ve.sltryxfwbuhj.html"
+    },
+    {
+      "id": "smSONVGRUoVA",
+      "genre": "pop-moi",
+      "url": "https://www.nhaccuatui.com/playlist/budhiya-ke-choli-leke-sute-sirhana-ji-vishal-singh-samrat.smSONVGRUoVA.html"
+    },
+    {
+      "id": "t03UkxXEk1LL",
+      "genre": "nhac-tre-moi",
+      "url": "https://www.nhaccuatui.com/playlist/tui-minh-thuong-nhau-single-khanh-thi-ft-phan-hien.t03UkxXEk1LL.html"
+    },
+    {
+      "id": "t1f5DR205u49",
+      "genre": "tru-tinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/ca-phe-va-acoustic-phan-1-various-artists.t1f5DR205u49.html"
+    },
+    {
+      "id": "tAzN5eUwawEK",
+      "genre": "rbhip-hoprap-moi",
+      "url": "https://www.nhaccuatui.com/playlist/jah-knows-best-sizzla.tAzN5eUwawEK.html"
+    },
+    {
+      "id": "tC0UxBfEKXiK",
+      "genre": "nhac-tre-moi",
+      "url": "https://www.nhaccuatui.com/playlist/duyen-minh-chua-den-single-lan-anh.tC0UxBfEKXiK.html"
+    },
+    {
+      "id": "tLFQecM6EjaQ",
+      "genre": "rbhip-hoprap-moi",
+      "url": "https://www.nhaccuatui.com/playlist/you-i-realestk.tLFQecM6EjaQ.html"
+    },
+    {
+      "id": "tjtFZBfaJfcD",
+      "genre": "pop-moi",
+      "url": "https://www.nhaccuatui.com/playlist/cinderella-snapped-jax.tjtFZBfaJfcD.html"
+    },
+    {
+      "id": "u4UEr8JIiKPV",
+      "genre": "tien-chien-moi",
+      "url": "https://www.nhaccuatui.com/playlist/mua-xuan-ben-cua-so-vol-9-long-nhat.u4UEr8JIiKPV.html"
+    },
+    {
+      "id": "u5H8Iuo31tyl",
+      "genre": "nhac-trinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/trinh-cong-son-hat-nhac-trinh-trinh-cong-son.u5H8Iuo31tyl.html"
+    },
+    {
+      "id": "uU4ScA4u6C6a",
+      "genre": "nhac-trinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/tinh-khuc-trinh-cong-son-various-artists.uU4ScA4u6C6a.html"
+    },
+    {
+      "id": "uVGPhhAOPDWS",
+      "genre": "tru-tinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/yeu-mot-minh-dau-lam-various-artists.uVGPhhAOPDWS.html"
+    },
+    {
+      "id": "uYCn5tZxzoqC",
+      "genre": "rock-viet-moi",
+      "url": "https://www.nhaccuatui.com/playlist/dau-vet-thoi-gian-2012-deep-blue-sea.uYCn5tZxzoqC.html"
+    },
+    {
+      "id": "upwhEpV6caHu",
+      "genre": "nhac-trinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/nho-trinh-cong-son-2012-various-artists.upwhEpV6caHu.html"
+    },
+    {
+      "id": "uwYoaoOzF0nX",
+      "genre": "nhac-trinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/pho-tinh-khuc-trinh-cong-son-tan-son.uwYoaoOzF0nX.html"
+    },
+    {
+      "id": "vKOiYeKnSt3a",
+      "genre": "nhac-trinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/lang-le-noi-nay-thai-hoa.vKOiYeKnSt3a.html"
+    },
+    {
+      "id": "vYNnXjlVcyjm",
+      "genre": "nhac-trinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/tinh-khuc-trinh-cong-son-vol-5-various-artists.vYNnXjlVcyjm.html"
+    },
+    {
+      "id": "vwtPRmXZzmlh",
+      "genre": "rbhip-hoprap-moi",
+      "url": "https://www.nhaccuatui.com/playlist/changer-abah.vwtPRmXZzmlh.html"
+    },
+    {
+      "id": "w5wgNbtE1Wke",
+      "genre": "nhac-tre-moi",
+      "url": "https://www.nhaccuatui.com/playlist/anh-ket-em-roi-nhac-de-thuong-danh-cho-cac-cap-doi-various-artists.w5wgNbtE1Wke.html"
+    },
+    {
+      "id": "wAO95xvAtPoN",
+      "genre": "rbhip-hoprap-moi",
+      "url": "https://www.nhaccuatui.com/playlist/dream-single-xydo.wAO95xvAtPoN.html"
+    },
+    {
+      "id": "wEHp8ujErKIh",
+      "genre": "rock-viet-moi",
+      "url": "https://www.nhaccuatui.com/playlist/sau-con-mua-2006-thuy-trieu-do.wEHp8ujErKIh.html"
+    },
+    {
+      "id": "wMNlelPRlNMx",
+      "genre": "rap-viet-moi",
+      "url": "https://www.nhaccuatui.com/playlist/tuyen-tap-ca-khuc-hay-nhat-cua-timmis-2013-timmis.wMNlelPRlNMx.html"
+    },
+    {
+      "id": "wiFctNusmZfI",
+      "genre": "rbhip-hoprap-moi",
+      "url": "https://www.nhaccuatui.com/playlist/walkin-on-ice-david-hsiao-ft-fivewood.wiFctNusmZfI.html"
+    },
+    {
+      "id": "wzQtPlgleNwt",
+      "genre": "tien-chien-moi",
+      "url": "https://www.nhaccuatui.com/playlist/buc-hoa-dong-que-tinh-khuc-tien-chien-1-various-artists.wzQtPlgleNwt.html"
+    },
+    {
+      "id": "xH3uijqdT94l",
+      "genre": "rbhip-hoprap-moi",
+      "url": "https://www.nhaccuatui.com/playlist/run-it-ahna-mac.xH3uijqdT94l.html"
+    },
+    {
+      "id": "y4BaZPERTwOU",
+      "genre": "rap-viet-moi",
+      "url": "https://www.nhaccuatui.com/playlist/phia-sau-em-single-kay-tran-ft-binz.y4BaZPERTwOU.html"
+    },
+    {
+      "id": "y8px4orSSWdi",
+      "genre": "tien-chien-moi",
+      "url": "https://www.nhaccuatui.com/playlist/khuc-tinh-ca-xu-hue-nhac-vang-truoc-1975-various-artists.y8px4orSSWdi.html"
+    },
+    {
+      "id": "yITGkcaMODTy",
+      "genre": "tien-chien-moi",
+      "url": "https://www.nhaccuatui.com/playlist/nhac-tien-chien-hay-nhat-various-artists.yITGkcaMODTy.html"
+    },
+    {
+      "id": "zBdcQomeg4zm",
+      "genre": "nhac-trinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/con-tuoi-nao-cho-em-nhac-trinh-tuyen-chon-various-artists.zBdcQomeg4zm.html"
+    },
+    {
+      "id": "zCymLXEAFgBv",
+      "genre": "tien-chien-moi",
+      "url": "https://www.nhaccuatui.com/playlist/huong-xua-thuy-nga-cd-524-thien-ton.zCymLXEAFgBv.html"
+    },
+    {
+      "id": "zFriPcrlzd0C",
+      "genre": "rock-viet-moi",
+      "url": "https://www.nhaccuatui.com/playlist/tuyen-tap-nhung-ca-khuc-hay-cua-cac-nhom-nhac-vol-3-various-artists.zFriPcrlzd0C.html"
+    },
+    {
+      "id": "zJi8xGKymWh2",
+      "genre": "pop-moi",
+      "url": "https://www.nhaccuatui.com/playlist/hum-aa-gaye-tere-dwar-chaman-srivastava.zJi8xGKymWh2.html"
+    },
+    {
+      "id": "zsCRBnEly37U",
+      "genre": "tien-chien-moi",
+      "url": "https://www.nhaccuatui.com/playlist/bong-chieu-xua-various-artists.zsCRBnEly37U.html"
+    },
+    {
+      "id": "zt8fnEF5aE8v",
+      "genre": "rock-viet-moi",
+      "url": "https://www.nhaccuatui.com/playlist/the-illuminati-of-love-and-death-i-black-infinity.zt8fnEF5aE8v.html"
+    },
+    {
+      "id": "ztmDYOq1c6TG",
+      "genre": "tru-tinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/moi-tinh-dau-luc-nao-cung-dep-various-artists.ztmDYOq1c6TG.html"
+    }
+  ]
+}

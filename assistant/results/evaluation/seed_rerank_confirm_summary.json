@@ -1,0 +1,32 @@
+{
+  "n": 1,
+  "fallbacks": 0,
+  "ndcg10": {
+    "seed_aware": 0.0,
+    "original": 0.0,
+    "difference": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "wins": 0,
+      "ties": 1,
+      "losses": 0
+    }
+  },
+  "recall10": {
+    "seed_aware": 0.0,
+    "original": 0.0,
+    "difference": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "wins": 0,
+      "ties": 1,
+      "losses": 0
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "audio": {
+    "original": 4880,
+    "added": {
+      "huan": 3914,
+      "huan_retry": 2622,
+      "phu": 6442,
+      "local": 4409
+    },
+    "total": 22267
+  },
+  "lyrics": 14594,
+  "intersection": 12728,
+  "manifest": "6fa64ae157705d9703cac009be840981dc65b232cd069215c65d57d2e1f3c902",
+  "audio_hash": "90ee216174c6ddaae7d6a3b2c38eba67936d3b39c61ca1645e168fdc3a9af27f",
+  "splits": {
+    "train": {
+      "playlists": 2702,
+      "pairs": 42050
+    },
+    "val": {
+      "playlists": 317,
+      "pairs": 4825
+    },
+    "test": {
+      "playlists": 152,
+      "pairs": 2320
+    }
+  },
+  "loss": [
+    4.619068995860187,
+    4.252387456360952,
+    4.078830679441037,
+    3.969187090507444,
+    3.8818499526682704
+  ]
+}

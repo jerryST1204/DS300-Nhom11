@@ -1,0 +1,56 @@
+{"text": "Nhạc để đọc sách ôn kiểm tra", "expected": "study", "enabled": false, "labels": [], "ok": false, "info": {"source": "rules"}}
+{"text": "Nhạc để đọc sách ôn kiểm tra", "expected": "study", "enabled": true, "labels": [], "ok": false, "info": {"source": "qwen", "label": "none", "ms": 6631.5}}
+{"text": "Bật nhạc khi ngồi làm đề cương", "expected": "study", "enabled": false, "labels": [], "ok": false, "info": {"source": "rules"}}
+{"text": "Bật nhạc khi ngồi làm đề cương", "expected": "study", "enabled": true, "labels": [], "ok": false, "info": {"source": "qwen", "label": "none", "ms": 786.6}}
+{"text": "Playlist cho lúc luyện đề đại học", "expected": "study", "enabled": false, "labels": [], "ok": false, "info": {"source": "rules"}}
+{"text": "Playlist cho lúc luyện đề đại học", "expected": "study", "enabled": true, "labels": ["study"], "ok": true, "info": {"source": "qwen", "label": "study", "ms": 728.0}}
+{"text": "Nhạc lúc ngồi viết luận văn", "expected": "study", "enabled": false, "labels": [], "ok": false, "info": {"source": "rules"}}
+{"text": "Nhạc lúc ngồi viết luận văn", "expected": "study", "enabled": true, "labels": [], "ok": false, "info": {"source": "qwen", "label": "none", "ms": 701.0}}
+{"text": "Nhạc cho khi lập trình cả chiều", "expected": "work", "enabled": false, "labels": [], "ok": false, "info": {"source": "rules"}}
+{"text": "Nhạc cho khi lập trình cả chiều", "expected": "work", "enabled": true, "labels": ["study"], "ok": false, "info": {"source": "qwen", "label": "study", "ms": 683.5}}
+{"text": "Bật nhạc khi họp online ở công ty", "expected": "work", "enabled": false, "labels": [], "ok": false, "info": {"source": "rules"}}
+{"text": "Bật nhạc khi họp online ở công ty", "expected": "work", "enabled": true, "labels": ["work"], "ok": true, "info": {"source": "qwen", "label": "work", "ms": 592.4}}
+{"text": "Playlist cho lúc làm báo cáo công việc", "expected": "work", "enabled": false, "labels": [], "ok": false, "info": {"source": "rules"}}
+{"text": "Playlist cho lúc làm báo cáo công việc", "expected": "work", "enabled": true, "labels": ["study"], "ok": false, "info": {"source": "qwen", "label": "study", "ms": 695.2}}
+{"text": "Nhạc lúc xử lý hồ sơ ở văn phòng", "expected": "work", "enabled": false, "labels": [], "ok": false, "info": {"source": "rules"}}
+{"text": "Nhạc lúc xử lý hồ sơ ở văn phòng", "expected": "work", "enabled": true, "labels": ["study"], "ok": false, "info": {"source": "qwen", "label": "study", "ms": 672.0}}
+{"text": "Nhạc để dễ chợp mắt", "expected": "sleep", "enabled": false, "labels": [], "ok": false, "info": {"source": "rules"}}
+{"text": "Nhạc để dễ chợp mắt", "expected": "sleep", "enabled": true, "labels": ["study"], "ok": false, "info": {"source": "qwen", "label": "study", "ms": 679.9}}
+{"text": "Bật nhạc khi nằm trằn trọc", "expected": "sleep", "enabled": false, "labels": [], "ok": false, "info": {"source": "rules"}}
+{"text": "Bật nhạc khi nằm trằn trọc", "expected": "sleep", "enabled": true, "labels": [], "ok": false, "info": {"source": "qwen", "label": "none", "ms": 605.3}}
+{"text": "Playlist cho người mất ngủ", "expected": "sleep", "enabled": false, "labels": [], "ok": false, "info": {"source": "rules"}}
+{"text": "Playlist cho người mất ngủ", "expected": "sleep", "enabled": true, "labels": ["sleep"], "ok": true, "info": {"source": "qwen", "label": "sleep", "ms": 620.5}}
+{"text": "Nhạc khi tập tạ ở phòng fitness", "expected": "exercise", "enabled": false, "labels": [], "ok": false, "info": {"source": "rules"}}
+{"text": "Nhạc khi tập tạ ở phòng fitness", "expected": "exercise", "enabled": true, "labels": ["work"], "ok": false, "info": {"source": "qwen", "label": "work", "ms": 694.8}}
+{"text": "Bật nhạc lúc đạp xe tập luyện", "expected": "exercise", "enabled": false, "labels": [], "ok": false, "info": {"source": "rules"}}
+{"text": "Bật nhạc lúc đạp xe tập luyện", "expected": "exercise", "enabled": true, "labels": ["exercise"], "ok": true, "info": {"source": "qwen", "label": "exercise", "ms": 601.1}}
+{"text": "Playlist cho buổi tập cardio", "expected": "exercise", "enabled": false, "labels": [], "ok": false, "info": {"source": "rules"}}
+{"text": "Playlist cho buổi tập cardio", "expected": "exercise", "enabled": true, "labels": ["exercise"], "ok": true, "info": {"source": "qwen", "label": "exercise", "ms": 676.9}}
+{"text": "Nhạc cho chuyến road trip", "expected": "drive", "enabled": false, "labels": [], "ok": false, "info": {"source": "rules"}}
+{"text": "Nhạc cho chuyến road trip", "expected": "drive", "enabled": true, "labels": ["drive"], "ok": true, "info": {"source": "qwen", "label": "drive", "ms": 712.1}}
+{"text": "Bật nhạc lúc chạy ô tô đường dài", "expected": "drive", "enabled": false, "labels": [], "ok": false, "info": {"source": "rules"}}
+{"text": "Bật nhạc lúc chạy ô tô đường dài", "expected": "drive", "enabled": true, "labels": ["drive"], "ok": true, "info": {"source": "qwen", "label": "drive", "ms": 709.6}}
+{"text": "Nhạc cho buổi sinh nhật bạn mình", "expected": "party", "enabled": false, "labels": [], "ok": false, "info": {"source": "rules"}}
+{"text": "Nhạc cho buổi sinh nhật bạn mình", "expected": "party", "enabled": true, "labels": ["study"], "ok": false, "info": {"source": "qwen", "label": "study", "ms": 756.0}}
+{"text": "Playlist cho lúc mở tiệc sinh nhật", "expected": "party", "enabled": false, "labels": [], "ok": false, "info": {"source": "rules"}}
+{"text": "Playlist cho lúc mở tiệc sinh nhật", "expected": "party", "enabled": true, "labels": ["party"], "ok": true, "info": {"source": "qwen", "label": "party", "ms": 787.8}}
+{"text": "Nhạc cho lúc ngắm mưa qua cửa sổ", "expected": "rain", "enabled": false, "labels": [], "ok": false, "info": {"source": "rules"}}
+{"text": "Nhạc cho lúc ngắm mưa qua cửa sổ", "expected": "rain", "enabled": true, "labels": [], "ok": false, "info": {"source": "rules"}}
+{"text": "Bật nhạc khi trời đổ mưa", "expected": "rain", "enabled": false, "labels": [], "ok": false, "info": {"source": "rules"}}
+{"text": "Bật nhạc khi trời đổ mưa", "expected": "rain", "enabled": true, "labels": ["rain"], "ok": true, "info": {"source": "qwen", "label": "rain", "ms": 579.5}}
+{"text": "Nhạc cho buổi lễ thành hôn", "expected": "wedding", "enabled": false, "labels": [], "ok": false, "info": {"source": "rules"}}
+{"text": "Nhạc cho buổi lễ thành hôn", "expected": "wedding", "enabled": true, "labels": ["study"], "ok": false, "info": {"source": "qwen", "label": "study", "ms": 789.8}}
+{"text": "Playlist lúc cô dâu chú rể trao nhẫn", "expected": "wedding", "enabled": false, "labels": [], "ok": false, "info": {"source": "rules"}}
+{"text": "Playlist lúc cô dâu chú rể trao nhẫn", "expected": "wedding", "enabled": true, "labels": ["exercise"], "ok": false, "info": {"source": "qwen", "label": "exercise", "ms": 912.6}}
+{"text": "Nhạc để thả lỏng sau ngày dài", "expected": "relax", "enabled": false, "labels": [], "ok": false, "info": {"source": "rules"}}
+{"text": "Nhạc để thả lỏng sau ngày dài", "expected": "relax", "enabled": true, "labels": ["relax"], "ok": true, "info": {"source": "qwen", "label": "relax", "ms": 874.3}}
+{"text": "Bật nhạc khi muốn chữa lành", "expected": "relax", "enabled": false, "labels": [], "ok": false, "info": {"source": "rules"}}
+{"text": "Bật nhạc khi muốn chữa lành", "expected": "relax", "enabled": true, "labels": ["relax"], "ok": true, "info": {"source": "rules", "label": "relax"}}
+{"text": "Nhạc pop của Mỹ Tâm", "expected": "none", "enabled": false, "labels": [], "ok": true, "info": {"source": "rules"}}
+{"text": "Nhạc pop của Mỹ Tâm", "expected": "none", "enabled": true, "labels": [], "ok": true, "info": {"source": "rules"}}
+{"text": "Playlist rap tiếng Việt", "expected": "none", "enabled": false, "labels": [], "ok": true, "info": {"source": "rules"}}
+{"text": "Playlist rap tiếng Việt", "expected": "none", "enabled": true, "labels": [], "ok": true, "info": {"source": "rules"}}
+{"text": "Nhạc buồn của Vũ.", "expected": "none", "enabled": false, "labels": [], "ok": true, "info": {"source": "rules"}}
+{"text": "Nhạc buồn của Vũ.", "expected": "none", "enabled": true, "labels": [], "ok": true, "info": {"source": "rules"}}
+{"text": "Bài hát jazz năm 2019", "expected": "none", "enabled": false, "labels": [], "ok": true, "info": {"source": "rules"}}
+{"text": "Bài hát jazz năm 2019", "expected": "none", "enabled": true, "labels": [], "ok": true, "info": {"source": "rules"}}

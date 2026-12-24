@@ -1,0 +1,408 @@
+{
+  "catalog_split": "data/splits/full",
+  "playlists": {
+    "train": 3285,
+    "val": 341,
+    "test": 158
+  },
+  "id_overlap": {
+    "train_val": 0,
+    "train_test": 0,
+    "val_test": 0
+  },
+  "pairs": {
+    "train_val": {
+      "counts": {
+        "ge_0_7": 21,
+        "ge_0_8": 7,
+        "ge_0_9": 0
+      },
+      "max_jaccard": 0.868421052631579,
+      "hits_ge_0_7": [
+        {
+          "left": "gHpMhYwy1nnF",
+          "right": "tT5lBu7e1JdP",
+          "jaccard": 0.868421052631579
+        },
+        {
+          "left": "KMk0beuKxkUp",
+          "right": "s0TxStHaitgy",
+          "jaccard": 0.8205128205128205
+        },
+        {
+          "left": "iux4rs4xqtyb",
+          "right": "tT5lBu7e1JdP",
+          "jaccard": 0.8205128205128205
+        },
+        {
+          "left": "wr3ofoLARDqa",
+          "right": "jPx1E1X7Y9xO",
+          "jaccard": 0.8157894736842105
+        },
+        {
+          "left": "qi8bJJzM7oK2",
+          "right": "s0TxStHaitgy",
+          "jaccard": 0.8157894736842105
+        },
+        {
+          "left": "xtmUcg3FCJD7",
+          "right": "XmtVxzh6SQK0",
+          "jaccard": 0.8108108108108109
+        },
+        {
+          "left": "sxJ8URcH2uGM",
+          "right": "9ICxxh7wbirg",
+          "jaccard": 0.8055555555555556
+        },
+        {
+          "left": "3ubJs1n5UR11",
+          "right": "nQvY9vI5xX1I",
+          "jaccard": 0.7894736842105263
+        },
+        {
+          "left": "6qFQ4l6ykfrS",
+          "right": "MNNPSWhio5G",
+          "jaccard": 0.7804878048780488
+        },
+        {
+          "left": "eoMHHJJ4M2he",
+          "right": "ykEWmPOd0i2m",
+          "jaccard": 0.7727272727272727
+        },
+        {
+          "left": "S5CRGLSYzI3x",
+          "right": "XmtVxzh6SQK0",
+          "jaccard": 0.7692307692307693
+        },
+        {
+          "left": "Mw2JSLIOrgpN",
+          "right": "adc3c5NQoVtJ",
+          "jaccard": 0.7666666666666667
+        },
+        {
+          "left": "cTUs5Y4xNxyg",
+          "right": "s0TxStHaitgy",
+          "jaccard": 0.7631578947368421
+        },
+        {
+          "left": "3YsmHR7WLUPG",
+          "right": "5Drq6BgJwG5D",
+          "jaccard": 0.75
+        },
+        {
+          "left": "moAWf5H04GHh",
+          "right": "MNNPSWhio5G",
+          "jaccard": 0.75
+        },
+        {
+          "left": "sx6SEIe7HxCJ",
+          "right": "tT5lBu7e1JdP",
+          "jaccard": 0.75
+        },
+        {
+          "left": "kZhq7FThJSFq",
+          "right": "ELs5cgwDwHGf",
+          "jaccard": 0.7407407407407407
+        },
+        {
+          "left": "C15DcqKypjQ4",
+          "right": "Xws4hqNq6G4G",
+          "jaccard": 0.7352941176470589
+        },
+        {
+          "left": "UAfIrEmuS5ED",
+          "right": "iasqWHbosemN",
+          "jaccard": 0.7272727272727273
+        },
+        {
+          "left": "wr3ofoLARDqa",
+          "right": "DunXeYUsVQPv",
+          "jaccard": 0.725
+        },
+        {
+          "left": "9ITFgFYMXyz0",
+          "right": "tT5lBu7e1JdP",
+          "jaccard": 0.7073170731707317
+        }
+      ],
+      "hits_ge_0_8": [
+        {
+          "left": "gHpMhYwy1nnF",
+          "right": "tT5lBu7e1JdP",
+          "jaccard": 0.868421052631579
+        },
+        {
+          "left": "KMk0beuKxkUp",
+          "right": "s0TxStHaitgy",
+          "jaccard": 0.8205128205128205
+        },
+        {
+          "left": "iux4rs4xqtyb",
+          "right": "tT5lBu7e1JdP",
+          "jaccard": 0.8205128205128205
+        },
+        {
+          "left": "wr3ofoLARDqa",
+          "right": "jPx1E1X7Y9xO",
+          "jaccard": 0.8157894736842105
+        },
+        {
+          "left": "qi8bJJzM7oK2",
+          "right": "s0TxStHaitgy",
+          "jaccard": 0.8157894736842105
+        },
+        {
+          "left": "xtmUcg3FCJD7",
+          "right": "XmtVxzh6SQK0",
+          "jaccard": 0.8108108108108109
+        },
+        {
+          "left": "sxJ8URcH2uGM",
+          "right": "9ICxxh7wbirg",
+          "jaccard": 0.8055555555555556
+        }
+      ],
+      "hits_ge_0_9": []
+    },
+    "train_test": {
+      "counts": {
+        "ge_0_7": 27,
+        "ge_0_8": 13,
+        "ge_0_9": 0
+      },
+      "max_jaccard": 0.875,
+      "hits_ge_0_7": [
+        {
+          "left": "t5vINRrlJsQA",
+          "right": "ummIKZJq4Kfw",
+          "jaccard": 0.875
+        },
+        {
+          "left": "9AFQvLAopHDd",
+          "right": "bmLci1Cms8qa",
+          "jaccard": 0.868421052631579
+        },
+        {
+          "left": "Q8tnyuVT5DIe",
+          "right": "V4sUWXKYAyl1",
+          "jaccard": 0.8648648648648649
+        },
+        {
+          "left": "gqM9NtnrVMXR",
+          "right": "Mz5vPeM3fb77",
+          "jaccard": 0.8378378378378378
+        },
+        {
+          "left": "wQiCI9KNOUxz",
+          "right": "VGfMtoB9dXtA",
+          "jaccard": 0.8378378378378378
+        },
+        {
+          "left": "nerx2k22JMJJ",
+          "right": "1lbGLNc9wBCX",
+          "jaccard": 0.8333333333333334
+        },
+        {
+          "left": "cTUs5Y4xNxyg",
+          "right": "1sjN1O1L7qDv",
+          "jaccard": 0.8285714285714286
+        },
+        {
+          "left": "YVH0g2uGvZpE",
+          "right": "Tppuk3RKf4Te",
+          "jaccard": 0.825
+        },
+        {
+          "left": "141DGG1gTDP8",
+          "right": "ummIKZJq4Kfw",
+          "jaccard": 0.8048780487804879
+        },
+        {
+          "left": "QfkuxqMpUDvS",
+          "right": "DnKRIAdC0bI6",
+          "jaccard": 0.8
+        },
+        {
+          "left": "Y1wh0c0vxwEG",
+          "right": "rRKutzJp0HWW",
+          "jaccard": 0.8
+        },
+        {
+          "left": "CurNs9hLRI2R",
+          "right": "zoqhhgg8niL8",
+          "jaccard": 0.8
+        },
+        {
+          "left": "EptarpYnaMKg",
+          "right": "zoqhhgg8niL8",
+          "jaccard": 0.8
+        },
+        {
+          "left": "aoWLMBW1xd0n",
+          "right": "TpZEtyL5vq02",
+          "jaccard": 0.7857142857142857
+        },
+        {
+          "left": "jWGJCd15qefn",
+          "right": "Tppuk3RKf4Te",
+          "jaccard": 0.7857142857142857
+        },
+        {
+          "left": "rsGWnmnW9Qkg",
+          "right": "oFESZo5Yt3Dk",
+          "jaccard": 0.7777777777777778
+        },
+        {
+          "left": "CnlsLBnjoV8E",
+          "right": "V4sUWXKYAyl1",
+          "jaccard": 0.775
+        },
+        {
+          "left": "nsXnINnGA65L",
+          "right": "bmLci1Cms8qa",
+          "jaccard": 0.775
+        },
+        {
+          "left": "1lvUmOmJzWp6",
+          "right": "rRKutzJp0HWW",
+          "jaccard": 0.7714285714285715
+        },
+        {
+          "left": "KhfArdoadocL",
+          "right": "ummIKZJq4Kfw",
+          "jaccard": 0.7619047619047619
+        },
+        {
+          "left": "KitB42bHb0Ws",
+          "right": "BmC3fpJV7iSq",
+          "jaccard": 0.75
+        },
+        {
+          "left": "JBIyNb6PPOk",
+          "right": "VGfMtoB9dXtA",
+          "jaccard": 0.75
+        },
+        {
+          "left": "moHh6tOkqL60",
+          "right": "ummIKZJq4Kfw",
+          "jaccard": 0.7441860465116279
+        },
+        {
+          "left": "USmPaCB8fHY6",
+          "right": "Mz5vPeM3fb77",
+          "jaccard": 0.7368421052631579
+        },
+        {
+          "left": "Jmk4wRMWde1P",
+          "right": "BmC3fpJV7iSq",
+          "jaccard": 0.7352941176470589
+        },
+        {
+          "left": "Bzu9lwF0ThxW",
+          "right": "VGfMtoB9dXtA",
+          "jaccard": 0.725
+        },
+        {
+          "left": "sZa68aczeDd",
+          "right": "Mz5vPeM3fb77",
+          "jaccard": 0.717948717948718
+        }
+      ],
+      "hits_ge_0_8": [
+        {
+          "left": "t5vINRrlJsQA",
+          "right": "ummIKZJq4Kfw",
+          "jaccard": 0.875
+        },
+        {
+          "left": "9AFQvLAopHDd",
+          "right": "bmLci1Cms8qa",
+          "jaccard": 0.868421052631579
+        },
+        {
+          "left": "Q8tnyuVT5DIe",
+          "right": "V4sUWXKYAyl1",
+          "jaccard": 0.8648648648648649
+        },
+        {
+          "left": "gqM9NtnrVMXR",
+          "right": "Mz5vPeM3fb77",
+          "jaccard": 0.8378378378378378
+        },
+        {
+          "left": "wQiCI9KNOUxz",
+          "right": "VGfMtoB9dXtA",
+          "jaccard": 0.8378378378378378
+        },
+        {
+          "left": "nerx2k22JMJJ",
+          "right": "1lbGLNc9wBCX",
+          "jaccard": 0.8333333333333334
+        },
+        {
+          "left": "cTUs5Y4xNxyg",
+          "right": "1sjN1O1L7qDv",
+          "jaccard": 0.8285714285714286
+        },
+        {
+          "left": "YVH0g2uGvZpE",
+          "right": "Tppuk3RKf4Te",
+          "jaccard": 0.825
+        },
+        {
+          "left": "141DGG1gTDP8",
+          "right": "ummIKZJq4Kfw",
+          "jaccard": 0.8048780487804879
+        },
+        {
+          "left": "QfkuxqMpUDvS",
+          "right": "DnKRIAdC0bI6",
+          "jaccard": 0.8
+        },
+        {
+          "left": "Y1wh0c0vxwEG",
+          "right": "rRKutzJp0HWW",
+          "jaccard": 0.8
+        },
+        {
+          "left": "CurNs9hLRI2R",
+          "right": "zoqhhgg8niL8",
+          "jaccard": 0.8
+        },
+        {
+          "left": "EptarpYnaMKg",
+          "right": "zoqhhgg8niL8",
+          "jaccard": 0.8
+        }
+      ],
+      "hits_ge_0_9": []
+    },
+    "val_test": {
+      "counts": {
+        "ge_0_7": 3,
+        "ge_0_8": 0,
+        "ge_0_9": 0
+      },
+      "max_jaccard": 0.7878787878787878,
+      "hits_ge_0_7": [
+        {
+          "left": "Xws4hqNq6G4G",
+          "right": "LJhCzQJEgn3v",
+          "jaccard": 0.7878787878787878
+        },
+        {
+          "left": "9ICxxh7wbirg",
+          "right": "oFESZo5Yt3Dk",
+          "jaccard": 0.75
+        },
+        {
+          "left": "s0TxStHaitgy",
+          "right": "1sjN1O1L7qDv",
+          "jaccard": 0.717948717948718
+        }
+      ],
+      "hits_ge_0_8": [],
+      "hits_ge_0_9": []
+    }
+  }
+}

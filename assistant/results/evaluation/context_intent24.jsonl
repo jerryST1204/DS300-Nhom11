@@ -1,0 +1,24 @@
+{"text": "Cần nhạc để ôn thi cuối kỳ", "expected": "study", "rule": "none", "combined": "study", "error": null, "seconds": 1.331}
+{"text": "Mở gì lúc mình đọc giáo trình với", "expected": "study", "rule": "none", "combined": "study", "error": null, "seconds": 0.587}
+{"text": "Cho mình playlist ngồi code cả sáng", "expected": "work", "rule": "none", "combined": "work", "error": null, "seconds": 0.561}
+{"text": "Bật nhạc lúc soạn báo cáo ở văn phòng", "expected": "work", "rule": "none", "combined": "work", "error": null, "seconds": 0.59}
+{"text": "Tìm vài bài ru mình vào giấc", "expected": "sleep", "rule": "none", "combined": "study", "error": null, "seconds": 0.581}
+{"text": "Mình trằn trọc mãi muốn dễ chợp mắt", "expected": "sleep", "rule": "none", "combined": "study", "error": null, "seconds": 0.682}
+{"text": "Kiếm mấy bài để nâng tạ", "expected": "exercise", "rule": "none", "combined": "none", "error": null, "seconds": 0.653}
+{"text": "Cần nhịp mạnh cho buổi cardio", "expected": "exercise", "rule": "none", "combined": "exercise", "error": null, "seconds": 0.6}
+{"text": "Cho nhạc nghe trên hành trình phượt bằng xe máy", "expected": "drive", "rule": "none", "combined": "drive", "error": null, "seconds": 0.741}
+{"text": "Kiếm playlist cho chuyến road trip", "expected": "drive", "rule": "none", "combined": "drive", "error": null, "seconds": 0.597}
+{"text": "Mở nhạc cho cả hội nhảy trong sinh nhật", "expected": "party", "rule": "none", "combined": "party", "error": null, "seconds": 0.658}
+{"text": "Bạn bè tụ tập ăn mừng, cho nhạc quẩy", "expected": "party", "rule": "none", "combined": "party", "error": null, "seconds": 0.677}
+{"text": "Ngoài cửa sổ mưa rả rích, nghe gì hợp?", "expected": "rain", "rule": "none", "combined": "rain", "error": null, "seconds": 0.729}
+{"text": "Cho nhạc hợp lúc ngắm mưa phùn", "expected": "rain", "rule": "none", "combined": "rain", "error": null, "seconds": 0.561}
+{"text": "Chọn bài cho cô dâu bước vào lễ đường", "expected": "wedding", "rule": "none", "combined": "wedding", "error": null, "seconds": 0.772}
+{"text": "Nhạc cho lúc hai người trao nhẫn thành hôn", "expected": "wedding", "rule": "none", "combined": "wedding", "error": null, "seconds": 0.931}
+{"text": "Cho vài bài của Mỹ Tâm", "expected": "none", "rule": "none", "combined": "none", "error": null, "seconds": 0.626}
+{"text": "Nhạc Việt không remix", "expected": "none", "rule": "none", "combined": "none", "error": null, "seconds": 0.754}
+{"text": "Nhạc để học bài", "expected": "study", "rule": "study", "combined": "study", "error": null, "seconds": 0.0}
+{"text": "Nhạc đi phượt", "expected": "drive", "rule": "drive", "combined": "drive", "error": null, "seconds": 0.0}
+{"text": "Nhạc cho buổi tiệc", "expected": "party", "rule": "party", "combined": "party", "error": null, "seconds": 0.0}
+{"text": "Nhạc để ngủ", "expected": "sleep", "rule": "sleep", "combined": "sleep", "error": null, "seconds": 0.0}
+{"text": "Gợi ý nhạc jazz", "expected": "none", "rule": "none", "combined": "work", "error": null, "seconds": 0.775}
+{"text": "Cho tôi nhạc không lời", "expected": "none", "rule": "none", "combined": "none", "error": null, "seconds": 0.668}

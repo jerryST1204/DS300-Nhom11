@@ -1,0 +1,7 @@
+{
+  "subset": false,
+  "lyrics": 0.05,
+  "audio": 0.05,
+  "k": 10,
+  "lambda": 1.0
+}

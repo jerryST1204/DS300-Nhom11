@@ -1,0 +1,3302 @@
+{
+  "catalog": 3186,
+  "queries_sha256": "0527e2f742baca510d07718799ad1b6d3ed742a20c1bb7f1d14f76da1919c48c",
+  "manifest_sha256": "8538354b7bc6d56d18b57d7373ff489d12231bfcaad75e179931adbd1b131ff8",
+  "metrics": {
+    "Metadata": {
+      "nonempty": 48,
+      "full": 48,
+      "items": 480,
+      "filtered_items": 30,
+      "violations": 0,
+      "p50_ms": 118.81710000307066,
+      "p95_ms": 149.44142500389714,
+      "parsed": 50
+    },
+    "Lyrics": {
+      "nonempty": 48,
+      "full": 48,
+      "items": 480,
+      "filtered_items": 30,
+      "violations": 0,
+      "p50_ms": 113.94094999923254,
+      "p95_ms": 164.73276000288018,
+      "parsed": 50
+    },
+    "Combined": {
+      "nonempty": 48,
+      "full": 48,
+      "items": 480,
+      "filtered_items": 30,
+      "violations": 0,
+      "p50_ms": 116.94619999980205,
+      "p95_ms": 138.6300999995001,
+      "parsed": 50
+    }
+  },
+  "results": [
+    {
+      "id": 1,
+      "group": "Tình yêu",
+      "text": "Nhạc nói về tình yêu đơn phương",
+      "topic": "tình yêu đơn phương",
+      "hard": {},
+      "runs": {
+        "Lyrics": {
+          "ids": [
+            "ZW68676B",
+            "ZW8WI6D9",
+            "ZUFODW08",
+            "ZW70W0OA",
+            "ZWZ9B787",
+            "Z7I6BDZO",
+            "Z76UCDO6",
+            "ZOFD8U6I",
+            "Z60DZ9F9",
+            "ZUB790F8"
+          ],
+          "ms": 154.84640000067884,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Metadata": {
+          "ids": [
+            "ZWZ9B787",
+            "ZW6EOBFU",
+            "Z6UCWZUD",
+            "ZUWOIEBA",
+            "ZW78UAD0",
+            "Z8A6DO0B",
+            "ZOFBBWF9",
+            "ZW7WWZ79",
+            "Z76UCDO6",
+            "Z69CBDWC"
+          ],
+          "ms": 129.84429999778513,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Combined": {
+          "ids": [
+            "ZWZ9B787",
+            "ZW6EOBFU",
+            "Z76UCDO6",
+            "ZW7WDCD7",
+            "ZUWOIEBA",
+            "Z69CBDWC",
+            "Z6UCWZUD",
+            "Z7ZCFZ99",
+            "Z6WOW98W",
+            "ZW78UAD0"
+          ],
+          "ms": 127.55789999937406,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        }
+      }
+    },
+    {
+      "id": 2,
+      "group": "Tình yêu",
+      "text": "Nhạc nói về hai người yêu xa",
+      "topic": "hai người yêu xa",
+      "hard": {},
+      "runs": {
+        "Metadata": {
+          "ids": [
+            "ZZCIU08A",
+            "ZU0C6Z9U",
+            "ZW67FA6O",
+            "Z8IOZFE6",
+            "ZW9ACWFF",
+            "ZW6A8ZOB",
+            "ZZADU0IZ",
+            "ZWZBUWO0",
+            "Z7DO8BOD",
+            "ZW6CFIWF"
+          ],
+          "ms": 164.00189999694703,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Lyrics": {
+          "ids": [
+            "ZWAEE87A",
+            "ZZEEWWUA",
+            "ZWZ99A6I",
+            "ZW6UBCD8",
+            "ZOACFBBU",
+            "Z7U6D9IB",
+            "ZZEEWUFD",
+            "ZW8WD8C7",
+            "ZW6OWZ77",
+            "ZWB0O90A"
+          ],
+          "ms": 126.19360000098823,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Combined": {
+          "ids": [
+            "ZZCIU08A",
+            "ZW9ACWFF",
+            "ZW6A8ZOB",
+            "ZW67FA6O",
+            "ZZADU0IZ",
+            "Z8IOZFE6",
+            "ZU0C6Z9U",
+            "ZW78U6C9",
+            "ZWZ99A6I",
+            "ZW6WZ80I"
+          ],
+          "ms": 100.82099999999627,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        }
+      }
+    },
+    {
+      "id": 3,
+      "group": "Tình yêu",
+      "text": "Nhạc nói về lần đầu rung động",
+      "topic": "lần đầu rung động",
+      "hard": {},
+      "runs": {
+        "Lyrics": {
+          "ids": [
+            "ZW7FIOI7",
+            "Z7BZBE8I",
+            "ZZ9IOBOI",
+            "Z789B0BB",
+            "Z9WEAF79",
+            "Z77Z8ID8",
+            "Z6FZ8W60",
+            "Z890F6ZE",
+            "Z78Z6DC6",
+            "ZZ9IU76A"
+          ],
+          "ms": 116.42079999728594,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Metadata": {
+          "ids": [
+            "ZZ9UWZO7",
+            "Z8ID8EEA",
+            "ZW9D9EOO",
+            "Z6Z7A9CD",
+            "ZOFZWUO6",
+            "ZOFAF877",
+            "Z89FD8ZE",
+            "Z688O7UD",
+            "Z7EU077C",
+            "ZZEEWEE0"
+          ],
+          "ms": 122.90010000288021,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Combined": {
+          "ids": [
+            "Z8ID8EEA",
+            "ZW7FIOI7",
+            "ZZ9UWZO7",
+            "Z7ODOEEI",
+            "ZZEEWEE0",
+            "ZOFAF877",
+            "Z688O7UD",
+            "Z8U0CIZE",
+            "Z6Z7A9CD",
+            "Z89FD8ZE"
+          ],
+          "ms": 101.89410000020871,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        }
+      }
+    },
+    {
+      "id": 4,
+      "group": "Tình yêu",
+      "text": "Nhạc nói về lời tỏ tình vụng về",
+      "topic": "lời tỏ tình vụng về",
+      "hard": {},
+      "runs": {
+        "Combined": {
+          "ids": [
+            "ZZAZUC8B",
+            "ZO8E09ZZ",
+            "Z7A96W6I",
+            "Z60WD87C",
+            "ZZB8DB88",
+            "ZZ90AZ7I",
+            "ZW7WEZUA",
+            "Z6UUIE08",
+            "ZZADU9UU",
+            "ZWAE6EZW"
+          ],
+          "ms": 145.78140000230633,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Lyrics": {
+          "ids": [
+            "Z6CAW9F7",
+            "ZOFBAAWC",
+            "Z7ODDFD7",
+            "ZZAZUC8B",
+            "ZUZUD9UF",
+            "Z60WD87C",
+            "ZUUZWU7F",
+            "ZW78CWB0",
+            "Z7A96W6I",
+            "Z6E89ZAF"
+          ],
+          "ms": 154.81130000262056,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Metadata": {
+          "ids": [
+            "ZO8E09ZZ",
+            "ZZAZUC8B",
+            "Z7AOZWEE",
+            "Z7DO8BOD",
+            "ZZ90AZ7I",
+            "ZWZ97866",
+            "ZW78E77E",
+            "Z7A96W6I",
+            "ZZADU9UU",
+            "ZW7U7E9B"
+          ],
+          "ms": 136.26189999922644,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        }
+      }
+    },
+    {
+      "id": 5,
+      "group": "Tình yêu",
+      "text": "Nhạc nói về hạnh phúc ngày cưới",
+      "topic": "hạnh phúc ngày cưới",
+      "hard": {},
+      "runs": {
+        "Combined": {
+          "ids": [
+            "Z7OAOAUE",
+            "Z76IBZW9",
+            "ZW6UBO0Z",
+            "Z708O0OU",
+            "ZOWE9A67",
+            "Z8C898EZ",
+            "Z6DWI86E",
+            "ZWBE8U0A",
+            "ZU6IEI66",
+            "Z6BD9BWW"
+          ],
+          "ms": 136.9602999984636,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Lyrics": {
+          "ids": [
+            "Z6DWI86E",
+            "Z6BD9BWW",
+            "ZOWE9A67",
+            "Z8C898EZ",
+            "Z7OAOAUE",
+            "Z76IBZW9",
+            "Z96C60DZ",
+            "Z96C60EU",
+            "Z7F6AUEC",
+            "Z708O0OU"
+          ],
+          "ms": 127.50990000495221,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Metadata": {
+          "ids": [
+            "ZW6UBO0Z",
+            "Z76IBZW9",
+            "Z7OAOAUE",
+            "Z708O0OU",
+            "ZWZACBUC",
+            "ZZ9IOFEE",
+            "ZWBE8U0A",
+            "Z678EDOF",
+            "ZU6IEI66",
+            "Z8C898EZ"
+          ],
+          "ms": 126.1369999992894,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        }
+      }
+    },
+    {
+      "id": 6,
+      "group": "Tình yêu",
+      "text": "Nhạc nói về yêu thầm người bạn thân",
+      "topic": "yêu thầm người bạn thân",
+      "hard": {},
+      "runs": {
+        "Metadata": {
+          "ids": [
+            "ZWCW788Z",
+            "ZZ9IOEIW",
+            "Z78Z7896",
+            "Z7AOZWEE",
+            "ZW7F6COC",
+            "ZOW6ZD6E",
+            "Z8ZIZF79",
+            "Z7EIEE0Z",
+            "ZWZAC6AA",
+            "ZU0WU9EF"
+          ],
+          "ms": 129.5315000024857,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Lyrics": {
+          "ids": [
+            "ZW8IE8F6",
+            "Z8AC8COZ",
+            "ZZ9ZC7WU",
+            "ZZ9IOEIW",
+            "Z7EIFUCI",
+            "ZWB89DA0",
+            "Z7O06DF8",
+            "Z8EZB09D",
+            "Z6UCD69U",
+            "ZWZEBCC7"
+          ],
+          "ms": 129.76920000073733,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Combined": {
+          "ids": [
+            "ZZ9IOEIW",
+            "ZWZ9Z7D8",
+            "Z8ZIZF79",
+            "Z7EE7Z77",
+            "ZWB89DA0",
+            "Z6DIFD78",
+            "ZOW6ZD6E",
+            "ZWZAC6AA",
+            "ZWCW788Z",
+            "ZZ9ZC7WU"
+          ],
+          "ms": 107.1695999999065,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        }
+      }
+    },
+    {
+      "id": 7,
+      "group": "Tình yêu",
+      "text": "Nhạc nói về chờ người yêu trở về",
+      "topic": "chờ người yêu trở về",
+      "hard": {},
+      "runs": {
+        "Lyrics": {
+          "ids": [
+            "ZW7U90B6",
+            "ZWAEICF0",
+            "Z6F7W6UW",
+            "Z77WBAIA",
+            "ZW78OU98",
+            "Z90ED68U",
+            "Z7C7UD6D",
+            "Z70A6II8",
+            "ZWZF0F76",
+            "ZO69DFFO"
+          ],
+          "ms": 97.61930000240682,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Metadata": {
+          "ids": [
+            "Z6FF0IA9",
+            "ZW7OCBE7",
+            "ZW78EOCE",
+            "ZW60FDIA",
+            "ZWD8ZWUD",
+            "Z76IB09C",
+            "Z7FDDIOI",
+            "Z8DI8ODZ",
+            "Z7OCICUI",
+            "Z6EWUA0Z"
+          ],
+          "ms": 119.95620000379859,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Combined": {
+          "ids": [
+            "Z6F7W6UW",
+            "ZWAEICF0",
+            "ZW7U90B6",
+            "Z6FF0IA9",
+            "Z97OA79U",
+            "ZW78OU98",
+            "ZZCOBCO6",
+            "ZWBIC768",
+            "ZO69DFFO",
+            "ZW9A7079"
+          ],
+          "ms": 129.69329999759793,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        }
+      }
+    },
+    {
+      "id": 8,
+      "group": "Tình yêu",
+      "text": "Nhạc nói về tình yêu vượt qua định kiến",
+      "topic": "tình yêu vượt qua định kiến",
+      "hard": {},
+      "runs": {
+        "Lyrics": {
+          "ids": [
+            "Z8I9WCC8",
+            "Z7EZOZZI",
+            "ZW78A8E7",
+            "ZZ9I7E8C",
+            "Z7U7IF8E",
+            "ZWB0DFWZ",
+            "ZW6DA7FB",
+            "Z7O8AOU0",
+            "ZW7F6COC",
+            "ZWABWOFZ"
+          ],
+          "ms": 110.14660000364529,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Combined": {
+          "ids": [
+            "ZWB0DFWZ",
+            "ZW78A8E7",
+            "ZW6DA7FB",
+            "ZZ9I7E8C",
+            "Z8OCF07D",
+            "Z6DIFD78",
+            "Z7CEICBO",
+            "ZUB6WWEA",
+            "Z776WCD0",
+            "ZW7F6COC"
+          ],
+          "ms": 108.61600000498584,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Metadata": {
+          "ids": [
+            "ZUB6WWEA",
+            "ZWZEBCC7",
+            "Z7BZBE7E",
+            "Z776WCD0",
+            "Z6708WAZ",
+            "Z8O0FAEB",
+            "ZWB0DFWZ",
+            "Z7ZCFZ99",
+            "ZW7UWIB8",
+            "Z76UCDO6"
+          ],
+          "ms": 124.91819999559084,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        }
+      }
+    },
+    {
+      "id": 9,
+      "group": "Tình yêu",
+      "text": "Nhạc nói về cùng nhau đi đến tuổi già",
+      "topic": "cùng nhau đi đến tuổi già",
+      "hard": {},
+      "runs": {
+        "Lyrics": {
+          "ids": [
+            "Z7W8BED9",
+            "Z6ABFCZ6",
+            "Z68AI98B",
+            "Z8F88Z7A",
+            "ZUU8DOIF",
+            "Z6O0CEU9",
+            "Z7ZDAO66",
+            "Z7E7C786",
+            "Z6AC6AWU",
+            "Z86ZIIE7"
+          ],
+          "ms": 125.80549999984214,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Metadata": {
+          "ids": [
+            "Z8EWBW87",
+            "ZUFZ0CD6",
+            "Z66B689B",
+            "Z7WED68F",
+            "ZU0AFUDI",
+            "Z7WO8WFF",
+            "Z80C8AI0",
+            "ZZECU9AZ",
+            "Z6BU09EA",
+            "Z70WZ8A0"
+          ],
+          "ms": 134.26739999704296,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Combined": {
+          "ids": [
+            "Z8EWBW87",
+            "ZUFZ0CD6",
+            "Z66B689B",
+            "Z6ABFCZ6",
+            "Z7W8BED9",
+            "Z7WO8WFF",
+            "Z68AI98B",
+            "Z7WED68F",
+            "Z6BU09EA",
+            "Z7U6D9IB"
+          ],
+          "ms": 122.36069999926258,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        }
+      }
+    },
+    {
+      "id": 10,
+      "group": "Tình yêu",
+      "text": "Nhạc nói về lời hứa thủy chung",
+      "topic": "lời hứa thủy chung",
+      "hard": {},
+      "runs": {
+        "Lyrics": {
+          "ids": [
+            "ZWAE7F7U",
+            "ZW6A78B9",
+            "Z66D0F60",
+            "Z8OCF07D",
+            "ZWAD7CU6",
+            "Z6IIA0B7",
+            "Z8WC999U",
+            "ZZ9O0AED",
+            "Z6DWCOC9",
+            "ZW6UCUID"
+          ],
+          "ms": 95.09410000464413,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Metadata": {
+          "ids": [
+            "Z6ZEWWZD",
+            "Z7U00WDE",
+            "Z7WCBI0W",
+            "Z9UIIW9F",
+            "Z7AD7IB7",
+            "ZUOF9D6O",
+            "Z80CBB9I",
+            "ZU07809A",
+            "Z86I6FF9",
+            "ZZAAA7DI"
+          ],
+          "ms": 108.75749999831896,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Combined": {
+          "ids": [
+            "Z7U00WDE",
+            "Z7WCBI0W",
+            "ZUOF9D6O",
+            "Z6ZEWWZD",
+            "Z9UIIW9F",
+            "Z66D0F60",
+            "Z6DWCOC9",
+            "Z7EE7Z78",
+            "Z76EZE8E",
+            "Z7AIZ978"
+          ],
+          "ms": 110.27109999849927,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        }
+      }
+    },
+    {
+      "id": 11,
+      "group": "Chia tay",
+      "text": "Nhạc nói về học cách quên người cũ",
+      "topic": "học cách quên người cũ",
+      "hard": {},
+      "runs": {
+        "Combined": {
+          "ids": [
+            "Z66EO9ZA",
+            "Z8Z8FZFW",
+            "Z7EE7Z77",
+            "Z776OU77",
+            "ZW7WDCDW",
+            "Z809F0OB",
+            "Z70A66OW",
+            "Z66EUZO7",
+            "Z6OAFI78",
+            "ZW9E07AI"
+          ],
+          "ms": 101.74679999909131,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Metadata": {
+          "ids": [
+            "Z66EO9ZA",
+            "ZZEEOWO9",
+            "Z70A66OW",
+            "Z8Z8FZFW",
+            "Z66EUZO7",
+            "ZW9AAWW6",
+            "ZUEAZ7W7",
+            "ZW9E07AI",
+            "Z7DO8BOD",
+            "Z809F0OB"
+          ],
+          "ms": 115.02070000278763,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Lyrics": {
+          "ids": [
+            "Z6IEB8OB",
+            "Z7ZFUEAW",
+            "Z66EO9ZA",
+            "Z8Z8FZFW",
+            "Z79O0888",
+            "ZZ6E7ZO6",
+            "Z776OU77",
+            "ZWZCWDC8",
+            "Z908ODO8",
+            "ZW78706B"
+          ],
+          "ms": 103.88329999841517,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        }
+      }
+    },
+    {
+      "id": 12,
+      "group": "Chia tay",
+      "text": "Nhạc nói về chia tay trong mưa",
+      "topic": "chia tay trong mưa",
+      "hard": {},
+      "runs": {
+        "Metadata": {
+          "ids": [
+            "Z6CDZF80",
+            "ZW9FBIFE",
+            "ZZDI9B7U",
+            "ZZADU8ZD",
+            "ZW78DUE6",
+            "Z7AD6WW7",
+            "Z9IO0IZW",
+            "ZW786AZD",
+            "Z8D0ZD7Z",
+            "ZZBZIFW7"
+          ],
+          "ms": 120.40669999987585,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Lyrics": {
+          "ids": [
+            "Z6876ODC",
+            "ZWADIED6",
+            "ZW78WDIE",
+            "Z6CUFFZA",
+            "ZWADD7OF",
+            "Z6ICF0ZD",
+            "Z8WFC7OF",
+            "Z6ODZ7A6",
+            "ZWBOBIWC",
+            "Z6DIE60B"
+          ],
+          "ms": 117.64039999980014,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Combined": {
+          "ids": [
+            "Z6CDZF80",
+            "ZW9FBIFE",
+            "Z6ICF0ZD",
+            "ZWBOBIWC",
+            "Z6CUFFZA",
+            "Z6ODZ7A6",
+            "ZZF8FWOD",
+            "Z7CEUDDU",
+            "ZU0WF99U",
+            "ZO6CO76U"
+          ],
+          "ms": 112.90980000194395,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        }
+      }
+    },
+    {
+      "id": 13,
+      "group": "Chia tay",
+      "text": "Nhạc nói về nuối tiếc vì đánh mất nhau",
+      "topic": "nuối tiếc vì đánh mất nhau",
+      "hard": {},
+      "runs": {
+        "Combined": {
+          "ids": [
+            "Z6ACEDIC",
+            "ZWCI07BC",
+            "Z70U9A8E",
+            "Z6WCFC6O",
+            "ZUC089AE",
+            "ZW9EO76D",
+            "ZZADU8AU",
+            "ZW9B0E9D",
+            "ZWFWO7D8",
+            "ZZAAA7DI"
+          ],
+          "ms": 140.8162000006996,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Metadata": {
+          "ids": [
+            "Z6ACEDIC",
+            "Z6WCFC6O",
+            "ZW806ZBA",
+            "Z7DO8BOD",
+            "ZW6FDEII",
+            "ZO76AAD9",
+            "ZWAU8U9D",
+            "ZW9EO76D",
+            "Z7BF70E7",
+            "ZO9F97CW"
+          ],
+          "ms": 128.4527000025264,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Lyrics": {
+          "ids": [
+            "ZUDFZDDI",
+            "ZWCI07BC",
+            "Z6DZ8D8A",
+            "ZW7WE6BB",
+            "ZWB0E6ZU",
+            "Z6FFWUE8",
+            "ZW6UBCD8",
+            "Z89AC76E",
+            "Z7FO6EA8",
+            "ZW68ZB9C"
+          ],
+          "ms": 122.0164999976987,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        }
+      }
+    },
+    {
+      "id": 14,
+      "group": "Chia tay",
+      "text": "Nhạc nói về gặp lại người yêu cũ",
+      "topic": "gặp lại người yêu cũ",
+      "hard": {},
+      "runs": {
+        "Lyrics": {
+          "ids": [
+            "ZWBI0FE7",
+            "ZZECU9AZ",
+            "Z7BF70E7",
+            "ZWZFEFFU",
+            "ZW9B0E9D",
+            "Z8CEFOCO",
+            "ZWZAI9C0",
+            "ZO69DFFO",
+            "Z6ZBDI7C",
+            "ZWEC6BIZ"
+          ],
+          "ms": 113.03210000187391,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Combined": {
+          "ids": [
+            "Z6ZBDI7C",
+            "ZUDF8O8I",
+            "Z877Z7EW",
+            "ZW780WWE",
+            "ZWBI0FE7",
+            "ZWADF967",
+            "Z6D60FUU",
+            "ZZECU9AZ",
+            "ZWZAI9C0",
+            "ZWBO8O78"
+          ],
+          "ms": 104.28910000337055,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Metadata": {
+          "ids": [
+            "ZUDF8O8I",
+            "Z6ZBDI7C",
+            "Z7EE7Z77",
+            "Z877Z7EW",
+            "ZW780WWE",
+            "ZWBO8O78",
+            "Z680BOWA",
+            "ZWADF967",
+            "ZZI9WO8F",
+            "Z7EIFUCI"
+          ],
+          "ms": 101.73070000018924,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        }
+      }
+    },
+    {
+      "id": 15,
+      "group": "Chia tay",
+      "text": "Nhạc nói về đau lòng khi người mình yêu kết hôn",
+      "topic": "đau lòng khi người mình yêu kết hôn",
+      "hard": {},
+      "runs": {
+        "Metadata": {
+          "ids": [
+            "Z7DO8BOD",
+            "Z8I89C0A",
+            "ZZACB90A",
+            "Z6WOZUCE",
+            "ZWFWO7D8",
+            "Z89FD8ZE",
+            "ZU6IEI66",
+            "ZW7W0F0E",
+            "Z68O08U9",
+            "Z700DDZW"
+          ],
+          "ms": 152.00530000583967,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Lyrics": {
+          "ids": [
+            "ZW6D0I9U",
+            "Z8WIZ9FF",
+            "Z6C8F796",
+            "Z708O0OU",
+            "Z60BAWEO",
+            "ZZEEOUDZ",
+            "ZZCB80FD",
+            "Z76IBZW9",
+            "Z7Z69AOI",
+            "Z6I77FCW"
+          ],
+          "ms": 172.95200000080513,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Combined": {
+          "ids": [
+            "ZWFWO7D8",
+            "Z8WIZ9FF",
+            "Z6ACEDIC",
+            "ZW9D97BO",
+            "Z6WOZUCE",
+            "ZZACB90A",
+            "Z708O0OU",
+            "Z68I98ZB",
+            "ZZCB80FD",
+            "Z7DO8BOD"
+          ],
+          "ms": 120.5033000005642,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        }
+      }
+    },
+    {
+      "id": 16,
+      "group": "Chia tay",
+      "text": "Nhạc nói về tình yêu bị phản bội",
+      "topic": "tình yêu bị phản bội",
+      "hard": {},
+      "runs": {
+        "Metadata": {
+          "ids": [
+            "ZW8WAUFU",
+            "ZU0E8DO0",
+            "ZUEF8A96",
+            "ZWAE7CWI",
+            "Z8I89C0A",
+            "Z776WCD0",
+            "ZUBU607A",
+            "Z7DO8BOD",
+            "ZW6A9I0A",
+            "Z80ZEEWO"
+          ],
+          "ms": 133.0258000016329,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Combined": {
+          "ids": [
+            "ZW8WAUFU",
+            "ZU0E8DO0",
+            "Z877Z7EW",
+            "ZUEF8A96",
+            "ZWAE7CWI",
+            "Z6ZO7D8I",
+            "ZUBU607A",
+            "Z6A8B8FI",
+            "Z7ZCFZ99",
+            "Z776WCD0"
+          ],
+          "ms": 123.38140000065323,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Lyrics": {
+          "ids": [
+            "Z877Z7EW",
+            "Z7ZUF0OC",
+            "Z6A8B8FI",
+            "ZZD0IFB6",
+            "Z8ACUWD7",
+            "Z7O06DF8",
+            "ZW8WAUFU",
+            "Z8BZEUDE",
+            "Z6ZO7D8I",
+            "Z7FCBC68"
+          ],
+          "ms": 180.68219999986468,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        }
+      }
+    },
+    {
+      "id": 17,
+      "group": "Chia tay",
+      "text": "Nhạc nói về chia tay dù vẫn còn thương",
+      "topic": "chia tay dù vẫn còn thương",
+      "hard": {},
+      "runs": {
+        "Lyrics": {
+          "ids": [
+            "ZW9BO8BC",
+            "Z6I9ZBWB",
+            "ZZBZA009",
+            "Z7F6F7O7",
+            "Z7F7CEBF",
+            "Z7Z9Z7ZC",
+            "Z8BUBC9W",
+            "ZWCUO77O",
+            "Z6Z7AWZU",
+            "Z6FWDEEI"
+          ],
+          "ms": 138.84360000520246,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Metadata": {
+          "ids": [
+            "ZW9FBIFE",
+            "ZZBZIFW7",
+            "ZU8ZCI7Z",
+            "ZZF8FWOD",
+            "ZOW6ZD6E",
+            "ZZAZEZFB",
+            "Z77UAWDI",
+            "Z90CFC9O",
+            "ZZDI9B7U",
+            "ZWAF8BBD"
+          ],
+          "ms": 131.73229999665637,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Combined": {
+          "ids": [
+            "ZW9FBIFE",
+            "Z77UAWDI",
+            "ZZAZEZFB",
+            "Z6I9ZBWB",
+            "Z67UB8AD",
+            "ZZBZIFW7",
+            "ZZF8FWOD",
+            "Z6Z7AWZU",
+            "ZU8ZCI7Z",
+            "ZZDI9B7U"
+          ],
+          "ms": 113.20929999783402,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        }
+      }
+    },
+    {
+      "id": 18,
+      "group": "Chia tay",
+      "text": "Nhạc nói về cô đơn sau đổ vỡ",
+      "topic": "cô đơn sau đổ vỡ",
+      "hard": {},
+      "runs": {
+        "Metadata": {
+          "ids": [
+            "Z77WI7AD",
+            "ZW677U88",
+            "Z96F7U80",
+            "Z6W7ZIIU",
+            "ZUUA99F8",
+            "ZOWAFOA8",
+            "ZW6EOBFU",
+            "ZZ98BWI7",
+            "ZW7UAB0B",
+            "ZZE070IF"
+          ],
+          "ms": 94.22430000267923,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Lyrics": {
+          "ids": [
+            "Z7DA9IA0",
+            "ZZE886WC",
+            "Z6B7UF88",
+            "Z96F7U80",
+            "ZZEEOWO9",
+            "ZWD97BFE",
+            "Z8780WI8",
+            "Z7EU077C",
+            "Z6C6OBIZ",
+            "Z8087IOU"
+          ],
+          "ms": 89.59429999958957,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Combined": {
+          "ids": [
+            "Z96F7U80",
+            "ZZE886WC",
+            "ZZ98BWI7",
+            "Z6W7ZIIU",
+            "Z6O66IB8",
+            "Z78UBI9O",
+            "Z6E80DFE",
+            "ZW7UAB0B",
+            "Z70WU9F8",
+            "ZW677U88"
+          ],
+          "ms": 100.60949999751756,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        }
+      }
+    },
+    {
+      "id": 19,
+      "group": "Chia tay",
+      "text": "Nhạc nói về buông tay để người ấy hạnh phúc",
+      "topic": "buông tay để người ấy hạnh phúc",
+      "hard": {},
+      "runs": {
+        "Lyrics": {
+          "ids": [
+            "Z6A90689",
+            "ZW9CBIFW",
+            "ZW6DA7FB",
+            "Z7FIIW80",
+            "ZW7U867U",
+            "Z7DIUUAI",
+            "ZZ909ZEI",
+            "ZW7F6COC",
+            "Z7U6DOBB",
+            "Z7BDZCEW"
+          ],
+          "ms": 126.2399999977788,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Metadata": {
+          "ids": [
+            "ZUWDO97F",
+            "ZW6CEBED",
+            "Z6D99WIB",
+            "Z80ZEEWO",
+            "ZW7F6COC",
+            "ZW7WEZUA",
+            "Z7DO8BOD",
+            "Z9U6WD6A",
+            "Z7AD6WW7",
+            "ZW6UF99B"
+          ],
+          "ms": 126.58340000052704,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Combined": {
+          "ids": [
+            "ZW7F6COC",
+            "ZW6CEBED",
+            "ZUWDO97F",
+            "ZW7WEZUA",
+            "ZW7UE7C0",
+            "ZU8ZCI7Z",
+            "Z6D99WIB",
+            "ZZF8FWOD",
+            "Z7EE7Z78",
+            "Z7AD6WW7"
+          ],
+          "ms": 125.87599999824306,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        }
+      }
+    },
+    {
+      "id": 20,
+      "group": "Chia tay",
+      "text": "Nhạc nói về bắt đầu lại sau một mối tình",
+      "topic": "bắt đầu lại sau một mối tình",
+      "hard": {},
+      "runs": {
+        "Lyrics": {
+          "ids": [
+            "ZWZAI9C0",
+            "Z8Z9UE6A",
+            "Z898EAED",
+            "Z7EZOZUC",
+            "Z8AABZ9O",
+            "ZZ9IU6W9",
+            "Z77UAWDI",
+            "Z97IU6IC",
+            "ZWEC6BIZ",
+            "ZW78E068"
+          ],
+          "ms": 139.1695999991498,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Combined": {
+          "ids": [
+            "ZWZAI9C0",
+            "ZWBO8O78",
+            "Z8O0FAEB",
+            "ZW780WWE",
+            "Z8Z9UE6A",
+            "Z7EZOZUC",
+            "Z8AABZ9O",
+            "ZUDCZU89",
+            "ZW786Z9D",
+            "Z6D78U00"
+          ],
+          "ms": 135.17100000171922,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Metadata": {
+          "ids": [
+            "ZWBO8O78",
+            "ZUF866B7",
+            "ZWZAI9C0",
+            "Z6D78U00",
+            "ZW780WWE",
+            "Z7DO8BOD",
+            "ZW786Z9D",
+            "Z8O0FAEB",
+            "Z7I0U7E0",
+            "Z6FCU0II"
+          ],
+          "ms": 146.307800001523,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        }
+      }
+    },
+    {
+      "id": 21,
+      "group": "Gia đình",
+      "text": "Nhạc nói về nỗi nhớ mẹ",
+      "topic": "nỗi nhớ mẹ",
+      "hard": {},
+      "runs": {
+        "Lyrics": {
+          "ids": [
+            "ZW7C8UB6",
+            "Z7O9A70C",
+            "ZW78WDC6",
+            "Z687W9FF",
+            "ZZEBCU0A",
+            "Z96UZ7OO",
+            "Z79988Z0",
+            "Z877CCDD",
+            "ZW6I00CU",
+            "ZWZF7C0D"
+          ],
+          "ms": 93.91490000416525,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Combined": {
+          "ids": [
+            "ZZEBCU0A",
+            "Z7O9A70C",
+            "ZW78WDC6",
+            "ZW7W9B9Z",
+            "Z687W9FF",
+            "Z79988Z0",
+            "ZW7C8UB6",
+            "ZWAEZC8D",
+            "ZWZ9AUDC",
+            "Z96UZ7OO"
+          ],
+          "ms": 95.54740000021411,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Metadata": {
+          "ids": [
+            "ZW7W9B9Z",
+            "ZZEBCU0A",
+            "Z7O9A70C",
+            "ZW78WDC6",
+            "Z687W9FF",
+            "Z6A8C8BB",
+            "ZWZ9AUDC",
+            "ZWAEZC8D",
+            "ZW68CICB",
+            "Z67A9U6A"
+          ],
+          "ms": 90.03939999820432,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        }
+      }
+    },
+    {
+      "id": 22,
+      "group": "Gia đình",
+      "text": "Nhạc nói về sự hy sinh của cha",
+      "topic": "sự hy sinh của cha",
+      "hard": {},
+      "runs": {
+        "Combined": {
+          "ids": [
+            "ZW68CICB",
+            "ZW6UDI0F",
+            "ZW7O6WOI",
+            "ZO9DAAB0",
+            "ZW78E76D",
+            "Z7E7C7WC",
+            "ZWZD7DCE",
+            "ZW7860IA",
+            "Z88689UU",
+            "ZWBOUFZU"
+          ],
+          "ms": 104.06809999403777,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Metadata": {
+          "ids": [
+            "ZW68CICB",
+            "ZW6UDI0F",
+            "ZO9EOOII",
+            "ZW7W9B9Z",
+            "ZO9DAAB0",
+            "ZWZD7DCE",
+            "ZZB6BA8I",
+            "Z7E7C7WC",
+            "ZW7860IA",
+            "ZW6UA68D"
+          ],
+          "ms": 104.57049999968149,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Lyrics": {
+          "ids": [
+            "ZW7O6WOI",
+            "Z88689UU",
+            "Z9II09BC",
+            "ZW78E76D",
+            "ZWZ9AUDC",
+            "Z7CO8FB8",
+            "Z77FZAC6",
+            "ZW68CICB",
+            "ZZ8I0WFB",
+            "ZW6UDI0F"
+          ],
+          "ms": 98.4868999948958,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        }
+      }
+    },
+    {
+      "id": 23,
+      "group": "Gia đình",
+      "text": "Nhạc nói về bữa cơm gia đình",
+      "topic": "bữa cơm gia đình",
+      "hard": {},
+      "runs": {
+        "Metadata": {
+          "ids": [
+            "Z8B6A7B8",
+            "ZZOWA6WE",
+            "Z6ZC6DOZ",
+            "ZZWDB999",
+            "Z7IBO90D",
+            "Z80AIDAE",
+            "Z6EAFCZU",
+            "ZW9AD9D6",
+            "ZW78EADA",
+            "ZW9F8ICO"
+          ],
+          "ms": 99.3330999990576,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Combined": {
+          "ids": [
+            "Z6ZC6DOZ",
+            "ZZOWA6WE",
+            "ZZWDB999",
+            "ZW9F8ICO",
+            "Z70WZ89D",
+            "Z8B6A7B8",
+            "Z6EFUFED",
+            "ZUFCEDEC",
+            "Z80AIDAE",
+            "ZWB08OED"
+          ],
+          "ms": 116.11490000359481,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Lyrics": {
+          "ids": [
+            "Z6ZC6DOZ",
+            "Z70WZ89D",
+            "ZW9CO67U",
+            "ZWB0ZCI7",
+            "ZUFCEDEC",
+            "ZZEEOIIW",
+            "ZWB08OED",
+            "Z7OAOAUE",
+            "Z7WEZDU9",
+            "Z7OCC9FE"
+          ],
+          "ms": 133.2131000017398,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        }
+      }
+    },
+    {
+      "id": 24,
+      "group": "Gia đình",
+      "text": "Nhạc nói về anh em ruột thịt",
+      "topic": "anh em ruột thịt",
+      "hard": {},
+      "runs": {
+        "Metadata": {
+          "ids": [
+            "ZOB0UW6C",
+            "Z9ZZDDW7",
+            "ZWAEICF0",
+            "Z898UOBA",
+            "Z7AD7IBZ",
+            "Z7WC6FB6",
+            "Z7ABE86E",
+            "Z8UF6ZFB",
+            "Z7EWUFBF",
+            "ZOFZIO7E"
+          ],
+          "ms": 130.2542000048561,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Lyrics": {
+          "ids": [
+            "Z9ZZDDW7",
+            "ZW7OAZZI",
+            "Z898UOBA",
+            "ZWAD7CU6",
+            "Z8I6OO0B",
+            "ZZFOI00Z",
+            "ZOB0UW6C",
+            "ZOFZIO7E",
+            "Z7AD7IBZ",
+            "Z7EWUFBF"
+          ],
+          "ms": 110.07230000541313,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Combined": {
+          "ids": [
+            "Z9ZZDDW7",
+            "Z898UOBA",
+            "ZOB0UW6C",
+            "Z7AD7IBZ",
+            "ZWAEICF0",
+            "ZOFZIO7E",
+            "Z7EWUFBF",
+            "Z8I6OO0B",
+            "ZWAD7CU6",
+            "Z6O7W07E"
+          ],
+          "ms": 122.36269999993965,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        }
+      }
+    },
+    {
+      "id": 25,
+      "group": "Gia đình",
+      "text": "Nhạc nói về về nhà ăn Tết",
+      "topic": "về nhà ăn Tết",
+      "hard": {},
+      "runs": {
+        "Metadata": {
+          "ids": [
+            "ZZWDB999",
+            "ZZW8BCU0",
+            "Z8CAEZC6",
+            "ZW9AD9D6",
+            "Z7WEZDU9",
+            "Z8066CWI",
+            "Z8DZIFFA",
+            "Z6ZCUA8B",
+            "ZZOWA6WE",
+            "ZWAFAB8D"
+          ],
+          "ms": 130.23930000053952,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Lyrics": {
+          "ids": [
+            "ZZWDB999",
+            "Z80779UC",
+            "ZZW8BCU0",
+            "Z8066CWI",
+            "ZZOWA6WE",
+            "Z7F7BEE7",
+            "Z7F8BAA6",
+            "ZW9AD9D6",
+            "Z8DI7AEZ",
+            "Z7FCFIZ6"
+          ],
+          "ms": 114.84979999659117,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Combined": {
+          "ids": [
+            "ZZWDB999",
+            "ZZW8BCU0",
+            "Z8066CWI",
+            "ZW9AD9D6",
+            "ZZOWA6WE",
+            "Z7WEZDU9",
+            "Z7F8BAA6",
+            "Z8CAEZC6",
+            "Z7F7BEE7",
+            "Z7FCFIZ6"
+          ],
+          "ms": 108.77829999662936,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        }
+      }
+    },
+    {
+      "id": 26,
+      "group": "Quê hương",
+      "text": "Nhạc nói về nỗi nhớ quê khi xa xứ",
+      "topic": "nỗi nhớ quê khi xa xứ",
+      "hard": {},
+      "runs": {
+        "Metadata": {
+          "ids": [
+            "ZWDCZIEU",
+            "ZWZ99OOD",
+            "ZO9ABCIU",
+            "ZW9B0FB6",
+            "ZO8IOZ0D",
+            "ZW7WUW7U",
+            "ZW6ZAWUZ",
+            "Z7ODCOUB",
+            "Z76IB09C",
+            "ZW9BADUZ"
+          ],
+          "ms": 113.97949999809498,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Lyrics": {
+          "ids": [
+            "ZW6I00CU",
+            "ZO9ABCIU",
+            "Z7ODCOUB",
+            "ZZFAOOBI",
+            "ZW786BDW",
+            "Z8087IO7",
+            "Z687W9FF",
+            "ZW9CO67U",
+            "ZW6BZ9UA",
+            "Z6Z96DBF"
+          ],
+          "ms": 110.9130999975605,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Combined": {
+          "ids": [
+            "ZO9ABCIU",
+            "Z7ODCOUB",
+            "ZO8IOZ0D",
+            "Z687W9FF",
+            "ZW9B0FB6",
+            "ZWZ99OOD",
+            "ZWBWEW67",
+            "ZWBIEAEC",
+            "ZZFAOOBI",
+            "ZW7W9B9Z"
+          ],
+          "ms": 102.33529999823077,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        }
+      }
+    },
+    {
+      "id": 27,
+      "group": "Quê hương",
+      "text": "Nhạc nói về dòng sông tuổi thơ",
+      "topic": "dòng sông tuổi thơ",
+      "hard": {},
+      "runs": {
+        "Metadata": {
+          "ids": [
+            "ZWBIEAEC",
+            "ZWZCDCDC",
+            "ZWZACFWO",
+            "ZWZE990O",
+            "ZWZEUCW0",
+            "ZW8I9W7F",
+            "Z6CWUF0E",
+            "Z79DI88B",
+            "Z6ZEWWZD",
+            "ZUA0ZZO8"
+          ],
+          "ms": 92.33230000245385,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Combined": {
+          "ids": [
+            "Z6UUF06D",
+            "ZWBIEAEC",
+            "ZWZE990O",
+            "ZWZCDCDC",
+            "Z80C87ZD",
+            "ZWZEUCW0",
+            "Z80CBB9I",
+            "ZW8I9W7F",
+            "Z79DI88B",
+            "ZW6I009I"
+          ],
+          "ms": 124.07070000335807,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Lyrics": {
+          "ids": [
+            "Z6UUF06D",
+            "Z80CBB9I",
+            "ZOFB0D70",
+            "ZW6I009I",
+            "ZW8WUEO6",
+            "Z6UO600Z",
+            "Z80C87ZD",
+            "ZWZBA0E6",
+            "ZZEEOIIW",
+            "ZWZ99OIU"
+          ],
+          "ms": 104.77890000038315,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        }
+      }
+    },
+    {
+      "id": 28,
+      "group": "Quê hương",
+      "text": "Nhạc nói về cánh đồng lúa quê nhà",
+      "topic": "cánh đồng lúa quê nhà",
+      "hard": {},
+      "runs": {
+        "Metadata": {
+          "ids": [
+            "Z6ZWIA79",
+            "ZW7076EZ",
+            "ZW9F8ICO",
+            "ZWB08OED",
+            "ZW70W0O9",
+            "Z6WIW6ZO",
+            "Z6EFUFED",
+            "ZW9CCC0D",
+            "ZW70E0IZ",
+            "ZZFAOOBI"
+          ],
+          "ms": 109.94360000040615,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Combined": {
+          "ids": [
+            "Z6ZWIA79",
+            "ZW7076EZ",
+            "ZWB08OED",
+            "ZW9F8ICO",
+            "ZWZAOA79",
+            "Z6EFUFED",
+            "ZUOFC78E",
+            "ZW6A8U9O",
+            "ZW9CCC0D",
+            "Z6ODEOUB"
+          ],
+          "ms": 121.6573000056087,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Lyrics": {
+          "ids": [
+            "ZWAECUFD",
+            "ZW799ZAI",
+            "ZW799Z9D",
+            "ZWZDO7UW",
+            "ZWZAOA79",
+            "ZW6CIBFA",
+            "ZUOFC78E",
+            "Z6A0W70D",
+            "ZW6A8U9O",
+            "ZW7OCBE7"
+          ],
+          "ms": 123.32040000183042,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        }
+      }
+    },
+    {
+      "id": 29,
+      "group": "Quê hương",
+      "text": "Nhạc nói về tình yêu đất nước Việt Nam",
+      "topic": "tình yêu đất nước Việt Nam",
+      "hard": {},
+      "runs": {
+        "Combined": {
+          "ids": [
+            "ZWBICUEC",
+            "ZOAU0UD0",
+            "Z7AD7IBZ",
+            "ZW6OW6I8",
+            "ZWZDZ86D",
+            "ZW7WUW7U",
+            "ZWZAOA79",
+            "ZW6D0AUE",
+            "ZW6D876O",
+            "ZW78ZDI8"
+          ],
+          "ms": 124.2564999993192,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Metadata": {
+          "ids": [
+            "ZW66WEOF",
+            "ZW6OW6I8",
+            "Z788678Z",
+            "ZWBICUEC",
+            "ZWZAOA79",
+            "ZOAU0UD0",
+            "Z7AD7IBZ",
+            "ZW78IEEB",
+            "ZW788E6W",
+            "Z66D9DCE"
+          ],
+          "ms": 122.50749999657273,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Lyrics": {
+          "ids": [
+            "ZWBICUEC",
+            "ZW7WUW7U",
+            "ZW66DO7O",
+            "ZWZDZ86D",
+            "ZW66FO9I",
+            "ZW7OW088",
+            "Z7AD7IBZ",
+            "Z87D0CFZ",
+            "ZOAU0UD0",
+            "ZW6D876O"
+          ],
+          "ms": 103.17960000247695,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        }
+      }
+    },
+    {
+      "id": 30,
+      "group": "Quê hương",
+      "text": "Nhạc nói về trở về ngôi làng xưa",
+      "topic": "trở về ngôi làng xưa",
+      "hard": {},
+      "runs": {
+        "Metadata": {
+          "ids": [
+            "Z7O9ZBBZ",
+            "ZUDF8O8I",
+            "ZWBIEWF7",
+            "ZUD66OE8",
+            "Z6797DOF",
+            "ZW7W08AO",
+            "ZW7U80WI",
+            "ZW780WWE",
+            "ZW6I9Z70",
+            "ZUCD70U6"
+          ],
+          "ms": 98.20920000493061,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Combined": {
+          "ids": [
+            "ZUDF8O8I",
+            "ZW7OCBE7",
+            "ZW780WWE",
+            "Z6I6CU7A",
+            "ZWACWCFB",
+            "Z6797DOF",
+            "ZWBIEWF7",
+            "ZWZ99OOD",
+            "ZWZDO7UW",
+            "Z7O9ZBBZ"
+          ],
+          "ms": 105.13630000059493,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Lyrics": {
+          "ids": [
+            "ZWACWCFB",
+            "ZOAZ9OEA",
+            "ZW7OCBE7",
+            "Z6I6CU7A",
+            "ZW8WUEO6",
+            "ZW7OA8CC",
+            "ZUDF8O8I",
+            "Z8DI8ODZ",
+            "ZZFAOOBI",
+            "Z8087IO7"
+          ],
+          "ms": 91.84700000332668,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        }
+      }
+    },
+    {
+      "id": 31,
+      "group": "Tuổi trẻ và trưởng thành",
+      "text": "Nhạc nói về những năm tháng học trò",
+      "topic": "những năm tháng học trò",
+      "hard": {},
+      "runs": {
+        "Metadata": {
+          "ids": [
+            "Z6DCUF0Z",
+            "ZUA0ZZO8",
+            "ZW9COI9O",
+            "ZW6WZA9O",
+            "ZW6CI99A",
+            "Z67UW9ZF",
+            "Z768OOZU",
+            "ZW9BAUBO",
+            "ZWZBIUUE",
+            "ZW6UBO9Z"
+          ],
+          "ms": 110.76019999745768,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Combined": {
+          "ids": [
+            "ZW9COI9O",
+            "Z67UW9ZF",
+            "ZW6CI99A",
+            "ZW6WZA9O",
+            "Z6DCUF0Z",
+            "ZUA0ZZO8",
+            "ZWZCOEZB",
+            "ZW9BAUBO",
+            "Z8UF6ZFB",
+            "Z768OOZU"
+          ],
+          "ms": 100.99380000610836,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Lyrics": {
+          "ids": [
+            "ZWD8ZWU9",
+            "Z67UW9ZF",
+            "ZW8IWOFI",
+            "ZUDF696Z",
+            "ZU0IAZ7D",
+            "ZWZCOEZB",
+            "ZZFZUE00",
+            "ZWZB77AW",
+            "ZW6CI99A",
+            "ZW78E6EF"
+          ],
+          "ms": 110.55259999557165,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        }
+      }
+    },
+    {
+      "id": 32,
+      "group": "Tuổi trẻ và trưởng thành",
+      "text": "Nhạc nói về ngày tốt nghiệp",
+      "topic": "ngày tốt nghiệp",
+      "hard": {},
+      "runs": {
+        "Lyrics": {
+          "ids": [
+            "ZZEEOIIW",
+            "ZW9E0798",
+            "ZWZB90IF",
+            "ZW6CI99A",
+            "Z76IBZW9",
+            "Z8D00A6F",
+            "ZZEU8AFB",
+            "Z6A9IACZ",
+            "ZZDI9B7U",
+            "ZWD0FEAC"
+          ],
+          "ms": 97.5012000053539,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Combined": {
+          "ids": [
+            "Z76IBZW9",
+            "ZZEEOIIW",
+            "ZW6CI99A",
+            "Z708O0OU",
+            "ZW9COI9O",
+            "Z67UW9ZF",
+            "Z6DEZ6O6",
+            "ZZEU8AFB",
+            "Z7WUI7FB",
+            "Z6DCUF0Z"
+          ],
+          "ms": 136.2509000027785,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Metadata": {
+          "ids": [
+            "ZZ9IZDZ7",
+            "Z76IBZW9",
+            "Z8IWEEIC",
+            "Z708O0OU",
+            "Z6DCUF0Z",
+            "ZW9COI9O",
+            "Z6CUFFZA",
+            "Z67UW9ZF",
+            "Z76UCDD8",
+            "Z7AD7IB7"
+          ],
+          "ms": 107.79149999871152,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        }
+      }
+    },
+    {
+      "id": 33,
+      "group": "Tuổi trẻ và trưởng thành",
+      "text": "Nhạc nói về ước mơ thời thanh xuân",
+      "topic": "ước mơ thời thanh xuân",
+      "hard": {},
+      "runs": {
+        "Metadata": {
+          "ids": [
+            "ZZECU9AZ",
+            "Z6DWCOC9",
+            "Z779IW98",
+            "ZW6UACAO",
+            "Z6FAO6IW",
+            "ZUW9EB6F",
+            "ZW9D6DB0",
+            "Z7AOABWI",
+            "Z7Z9Z77I",
+            "Z9ZZ7D7B"
+          ],
+          "ms": 116.03929999546381,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Combined": {
+          "ids": [
+            "ZW9D6DB0",
+            "Z779IW98",
+            "ZZECU9AZ",
+            "Z6DWCOC9",
+            "Z7OF7ODA",
+            "ZWZCOEZB",
+            "Z7CO8FB8",
+            "ZZBZ0I6F",
+            "ZW9CFDU9",
+            "Z9ZZ7D7B"
+          ],
+          "ms": 105.22730000229785,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Lyrics": {
+          "ids": [
+            "ZW786AUF",
+            "Z7WAUOEO",
+            "ZZBZ0I6F",
+            "Z8IOZFE6",
+            "ZW9D6DB0",
+            "ZW78E707",
+            "ZWZCUZZF",
+            "ZWZCOEZB",
+            "Z7OF7ODA",
+            "Z8C7FOAI"
+          ],
+          "ms": 95.95119999721646,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        }
+      }
+    },
+    {
+      "id": 34,
+      "group": "Tuổi trẻ và trưởng thành",
+      "text": "Nhạc nói về lần đầu sống tự lập",
+      "topic": "lần đầu sống tự lập",
+      "hard": {},
+      "runs": {
+        "Combined": {
+          "ids": [
+            "Z768OOZU",
+            "Z78UBI9O",
+            "ZUI9C890",
+            "ZWB068E0",
+            "Z8ID8EEA",
+            "Z6C6OBIZ",
+            "Z7CU09FI",
+            "Z8D00A6F",
+            "ZZ9IAFW6",
+            "Z6B7UF88"
+          ],
+          "ms": 91.70070000254782,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Metadata": {
+          "ids": [
+            "Z6C6OBIZ",
+            "Z78UBI9O",
+            "ZUI9C890",
+            "Z6B7UF88",
+            "Z8ID8EEA",
+            "Z6C787IW",
+            "Z688O7UD",
+            "ZW7UAI9I",
+            "Z6O6ZED0",
+            "Z77E7D0Z"
+          ],
+          "ms": 95.19510000245646,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Lyrics": {
+          "ids": [
+            "Z77W88ZI",
+            "ZWB068E0",
+            "ZW69EUUE",
+            "Z768OOZU",
+            "Z7CU09FI",
+            "ZZ9IAFW6",
+            "ZW9BAUBO",
+            "ZZU9CBEU",
+            "ZW9A8ACC",
+            "Z8BA0CEZ"
+          ],
+          "ms": 97.1447000047192,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        }
+      }
+    },
+    {
+      "id": 35,
+      "group": "Tuổi trẻ và trưởng thành",
+      "text": "Nhạc nói về trưởng thành sau những sai lầm",
+      "topic": "trưởng thành sau những sai lầm",
+      "hard": {},
+      "runs": {
+        "Combined": {
+          "ids": [
+            "Z768OOZU",
+            "Z7CU09FI",
+            "Z6FFWUE8",
+            "ZW9BAUBO",
+            "Z6I77FCW",
+            "Z7DA9IA8",
+            "ZOEIUW0E",
+            "Z76O08F8",
+            "Z8F8UB7U",
+            "Z8FFFAOW"
+          ],
+          "ms": 118.16620000172406,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Lyrics": {
+          "ids": [
+            "Z7CU09FI",
+            "Z8F8UB7U",
+            "ZWF8U7WW",
+            "Z7DA9IA8",
+            "Z7IBO8FC",
+            "ZWD6AIO8",
+            "ZW9BAUBO",
+            "ZWAEWICZ",
+            "ZOEOOC6D",
+            "Z768OOZU"
+          ],
+          "ms": 124.29770000017015,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Metadata": {
+          "ids": [
+            "Z768OOZU",
+            "Z79FWIZE",
+            "ZWZBFBWE",
+            "ZWZF0F76",
+            "Z7CU09FI",
+            "Z8I9WDEF",
+            "Z760ODBO",
+            "Z7OB97FO",
+            "Z7EU077C",
+            "Z6FFWUE8"
+          ],
+          "ms": 117.67800000234274,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        }
+      }
+    },
+    {
+      "id": 36,
+      "group": "Động lực cuộc sống",
+      "text": "Nhạc nói về đứng dậy sau thất bại",
+      "topic": "đứng dậy sau thất bại",
+      "hard": {},
+      "runs": {
+        "Lyrics": {
+          "ids": [
+            "Z7DA9IA8",
+            "Z6WUUFII",
+            "Z8D00A6F",
+            "Z9OUFDEA",
+            "ZWF8U7WW",
+            "Z7IBO90D",
+            "Z6EF8O96",
+            "Z9OIZUZU",
+            "Z7U86F6U",
+            "Z8IUFB7F"
+          ],
+          "ms": 94.92560000217054,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Metadata": {
+          "ids": [
+            "Z7EU077C",
+            "Z6C6OBIZ",
+            "Z6BFW87E",
+            "Z6B7UF88",
+            "Z7DO8BOD",
+            "Z7I0OFE0",
+            "Z7W0AB0C",
+            "Z70EFU06",
+            "Z7BW8D97",
+            "Z7ABCAOC"
+          ],
+          "ms": 93.50180000183173,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Combined": {
+          "ids": [
+            "Z7EU077C",
+            "Z7DA9IA8",
+            "Z9OUFDEA",
+            "Z7I0OFE0",
+            "Z6BFW87E",
+            "Z70EFU06",
+            "Z6C6OBIZ",
+            "Z8D00A6F",
+            "Z6WUUFII",
+            "Z6B7UF88"
+          ],
+          "ms": 111.15689999860479,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        }
+      }
+    },
+    {
+      "id": 37,
+      "group": "Động lực cuộc sống",
+      "text": "Nhạc nói về theo đuổi đam mê",
+      "topic": "theo đuổi đam mê",
+      "hard": {},
+      "runs": {
+        "Metadata": {
+          "ids": [
+            "ZUA0ZZO8",
+            "Z7DO8BOD",
+            "ZW789D9F",
+            "Z7AB8Z9D",
+            "Z6UBADAF",
+            "Z7DO8BUU",
+            "Z7UEE7FE",
+            "Z7AD7IB8",
+            "Z8BA0CEZ",
+            "ZUAU9W6E"
+          ],
+          "ms": 173.04139999760082,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Combined": {
+          "ids": [
+            "ZUA0ZZO8",
+            "Z7O8AOU0",
+            "Z9UUUABI",
+            "Z7EZIO7Z",
+            "Z7ECD9EI",
+            "Z7AB8Z9D",
+            "Z8BA0CEZ",
+            "Z7E6A0E6",
+            "Z779IW98",
+            "Z9UUUAAF"
+          ],
+          "ms": 132.32060000154888,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Lyrics": {
+          "ids": [
+            "Z7O8AOU0",
+            "Z7EZIO7Z",
+            "Z9UUUABI",
+            "ZUA0ZZO8",
+            "ZW69EUUE",
+            "Z7ECD9EI",
+            "ZW78O9B8",
+            "Z7EIAIBE",
+            "Z8IOZFE6",
+            "Z6O0CEU9"
+          ],
+          "ms": 137.76270000380464,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        }
+      }
+    },
+    {
+      "id": 38,
+      "group": "Động lực cuộc sống",
+      "text": "Nhạc nói về tin vào chính mình",
+      "topic": "tin vào chính mình",
+      "hard": {},
+      "runs": {
+        "Lyrics": {
+          "ids": [
+            "Z7CU09FI",
+            "Z8D00A6F",
+            "ZW7WFACA",
+            "ZW69EUUE",
+            "Z7W6I6ZZ",
+            "Z7EZIO7Z",
+            "Z7C98Z6E",
+            "ZW67Z0FE",
+            "Z8WIZC8I",
+            "ZZBI6ZWI"
+          ],
+          "ms": 172.8216000046814,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Combined": {
+          "ids": [
+            "Z8D00A6F",
+            "Z77E7D0Z",
+            "ZUEF8A96",
+            "Z97IU6IB",
+            "Z7ZUF0OC",
+            "Z6C6OBIZ",
+            "ZUBU607A",
+            "ZW67Z0FE",
+            "Z7D8WAFB",
+            "Z780BBEZ"
+          ],
+          "ms": 139.99630000034813,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Metadata": {
+          "ids": [
+            "Z79987E8",
+            "Z77E7D0Z",
+            "Z6B7UF88",
+            "Z7ZUF0OC",
+            "Z6C6OBIZ",
+            "Z780BBEZ",
+            "ZUEF8A96",
+            "Z8C0FWDD",
+            "ZUBU607A",
+            "Z6C787IW"
+          ],
+          "ms": 130.34139999945182,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        }
+      }
+    },
+    {
+      "id": 39,
+      "group": "Động lực cuộc sống",
+      "text": "Nhạc nói về vượt qua nghịch cảnh",
+      "topic": "vượt qua nghịch cảnh",
+      "hard": {},
+      "runs": {
+        "Metadata": {
+          "ids": [
+            "ZW7WEZUA",
+            "Z7EZIO7Z",
+            "ZWZ99O68",
+            "Z7DO8BUU",
+            "Z7EE7Z78",
+            "Z79987E8",
+            "Z7DO8BOD",
+            "Z7EU077C",
+            "Z7BZBE7E",
+            "Z7AF7ZIF"
+          ],
+          "ms": 129.89979999838397,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Combined": {
+          "ids": [
+            "Z7EZIO7Z",
+            "Z7EIAIBE",
+            "Z7ECD9EI",
+            "Z7DZOB78",
+            "Z9OUFDEA",
+            "Z7WEZOF7",
+            "Z7DA9IA8",
+            "Z7BZECA8",
+            "Z7O8AOU0",
+            "ZWZBAE9F"
+          ],
+          "ms": 122.45930000062799,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Lyrics": {
+          "ids": [
+            "ZWBWW9CO",
+            "Z7ECD9EI",
+            "Z776WCD0",
+            "Z7EIAIBE",
+            "ZW9C6BZE",
+            "Z8ZE07O8",
+            "Z7DZOB78",
+            "ZOB0UW6C",
+            "ZOFZIO7E",
+            "Z7IBO8FC"
+          ],
+          "ms": 96.46149999753106,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        }
+      }
+    },
+    {
+      "id": 40,
+      "group": "Động lực cuộc sống",
+      "text": "Nhạc nói về hy vọng vào ngày mai",
+      "topic": "hy vọng vào ngày mai",
+      "hard": {},
+      "runs": {
+        "Metadata": {
+          "ids": [
+            "Z6U9WCW9",
+            "Z6697EZ9",
+            "Z90C7B70",
+            "Z88ADC0F",
+            "Z8AO7FFZ",
+            "ZW9FD6AZ",
+            "ZWFCB07A",
+            "Z7IDA0OF",
+            "Z88UWE9D",
+            "ZZ9O0AE8"
+          ],
+          "ms": 96.96070000063628,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Combined": {
+          "ids": [
+            "Z6U9WCW9",
+            "ZW7FIZB6",
+            "ZWFCB07A",
+            "Z6B9OB7O",
+            "Z88ADC0F",
+            "ZUZ6ABAW",
+            "Z6UFFZ8E",
+            "ZWAEICF0",
+            "ZZ9IZDZ7",
+            "Z96EZOZZ"
+          ],
+          "ms": 119.86130000150297,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Lyrics": {
+          "ids": [
+            "Z7CEICBO",
+            "ZWZ9ZUFW",
+            "Z7ZAWZU6",
+            "ZW7FIZB6",
+            "ZWZE8EFW",
+            "ZW9CZDUC",
+            "Z6UFFZ8E",
+            "ZWAEICF0",
+            "Z6C0DZEU",
+            "ZUZ6ABAW"
+          ],
+          "ms": 116.66140000306768,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        }
+      }
+    },
+    {
+      "id": 41,
+      "group": "Tình bạn",
+      "text": "Nhạc nói về tình bạn thời thơ ấu",
+      "topic": "tình bạn thời thơ ấu",
+      "hard": {},
+      "runs": {
+        "Metadata": {
+          "ids": [
+            "ZWZA6D8D",
+            "Z8UF6ZFB",
+            "ZUA0ZZO8",
+            "ZWCW788Z",
+            "ZZDB96I0",
+            "ZW7UF08E",
+            "ZW68E7AB",
+            "Z7BW9E6O",
+            "Z8AOCAEF",
+            "Z7AOZWEE"
+          ],
+          "ms": 138.92440000199713,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Lyrics": {
+          "ids": [
+            "Z8UF6ZFB",
+            "ZWZ9886B",
+            "Z7AEF9ZW",
+            "ZU7C8FDU",
+            "ZWZBA0E6",
+            "ZW79UICF",
+            "ZW6867A6",
+            "ZUO6E0F7",
+            "ZW7UD7E7",
+            "ZWZ9Z7D8"
+          ],
+          "ms": 105.20130000077188,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Combined": {
+          "ids": [
+            "Z8UF6ZFB",
+            "ZWZA6D8D",
+            "Z8AOCAEF",
+            "ZW6867A6",
+            "ZWZCOEZB",
+            "ZW80U86W",
+            "ZUO6E0F7",
+            "Z7ACWWFZ",
+            "ZW9B0E9D",
+            "ZW8IBCC0"
+          ],
+          "ms": 104.27400000480702,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        }
+      }
+    },
+    {
+      "id": 42,
+      "group": "Tình bạn",
+      "text": "Nhạc nói về bạn bè bên nhau lúc khó khăn",
+      "topic": "bạn bè bên nhau lúc khó khăn",
+      "hard": {},
+      "runs": {
+        "Lyrics": {
+          "ids": [
+            "Z9ZZDDW7",
+            "ZW7OAZZI",
+            "Z898UOBA",
+            "ZOB0UW6C",
+            "Z7WUDEAA",
+            "ZOFZIO7E",
+            "Z8AOCAEF",
+            "ZWAD7CU6",
+            "Z776WBCF",
+            "ZUWEODEO"
+          ],
+          "ms": 120.23420000332408,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Combined": {
+          "ids": [
+            "Z9ZZDDW7",
+            "ZUWEODEO",
+            "ZOB0UW6C",
+            "Z898UOBA",
+            "Z8AOCAEF",
+            "Z7WUDEAA",
+            "ZOFZIO7E",
+            "Z8UF6ZFB",
+            "Z7U6D9IB",
+            "ZWBW8DOI"
+          ],
+          "ms": 117.77749999600928,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Metadata": {
+          "ids": [
+            "ZW7WEZUA",
+            "Z8UF6ZFB",
+            "Z7EZIO7Z",
+            "ZWCW788Z",
+            "ZUWEODEO",
+            "ZW67IWZ9",
+            "Z7DO8BOD",
+            "Z7U6D9IB",
+            "ZO97OEWE",
+            "ZZBZIFW7"
+          ],
+          "ms": 121.76850000105333,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        }
+      }
+    },
+    {
+      "id": 43,
+      "group": "Tình bạn",
+      "text": "Nhạc nói về chia tay bạn bè cuối cấp",
+      "topic": "chia tay bạn bè cuối cấp",
+      "hard": {},
+      "runs": {
+        "Metadata": {
+          "ids": [
+            "ZOFZWUO6",
+            "ZW9FBIFE",
+            "ZZBZIFW7",
+            "Z7FOO6EU",
+            "ZZDI9B7U",
+            "ZWAF8BBD",
+            "Z8U9IAF7",
+            "Z8U96AD8",
+            "ZZ9IU6W9",
+            "ZZF8FWOD"
+          ],
+          "ms": 104.81889999937266,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Lyrics": {
+          "ids": [
+            "ZW68D8ID",
+            "ZOFZWUO6",
+            "ZW786Z9D",
+            "ZW9BCU0D",
+            "ZW9C0DOU",
+            "Z8E79C8C",
+            "ZZFAOUAA",
+            "Z776OU77",
+            "Z6WEOB77",
+            "ZOE8DBW6"
+          ],
+          "ms": 116.2495000025956,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Combined": {
+          "ids": [
+            "ZOFZWUO6",
+            "Z776OU77",
+            "ZZF8FWOD",
+            "ZW68D8ID",
+            "ZW9C0DOU",
+            "ZU8ZCI7Z",
+            "Z7FOO6EU",
+            "ZZDI9B7U",
+            "ZW786Z9D",
+            "ZWZCWDC8"
+          ],
+          "ms": 121.986600002856,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        }
+      }
+    },
+    {
+      "id": 44,
+      "group": "Tình bạn",
+      "text": "Nhạc nói về hội ngộ bạn cũ",
+      "topic": "hội ngộ bạn cũ",
+      "hard": {},
+      "runs": {
+        "Metadata": {
+          "ids": [
+            "ZUDF8O8I",
+            "ZWADF967",
+            "Z7BW9E6O",
+            "ZWBI0FE7",
+            "Z6ZBDI7C",
+            "Z8UF6ZFB",
+            "Z7EE7Z77",
+            "Z8DU0OWD",
+            "ZU0AFUDI",
+            "Z7WO8WFF"
+          ],
+          "ms": 122.26270000246586,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Combined": {
+          "ids": [
+            "ZUDF8O8I",
+            "ZWBI0FE7",
+            "Z8AOCAEF",
+            "ZW780WWE",
+            "ZZECU9AZ",
+            "Z6ZBDI7C",
+            "Z8UF6ZFB",
+            "ZWBW8DOI",
+            "Z70A66OW",
+            "ZWADIW6I"
+          ],
+          "ms": 121.03120000392664,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Lyrics": {
+          "ids": [
+            "ZW9B0E9D",
+            "ZWZFEFFU",
+            "ZO69DFFO",
+            "Z8AOCAEF",
+            "ZWDB08FB",
+            "Z7BF70E7",
+            "Z9UUUAAF",
+            "ZW8IZZ6U",
+            "ZWBW8DOI",
+            "Z8UU67ZC"
+          ],
+          "ms": 116.76430000079563,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        }
+      }
+    },
+    {
+      "id": 45,
+      "group": "Tình bạn",
+      "text": "Nhạc nói về tình bạn giữa những người xa quê",
+      "topic": "tình bạn giữa những người xa quê",
+      "hard": {},
+      "runs": {
+        "Combined": {
+          "ids": [
+            "ZW9B0FB6",
+            "ZW6ZAWUZ",
+            "ZZAA8FOD",
+            "Z8IOZFE6",
+            "ZWBW8DOI",
+            "Z898UOBA",
+            "Z6O7W07E",
+            "ZW9A8ACC",
+            "Z8UF6ZFB",
+            "ZWZC9E79"
+          ],
+          "ms": 123.18889999733074,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Metadata": {
+          "ids": [
+            "ZW6ZAWUZ",
+            "ZWCW788Z",
+            "ZZCIU08A",
+            "Z788678Z",
+            "Z8UF6ZFB",
+            "Z69ODCFZ",
+            "ZW9A8ACC",
+            "Z7DO8BOD",
+            "ZW70D778",
+            "ZUF866B7"
+          ],
+          "ms": 106.70699999900535,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Lyrics": {
+          "ids": [
+            "ZW9B0FB6",
+            "Z898UOBA",
+            "ZZCOAABZ",
+            "ZZAA8FOD",
+            "ZWBW8DOI",
+            "ZWZ969B9",
+            "ZW6867A6",
+            "Z6O7W07E",
+            "Z7I0U7DF",
+            "ZWAU8UAW"
+          ],
+          "ms": 105.5627000023378,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        }
+      }
+    },
+    {
+      "id": 46,
+      "group": "Kết hợp điều kiện",
+      "text": "Nhạc Việt nói về chia tay từ 2020 đến 2024, tránh rap",
+      "topic": "chia tay",
+      "hard": {
+        "language": [
+          "vi"
+        ],
+        "year_min": 2020,
+        "year_max": 2024,
+        "exclude_genres": [
+          "rap"
+        ]
+      },
+      "runs": {
+        "Metadata": {
+          "ids": [
+            "Z7CEUDDU",
+            "ZZ9IU6W9",
+            "Z77UAWDI",
+            "Z6CUFFZA",
+            "ZZF8FWOD",
+            "ZZBZIFW7",
+            "ZZDI9B7U",
+            "Z7ZD0F9C",
+            "Z6BO8W8F",
+            "ZU8ZCI7Z"
+          ],
+          "ms": 109.48499999358319,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Lyrics": {
+          "ids": [
+            "Z7U6DOBB",
+            "ZWBO8O78",
+            "Z6A9IACZ",
+            "ZWBO8O09",
+            "ZZAZEZFB",
+            "Z7F7CEBF",
+            "ZWBI0FE7",
+            "Z70W6O7U",
+            "Z6OF8E8F",
+            "Z6I9ZBWB"
+          ],
+          "ms": 125.72200000431621,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Combined": {
+          "ids": [
+            "Z7CEUDDU",
+            "ZZF8FWOD",
+            "ZZ9IU6W9",
+            "ZZDI9B7U",
+            "Z6CUFFZA",
+            "Z777FAU8",
+            "Z77UAWDI",
+            "ZZBZIFW7",
+            "ZZAZEZFB",
+            "Z6BO8W8F"
+          ],
+          "ms": 111.43430000083754,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        }
+      }
+    },
+    {
+      "id": 47,
+      "group": "Kết hợp điều kiện",
+      "text": "Nhạc rap Việt nói về tuổi trẻ",
+      "topic": "tuổi trẻ",
+      "hard": {
+        "language": [
+          "vi"
+        ],
+        "genres": [
+          "rap"
+        ]
+      },
+      "runs": {
+        "Lyrics": {
+          "ids": [
+            "ZW7U6F7I",
+            "ZW9CFOCZ",
+            "ZWAEB7DW",
+            "ZW9D6DB0",
+            "Z7DZOB78",
+            "Z6A8O779",
+            "Z6E68D8W",
+            "ZWF8U7WW",
+            "ZZEEOIIW",
+            "Z6CCOI80"
+          ],
+          "ms": 107.33360000449466,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Metadata": {
+          "ids": [
+            "ZW7U6F7I",
+            "Z7EWUFBF",
+            "ZW9D6DB0",
+            "Z7WC6FB6",
+            "Z6D8E09A",
+            "Z7U6D9IB",
+            "ZZB8UEWE",
+            "Z60ZD6OU",
+            "Z8I9WFDZ",
+            "ZUDZ0Z8E"
+          ],
+          "ms": 114.21810000319965,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Combined": {
+          "ids": [
+            "ZW7U6F7I",
+            "ZWAEB7DW",
+            "ZW9D6DB0",
+            "Z7EWUFBF",
+            "ZW9CFOCZ",
+            "Z7DZOB78",
+            "ZWF8U7WW",
+            "Z6A8O779",
+            "ZZCU7U9Z",
+            "Z7U6D9IB"
+          ],
+          "ms": 87.51839999604272,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        }
+      }
+    },
+    {
+      "id": 48,
+      "group": "Kết hợp điều kiện",
+      "text": "Nhạc của Vũ. nói về tình yêu",
+      "topic": "tình yêu",
+      "hard": {
+        "artists": [
+          "Vũ."
+        ]
+      },
+      "runs": {
+        "Metadata": {
+          "ids": [],
+          "ms": 97.23479999956908,
+          "violations": [],
+          "status": "clarify",
+          "message": "Không có bài thỏa bộ lọc trong nhóm 10% gần chủ đề nhất. Chỉ tìm được 0/10 bài chưa hiển thị phù hợp với các điều kiện (Vũ.). Bạn muốn nới điều kiện nào?",
+          "parse_ok": true
+        },
+        "Lyrics": {
+          "ids": [],
+          "ms": 100.56570000597276,
+          "violations": [],
+          "status": "clarify",
+          "message": "Không có bài thỏa bộ lọc trong nhóm 10% gần chủ đề nhất. Chỉ tìm được 0/10 bài chưa hiển thị phù hợp với các điều kiện (Vũ.). Bạn muốn nới điều kiện nào?",
+          "parse_ok": true
+        },
+        "Combined": {
+          "ids": [],
+          "ms": 100.65209999447688,
+          "violations": [],
+          "status": "clarify",
+          "message": "Không có bài thỏa bộ lọc trong nhóm 10% gần chủ đề nhất. Chỉ tìm được 0/10 bài chưa hiển thị phù hợp với các điều kiện (Vũ.). Bạn muốn nới điều kiện nào?",
+          "parse_ok": true
+        }
+      }
+    },
+    {
+      "id": 49,
+      "group": "Kết hợp điều kiện",
+      "text": "Nhạc tiếng Anh nói về tình bạn",
+      "topic": "tình bạn",
+      "hard": {
+        "language": [
+          "en"
+        ]
+      },
+      "runs": {
+        "Metadata": {
+          "ids": [],
+          "ms": 91.5647000001627,
+          "violations": [],
+          "status": "clarify",
+          "message": "Không có bài thỏa bộ lọc trong nhóm 10% gần chủ đề nhất. Chỉ tìm được 0/10 bài chưa hiển thị phù hợp với các điều kiện (tiếng Anh). Bạn muốn nới điều kiện nào?",
+          "parse_ok": true
+        },
+        "Combined": {
+          "ids": [],
+          "ms": 122.1436999985599,
+          "violations": [],
+          "status": "clarify",
+          "message": "Không có bài thỏa bộ lọc trong nhóm 10% gần chủ đề nhất. Chỉ tìm được 0/10 bài chưa hiển thị phù hợp với các điều kiện (tiếng Anh). Bạn muốn nới điều kiện nào?",
+          "parse_ok": true
+        },
+        "Lyrics": {
+          "ids": [],
+          "ms": 94.57429999747546,
+          "violations": [],
+          "status": "clarify",
+          "message": "Không có bài thỏa bộ lọc trong nhóm 10% gần chủ đề nhất. Chỉ tìm được 0/10 bài chưa hiển thị phù hợp với các điều kiện (tiếng Anh). Bạn muốn nới điều kiện nào?",
+          "parse_ok": true
+        }
+      }
+    },
+    {
+      "id": 50,
+      "group": "Kết hợp điều kiện",
+      "text": "Nhạc trữ tình nói về quê hương trước 2015",
+      "topic": "quê hương",
+      "hard": {
+        "genres": [
+          "tru_tinh"
+        ],
+        "year_max": 2014
+      },
+      "runs": {
+        "Lyrics": {
+          "ids": [
+            "ZWZ99OOD",
+            "ZW6BZ9UA",
+            "ZWZDZO6W",
+            "ZW6I9Z70",
+            "ZW6CI9ID",
+            "ZWZC9E79",
+            "ZWZ990AW",
+            "ZW66FO9I",
+            "ZWZD6OAB",
+            "ZW6867A6"
+          ],
+          "ms": 102.03910000564065,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Combined": {
+          "ids": [
+            "ZW6I9Z70",
+            "ZWZ99OOD",
+            "ZWZ990AW",
+            "ZWZB8F67",
+            "ZWZDZO6W",
+            "ZWZD6OAB",
+            "ZWZC9E79",
+            "ZWZC9Z89",
+            "ZW66W866",
+            "ZWZABFCW"
+          ],
+          "ms": 96.19519999978365,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        },
+        "Metadata": {
+          "ids": [
+            "ZW6I9Z70",
+            "ZWZ990AW",
+            "ZWZ99OOD",
+            "ZWZB8F67",
+            "ZW66W866",
+            "ZW68CICB",
+            "ZWZC9Z89",
+            "ZWZD6OAB",
+            "ZW60EFCE",
+            "ZWZAIA86"
+          ],
+          "ms": 83.98229999875184,
+          "violations": [],
+          "status": "ready",
+          "message": "",
+          "parse_ok": true
+        }
+      }
+    }
+  ]
+}

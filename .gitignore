@@ -5,3 +5,8 @@ __pycache__/
 exports/
 .work_v5/
 .work/
+*.sqlite
+*.sqlite-*
+*.log
+lyrics_output/
+lyrics_results/

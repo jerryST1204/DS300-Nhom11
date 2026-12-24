@@ -1,0 +1,986 @@
+[
+  {
+    "id": "67",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "tôi muốn nghe người hãy quên em đi của mỹ tâm",
+    "annot_utt": "tôi muốn nghe [song_name : người hãy quên em đi] của [artist_name : mỹ tâm]"
+  },
+  {
+    "id": "68",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "phát cho tôi bài mùa thu ngày khai trường của hương ly",
+    "annot_utt": "phát cho tôi bài [song_name : mùa thu ngày khai trường] của [artist_name : hương ly]"
+  },
+  {
+    "id": "107",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "phát phía sau một cô gái",
+    "annot_utt": "phát [song_name : phía sau một cô gái]"
+  },
+  {
+    "id": "109",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "phát bài cả một trời thương nhớ",
+    "annot_utt": "phát bài [song_name : cả một trời thương nhớ]"
+  },
+  {
+    "id": "112",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "phát một vài mỹ tâm",
+    "annot_utt": "phát một vài [artist_name : mỹ tâm]"
+  },
+  {
+    "id": "147",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "tôi muốn nghe jazz",
+    "annot_utt": "tôi muốn nghe [music_genre : jazz]"
+  },
+  {
+    "id": "148",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "olly tôi thích nghe jazz",
+    "annot_utt": "olly tôi thích nghe [music_genre : jazz]"
+  },
+  {
+    "id": "251",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "olly death metal bây giờ",
+    "annot_utt": "olly death [music_genre : metal] bây giờ"
+  },
+  {
+    "id": "298",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "phát nhạc của chopin",
+    "annot_utt": "phát nhạc của [artist_name : chopin]"
+  },
+  {
+    "id": "392",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "mở một bài hát từ yêu thích của tôi",
+    "annot_utt": "mở một bài hát từ yêu thích của tôi"
+  },
+  {
+    "id": "406",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "tôi muốn nghe nhạc pop",
+    "annot_utt": "tôi muốn nghe nhạc [music_genre : pop]"
+  },
+  {
+    "id": "517",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "phát bài hát yêu thích của tôi",
+    "annot_utt": "phát bài hát yêu thích của tôi"
+  },
+  {
+    "id": "541",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "phát bài hát ngay lập tức",
+    "annot_utt": "phát bài hát [song_name : ngay lập tức]"
+  },
+  {
+    "id": "595",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "làm ơn tôi muốn nghe bài tìm lại của bức tường",
+    "annot_utt": "làm ơn tôi muốn nghe bài [song_name : tìm lại] của [artist_name : bức tường]"
+  },
+  {
+    "id": "616",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "olly mở bài hát từ danh sách phát của tôi",
+    "annot_utt": "olly mở bài hát từ danh sách phát của tôi"
+  },
+  {
+    "id": "626",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "cho tôi nghe bông hồng thủy tinh",
+    "annot_utt": "cho tôi nghe [song_name : bông hồng thủy tinh]"
+  },
+  {
+    "id": "707",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "bây giờ tôi muốn nghe chopin",
+    "annot_utt": "bây giờ tôi muốn nghe [artist_name : chopin]"
+  },
+  {
+    "id": "741",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "phát các bài hát từ r. b. và soul genre",
+    "annot_utt": "phát các bài hát từ [artist_name : r. b.] và [music_genre : soul] genre"
+  },
+  {
+    "id": "778",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "phát người hãy quên em đi của mỹ tâm",
+    "annot_utt": "phát [song_name : người hãy quên em đi] của [artist_name : mỹ tâm]"
+  },
+  {
+    "id": "817",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "ok google chơi vài bản nhạc nào",
+    "annot_utt": "ok google chơi vài bản nhạc nào"
+  },
+  {
+    "id": "921",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "chơi nhạc từ ca sỹ yêu thích của tôi",
+    "annot_utt": "chơi nhạc từ ca sỹ yêu thích của tôi"
+  },
+  {
+    "id": "1122",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "phát bài hơn cả yêu của đức phúc bây giờ",
+    "annot_utt": "phát bài [song_name : hơn cả yêu] của [artist_name : đức phúc] bây giờ"
+  },
+  {
+    "id": "1192",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "tôi cần nghe người hãy quên em đi bởi mỹ tâm bây giờ",
+    "annot_utt": "tôi cần nghe [song_name : người hãy quên em đi] bởi [artist_name : mỹ tâm] bây giờ"
+  },
+  {
+    "id": "1222",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "vui lòng phát người hãy quên em đi",
+    "annot_utt": "vui lòng phát [song_name : người hãy quên em đi]"
+  },
+  {
+    "id": "1430",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "tìm và bỏ vào danh sách tất cả bài hát của mỹ tâm và phát tất cả không xáo trộn",
+    "annot_utt": "tìm và bỏ vào danh sách tất cả bài hát của [artist_name : mỹ tâm] và phát tất cả [player_setting : không xáo trộn]"
+  },
+  {
+    "id": "1446",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "tạo một danh sách phát gồm tất cả bài hát của hồ ngọc hà và phát ngẫu nhiên",
+    "annot_utt": "tạo một danh sách phát gồm tất cả bài hát của [artist_name : hồ ngọc hà] và phát [player_setting : ngẫu nhiên]"
+  },
+  {
+    "id": "1468",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "lên nhạc",
+    "annot_utt": "lên nhạc"
+  },
+  {
+    "id": "1525",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "tôi muốn nghe pop",
+    "annot_utt": "tôi muốn nghe [music_genre : pop]"
+  },
+  {
+    "id": "1544",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "tôi muốn nghe nhạc sôi động",
+    "annot_utt": "tôi muốn nghe nhạc [music_descriptor : sôi động]"
+  },
+  {
+    "id": "1545",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "phát billboard top ten",
+    "annot_utt": "phát billboard top ten"
+  },
+  {
+    "id": "1558",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "chơi cho tôi một vài bản nhạc pop",
+    "annot_utt": "chơi cho tôi một vài bản nhạc [music_genre : pop]"
+  },
+  {
+    "id": "1566",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "phát âm nhạc từ danh sách phát",
+    "annot_utt": "phát âm nhạc từ danh sách phát"
+  },
+  {
+    "id": "1770",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "mở bài của mỹ tâm",
+    "annot_utt": "mở bài của [artist_name : mỹ tâm]"
+  },
+  {
+    "id": "1771",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "phát michael jackson",
+    "annot_utt": "phát [artist_name : michael jackson]"
+  },
+  {
+    "id": "1834",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "phát các bài hát được nghe nhiều nhất của tôi",
+    "annot_utt": "phát các bài hát được nghe nhiều nhất của tôi"
+  },
+  {
+    "id": "1839",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "đi đên youtube và phát cho tôi bộ sưu tập các bài hát cưới hay nhất",
+    "annot_utt": "đi đên [media_type : youtube] và phát cho tôi bộ sưu tập [playlist_name : các bài hát cưới hay nhất]"
+  },
+  {
+    "id": "1928",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "phát nhạc",
+    "annot_utt": "phát nhạc"
+  },
+  {
+    "id": "2006",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "vui lòng phát rap",
+    "annot_utt": "vui lòng phát [music_genre : rap]"
+  },
+  {
+    "id": "2073",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "phát cho tôi người hãy quên em đi của mỹ tâm",
+    "annot_utt": "phát cho tôi [song_name : người hãy quên em đi] của [artist_name : mỹ tâm]"
+  },
+  {
+    "id": "2088",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "hãy nghe một chút nhạc country và nhạc tây không phải của mỹ",
+    "annot_utt": "hãy nghe một chút nhạc [music_genre : country] và [music_genre : nhạc tây] không phải của mỹ"
+  },
+  {
+    "id": "2103",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "mở danh sách phát đã phát lần trước của tôi",
+    "annot_utt": "mở danh sách phát đã phát lần trước của tôi"
+  },
+  {
+    "id": "2115",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "phát nhạc pop",
+    "annot_utt": "phát nhạc [music_genre : pop]"
+  },
+  {
+    "id": "2259",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "phát nhạc bức tường",
+    "annot_utt": "phát nhạc [artist_name : bức tường]"
+  },
+  {
+    "id": "2272",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "làm ơn phát những bản nhạc pop hàng đầu của tôi",
+    "annot_utt": "làm ơn phát những bản nhạc [music_genre : pop] [music_descriptor : hàng đầu] của tôi"
+  },
+  {
+    "id": "2392",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "tôi muốn nghe người hãy quên em đi",
+    "annot_utt": "tôi muốn nghe [song_name : người hãy quên em đi]"
+  },
+  {
+    "id": "2526",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "tôi muốn nghe một vài nhạc rock hiện đại",
+    "annot_utt": "tôi muốn nghe một vài [music_genre : nhạc rock hiện đại]"
+  },
+  {
+    "id": "2562",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "tôi muốn một vài nhạc hay là phát nhạc tập thể dục của tôi",
+    "annot_utt": "tôi muốn một vài nhạc hay là phát [playlist_name : nhạc tập thể dục] của tôi"
+  },
+  {
+    "id": "2643",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "phát mỹ tâm",
+    "annot_utt": "phát [artist_name : mỹ tâm]"
+  },
+  {
+    "id": "2675",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "mở danh sách phát",
+    "annot_utt": "mở danh sách phát"
+  },
+  {
+    "id": "2699",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "tôi muốn nghe nhạc rock",
+    "annot_utt": "tôi muốn nghe nhạc [music_genre : rock]"
+  },
+  {
+    "id": "2701",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "ok google phát nhạc rock",
+    "annot_utt": "ok google phát nhạc [music_genre : rock]"
+  },
+  {
+    "id": "2769",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "phát nhạc từ thể loại jazz",
+    "annot_utt": "phát nhạc từ thể loại [music_genre : jazz]"
+  },
+  {
+    "id": "2932",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "tiếp theo phát bài người hãy quên em đi",
+    "annot_utt": "tiếp theo phát bài [song_name : người hãy quên em đi]"
+  },
+  {
+    "id": "2935",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "mở danh sách phát nhạc pop của tôi",
+    "annot_utt": "mở danh sách phát nhạc [music_genre : pop] của tôi"
+  },
+  {
+    "id": "2936",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "mở danh sách phát thứ hai",
+    "annot_utt": "mở [playlist_name : danh sách phát thứ hai]"
+  },
+  {
+    "id": "2963",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "làm ơn phát bài hát yêu thích của tôi của mỹ tâm",
+    "annot_utt": "làm ơn phát bài hát yêu thích của tôi của [artist_name : mỹ tâm]"
+  },
+  {
+    "id": "2993",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "phát bài hát kế tiếp",
+    "annot_utt": "phát bài hát kế tiếp"
+  },
+  {
+    "id": "3088",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "bật một bài hát",
+    "annot_utt": "bật một bài hát"
+  },
+  {
+    "id": "3123",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "phát một vài bài nhạc cho tôi",
+    "annot_utt": "phát một vài bài nhạc cho tôi"
+  },
+  {
+    "id": "3160",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "mở nhạc thính phòng danh sách phát nhạc",
+    "annot_utt": "mở [music_genre : nhạc thính phòng] danh sách phát nhạc"
+  },
+  {
+    "id": "3166",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "bật bài đó tiếp theo",
+    "annot_utt": "bật bài đó tiếp theo"
+  },
+  {
+    "id": "3194",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "siri phát danh sách nhạc pop của tôi",
+    "annot_utt": "siri phát danh sách nhạc [music_genre : pop] của tôi"
+  },
+  {
+    "id": "3439",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "bật danh sách phát các bài hát lãng mạn",
+    "annot_utt": "bật [playlist_name : danh sách phát các bài hát lãng mạn]"
+  },
+  {
+    "id": "3496",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "chơi nhạc của bức tường",
+    "annot_utt": "chơi nhạc của [artist_name : bức tường]"
+  },
+  {
+    "id": "3530",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "phát một vài bài lãng mạn",
+    "annot_utt": "phát một vài bài [music_genre : lãng mạn]"
+  },
+  {
+    "id": "3551",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "phát album lần thứ tư của đông nhi",
+    "annot_utt": "phát album lần thứ tư [artist_name : của đông nhi]"
+  },
+  {
+    "id": "3632",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "tôi muốn nghe danh sách phát của mình bạn sẽ phát nó bây giờ chứ",
+    "annot_utt": "tôi muốn nghe danh sách phát của mình bạn sẽ phát nó bây giờ chứ"
+  },
+  {
+    "id": "3637",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "olly người hãy quên em đi mỹ tâm",
+    "annot_utt": "olly [song_name : người hãy quên em đi] [artist_name : mỹ tâm]"
+  },
+  {
+    "id": "3676",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "tôi có thể không một vài nhạc của mỹ tâm không",
+    "annot_utt": "tôi có thể không một vài nhạc của [artist_name : mỹ tâm] không"
+  },
+  {
+    "id": "3712",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "phát danh danh phát đỉnh của tôi gần đây",
+    "annot_utt": "phát danh danh phát đỉnh của tôi gần đây"
+  },
+  {
+    "id": "3713",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "phát bài hát đồng quê yêu thích nhất của tôi",
+    "annot_utt": "phát bài hát [music_genre : đồng quê] yêu thích nhất của tôi"
+  },
+  {
+    "id": "3724",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "làm ơn mở người hãy quên em đi của mỹ tâm",
+    "annot_utt": "làm ơn mở người hãy quên em đi của [artist_name : mỹ tâm]"
+  },
+  {
+    "id": "3758",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "sau bài này phát cho tôi người hãy quên em đi",
+    "annot_utt": "sau bài này phát cho tôi [song_name : người hãy quên em đi]"
+  },
+  {
+    "id": "3768",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "tôi muốn nghe một vài bài jazz",
+    "annot_utt": "tôi muốn nghe một vài [music_genre : bài jazz]"
+  },
+  {
+    "id": "3954",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "sau bài hát này phát người hãy quên em đi",
+    "annot_utt": "sau bài hát này phát [song_name : người hãy quên em đi]"
+  },
+  {
+    "id": "3968",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "indie",
+    "annot_utt": "[music_genre : indie]"
+  },
+  {
+    "id": "4003",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "đến giờ tôi nghe một chút bích phương rồi",
+    "annot_utt": "đến giờ tôi nghe một chút [artist_name : bích phương] rồi"
+  },
+  {
+    "id": "4114",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "thêm nhiều bài hát của james taylor joni mitchell và cat stevens vào danh sách phát",
+    "annot_utt": "thêm nhiều bài hát của [artist_name : james taylor joni mitchell] và [artist_name : cat stevens] vào danh sách phát"
+  },
+  {
+    "id": "4117",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "bạn có thể phát cho tôi một chút nhạc khiêu vũ không",
+    "annot_utt": "bạn có thể phát cho tôi một chút [music_genre : nhạc khiêu vũ] không"
+  },
+  {
+    "id": "4127",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "phát các bài hát từ danh sách phát",
+    "annot_utt": "phát các bài hát từ danh sách phát"
+  },
+  {
+    "id": "4134",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "mở spotify",
+    "annot_utt": "mở [app_name : spotify]"
+  },
+  {
+    "id": "4233",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "phát bài hát yêu thích của tôi của năm rồi",
+    "annot_utt": "phát bài hát yêu thích của tôi của [date : năm rồi]"
+  },
+  {
+    "id": "4301",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "phát nhạc của cá hồi hoang",
+    "annot_utt": "phát nhạc của [artist_name : cá hồi hoang]"
+  },
+  {
+    "id": "4302",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "phát album mới nhất bởi mỹ tâm",
+    "annot_utt": "phát album mới nhất bởi [artist_name : mỹ tâm]"
+  },
+  {
+    "id": "4326",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "phát dynamite của a. c. d. c.",
+    "annot_utt": "phát [song_name : dynamite] của [artist_name : a. c. d. c.]"
+  },
+  {
+    "id": "4359",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "cho tôi nghe một chút nhạc",
+    "annot_utt": "cho tôi nghe một chút nhạc"
+  },
+  {
+    "id": "4360",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "tôi muốn nghe âm nhạc tuyệt vời",
+    "annot_utt": "tôi muốn nghe âm nhạc tuyệt vời"
+  },
+  {
+    "id": "4546",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "phát từ nhạc quốc tế",
+    "annot_utt": "phát từ [playlist_name : nhạc quốc tế]"
+  },
+  {
+    "id": "4730",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "mở nhạc của tôi",
+    "annot_utt": "mở nhạc của tôi"
+  },
+  {
+    "id": "4840",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "phát người hãy quên em đi bởi mỹ tâm",
+    "annot_utt": "phát [song_name : người hãy quên em đi] bởi [artist_name : mỹ tâm]"
+  },
+  {
+    "id": "4892",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "điều chỉnh một vài bài nhạc",
+    "annot_utt": "điều chỉnh một vài bài nhạc"
+  },
+  {
+    "id": "5057",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "chạy nhạc từ danh sách phát này",
+    "annot_utt": "chạy nhạc từ danh sách phát này"
+  },
+  {
+    "id": "5108",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "mở tiếp theo bài người hãy quên em đi",
+    "annot_utt": "mở tiếp theo bài [song_name : người hãy quên em đi]"
+  },
+  {
+    "id": "5181",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "làm ơn phát bài hát này một lần nữa",
+    "annot_utt": "làm ơn phát bài hát này một lần nữa"
+  },
+  {
+    "id": "5236",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "phát danh sách nhạc tập thể dục",
+    "annot_utt": "phát [playlist_name : danh sách nhạc tập thể dục]"
+  },
+  {
+    "id": "5267",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "bắt đầu phát danh sách phát được thêm gần đây",
+    "annot_utt": "bắt đầu phát danh sách phát được thêm gần đây"
+  },
+  {
+    "id": "5352",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "phát từ danh sách phát của tôi",
+    "annot_utt": "phát từ danh sách phát của tôi"
+  },
+  {
+    "id": "5449",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "phát bài hát dân gian ấn độ",
+    "annot_utt": "phát bài hát [music_genre : dân gian ấn độ]"
+  },
+  {
+    "id": "5556",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "mở một vài bài rap trường phái cũ",
+    "annot_utt": "mở một vài bài [music_genre : rap trường phái cũ]"
+  },
+  {
+    "id": "5569",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "mở nhạc của tôi",
+    "annot_utt": "mở nhạc của tôi"
+  },
+  {
+    "id": "5581",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "trợi lý bật toàn bộ thư viện",
+    "annot_utt": "trợi lý [player_setting : bật] [music_descriptor : toàn bộ thư viện]"
+  },
+  {
+    "id": "5604",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "phát xáo trộn danh sách phát nhạc blue",
+    "annot_utt": "[player_setting : phát xáo trộn] [playlist_name : danh sách phát nhạc blue]"
+  },
+  {
+    "id": "5632",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "xáo trộn và chơi tất cả các bài hát của ca sĩ mỹ tâm",
+    "annot_utt": "[player_setting : xáo trộn] và chơi [music_descriptor : tất cả] các bài hát của ca sĩ [artist_name : mỹ tâm]"
+  },
+  {
+    "id": "5684",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "phát bài hát tiệc tùng",
+    "annot_utt": "phát [music_descriptor : bài hát tiệc tùng]"
+  },
+  {
+    "id": "5690",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "sơn tùng",
+    "annot_utt": "[artist_name : sơn tùng]"
+  },
+  {
+    "id": "5735",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "vui lòng phát nhạc mỹ tâm một lần nữa",
+    "annot_utt": "vui lòng phát nhạc [artist_name : mỹ tâm] một lần nữa"
+  },
+  {
+    "id": "5741",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "máy ghi âm orevena cho tôi biết trang hệ thống nơi lưu bài hát",
+    "annot_utt": "máy ghi âm orevena cho tôi biết trang hệ thống nơi lưu bài hát"
+  },
+  {
+    "id": "5763",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "phát nhạc mỹ tâm",
+    "annot_utt": "phát nhạc mỹ tâm"
+  },
+  {
+    "id": "5824",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "làm ơn phát bài hát thứ tư trong cùng album sau bài hát này",
+    "annot_utt": "làm ơn phát bài hát thứ tư trong cùng album sau bài hát này"
+  },
+  {
+    "id": "5832",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "alexa bật nhạc rock cổ điển",
+    "annot_utt": "alexa bật [music_genre : nhạc rock cổ điển]"
+  },
+  {
+    "id": "5884",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "nghe nhạc",
+    "annot_utt": "nghe nhạc"
+  },
+  {
+    "id": "6044",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "tiếp theo phát bài hát người hãy quên em đi",
+    "annot_utt": "tiếp theo phát bài hát người hãy quên em đi"
+  },
+  {
+    "id": "6096",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "phát bài hát bởi mây trắng",
+    "annot_utt": "phát bài hát bởi [artist_name : mây trắng]"
+  },
+  {
+    "id": "6107",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "phát cả một trời thương nhớ hồ ngọc hà",
+    "annot_utt": "phát [song_name : cả một trời thương nhớ] [artist_name : hồ ngọc hà]"
+  },
+  {
+    "id": "6131",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "phát bất kỳ bài hát nào trong danh sách phát gần đây của tôi",
+    "annot_utt": "phát [music_descriptor : bất kỳ bài hát nào] trong danh sách phát gần đây của tôi"
+  },
+  {
+    "id": "6132",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "olly mở bất cứ thứ gì trong danh sách phát gần đây nhất của tôi",
+    "annot_utt": "olly mở [music_descriptor : bất cứ thứ gì] trong danh sách phát gần đây nhất của tôi"
+  },
+  {
+    "id": "9371",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "phát một bài hát sẽ khiến tôi mỉm cười",
+    "annot_utt": "phát một bài hát sẽ khiến tôi mỉm cười"
+  },
+  {
+    "id": "9459",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "vui lòng phát nhạc đồng quê hàng đầu",
+    "annot_utt": "vui lòng phát [music_genre : nhạc đồng quê] hàng đầu"
+  },
+  {
+    "id": "9492",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "mở danh sách phát hiện tại",
+    "annot_utt": "mở danh sách phát hiện tại"
+  },
+  {
+    "id": "11332",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "tìm và tạo một danh sách phát của tệp dancing mới nhất",
+    "annot_utt": "tìm và tạo một danh sách phát của tệp dancing mới nhất"
+  },
+  {
+    "id": "11333",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "sắp xếp và phát tất cả bài hát của mỹ tâm",
+    "annot_utt": "sắp xếp và phát tất cả bài hát của [artist_name : mỹ tâm]"
+  },
+  {
+    "id": "11385",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "bạn có thể phát file âm nhạc của tôi không",
+    "annot_utt": "bạn có thể phát file âm nhạc của tôi không"
+  },
+  {
+    "id": "11487",
+    "partition": "dev",
+    "scenario": "play",
+    "intent": "play_music",
+    "utt": "phát những bài hát cổ điển",
+    "annot_utt": "phát những bài hát [music_genre : cổ điển]"
+  }
+]

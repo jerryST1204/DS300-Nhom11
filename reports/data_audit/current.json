@@ -1,0 +1,202 @@
+{
+  "catalog": 28665,
+  "vectors": {
+    "emotion": {
+      "shape": [
+        28665,
+        1024
+      ],
+      "present": 28665,
+      "nonfinite": 0,
+      "present_zero": 0,
+      "absent_nonzero": 0
+    },
+    "summary": {
+      "shape": [
+        28665,
+        1024
+      ],
+      "present": 28665,
+      "nonfinite": 0,
+      "present_zero": 0,
+      "absent_nonzero": 0
+    },
+    "lyrics": {
+      "shape": [
+        28665,
+        1024
+      ],
+      "present": 14594,
+      "nonfinite": 0,
+      "present_zero": 0,
+      "absent_nonzero": 0
+    },
+    "audio": {
+      "shape": [
+        28665,
+        28
+      ],
+      "present": 4880,
+      "nonfinite": 0,
+      "present_zero": 0,
+      "absent_nonzero": 0
+    }
+  },
+  "metadata": {
+    "source": {
+      "zing": 28665
+    },
+    "language": {
+      "vi": 28587,
+      "en": 78
+    },
+    "language_basis": {
+      "vi_title_region_provisional": 27357,
+      "lyric_vi_or_bilingual": 788,
+      "matched_lyrics": 162,
+      "snippet_vi_or_bilingual": 269,
+      "reviewed_vi_title_artist_provisional": 10,
+      "vi_title_unaccented_GREY_D": 1,
+      "lyric_en": 78
+    },
+    "genre_basis": {
+      "zing": 25680,
+      "": 2985
+    },
+    "year_basis": {
+      "zing_datePublished": 26493,
+      "": 2172
+    },
+    "duration_basis": {
+      "original": 20533,
+      "song_page": 5822,
+      "playlist": 2307,
+      "unknown": 3
+    },
+    "url_basis": {
+      "zing": 28663,
+      "unavailable": 2
+    }
+  },
+  "splits": {
+    "0": {
+      "playlists": {
+        "train": 3285,
+        "val": 341,
+        "test": 158
+      },
+      "interactions": {
+        "train": 70549,
+        "val": 8372,
+        "test": 3350
+      },
+      "queries": 499,
+      "overlap": {
+        "train_val": 0,
+        "train_test": 0,
+        "val_test": 0
+      }
+    },
+    "warm": {
+      "playlists": {
+        "train": 3225,
+        "val": 316,
+        "test": 154
+      },
+      "interactions": {
+        "train": 57450,
+        "val": 5181,
+        "test": 2854
+      },
+      "queries": 378,
+      "overlap": {
+        "train_val": 0,
+        "train_test": 0,
+        "val_test": 0
+      }
+    },
+    "2": {
+      "playlists": {
+        "train": 3119,
+        "val": 316,
+        "test": 154
+      },
+      "interactions": {
+        "train": 57280,
+        "val": 5174,
+        "test": 2852
+      },
+      "queries": 377,
+      "overlap": {
+        "train_val": 0,
+        "train_test": 0,
+        "val_test": 0
+      }
+    },
+    "3": {
+      "playlists": {
+        "train": 2219,
+        "val": 273,
+        "test": 140
+      },
+      "interactions": {
+        "train": 44989,
+        "val": 4230,
+        "test": 2498
+      },
+      "queries": 312,
+      "overlap": {
+        "train_val": 0,
+        "train_test": 0,
+        "val_test": 0
+      }
+    },
+    "5": {
+      "playlists": {
+        "train": 1384,
+        "val": 210,
+        "test": 122
+      },
+      "interactions": {
+        "train": 30724,
+        "val": 3044,
+        "test": 2003
+      },
+      "queries": 234,
+      "overlap": {
+        "train_val": 0,
+        "train_test": 0,
+        "val_test": 0
+      }
+    }
+  },
+  "audio_lyrics": 3646,
+  "missing": {
+    "title": 0,
+    "artist": 0,
+    "page_url": 2,
+    "genre": 2985,
+    "release_year": 2172,
+    "duration": 3
+  },
+  "same_title_artist": {
+    "groups": 173,
+    "tracks": 353
+  },
+  "train_singletons": 13099,
+  "test_cold_interactions": 87,
+  "playlist_jaccard": {
+    "val_train": {
+      "max": 0.868421052631579,
+      "pairs_at_least_09": 0
+    },
+    "test_train": {
+      "max": 0.875,
+      "pairs_at_least_09": 0
+    },
+    "test_val": {
+      "max": 0.7878787878787878,
+      "pairs_at_least_09": 0
+    }
+  }
+}

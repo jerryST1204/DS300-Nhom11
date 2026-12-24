@@ -1,0 +1,787 @@
+{
+  "scenarios": 30,
+  "turns": 40,
+  "passed": 30,
+  "results": [
+    {
+      "case": 1,
+      "passed": true,
+      "turns": [
+        {
+          "text": "Gợi ý 5 bài nhạc Việt",
+          "status": "ready",
+          "count": 5,
+          "available": 12700,
+          "checks": {
+            "status": true,
+            "hard": true,
+            "quantity_or_verified_shortfall": true,
+            "unique": true,
+            "constraints": true,
+            "excluded": true
+          },
+          "passed": true
+        }
+      ]
+    },
+    {
+      "case": 2,
+      "passed": true,
+      "turns": [
+        {
+          "text": "Cho 3 bài nhạc tiếng Anh",
+          "status": "ready",
+          "count": 3,
+          "available": 28,
+          "checks": {
+            "status": true,
+            "hard": true,
+            "quantity_or_verified_shortfall": true,
+            "unique": true,
+            "constraints": true,
+            "excluded": true
+          },
+          "passed": true
+        }
+      ]
+    },
+    {
+      "case": 3,
+      "passed": true,
+      "turns": [
+        {
+          "text": "Gợi ý 4 bài rap",
+          "status": "ready",
+          "count": 4,
+          "available": 793,
+          "checks": {
+            "status": true,
+            "hard": true,
+            "quantity_or_verified_shortfall": true,
+            "unique": true,
+            "constraints": true,
+            "excluded": true
+          },
+          "passed": true
+        }
+      ]
+    },
+    {
+      "case": 4,
+      "passed": true,
+      "turns": [
+        {
+          "text": "Cho 3 bài bolero",
+          "status": "shortfall",
+          "count": 0,
+          "available": 0,
+          "checks": {
+            "status": true,
+            "hard": true,
+            "quantity_or_verified_shortfall": true,
+            "unique": true,
+            "constraints": true,
+            "excluded": true
+          },
+          "passed": true
+        }
+      ]
+    },
+    {
+      "case": 5,
+      "passed": true,
+      "turns": [
+        {
+          "text": "Gợi ý 3 bài jazz",
+          "status": "shortfall",
+          "count": 0,
+          "available": 0,
+          "checks": {
+            "status": true,
+            "hard": true,
+            "quantity_or_verified_shortfall": true,
+            "unique": true,
+            "constraints": true,
+            "excluded": true
+          },
+          "passed": true
+        }
+      ]
+    },
+    {
+      "case": 6,
+      "passed": true,
+      "turns": [
+        {
+          "text": "Cho 3 bài rock",
+          "status": "ready",
+          "count": 3,
+          "available": 129,
+          "checks": {
+            "status": true,
+            "hard": true,
+            "quantity_or_verified_shortfall": true,
+            "unique": true,
+            "constraints": true,
+            "excluded": true
+          },
+          "passed": true
+        }
+      ]
+    },
+    {
+      "case": 7,
+      "passed": true,
+      "turns": [
+        {
+          "text": "Gợi ý 3 bài nhạc không lời",
+          "status": "shortfall",
+          "count": 0,
+          "available": 0,
+          "checks": {
+            "status": true,
+            "hard": true,
+            "quantity_or_verified_shortfall": true,
+            "unique": true,
+            "constraints": true,
+            "excluded": true
+          },
+          "passed": true
+        }
+      ]
+    },
+    {
+      "case": 8,
+      "passed": true,
+      "turns": [
+        {
+          "text": "Cho 3 bài nhạc Việt sau 2020",
+          "status": "ready",
+          "count": 3,
+          "available": 7551,
+          "checks": {
+            "status": true,
+            "hard": true,
+            "quantity_or_verified_shortfall": true,
+            "unique": true,
+            "constraints": true,
+            "excluded": true
+          },
+          "passed": true
+        }
+      ]
+    },
+    {
+      "case": 9,
+      "passed": true,
+      "turns": [
+        {
+          "text": "Cho 3 bài nhạc Anh trước 2010",
+          "status": "shortfall",
+          "count": 0,
+          "available": 0,
+          "checks": {
+            "status": true,
+            "hard": true,
+            "quantity_or_verified_shortfall": true,
+            "unique": true,
+            "constraints": true,
+            "excluded": true
+          },
+          "passed": true
+        }
+      ]
+    },
+    {
+      "case": 10,
+      "passed": true,
+      "turns": [
+        {
+          "text": "Cho 3 bài từ năm 2015 đến 2020",
+          "status": "ready",
+          "count": 3,
+          "available": 3079,
+          "checks": {
+            "status": true,
+            "hard": true,
+            "quantity_or_verified_shortfall": true,
+            "unique": true,
+            "constraints": true,
+            "excluded": true
+          },
+          "passed": true
+        }
+      ]
+    },
+    {
+      "case": 11,
+      "passed": true,
+      "turns": [
+        {
+          "text": "Gợi ý 5 bài nhạc Việt tránh rap",
+          "status": "ready",
+          "count": 5,
+          "available": 11714,
+          "checks": {
+            "status": true,
+            "hard": true,
+            "quantity_or_verified_shortfall": true,
+            "unique": true,
+            "constraints": true,
+            "excluded": true
+          },
+          "passed": true
+        }
+      ]
+    },
+    {
+      "case": 12,
+      "passed": true,
+      "turns": [
+        {
+          "text": "Cho 4 bài jazz không live",
+          "status": "shortfall",
+          "count": 0,
+          "available": 0,
+          "checks": {
+            "status": true,
+            "hard": true,
+            "quantity_or_verified_shortfall": true,
+            "unique": true,
+            "constraints": true,
+            "excluded": true
+          },
+          "passed": true
+        }
+      ]
+    },
+    {
+      "case": 13,
+      "passed": true,
+      "turns": [
+        {
+          "text": "Cho 3 bài nhạc Việt không remix",
+          "status": "ready",
+          "count": 3,
+          "available": 11985,
+          "checks": {
+            "status": true,
+            "hard": true,
+            "quantity_or_verified_shortfall": true,
+            "unique": true,
+            "constraints": true,
+            "excluded": true
+          },
+          "passed": true
+        }
+      ]
+    },
+    {
+      "case": 14,
+      "passed": true,
+      "turns": [
+        {
+          "text": "Gợi ý 3 bài nhạc Anh tránh cover",
+          "status": "ready",
+          "count": 3,
+          "available": 28,
+          "checks": {
+            "status": true,
+            "hard": true,
+            "quantity_or_verified_shortfall": true,
+            "unique": true,
+            "constraints": true,
+            "excluded": true
+          },
+          "passed": true
+        }
+      ]
+    },
+    {
+      "case": 15,
+      "passed": true,
+      "turns": [
+        {
+          "text": "Gợi ý 3 bài của Mỹ Tâm",
+          "status": "ready",
+          "count": 3,
+          "available": 14,
+          "checks": {
+            "status": true,
+            "hard": true,
+            "quantity_or_verified_shortfall": true,
+            "unique": true,
+            "constraints": true,
+            "excluded": true
+          },
+          "passed": true
+        }
+      ]
+    },
+    {
+      "case": 16,
+      "passed": true,
+      "turns": [
+        {
+          "text": "Cho 4 bài của Lệ Quyên",
+          "status": "ready",
+          "count": 4,
+          "available": 18,
+          "checks": {
+            "status": true,
+            "hard": true,
+            "quantity_or_verified_shortfall": true,
+            "unique": true,
+            "constraints": true,
+            "excluded": true
+          },
+          "passed": true
+        }
+      ]
+    },
+    {
+      "case": 17,
+      "passed": true,
+      "turns": [
+        {
+          "text": "Gợi ý 3 bài nhạc Việt",
+          "status": "ready",
+          "count": 3,
+          "available": 12700,
+          "checks": {
+            "status": true,
+            "hard": true,
+            "quantity_or_verified_shortfall": true,
+            "unique": true,
+            "constraints": true,
+            "excluded": true
+          },
+          "passed": true
+        },
+        {
+          "text": "Cho thêm 3 bài giống vậy",
+          "status": "ready",
+          "count": 3,
+          "available": 12697,
+          "checks": {
+            "status": true,
+            "hard": true,
+            "quantity_or_verified_shortfall": true,
+            "unique": true,
+            "constraints": true,
+            "excluded": true
+          },
+          "passed": true
+        }
+      ]
+    },
+    {
+      "case": 18,
+      "passed": true,
+      "turns": [
+        {
+          "text": "Cho 3 bài nhạc Việt sau 2020",
+          "status": "ready",
+          "count": 3,
+          "available": 7551,
+          "checks": {
+            "status": true,
+            "hard": true,
+            "quantity_or_verified_shortfall": true,
+            "unique": true,
+            "constraints": true,
+            "excluded": true
+          },
+          "passed": true
+        },
+        {
+          "text": "Tránh rap",
+          "status": "ready",
+          "count": 3,
+          "available": 6788,
+          "checks": {
+            "status": true,
+            "hard": true,
+            "quantity_or_verified_shortfall": true,
+            "unique": true,
+            "constraints": true,
+            "excluded": true
+          },
+          "passed": true
+        }
+      ]
+    },
+    {
+      "case": 19,
+      "passed": true,
+      "turns": [
+        {
+          "text": "Cho 3 bài nhạc Việt",
+          "status": "ready",
+          "count": 3,
+          "available": 12700,
+          "checks": {
+            "status": true,
+            "hard": true,
+            "quantity_or_verified_shortfall": true,
+            "unique": true,
+            "constraints": true,
+            "excluded": true
+          },
+          "passed": true
+        },
+        {
+          "text": "Đổi sang nhạc Anh",
+          "status": "ready",
+          "count": 3,
+          "available": 28,
+          "checks": {
+            "status": true,
+            "hard": true,
+            "quantity_or_verified_shortfall": true,
+            "unique": true,
+            "constraints": true,
+            "excluded": true
+          },
+          "passed": true
+        }
+      ]
+    },
+    {
+      "case": 20,
+      "passed": true,
+      "turns": [
+        {
+          "text": "Gợi ý 3 bài pop",
+          "status": "ready",
+          "count": 3,
+          "available": 7293,
+          "checks": {
+            "status": true,
+            "hard": true,
+            "quantity_or_verified_shortfall": true,
+            "unique": true,
+            "constraints": true,
+            "excluded": true
+          },
+          "passed": true
+        },
+        {
+          "text": "Thêm jazz",
+          "status": "ready",
+          "count": 3,
+          "available": 7290,
+          "checks": {
+            "status": true,
+            "hard": true,
+            "quantity_or_verified_shortfall": true,
+            "unique": true,
+            "constraints": true,
+            "excluded": true
+          },
+          "passed": true
+        }
+      ]
+    },
+    {
+      "case": 21,
+      "passed": true,
+      "turns": [
+        {
+          "text": "Cho 3 bài nhạc Việt sau 2020",
+          "status": "ready",
+          "count": 3,
+          "available": 7551,
+          "checks": {
+            "status": true,
+            "hard": true,
+            "quantity_or_verified_shortfall": true,
+            "unique": true,
+            "constraints": true,
+            "excluded": true
+          },
+          "passed": true
+        },
+        {
+          "text": "Đổi sang trước 2010",
+          "status": "shortfall",
+          "count": 0,
+          "available": 0,
+          "checks": {
+            "status": true,
+            "hard": true,
+            "quantity_or_verified_shortfall": true,
+            "unique": true,
+            "constraints": true,
+            "excluded": true
+          },
+          "passed": true
+        }
+      ]
+    },
+    {
+      "case": 22,
+      "passed": true,
+      "turns": [
+        {
+          "text": "Gợi ý 3 bài nhạc Việt tránh rap",
+          "status": "ready",
+          "count": 3,
+          "available": 11714,
+          "checks": {
+            "status": true,
+            "hard": true,
+            "quantity_or_verified_shortfall": true,
+            "unique": true,
+            "constraints": true,
+            "excluded": true
+          },
+          "passed": true
+        },
+        {
+          "text": "Bỏ giới hạn ngôn ngữ",
+          "status": "ready",
+          "count": 3,
+          "available": 11727,
+          "checks": {
+            "status": true,
+            "hard": true,
+            "quantity_or_verified_shortfall": true,
+            "unique": true,
+            "constraints": true,
+            "excluded": true
+          },
+          "passed": true
+        }
+      ]
+    },
+    {
+      "case": 23,
+      "passed": true,
+      "turns": [
+        {
+          "text": "Cho 3 bài nhạc Việt",
+          "status": "ready",
+          "count": 3,
+          "available": 12700,
+          "checks": {
+            "status": true,
+            "hard": true,
+            "quantity_or_verified_shortfall": true,
+            "unique": true,
+            "constraints": true,
+            "excluded": true
+          },
+          "passed": true
+        },
+        {
+          "text": "Chỉ lấy 2 bài",
+          "status": "ready",
+          "count": 2,
+          "available": 12697,
+          "checks": {
+            "status": true,
+            "hard": true,
+            "quantity_or_verified_shortfall": true,
+            "unique": true,
+            "constraints": true,
+            "excluded": true
+          },
+          "passed": true
+        }
+      ]
+    },
+    {
+      "case": 24,
+      "passed": true,
+      "turns": [
+        {
+          "text": "Cho 3 bài jazz",
+          "status": "shortfall",
+          "count": 0,
+          "available": 0,
+          "checks": {
+            "status": true,
+            "hard": true,
+            "quantity_or_verified_shortfall": true,
+            "unique": true,
+            "constraints": true,
+            "excluded": true
+          },
+          "passed": true
+        },
+        {
+          "text": "Cho thêm 3 bài khác",
+          "status": "shortfall",
+          "count": 0,
+          "available": 0,
+          "checks": {
+            "status": true,
+            "hard": true,
+            "quantity_or_verified_shortfall": true,
+            "unique": true,
+            "constraints": true,
+            "excluded": true
+          },
+          "passed": true
+        },
+        {
+          "text": "Cho thêm 3 bài khác",
+          "status": "shortfall",
+          "count": 0,
+          "available": 0,
+          "checks": {
+            "status": true,
+            "hard": true,
+            "quantity_or_verified_shortfall": true,
+            "unique": true,
+            "constraints": true,
+            "excluded": true
+          },
+          "passed": true
+        }
+      ]
+    },
+    {
+      "case": 25,
+      "passed": true,
+      "turns": [
+        {
+          "text": "Cho 3 bài nhạc Việt",
+          "status": "ready",
+          "count": 3,
+          "available": 12700,
+          "checks": {
+            "status": true,
+            "hard": true,
+            "quantity_or_verified_shortfall": true,
+            "unique": true,
+            "constraints": true,
+            "excluded": true
+          },
+          "passed": true
+        },
+        {
+          "text": "Chỉ tiếng Việt và không lấy tiếng Việt",
+          "status": "clarify",
+          "count": 0,
+          "available": 12697,
+          "checks": {
+            "status": true,
+            "hard": true,
+            "quantity_or_verified_shortfall": true,
+            "unique": true,
+            "constraints": true,
+            "excluded": true
+          },
+          "passed": true
+        }
+      ]
+    },
+    {
+      "case": 26,
+      "passed": true,
+      "turns": [
+        {
+          "text": "Chỉ rap nhưng không rap",
+          "status": "clarify",
+          "count": 0,
+          "available": 12728,
+          "checks": {
+            "status": true,
+            "hard": true,
+            "quantity_or_verified_shortfall": true,
+            "unique": true,
+            "constraints": true,
+            "excluded": true
+          },
+          "passed": true
+        }
+      ]
+    },
+    {
+      "case": 27,
+      "passed": true,
+      "turns": [
+        {
+          "text": "Sau 2022 và trước 2010",
+          "status": "clarify",
+          "count": 0,
+          "available": 12728,
+          "checks": {
+            "status": true,
+            "hard": true,
+            "quantity_or_verified_shortfall": true,
+            "unique": true,
+            "constraints": true,
+            "excluded": true
+          },
+          "passed": true
+        }
+      ]
+    },
+    {
+      "case": 28,
+      "passed": true,
+      "turns": [
+        {
+          "text": "Gợi ý 0 bài nhạc Việt",
+          "status": "clarify",
+          "count": 0,
+          "available": 12728,
+          "checks": {
+            "status": true,
+            "hard": true,
+            "quantity_or_verified_shortfall": true,
+            "unique": true,
+            "constraints": true,
+            "excluded": true
+          },
+          "passed": true
+        }
+      ]
+    },
+    {
+      "case": 29,
+      "passed": true,
+      "turns": [
+        {
+          "text": "Cho 101 bài jazz",
+          "status": "clarify",
+          "count": 0,
+          "available": 12728,
+          "checks": {
+            "status": true,
+            "hard": true,
+            "quantity_or_verified_shortfall": true,
+            "unique": true,
+            "constraints": true,
+            "excluded": true
+          },
+          "passed": true
+        }
+      ]
+    },
+    {
+      "case": 30,
+      "passed": true,
+      "turns": [
+        {
+          "text": "Nhạc Việt trước 1901",
+          "status": "shortfall",
+          "count": 0,
+          "available": 0,
+          "checks": {
+            "status": true,
+            "hard": true,
+            "quantity_or_verified_shortfall": true,
+            "unique": true,
+            "constraints": true,
+            "excluded": true
+          },
+          "passed": true
+        }
+      ]
+    }
+  ]
+}

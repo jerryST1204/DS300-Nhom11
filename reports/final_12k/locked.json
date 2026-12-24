@@ -1,0 +1,63 @@
+{
+  "winner": "current",
+  "weights": {
+    "current": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "collaborative": [
+      1.5,
+      1.5,
+      0.5,
+      0.5
+    ],
+    "recall": [
+      1.2,
+      1.5,
+      0.7,
+      0.6
+    ],
+    "tower": [
+      0.8,
+      0.8,
+      1,
+      1.4
+    ],
+    "content": [
+      0.8,
+      0.8,
+      1.5,
+      0.9
+    ]
+  },
+  "validation": {
+    "current": {
+      "queries": 76,
+      "ndcg10": 0.3329263897932135,
+      "recall100": 0.5455223683863353
+    },
+    "collaborative": {
+      "queries": 76,
+      "ndcg10": 0.30284772993992265,
+      "recall100": 0.5567367891586287
+    },
+    "recall": {
+      "queries": 76,
+      "ndcg10": 0.2998636433588232,
+      "recall100": 0.5598088414753665
+    },
+    "tower": {
+      "queries": 76,
+      "ndcg10": 0.2973129714625875,
+      "recall100": 0.5321381650437231
+    },
+    "content": {
+      "queries": 76,
+      "ndcg10": 0.29713519477509776,
+      "recall100": 0.5294564516484042
+    }
+  },
+  "selection": "Highest validation Recall@100 without reducing validation NDCG@10"
+}

@@ -1,0 +1,9 @@
+{
+  "catalog": "audio_lyrics_12728",
+  "tower_weights": [0.8, 0.1, 0.1],
+  "tower_checkpoint": "tower_80_10_10.npz",
+  "rrf_k": 10,
+  "mmr_lambda": 0.9,
+  "content_lyrics": 0.05,
+  "content_audio": 0.05
+}

@@ -1,0 +1,25 @@
+\section{Phân tích chuyên sâu}
+\subsection{Tách vai trò đặc trưng giữa mô hình không học và có học}
+Phát hiện trung tâm của thực nghiệm là \textit{Audio Features} và \textit{Lyrics Embedding} \textbf{làm suy giảm} hiệu năng ở \textit{Content Cosine} (không học), nhưng lại \textbf{gia tăng} hiệu năng ở \textit{Two-Tower} (có học). Nguyên nhân đến từ bản chất của không gian đặc trưng: 28 chỉ số âm học thô (tempo, chroma, MFCC) dễ kéo hai bài khác hẳn ca sĩ hoặc ngôn ngữ lại gần nhau, trong khi lời bài hát Việt có nhiều chủ đề giao thoa. Khi cộng tuyến tính trực tiếp vào phép so khớp cố định, hai nguồn này làm pha loãng tín hiệu nghệ sĩ, thể loại và năm phát hành vốn sắc nét nhất trong Song Text và Metadata Summary --- khiến Recall@100 toàn \textit{pipeline} giảm từ 59,61\% xuống 58,30\% ($5\%/5\%$) và xuống 54,47\% ($15\%/15\%$).
+
+Trái lại, nhờ huấn luyện giám sát trên 70.549 cặp \textit{co-occurrence} mỗi vòng lặp, \textit{Two-Tower} học được phép chiếu phi tuyến 64 chiều có khả năng trích lọc tín hiệu phân biệt từ Audio/Lyrics và triệt tiêu nhiễu. Khi kết hợp cặp cờ nhị phân $[m_{\mathrm{audio}}, m_{\mathrm{lyrics}}]$, cấu hình 80/10/10 vượt bản chỉ dùng Song Text trên cả đánh giá đơn lẻ (NDCG@10 0,3512 so với 0,3341; Recall@100 45,63\% so với 44,52\%) lẫn toàn \textit{pipeline} (NDCG@10 0,4196 so với 0,4120; Recall@100 58,30\% so với 57,18\%). Do đó, việc tách riêng văn bản/metadata thuần cho \textit{Content Cosine} và đa phương thức \textit{Missing-Modality} cho \textit{Two-Tower} là một lựa chọn kiến trúc hiệu quả và có cơ sở thực nghiệm vững chắc.
+
+\subsection{Tối ưu hóa RRF và cân bằng độ đa dạng với MMR}
+Trong khảo sát tham số $k \in \{10,20,40,60\}$ trên 341 truy vấn Validation, việc giảm $k$ từ 60 xuống 10 đẩy mạnh NDCG@10 từ 0,3944 lên 0,4198 ($+0{,}0254$) và Hit@10 từ 80,65\% lên 81,82\%, trong khi chỉ giảm nhẹ 0,21 điểm \% Recall@100 (58,53\% xuống 58,32\%). Điều này đặc biệt phù hợp với giao diện hội thoại vốn tập trung vào Top 5--10 bài mỗi lượt. Ở phép thử 6 bộ trọng số \texttt{[KNN, ALS, Content, Two-Tower]}, trọng số đều $[1,1,1,1]$ đạt cân bằng tối ưu giữa ba chỉ số (NDCG@10 0,4196, Recall@100 58,30\%, Hit@10 81,82\%); thiên lệch quá mạnh sang \textit{Collaborative Filtering} (\texttt{collab}: $[1{,}5;1{,}5;0{,}5;0{,}5]$) kéo NDCG@10 tụt xuống 0,3253, còn thiên lệch sang Two-Tower (\texttt{tower\_heavy}: $[0{,}8;0{,}8;1{,}0;1{,}4]$) chỉ nhỉnh $+0{,}0020$ NDCG@10 nhưng mất $-0{,}63$ điểm \% Recall@100 và $-2{,}05$ điểm \% Hit@10.
+
+Đối với MMR, Hình~\ref{fig:diversity} minh họa đường đánh đổi \textit{accuracy--diversity} giữa NDCG@10 và ILD@10 khi thay đổi $\lambda \in [0{,}50;\,1{,}00]$ (Recall@100 giữ nguyên 58,30\%). Khi hạ $\lambda$ từ 1,00 xuống 0,50, ILD@10 tăng mạnh từ 0,3496 lên 0,3687 nhưng NDCG@10 giảm $-0{,}0181$. Điểm khóa \textbf{$\lambda=0{,}90$} đem lại sự cân bằng lý tưởng: nâng ILD@10 lên 0,3519, đạt đỉnh Hit@10 (81,82\% so với 81,52\% khi tắt MMR) và chỉ đổi $-0{,}0015$ NDCG@10 --- đóng vai trò van chống lặp hiệu quả cho phiên hội thoại thực tế.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=.95\columnwidth]{figures/diversity.pdf}
+\caption{Đường đánh đổi giữa NDCG@10 và ILD@10 theo hệ số MMR $\lambda$ trên 341 truy vấn Validation.}
+\label{fig:diversity}
+\end{figure}
+
+\subsection{Khắc phục trade-off trên Frozen Fresh Test}
+Ưu điểm lớn nhất của VieMuse 28k thể hiện rõ trên 205 playlist \textit{Frozen Fresh Test}: so với phiên bản lọc cứng 12k trước đây vốn gặp sụt giảm Recall@100 ($-4{,}12$ điểm \% trên Test cũ và $-1{,}32$ điểm \% trên Fresh 160), kiến trúc \textit{Missing-Modality} trên toàn bộ 28.665 bài kết hợp \textit{Content Cosine} thuần văn bản đã \textbf{đảo chiều thành công} xu hướng này. Trên Fresh 205, VieMuse 28k tăng đồng thời cả NDCG@10 ($+0{,}0151$; KTC 95\% $[0{,}0001;\,0{,}0300]$), Recall@100 ($+0{,}08$ điểm \%), Hit@10 ($+0{,}98$ điểm \%), ILD@10 ($+0{,}0078$) lẫn Coverage@100 ($+0{,}44$ điểm \%).
+
+\subsection{Giới hạn nghiên cứu và khả năng tái lập}
+Để đánh giá khách quan, nghiên cứu ghi nhận ba giới hạn chính cần tiếp tục hoàn thiện: (1) benchmark \textit{offline} hiện sử dụng \textit{playlist co-occurrence} làm tín hiệu đại diện, cần bổ sung \textit{Blinded Human Evaluation} theo biểu mẫu chấm mù Top-10 thang 0/1/2 đã chuẩn bị sẵn; (2) thí điểm phân loại Mood với nhãn yếu trên hai lớp chính (\textit{buồn}, \textit{thư giãn}) mới dừng ở mức tham khảo phụ trợ; và (3) bộ NLU theo quy tắc chưa bao quát hết các diễn đạt tiếng lóng hoặc ẩn dụ ngoài từ điển.
+
+Toàn bộ cấu hình khóa, script kiểm toán trùng lặp, kết quả \textit{hyperparameter sweep} và bảng điểm từng truy vấn đều được lưu trữ đầy đủ tại thư mục \nolinkurl{reports/full_28k/} để bảo đảm khả năng tái lập độc lập.

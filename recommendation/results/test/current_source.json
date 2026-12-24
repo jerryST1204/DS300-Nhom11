@@ -1,0 +1,28 @@
+{
+  "note": "Source snapshot after functional package reorganization; original experiment lock and archives remain unchanged.",
+  "sha256": {
+    "data/manifest.json": "8538354b7bc6d56d18b57d7373ff489d12231bfcaad75e179931adbd1b131ff8",
+    "load_data.py": "83249cd158ff4d1533c0c9c9098715c51b935e89c10e2c46f49a8bba6f2a4bcb",
+    "recommendation/__init__.py": "18d48c62a00b6148ff6c11458f54665e4a16c0f59005e07c97418ac2f05ba94c",
+    "recommendation/evaluator.py": "480e48be3b8eb3cbd7400657939c2658607267dac3d2ca9da59ca3567dfd424c",
+    "recommendation/feature_ablation.py": "c6fea234d24046533f98ba3d186c35364b74f049327628637ceef004125b5c6b",
+    "recommendation/final_eval.py": "29bf0c97703bd0a922efeb05b8dceca2b557f35fc2bd10dfe6ee3ce66cf3b984",
+    "recommendation/metadata_validation.py": "41631320d22b8994a9e62825475e0993e5c692d42c55e8f89f119c0f642f938e",
+    "recommendation/models/__init__.py": "6b632180547d905e14896c1fa52938bcf2bd8e384b2f3b50a236c2b4c05037af",
+    "recommendation/models/als.py": "de75a55771a506d1c94bef8472fe5c21a71b2304027aa3d392fde1ccecb35f14",
+    "recommendation/models/content_cosine.py": "0e1c8f7504174365dfaf64779918513c5ce6827c76280f86f52d85f8b6766650",
+    "recommendation/models/hybrid_rrf.py": "df8d3677dd31293f0bb3d6977045176afd20d0cd5be7b802ce8d0061d2d450a1",
+    "recommendation/models/item_knn.py": "195340d1420b9ed3a33d405b4f9a98a1bfd7e7f169caeeed5a3c1354e9f862e2",
+    "recommendation/models/mmr.py": "fa0d75da4cd05d904d4f43379abbdd0b03c9a3615fcff87ddc8460cfa93fbd22",
+    "recommendation/models/popularity.py": "c73c143ad91ed511429f08a3d8ca422726fe15310dca97ba5ea5f249aa62af01",
+    "recommendation/models/two_tower.py": "6775c6cc2fe5247c4ce9934950ff8edcabcb46c247b437644e664fbca3b29051",
+    "recommendation/precompute.py": "43c22ef8f90bffe707c7364c894da3ccc06b982eeea087fac4170898a65460bd",
+    "recommendation/recheck.py": "ce18b8021119f0deb3fc4b2842473a45b7d7c83b44f46af04cb6b0773cdcd238",
+    "recommendation/recommender.py": "24f6b21bef8ee6d1b962f92e5a74bd5203d9fcf346f566c9ee20ad3079c6adc6",
+    "recommendation/run_experiment.py": "0ebb4161182aa11ad7d239da57395a196d3a13e428d9844964c895ab6ba94a60",
+    "recommendation/runtime.py": "ecd976493a4f7df7809008ec0f313aa70c48a058fd2a865c5006408aa9fbf475",
+    "recommendation/validation_study.py": "cf2ef0ee120dcebaadc18560ac44ff7dadc73707a9d9bd943ba1321e35b0f9b2",
+    "recommendation/verify.py": "ac3633c6872cd50b9fa4a7ddb65b7db16810f5318308ecb5aed194292a3bcbf3",
+    "scripts/validate.py": "5e6e4b9f2a560eceb8f308657c42cca68d31ba7fe5d2f809b89175db34dd6e94"
+  }
+}

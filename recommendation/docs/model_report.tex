@@ -1,0 +1,78 @@
+% Phần nội dung ghép vào tài liệu ACL tiếng Việt của nhóm. Dùng natbib.
+\section{Tầng khuyến nghị}
+\label{sec:recommendation}
+Chúng tôi xem việc tìm ứng viên là bài toán bổ sung bài hát cho playlist. Với ba bài đầu vào, hệ thống trả về tối đa 100 mã bài khác nhau, kèm điểm và thứ hạng. Hệ thống loại các bài đầu vào trước khi chấm. Câu hỏi thực nghiệm là liệu việc kết hợp tín hiệu đồng xuất hiện và nội dung có giúp tìm lại nhiều bài bị ẩn hơn từng phương pháp riêng lẻ hay không.
+
+\subsection{Xếp hạng ứng viên}
+\paragraph{Độ phổ biến và lọc cộng tác.}
+M0 xếp hạng theo số playlist huấn luyện chứa mỗi bài. M1 áp dụng lọc cộng tác theo bài hát \citep{recommendationsarwar}. Mỗi cột của ma trận tương tác nhị phân biểu diễn một bài. Với mỗi bài đầu vào, M1 giữ 200 láng giềng có cosine dương cao nhất, rồi cộng điểm của từng ứng viên qua các danh sách này.
+
+M2 dùng bình phương tối thiểu luân phiên cho phản hồi ngầm \citep{recommendationhu}. Độ tin cậy của ô $(p,i)$ là $1+40X_{pi}$, với $X_{pi}=1$ khi playlist $p$ chứa bài $i$ và bằng 0 khi chưa quan sát thấy. Mô hình học 64 chiều qua 10 vòng, hệ số điều chuẩn bằng 0{,}1. Với playlist mới, M2 cố định vector bài hát và chỉ dùng các bài đầu vào có tương tác Warm để suy ra vector playlist.
+
+\paragraph{Nội dung.}
+Hai trường thể loại và năm công bố được cập nhật sau khi khóa cấu hình để bổ sung thông tin hiển thị. Các phương pháp dưới đây giữ nguyên đặc trưng tại thời điểm thực nghiệm.
+M3 tính cosine riêng trong từng không gian đặc trưng. Với mỗi ứng viên, phương pháp lấy trung bình cosine trên các bài đầu vào có vector khả dụng, rồi lấy trung bình các thành phần mà cả hai phía đều có dữ liệu. Nhờ đó, ứng viên thiếu một đặc trưng vẫn có thể nhận điểm từ các đặc trưng còn lại.
+
+M4 dùng kiến trúc hai tháp \citep{recommendationyi}. Một tháp nhận trung bình các vector Emotion đã chuẩn hóa của nhóm đầu vào, tháp kia nhận vector của bài ứng viên. Mỗi tháp dùng phép chiếu riêng từ 1.024 xuống 64 chiều, hàm tanh và chuẩn hóa theo chuẩn Euclid. Điểm phù hợp là tích vô hướng của hai đầu ra.
+
+Mỗi vòng học tạo 70.549 cặp từ Full Train. Mỗi lần một bài xuất hiện trong playlist, nhóm dùng bài đó làm đích một lần và chọn tối đa ba bài khác cùng playlist làm đầu vào. Mô hình tối thiểu hóa mất mát entropy chéo trên các điểm tương đồng trong lô. Các đích khác trong lô đóng vai trò mẫu âm, trừ những bài cũng thuộc playlist đầu vào. Nhóm dùng Adam với tốc độ học 0{,}001, lô 256 mẫu và nhiệt độ 0{,}1. Recall@100 trên tập xác thực đạt cao nhất ở vòng 5. Sau ba vòng không cải thiện, quá trình học dừng ở vòng 8 và giữ trọng số vòng 5.
+
+\subsection{Kết hợp và đa dạng hóa}
+M5 dùng Reciprocal Rank Fusion \citep{recommendationrrf} để kết hợp 100 vị trí đầu của mỗi phương pháp M1--M4. Gọi $L_m$ là danh sách của mô hình $m$ và $r_m(i)$ là thứ hạng của bài $i$ tính từ 1. Điểm kết hợp là
+\[
+R(i)=\sum_{m:\,i\in L_m}\frac{1}{60+r_m(i)}.
+\]
+Bài vắng mặt trong một danh sách không nhận điểm từ danh sách đó. Bốn nguồn có trọng số bằng nhau. Khi hai bài bằng điểm, hệ thống ưu tiên chỉ số bài nhỏ hơn.
+
+M6 giữ bài đầu tiên của M5 và sắp xếp lại các bài còn lại theo MMR \citep{recommendationmmr}. Với tập bài đã chọn $S$, mỗi bước chọn bài chưa có trong $S$ có điểm cao nhất theo
+\[
+\lambda \widehat R(i)-(1-\lambda)\max_{j\in S}\cos(e_i,e_j).
+\]
+Ở đây $\widehat R$ là điểm RRF chuẩn hóa về $[0,1]$ trong từng truy vấn và $e_i$ là vector Emotion. M6 giữ nguyên tập ứng viên nên chỉ có thể thay đổi thứ tự và thành phần của các danh sách ngắn hơn.
+
+\section{Thực nghiệm tầng khuyến nghị}
+\paragraph{Giao thức.}
+Full Train có 3.285 playlist. Riêng M1 và M2 học trên Warm Train, chỉ giữ các bài xuất hiện trong ít nhất hai playlist huấn luyện. Tập này có 3.225 playlist, 57.450 cặp và 12.377 bài có tương tác. Cả bảy phương pháp được đánh giá trên cùng truy vấn Full với danh mục 30.633 bài. M1 và M2 chỉ có thể đề xuất bài thuộc Warm. Trên tập xác thực, cả hai đều trả danh sách rỗng cho 76 truy vấn và nhận điểm 0 ở các truy vấn đó.
+
+Để đo độ phủ, nhóm đếm các truy vấn còn ít nhất một bài đầu vào và một đáp án sau khi lọc theo Warm. Tập xác thực giữ 250/341 truy vấn và 4.436/7.349 lượt đích. Tập kiểm tra giữ 128/158 truy vấn (81{,}01\%) và 2.472/2.876 lượt đích (85{,}95\%). Các tập con này chỉ dùng để phân tích độ phủ.
+
+Với tập đáp án $T_q$ và tập $K$ bài đầu $A_q^K$, Recall@K của truy vấn $q$ là $|T_q\cap A_q^K|/|T_q|$. Chúng tôi lấy trung bình theo truy vấn và chọn Recall@100 làm chỉ số chính. NDCG@10 dùng độ liên quan nhị phân. HR@10 là tỷ lệ truy vấn có ít nhất một đáp án trong 10 vị trí đầu. Độ phủ là tỷ lệ bài khác nhau trong toàn bộ danh sách Top 100 trên tổng số bài trong danh mục.
+
+\paragraph{Chọn cấu hình trên tập xác thực.}
+Chúng tôi thử 50, 100 và 200 láng giềng cho M1, 32 và 64 chiều cho M2, cùng các hằng số RRF 10, 30 và 60 cho M5. Cấu hình đạt Recall@100 cao nhất của từng phương pháp được giữ lại. Với M3, dùng đủ bốn đặc trưng đạt 39{,}58\%. Khi lần lượt bỏ Emotion, Summary, Lyrics hoặc Audio, kết quả là 2{,}28\%, 39{,}68\%, 40{,}42\% và 45{,}57\%. Vì vậy M3 dùng Emotion, Summary và Lyrics. Độ phủ của Emotion đạt 100\%, trong khi ba đặc trưng còn lại chỉ có ở 2.193, 2.186 và 4.880 bài tương ứng với Summary, Lyrics và Audio. Chênh lệch khi bỏ Emotion vì thế còn phản ánh mức thiếu dữ liệu.
+
+Chúng tôi đo ILD@10 bằng trung bình khoảng cách $1-\cos$ giữa các cặp bài trong 10 vị trí đầu, rồi lấy trung bình trên các truy vấn. Trong các giá trị $\lambda$ gồm 1, 0{,}9, 0{,}75, 0{,}5 và 0{,}25, giá trị 0{,}9 giữ NDCG@10 cao nhất trong nhóm cải thiện ILD@10 so với M5. Tất cả cấu hình được khóa trước khi chấm tập kiểm tra.
+
+\begin{table*}[t]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrrrr}
+\hline
+Phương pháp & R@100 & R@10 & NDCG@10 & HR@10 & Phủ@100 & ms/truy vấn \\
+\hline
+M0 Most Popular & 6,76 & 0,96 & 0,0302 & 17,09 & 0,33 & \textbf{0,035} \\
+M1 Item-KNN & 31,61 & 12,45 & 0,2242 & 47,47 & 20,41 & 0,478 \\
+M2 Implicit ALS & 34,61 & 9,97 & 0,2143 & 49,37 & 18,59 & 2,049 \\
+M3 Content Cosine & 38,84 & 26,63 & 0,2747 & 48,73 & 27,79 & 14,369 \\
+M4 Two-Tower & 40,64 & 25,39 & 0,2804 & 56,33 & \textbf{36,54} & 3,201 \\
+M5 Hybrid RRF & \textbf{58,98} & 30,23 & 0,3528 & 72,78 & 30,35 & 18,529 \\
+M6 RRF + MMR & \textbf{58,98} & \textbf{30,53} & \textbf{0,3558} & \textbf{74,68} & 30,35 & 18,145 \\
+\hline
+\end{tabular}
+\caption{Kết quả trên 158 truy vấn Full Test. R, HR và độ phủ tính theo phần trăm. Thời gian gồm xếp hạng và lọc kết quả sau khi mô hình đã khởi tạo, không gồm huấn luyện, chấm điểm hay giao diện hội thoại.}
+\label{tab:recommendation-results}
+\end{table*}
+
+\paragraph{Kết quả và giới hạn.}
+Bảng~\ref{tab:recommendation-results} cho thấy M5 tìm lại trung bình 58{,}98\% số bài bị ẩn của mỗi playlist trong 100 gợi ý đầu. Kết quả này cao hơn M4, phương pháp đơn lẻ tốt nhất theo Recall@100, 18{,}34 điểm phần trăm. Đổi lại, M5 giới thiệu 9.296 bài khác nhau so với 11.193 bài của M4. Sau khi sắp xếp lại bằng MMR, số truy vấn có đáp án trong Top 10 tăng từ 115 lên 118 và ILD@10 tăng từ 0{,}3609 lên 0{,}3641. Đây là các chênh lệch quan sát được, chưa kiểm định ý nghĩa thống kê.
+
+Tỷ lệ lượt đích chưa gặp trong Full Train là 21{,}76\% trên tập xác thực và 2{,}26\% trên tập kiểm tra. Khác biệt này cần được cân nhắc khi so sánh hai tập. Việc đánh giá dùng một tập giữ lại nội bộ trên danh mục cố định, với nguồn được lựa chọn có sử dụng thống kê tổng hợp. Kết quả phản ánh khả năng bổ sung playlist trong phạm vi này. Quy trình tạo Emotion chưa được xác minh đầy đủ và ILD dùng chính không gian vector mà MMR khai thác. Cần đánh giá độc lập trước khi kết luận về trải nghiệm đa dạng hay sở thích của người nghe.
+
+\paragraph{Thử nghiệm bổ sung trên tập xác thực.}
+Sau khi hoàn tất đánh giá trên tập kiểm tra, nhóm thử thêm nhãn thể loại hoặc chủ đề và năm công bố trên Zing. Mỗi nhãn và mỗi năm có một cột riêng, giá trị thiếu không kích hoạt cột nào. Khi thêm cả hai vào M3 với trọng số đều, Recall@100 giảm từ 45{,}57\% xuống 21{,}04\%. Khi ghép hai nhóm đặc trưng với Emotion và huấn luyện lại M4, Recall@100 của M4 tăng từ 45{,}11\% lên 47{,}75\%. Giữ M3 gốc và chỉ thay M4 giúp Recall@100 của M6 tăng từ 58{,}79\% lên 59{,}68\% trên 341 truy vấn xác thực, trong khi độ phủ giảm 0{,}69 điểm phần trăm. Các biến thể này chưa được đánh giá độc lập và không thuộc Bảng~\ref{tab:recommendation-results}.
+Trên cùng 341 playlist xác thực, Recall@100 của M6 tăng ở 83 playlist, giữ nguyên ở 223 và giảm ở 35. Trong 1.599 lượt đích chưa xuất hiện ở tập huấn luyện, số lượt tìm lại trong 100 vị trí đầu tăng từ 1.039 lên 1.061.
+
+Chênh lệch Recall@100 trung bình giữa hai bản M6 là $+0{,}891$ điểm phần trăm. Khi lấy mẫu lại theo cặp playlist 20.000 lần, khoảng tin cậy bootstrap phân vị 95\% là $[-0{,}008; 1{,}676]$ điểm phần trăm và chứa 0. Kiểm định đổi dấu hai phía 100.000 lần cho $p=0{,}0308$ với giả định có thể hoán đổi hai nhãn mô hình trong từng cặp. Hai cách đánh giá dùng giả định khác nhau. Đây là phân tích thăm dò trên chính tập đã dùng chọn cấu hình.
+
+Khi thêm riêng thể loại hoặc năm công bố vào Emotion, M4 đạt Recall@100 lần lượt là 46{,}99\% và 47{,}79\%. Chênh lệch giữa bản chỉ thêm năm và bản thêm cả hai chỉ khoảng 0{,}04 điểm phần trăm. Với M4 dùng cả hai trường, lần lượt bỏ M1, M2, M3 và M4 khỏi M5 làm Recall@100 giảm 1{,}21, 2{,}68, 5{,}35 và 3{,}67 điểm phần trăm. Trên 24 truy vấn có cả ba bài đầu vào chưa gặp trong Full Train, M1 và M2 đều trả về danh sách rỗng, còn M6 dùng M4 mới đạt 83{,}00\%. Nhóm nhỏ này chưa đại diện cho mọi truy vấn có bài mới.

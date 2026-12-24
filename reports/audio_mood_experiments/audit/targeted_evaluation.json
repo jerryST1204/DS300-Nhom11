@@ -1,0 +1,455 @@
+{
+  "config": {
+    "kind": "LR",
+    "C": 1.0
+  },
+  "protocol": "Frozen LR/SVM choice; refit on all valid original labels per annotator. New targeted sample is enriched by predicted mood, not representative of catalog. Top-2. Artist overlap reported; predictions evaluated separately for each annotator.",
+  "listeners": {
+    "1": {
+      "train": 76,
+      "test": 80,
+      "unseen_artist": 69,
+      "selected": {
+        "micro": 0.40268456375838924,
+        "macro8": 0.38018658424908425,
+        "per_label": {
+          "sad": {
+            "precision": 0.375,
+            "recall": 0.6666666666666666,
+            "f1": 0.48,
+            "support": 18
+          },
+          "happy": {
+            "precision": 0.17073170731707318,
+            "recall": 0.6363636363636364,
+            "f1": 0.2692307692307692,
+            "support": 11
+          },
+          "chill": {
+            "precision": 0.5238095238095238,
+            "recall": 0.5238095238095238,
+            "f1": 0.5238095238095238,
+            "support": 21
+          },
+          "energetic": {
+            "precision": 0.5357142857142857,
+            "recall": 0.6818181818181818,
+            "f1": 0.6,
+            "support": 22
+          },
+          "nostalgic": {
+            "precision": 0.4,
+            "recall": 0.2857142857142857,
+            "f1": 0.3333333333333333,
+            "support": 21
+          },
+          "romantic": {
+            "precision": 0.25,
+            "recall": 0.2857142857142857,
+            "f1": 0.26666666666666666,
+            "support": 7
+          },
+          "tense": {
+            "precision": 0.5714285714285714,
+            "recall": 0.2857142857142857,
+            "f1": 0.38095238095238093,
+            "support": 14
+          },
+          "solemn": {
+            "precision": 0.375,
+            "recall": 0.125,
+            "f1": 0.1875,
+            "support": 24
+          }
+        }
+      },
+      "current": {
+        "micro": 0.6442953020134228,
+        "macro8": 0.6117674479844646,
+        "per_label": {
+          "sad": {
+            "precision": 0.5238095238095238,
+            "recall": 0.6111111111111112,
+            "f1": 0.5641025641025641,
+            "support": 18
+          },
+          "happy": {
+            "precision": 0.42857142857142855,
+            "recall": 0.2727272727272727,
+            "f1": 0.3333333333333333,
+            "support": 11
+          },
+          "chill": {
+            "precision": 0.5357142857142857,
+            "recall": 0.7142857142857143,
+            "f1": 0.6122448979591837,
+            "support": 21
+          },
+          "energetic": {
+            "precision": 0.75,
+            "recall": 0.5454545454545454,
+            "f1": 0.631578947368421,
+            "support": 22
+          },
+          "nostalgic": {
+            "precision": 0.46875,
+            "recall": 0.7142857142857143,
+            "f1": 0.5660377358490566,
+            "support": 21
+          },
+          "romantic": {
+            "precision": 0.5,
+            "recall": 0.5714285714285714,
+            "f1": 0.5333333333333333,
+            "support": 7
+          },
+          "tense": {
+            "precision": 0.5833333333333334,
+            "recall": 1.0,
+            "f1": 0.7368421052631579,
+            "support": 14
+          },
+          "solemn": {
+            "precision": 0.9166666666666666,
+            "recall": 0.9166666666666666,
+            "f1": 0.9166666666666666,
+            "support": 24
+          }
+        }
+      },
+      "unseen_artist_metrics": {
+        "selected": {
+          "micro": 0.3798449612403101,
+          "macro8": 0.365391848505215,
+          "per_label": {
+            "sad": {
+              "precision": 0.3333333333333333,
+              "recall": 0.6428571428571429,
+              "f1": 0.43902439024390244,
+              "support": 14
+            },
+            "happy": {
+              "precision": 0.1388888888888889,
+              "recall": 0.5555555555555556,
+              "f1": 0.2222222222222222,
+              "support": 9
+            },
+            "chill": {
+              "precision": 0.5555555555555556,
+              "recall": 0.5263157894736842,
+              "f1": 0.5405405405405406,
+              "support": 19
+            },
+            "energetic": {
+              "precision": 0.5454545454545454,
+              "recall": 0.631578947368421,
+              "f1": 0.5853658536585366,
+              "support": 19
+            },
+            "nostalgic": {
+              "precision": 0.35714285714285715,
+              "recall": 0.2777777777777778,
+              "f1": 0.3125,
+              "support": 18
+            },
+            "romantic": {
+              "precision": 0.2857142857142857,
+              "recall": 0.3333333333333333,
+              "f1": 0.3076923076923077,
+              "support": 6
+            },
+            "tense": {
+              "precision": 0.5,
+              "recall": 0.23076923076923078,
+              "f1": 0.3157894736842105,
+              "support": 13
+            },
+            "solemn": {
+              "precision": 0.375,
+              "recall": 0.13636363636363635,
+              "f1": 0.2,
+              "support": 22
+            }
+          }
+        },
+        "current": {
+          "micro": 0.6511627906976745,
+          "macro8": 0.608116988661318,
+          "per_label": {
+            "sad": {
+              "precision": 0.4666666666666667,
+              "recall": 0.5,
+              "f1": 0.4827586206896552,
+              "support": 14
+            },
+            "happy": {
+              "precision": 0.3333333333333333,
+              "recall": 0.2222222222222222,
+              "f1": 0.26666666666666666,
+              "support": 9
+            },
+            "chill": {
+              "precision": 0.5555555555555556,
+              "recall": 0.7894736842105263,
+              "f1": 0.6521739130434783,
+              "support": 19
+            },
+            "energetic": {
+              "precision": 0.7142857142857143,
+              "recall": 0.5263157894736842,
+              "f1": 0.6060606060606061,
+              "support": 19
+            },
+            "nostalgic": {
+              "precision": 0.5,
+              "recall": 0.7222222222222222,
+              "f1": 0.5909090909090909,
+              "support": 18
+            },
+            "romantic": {
+              "precision": 0.5,
+              "recall": 0.6666666666666666,
+              "f1": 0.5714285714285714,
+              "support": 6
+            },
+            "tense": {
+              "precision": 0.6190476190476191,
+              "recall": 1.0,
+              "f1": 0.7647058823529411,
+              "support": 13
+            },
+            "solemn": {
+              "precision": 0.9523809523809523,
+              "recall": 0.9090909090909091,
+              "f1": 0.9302325581395349,
+              "support": 22
+            }
+          }
+        }
+      }
+    },
+    "2": {
+      "train": 76,
+      "test": 80,
+      "unseen_artist": 69,
+      "selected": {
+        "micro": 0.47540983606557374,
+        "macro8": 0.44338925112924726,
+        "per_label": {
+          "sad": {
+            "precision": 0.65,
+            "recall": 0.3333333333333333,
+            "f1": 0.4406779661016949,
+            "support": 39
+          },
+          "happy": {
+            "precision": 0.2926829268292683,
+            "recall": 0.7058823529411765,
+            "f1": 0.41379310344827586,
+            "support": 17
+          },
+          "chill": {
+            "precision": 0.5833333333333334,
+            "recall": 0.25,
+            "f1": 0.35,
+            "support": 28
+          },
+          "energetic": {
+            "precision": 0.7142857142857143,
+            "recall": 0.6521739130434783,
+            "f1": 0.6818181818181818,
+            "support": 23
+          },
+          "nostalgic": {
+            "precision": 0.71875,
+            "recall": 0.5897435897435898,
+            "f1": 0.647887323943662,
+            "support": 39
+          },
+          "romantic": {
+            "precision": 0.3333333333333333,
+            "recall": 0.11764705882352941,
+            "f1": 0.17391304347826086,
+            "support": 17
+          },
+          "tense": {
+            "precision": 0.46153846153846156,
+            "recall": 0.35294117647058826,
+            "f1": 0.4,
+            "support": 17
+          },
+          "solemn": {
+            "precision": 0.6,
+            "recall": 0.34615384615384615,
+            "f1": 0.43902439024390244,
+            "support": 26
+          }
+        }
+      },
+      "current": {
+        "micro": 0.6721311475409836,
+        "macro8": 0.6472708876775348,
+        "per_label": {
+          "sad": {
+            "precision": 0.7619047619047619,
+            "recall": 0.41025641025641024,
+            "f1": 0.5333333333333333,
+            "support": 39
+          },
+          "happy": {
+            "precision": 0.7142857142857143,
+            "recall": 0.29411764705882354,
+            "f1": 0.4166666666666667,
+            "support": 17
+          },
+          "chill": {
+            "precision": 0.7142857142857143,
+            "recall": 0.7142857142857143,
+            "f1": 0.7142857142857143,
+            "support": 28
+          },
+          "energetic": {
+            "precision": 0.875,
+            "recall": 0.6086956521739131,
+            "f1": 0.717948717948718,
+            "support": 23
+          },
+          "nostalgic": {
+            "precision": 0.78125,
+            "recall": 0.6410256410256411,
+            "f1": 0.704225352112676,
+            "support": 39
+          },
+          "romantic": {
+            "precision": 0.75,
+            "recall": 0.35294117647058826,
+            "f1": 0.48,
+            "support": 17
+          },
+          "tense": {
+            "precision": 0.625,
+            "recall": 0.8823529411764706,
+            "f1": 0.7317073170731707,
+            "support": 17
+          },
+          "solemn": {
+            "precision": 0.9166666666666666,
+            "recall": 0.8461538461538461,
+            "f1": 0.88,
+            "support": 26
+          }
+        }
+      },
+      "unseen_artist_metrics": {
+        "selected": {
+          "micro": 0.4605678233438486,
+          "macro8": 0.4319291777590958,
+          "per_label": {
+            "sad": {
+              "precision": 0.5625,
+              "recall": 0.28125,
+              "f1": 0.375,
+              "support": 32
+            },
+            "happy": {
+              "precision": 0.25,
+              "recall": 0.6428571428571429,
+              "f1": 0.36,
+              "support": 14
+            },
+            "chill": {
+              "precision": 0.6666666666666666,
+              "recall": 0.23076923076923078,
+              "f1": 0.34285714285714286,
+              "support": 26
+            },
+            "energetic": {
+              "precision": 0.75,
+              "recall": 0.6,
+              "f1": 0.6666666666666666,
+              "support": 20
+            },
+            "nostalgic": {
+              "precision": 0.7241379310344828,
+              "recall": 0.65625,
+              "f1": 0.6885245901639344,
+              "support": 32
+            },
+            "romantic": {
+              "precision": 0.4,
+              "recall": 0.125,
+              "f1": 0.19047619047619047,
+              "support": 16
+            },
+            "tense": {
+              "precision": 0.4166666666666667,
+              "recall": 0.3333333333333333,
+              "f1": 0.37037037037037035,
+              "support": 15
+            },
+            "solemn": {
+              "precision": 0.6,
+              "recall": 0.375,
+              "f1": 0.46153846153846156,
+              "support": 24
+            }
+          }
+        },
+        "current": {
+          "micro": 0.668769716088328,
+          "macro8": 0.6428066360059161,
+          "per_label": {
+            "sad": {
+              "precision": 0.6666666666666666,
+              "recall": 0.3125,
+              "f1": 0.425531914893617,
+              "support": 32
+            },
+            "happy": {
+              "precision": 0.6666666666666666,
+              "recall": 0.2857142857142857,
+              "f1": 0.4,
+              "support": 14
+            },
+            "chill": {
+              "precision": 0.7407407407407407,
+              "recall": 0.7692307692307693,
+              "f1": 0.7547169811320755,
+              "support": 26
+            },
+            "energetic": {
+              "precision": 0.8571428571428571,
+              "recall": 0.6,
+              "f1": 0.7058823529411765,
+              "support": 20
+            },
+            "nostalgic": {
+              "precision": 0.7692307692307693,
+              "recall": 0.625,
+              "f1": 0.6896551724137931,
+              "support": 32
+            },
+            "romantic": {
+              "precision": 0.75,
+              "recall": 0.375,
+              "f1": 0.5,
+              "support": 16
+            },
+            "tense": {
+              "precision": 0.6666666666666666,
+              "recall": 0.9333333333333333,
+              "f1": 0.7777777777777778,
+              "support": 15
+            },
+            "solemn": {
+              "precision": 0.9523809523809523,
+              "recall": 0.8333333333333334,
+              "f1": 0.8888888888888888,
+              "support": 24
+            }
+          }
+        }
+      }
+    }
+  }
+}

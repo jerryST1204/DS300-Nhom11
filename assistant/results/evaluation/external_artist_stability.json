@@ -1,0 +1,18 @@
+{
+  "n": 33,
+  "baseline_unchanged": true,
+  "same_ndcg": 21,
+  "same_fallback": 30,
+  "first_fallbacks": 2,
+  "repeat_fallbacks": 3,
+  "repeat_minus_first": {
+    "mean": -0.009259672799500062,
+    "ci95": [
+      -0.041047403401735266,
+      0.017067617459057924
+    ],
+    "wins": 5,
+    "ties": 21,
+    "losses": 7
+  }
+}

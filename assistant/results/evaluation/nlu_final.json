@@ -1,0 +1,714 @@
+[
+  {
+    "text": "Cho nhạc lúc làm bài kiểm tra ở nhà",
+    "expected": "study",
+    "enabled": false,
+    "labels": [
+      "study"
+    ],
+    "ok": true,
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Cho nhạc lúc làm bài kiểm tra ở nhà",
+    "expected": "study",
+    "enabled": true,
+    "labels": [
+      "study"
+    ],
+    "ok": true,
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Mở nhạc cho giờ ôn thi cuối kỳ",
+    "expected": "study",
+    "enabled": false,
+    "labels": [
+      "study"
+    ],
+    "ok": true,
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Mở nhạc cho giờ ôn thi cuối kỳ",
+    "expected": "study",
+    "enabled": true,
+    "labels": [
+      "study"
+    ],
+    "ok": true,
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Playlist lúc viết luận văn tốt nghiệp",
+    "expected": "study",
+    "enabled": false,
+    "labels": [
+      "study"
+    ],
+    "ok": true,
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Playlist lúc viết luận văn tốt nghiệp",
+    "expected": "study",
+    "enabled": true,
+    "labels": [
+      "study"
+    ],
+    "ok": true,
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Nhạc khi làm bài tập toán",
+    "expected": "study",
+    "enabled": false,
+    "labels": [
+      "study"
+    ],
+    "ok": true,
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Nhạc khi làm bài tập toán",
+    "expected": "study",
+    "enabled": true,
+    "labels": [
+      "study"
+    ],
+    "ok": true,
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Nhạc lúc ngồi lập trình",
+    "expected": "work",
+    "enabled": false,
+    "labels": [
+      "work"
+    ],
+    "ok": true,
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Nhạc lúc ngồi lập trình",
+    "expected": "work",
+    "enabled": true,
+    "labels": [
+      "work"
+    ],
+    "ok": true,
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Bật nhạc khi chạy deadline",
+    "expected": "work",
+    "enabled": false,
+    "labels": [
+      "work"
+    ],
+    "ok": true,
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Bật nhạc khi chạy deadline",
+    "expected": "work",
+    "enabled": true,
+    "labels": [
+      "work"
+    ],
+    "ok": true,
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Playlist cho lúc làm báo cáo công việc",
+    "expected": "work",
+    "enabled": false,
+    "labels": [
+      "work"
+    ],
+    "ok": true,
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Playlist cho lúc làm báo cáo công việc",
+    "expected": "work",
+    "enabled": true,
+    "labels": [
+      "work"
+    ],
+    "ok": true,
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Nhạc cho lúc họp online",
+    "expected": "work",
+    "enabled": false,
+    "labels": [
+      "work"
+    ],
+    "ok": true,
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Nhạc cho lúc họp online",
+    "expected": "work",
+    "enabled": true,
+    "labels": [
+      "work"
+    ],
+    "ok": true,
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Mở nhạc để chợp mắt một chút",
+    "expected": "sleep",
+    "enabled": false,
+    "labels": [
+      "sleep"
+    ],
+    "ok": true,
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Mở nhạc để chợp mắt một chút",
+    "expected": "sleep",
+    "enabled": true,
+    "labels": [
+      "sleep"
+    ],
+    "ok": true,
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Nhạc cho người bị mất ngủ",
+    "expected": "sleep",
+    "enabled": false,
+    "labels": [
+      "sleep"
+    ],
+    "ok": true,
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Nhạc cho người bị mất ngủ",
+    "expected": "sleep",
+    "enabled": true,
+    "labels": [
+      "sleep"
+    ],
+    "ok": true,
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Nhạc lúc trằn trọc ban đêm",
+    "expected": "sleep",
+    "enabled": false,
+    "labels": [
+      "sleep",
+      "night"
+    ],
+    "ok": true,
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Nhạc lúc trằn trọc ban đêm",
+    "expected": "sleep",
+    "enabled": true,
+    "labels": [
+      "sleep",
+      "night"
+    ],
+    "ok": true,
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Nhạc để đi ngủ",
+    "expected": "sleep",
+    "enabled": false,
+    "labels": [
+      "sleep"
+    ],
+    "ok": true,
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Nhạc để đi ngủ",
+    "expected": "sleep",
+    "enabled": true,
+    "labels": [
+      "sleep"
+    ],
+    "ok": true,
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Nhạc lúc tập tạ buổi sáng",
+    "expected": "exercise",
+    "enabled": false,
+    "labels": [
+      "exercise"
+    ],
+    "ok": true,
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Nhạc lúc tập tạ buổi sáng",
+    "expected": "exercise",
+    "enabled": true,
+    "labels": [
+      "exercise"
+    ],
+    "ok": true,
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Playlist khi chạy bộ",
+    "expected": "exercise",
+    "enabled": false,
+    "labels": [
+      "exercise"
+    ],
+    "ok": true,
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Playlist khi chạy bộ",
+    "expected": "exercise",
+    "enabled": true,
+    "labels": [
+      "exercise"
+    ],
+    "ok": true,
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Nhạc cho buổi tập gym",
+    "expected": "exercise",
+    "enabled": false,
+    "labels": [
+      "exercise"
+    ],
+    "ok": true,
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Nhạc cho buổi tập gym",
+    "expected": "exercise",
+    "enabled": true,
+    "labels": [
+      "exercise"
+    ],
+    "ok": true,
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Bật nhạc lúc đạp xe tập luyện",
+    "expected": "exercise",
+    "enabled": false,
+    "labels": [
+      "exercise"
+    ],
+    "ok": true,
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Bật nhạc lúc đạp xe tập luyện",
+    "expected": "exercise",
+    "enabled": true,
+    "labels": [
+      "exercise"
+    ],
+    "ok": true,
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Nhạc cho chuyến lái xe về quê",
+    "expected": "drive",
+    "enabled": false,
+    "labels": [
+      "drive"
+    ],
+    "ok": true,
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Nhạc cho chuyến lái xe về quê",
+    "expected": "drive",
+    "enabled": true,
+    "labels": [
+      "drive"
+    ],
+    "ok": true,
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Playlist cho chuyến road trip",
+    "expected": "drive",
+    "enabled": false,
+    "labels": [
+      "drive"
+    ],
+    "ok": true,
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Playlist cho chuyến road trip",
+    "expected": "drive",
+    "enabled": true,
+    "labels": [
+      "drive"
+    ],
+    "ok": true,
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Nhạc cho buổi sinh nhật",
+    "expected": "party",
+    "enabled": false,
+    "labels": [
+      "party"
+    ],
+    "ok": true,
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Nhạc cho buổi sinh nhật",
+    "expected": "party",
+    "enabled": true,
+    "labels": [
+      "party"
+    ],
+    "ok": true,
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Bật nhạc lúc tổ chức tiệc",
+    "expected": "party",
+    "enabled": false,
+    "labels": [
+      "party"
+    ],
+    "ok": true,
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Bật nhạc lúc tổ chức tiệc",
+    "expected": "party",
+    "enabled": true,
+    "labels": [
+      "party"
+    ],
+    "ok": true,
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Nhạc cho lúc ngắm mưa",
+    "expected": "rain",
+    "enabled": false,
+    "labels": [
+      "rain"
+    ],
+    "ok": true,
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Nhạc cho lúc ngắm mưa",
+    "expected": "rain",
+    "enabled": true,
+    "labels": [
+      "rain"
+    ],
+    "ok": true,
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Playlist cho ngày mưa",
+    "expected": "rain",
+    "enabled": false,
+    "labels": [
+      "rain"
+    ],
+    "ok": true,
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Playlist cho ngày mưa",
+    "expected": "rain",
+    "enabled": true,
+    "labels": [
+      "rain"
+    ],
+    "ok": true,
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Nhạc cho lễ thành hôn",
+    "expected": "wedding",
+    "enabled": false,
+    "labels": [
+      "wedding"
+    ],
+    "ok": true,
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Nhạc cho lễ thành hôn",
+    "expected": "wedding",
+    "enabled": true,
+    "labels": [
+      "wedding"
+    ],
+    "ok": true,
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Bật nhạc lúc cô dâu chú rể trao nhẫn",
+    "expected": "wedding",
+    "enabled": false,
+    "labels": [
+      "wedding"
+    ],
+    "ok": true,
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Bật nhạc lúc cô dâu chú rể trao nhẫn",
+    "expected": "wedding",
+    "enabled": true,
+    "labels": [
+      "wedding"
+    ],
+    "ok": true,
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Nhạc để thả lỏng buổi chiều",
+    "expected": "relax",
+    "enabled": false,
+    "labels": [
+      "relax"
+    ],
+    "ok": true,
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Nhạc để thả lỏng buổi chiều",
+    "expected": "relax",
+    "enabled": true,
+    "labels": [
+      "relax"
+    ],
+    "ok": true,
+    "info": {
+      "source": "qwen",
+      "label": "relax",
+      "ms": 1486.2
+    }
+  },
+  {
+    "text": "Playlist cho lúc muốn chữa lành",
+    "expected": "relax",
+    "enabled": false,
+    "labels": [
+      "relax"
+    ],
+    "ok": true,
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Playlist cho lúc muốn chữa lành",
+    "expected": "relax",
+    "enabled": true,
+    "labels": [
+      "relax"
+    ],
+    "ok": true,
+    "info": {
+      "source": "qwen",
+      "label": "relax",
+      "ms": 1100.3
+    }
+  },
+  {
+    "text": "Nhạc pop của Mỹ Tâm",
+    "expected": "none",
+    "enabled": false,
+    "labels": [],
+    "ok": true,
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Nhạc pop của Mỹ Tâm",
+    "expected": "none",
+    "enabled": true,
+    "labels": [],
+    "ok": true,
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Nhạc rap tiếng Việt",
+    "expected": "none",
+    "enabled": false,
+    "labels": [],
+    "ok": true,
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Nhạc rap tiếng Việt",
+    "expected": "none",
+    "enabled": true,
+    "labels": [],
+    "ok": true,
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Nhạc buồn của Vũ.",
+    "expected": "none",
+    "enabled": false,
+    "labels": [],
+    "ok": true,
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Nhạc buồn của Vũ.",
+    "expected": "none",
+    "enabled": true,
+    "labels": [],
+    "ok": true,
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Cho nhạc jazz trước 2010",
+    "expected": "none",
+    "enabled": false,
+    "labels": [],
+    "ok": true,
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Cho nhạc jazz trước 2010",
+    "expected": "none",
+    "enabled": true,
+    "labels": [],
+    "ok": true,
+    "info": {
+      "source": "qwen",
+      "label": "none",
+      "ms": 730.8
+    }
+  }
+]

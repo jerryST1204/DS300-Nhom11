@@ -1,0 +1,136 @@
+{
+  "dataset": "Zing-only v7",
+  "settings": {
+    "m0": {
+      "data_commit": "419148d98d52a4f03ba10994c139d4a820778664",
+      "model": "M0 Most Popular",
+      "ranking": "train playlist count descending (unseen = 0), then song_id ascending"
+    },
+    "m1": {
+      "data_commit": "419148d98d52a4f03ba10994c139d4a820778664",
+      "model": "M1 Item-KNN",
+      "train": "Warm",
+      "ranking": "sum of top k positive cosine neighbors per seed, then song_id ascending",
+      "selection": "highest Full validation recall@100, smaller k on tie",
+      "best_k": 200
+    },
+    "m2": {
+      "data_commit": "419148d98d52a4f03ba10994c139d4a820778664",
+      "model": "M2 Implicit ALS",
+      "train": "Warm",
+      "ranking": "seed-only profile dot product with active songs, then song_id ascending",
+      "settings": {
+        "alpha": 40,
+        "regularization": 0.1,
+        "iterations": 10,
+        "seed": 42
+      },
+      "blas_threads": 1,
+      "selection": "highest Full validation recall@100, fewer factors on tie",
+      "best_factors": 64
+    },
+    "m3": {
+      "data_commit": "419148d98d52a4f03ba10994c139d4a820778664",
+      "model": "M3 Content Cosine",
+      "ranking": "Weighted mean over available features, renormalized per candidate",
+      "blas_threads": 1,
+      "selection": "highest Full validation recall@100, first configuration on tie",
+      "best_config": "without_audio",
+      "best_features": [
+        "emotion",
+        "summary",
+        "lyrics"
+      ],
+      "lyrics_weight": 0.1
+    },
+    "m4": {
+      "data_commit": "419148d98d52a4f03ba10994c139d4a820778664",
+      "model": "M4 Two-Tower",
+      "train": "Full",
+      "feature": "emotion",
+      "settings": {
+        "batch_size": 256,
+        "learning_rate": 0.001,
+        "temperature": 0.1,
+        "dimensions": 64,
+        "seed": 42
+      },
+      "pairs_per_epoch": 70549,
+      "max_epochs": 15,
+      "patience": 3,
+      "checkpoint": "reports/zing_only/two_tower.npz",
+      "blas_threads_inference": 1,
+      "selection": "highest Full validation recall@100, earlier epoch on tie",
+      "best_epoch": 5
+    },
+    "m5": {
+      "data_commit": "419148d98d52a4f03ba10994c139d4a820778664",
+      "model": "M5 Hybrid RRF",
+      "sources": {
+        "source_commit": "419148d98d52a4f03ba10994c139d4a820778664",
+        "m1_k": 200,
+        "m2": {
+          "factors": 64,
+          "alpha": 40,
+          "regularization": 0.1,
+          "iterations": 10,
+          "seed": 42
+        },
+        "m3_features": [
+          "emotion",
+          "summary",
+          "lyrics"
+        ],
+        "m4_epoch": 5
+      },
+      "blas_threads": 1,
+      "ranking": "sum 1/(k+rank) over top 100 per source after exclusions, ties by song_id",
+      "selection": "highest Full validation recall@100, smaller k on tie",
+      "best_k": 60
+    },
+    "m6": {
+      "data_commit": "419148d98d52a4f03ba10994c139d4a820778664",
+      "model": "M6 MMR",
+      "sources": {
+        "source_commit": "419148d98d52a4f03ba10994c139d4a820778664",
+        "m1_k": 200,
+        "m2": {
+          "factors": 64,
+          "alpha": 40,
+          "regularization": 0.1,
+          "iterations": 10,
+          "seed": 42
+        },
+        "m3_features": [
+          "emotion",
+          "summary",
+          "lyrics"
+        ],
+        "m4_epoch": 5
+      },
+      "rrf_k": 60,
+      "blas_threads": 1,
+      "ranking": "MMR on M5 top 100, min-max RRF relevance, max Song Text Embedding cosine redundancy",
+      "diversity": "mean pairwise 1 - Song Text Embedding cosine in top 10, macro over queries",
+      "baseline_lambda": 1.0,
+      "selection": "highest NDCG@10 among ILD@10 improvements at fixed Recall@100, otherwise M5",
+      "lambda": 0.9
+    }
+  },
+  "losses": [
+    4.2751381064402825,
+    3.9065528500569964,
+    3.7628566727168296,
+    3.6779068079313637,
+    3.611253301596043
+  ],
+  "manifest_sha256": "6fa64ae157705d9703cac009be840981dc65b232cd069215c65d57d2e1f3c902",
+  "selection": "Fixed V6 training and validation-selected Lyrics weight; retrained on V7 train, no test tuning",
+  "test_status": "Previously inspected playlist split; repeat evaluation",
+  "lyrics_catalog_update": {
+    "previous_manifest_sha256": "8538354b7bc6d56d18b57d7373ff489d12231bfcaad75e179931adbd1b131ff8",
+    "total_vectors": 14594,
+    "model_weights": "unchanged",
+    "metrics": "Existing reports predate this Lyrics expansion; reevaluation required"
+  }
+}

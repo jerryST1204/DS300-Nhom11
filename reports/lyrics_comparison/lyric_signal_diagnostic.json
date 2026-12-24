@@ -1,0 +1,15 @@
+{
+  "scope": "Only covered songs and queries with covered seeds and targets. Other songs are unobserved, not verified negatives.",
+  "val": {
+    "queries": 289,
+    "mean_auc": 0.6782240180782295,
+    "target_cosine": 0.6609143614768982,
+    "other_cosine": 0.6292745471000671
+  },
+  "test": {
+    "queries": 147,
+    "mean_auc": 0.6805434811750325,
+    "target_cosine": 0.6634702086448669,
+    "other_cosine": 0.6282662153244019
+  }
+}

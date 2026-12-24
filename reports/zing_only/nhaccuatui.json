@@ -1,0 +1,1732 @@
+{
+  "source": "nct_holdout_v3",
+  "queries": 23,
+  "original_queries": 27,
+  "skipped_missing_seeds": 4,
+  "removed_targets": 1,
+  "summary": {
+    "RRF+MMR": {
+      "ndcg10": 0.175599077735657,
+      "recall10": 0.1761595564999455,
+      "hit10": 0.43478260869565216,
+      "unique_artists": 4.695652173913044
+    },
+    "Conversational filtering": {
+      "ndcg10": 0.17095797870565194,
+      "recall10": 0.1744204260651629,
+      "hit10": 0.391304347826087,
+      "unique_artists": 5.434782608695652
+    }
+  },
+  "rows": [
+    {
+      "id": "0fpY5Dr9EGr9",
+      "targets": [
+        "ZO9EF8UO",
+        "ZW9DB8FW",
+        "ZWBO8BUF",
+        "ZWBO8O0I",
+        "ZZC70WDO",
+        "ZZD6IIA0"
+      ],
+      "rankings": {
+        "RRF+MMR": [
+          "ZZDO9AAU",
+          "ZZDDAO6F",
+          "ZZD6IIA0",
+          "ZWFICFCC",
+          "ZW7OZUZB",
+          "ZWZFADIO",
+          "ZZD00DO6",
+          "Z6FAWEAZ",
+          "ZZDDAO6E",
+          "Z6FUOC0C",
+          "ZW9DB8FW",
+          "Z6FAWEA9",
+          "Z6FAWEAA",
+          "Z8W7U777",
+          "ZW6UZ60I",
+          "ZW7OZ7UO",
+          "ZZD0EODC",
+          "ZW9D8Z8C",
+          "ZZC70WDO",
+          "ZU8768CB"
+        ],
+        "Conversational filtering": [
+          "ZZDO9AAU",
+          "ZZDDAO6F",
+          "ZZD6IIA0",
+          "ZWFICFCC",
+          "ZW7OZUZB",
+          "ZWZFADIO",
+          "ZZD00DO6",
+          "Z6FAWEAZ",
+          "ZZDDAO6E",
+          "Z6FUOC0C",
+          "ZW9DB8FW",
+          "Z6FAWEA9",
+          "Z6FAWEAA",
+          "Z8W7U777",
+          "ZW6UZ60I",
+          "ZW7OZ7UO",
+          "ZZD0EODC",
+          "ZW9D8Z8C",
+          "ZZC70WDO",
+          "ZU8768CB"
+        ]
+      },
+      "metrics": {
+        "RRF+MMR": {
+          "ndcg10": 0.15130120674940675,
+          "recall10": 0.16666666666666666,
+          "hit10": 1.0,
+          "unique_artists": 6
+        },
+        "Conversational filtering": {
+          "ndcg10": 0.15130120674940675,
+          "recall10": 0.16666666666666666,
+          "hit10": 1.0,
+          "unique_artists": 6
+        }
+      }
+    },
+    {
+      "id": "3fnKAyImIUp3",
+      "targets": [
+        "Z60EWI76",
+        "Z60U0Z6Z",
+        "Z60WCOC0",
+        "Z6DIE700",
+        "Z6ZZAWWB",
+        "Z7E7C697",
+        "ZZ7A6O77",
+        "ZZ7D0ICW",
+        "ZZ9O0IDU",
+        "ZZAD69AF",
+        "ZZE886WC",
+        "ZZF8O0U0",
+        "ZZFDAZ89",
+        "ZZFZUO9U",
+        "ZZUB0I0E",
+        "ZZWC7BWE",
+        "ZZWWDZAA",
+        "ZZZBIW69",
+        "ZZZI8I77"
+      ],
+      "rankings": {
+        "RRF+MMR": [
+          "ZZZBIW69",
+          "ZZ060D0C",
+          "Z7AEF9ZI",
+          "Z6IZBZUA",
+          "ZZBZA009",
+          "Z6BW76BZ",
+          "ZZOUI007",
+          "Z77WI7AE",
+          "Z7AEF9ZO",
+          "ZZO0F8BW",
+          "Z969C9CB",
+          "Z6BZ7OO6",
+          "ZZ908IA6",
+          "Z8IAUCA8",
+          "ZZ97ZBDC",
+          "ZZ9I7E8C",
+          "ZZDI9B7U",
+          "Z6U9WCO0",
+          "ZZC7BEII",
+          "ZZBEUO99"
+        ],
+        "Conversational filtering": [
+          "ZZZBIW69",
+          "ZZ060D0C",
+          "Z7AEF9ZI",
+          "Z6IZBZUA",
+          "ZZBZA009",
+          "Z6BW76BZ",
+          "ZZOUI007",
+          "Z77WI7AE",
+          "ZZO0F8BW",
+          "Z969C9CB",
+          "Z7AEF9ZO",
+          "Z6BZ7OO6",
+          "ZZ908IA6",
+          "Z8IAUCA8",
+          "ZZ97ZBDC",
+          "ZZ9I7E8C",
+          "ZZDI9B7U",
+          "Z6U9WCO0",
+          "ZZC7BEII",
+          "ZZBEUO99"
+        ]
+      },
+      "metrics": {
+        "RRF+MMR": {
+          "ndcg10": 0.22009176629808017,
+          "recall10": 0.05263157894736842,
+          "hit10": 1.0,
+          "unique_artists": 6
+        },
+        "Conversational filtering": {
+          "ndcg10": 0.22009176629808017,
+          "recall10": 0.05263157894736842,
+          "hit10": 1.0,
+          "unique_artists": 6
+        }
+      }
+    },
+    {
+      "id": "4VbCHjjBzywH",
+      "targets": [
+        "ZZE6DD76"
+      ],
+      "rankings": {
+        "RRF+MMR": [
+          "Z6A7UO80",
+          "Z60BUO0O",
+          "ZZ9ZC7C7",
+          "Z8OD76DU",
+          "Z7WUDEDC",
+          "Z7FOO7D6",
+          "ZWBO9Z9B",
+          "ZOAC6DDF",
+          "Z7UIW9ZD",
+          "ZWAD6E6U",
+          "Z7W8FUZZ",
+          "Z76O7770",
+          "Z660707B",
+          "ZWBO8O0A",
+          "Z7UUCIEI",
+          "Z6O9AB60",
+          "ZUZA9CEF",
+          "Z8778UWC",
+          "Z700DDF6",
+          "Z7UUCW70"
+        ],
+        "Conversational filtering": [
+          "Z6A7UO80",
+          "Z60BUO0O",
+          "ZZ9ZC7C7",
+          "Z8OD76DU",
+          "Z7WUDEDC",
+          "Z7FOO7D6",
+          "ZWBO9Z9B",
+          "ZOAC6DDF",
+          "Z7UIW9ZD",
+          "ZWAD6E6U",
+          "Z7W8FUZZ",
+          "Z76O7770",
+          "Z660707B",
+          "ZWBO8O0A",
+          "Z7UUCIEI",
+          "Z6O9AB60",
+          "ZUZA9CEF",
+          "Z8778UWC",
+          "Z700DDF6",
+          "Z7UUCW70"
+        ]
+      },
+      "metrics": {
+        "RRF+MMR": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hit10": 0.0,
+          "unique_artists": 5
+        },
+        "Conversational filtering": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hit10": 0.0,
+          "unique_artists": 5
+        }
+      }
+    },
+    {
+      "id": "72iI4I2TxFeL",
+      "targets": [
+        "ZZ9WU9Z8",
+        "ZZ9WU9Z9",
+        "ZZ9WU9ZA",
+        "ZZ9WU9ZI"
+      ],
+      "rankings": {
+        "RRF+MMR": [
+          "Z87AU698",
+          "ZZ9WU9Z9",
+          "Z768WDOO",
+          "Z9IAO0AI",
+          "ZZ9WU9ZI",
+          "Z7ZFCEC8",
+          "Z768WDOI",
+          "ZZ9WU9ZA",
+          "Z768WDOW",
+          "ZZADU6OO",
+          "Z768WDOU",
+          "Z9IAO0AW",
+          "Z768WDWF",
+          "ZZ9WU9Z8",
+          "Z9IAO09E",
+          "Z768WDWE",
+          "Z90ZD8I8",
+          "ZW8WUWOU",
+          "Z9O7W887",
+          "Z6FB996O"
+        ],
+        "Conversational filtering": [
+          "Z87AU698",
+          "ZZ9WU9Z9",
+          "Z768WDOO",
+          "Z9IAO0AI",
+          "ZZ9WU9ZI",
+          "Z7ZFCEC8",
+          "Z768WDOI",
+          "ZZ9WU9ZA",
+          "Z768WDOW",
+          "ZZADU6OO",
+          "Z768WDOU",
+          "Z9IAO0AW",
+          "Z768WDWF",
+          "ZZ9WU9Z8",
+          "Z9IAO09E",
+          "Z768WDWE",
+          "Z90ZD8I8",
+          "ZW8WUWOU",
+          "Z9O7W887",
+          "Z6FB996O"
+        ]
+      },
+      "metrics": {
+        "RRF+MMR": {
+          "ndcg10": 0.5204732013389002,
+          "recall10": 0.75,
+          "hit10": 1.0,
+          "unique_artists": 1
+        },
+        "Conversational filtering": {
+          "ndcg10": 0.5204732013389002,
+          "recall10": 0.75,
+          "hit10": 1.0,
+          "unique_artists": 1
+        }
+      }
+    },
+    {
+      "id": "80rWoXjznLzv",
+      "targets": [
+        "Z66D0F60",
+        "Z6786OZO",
+        "Z67ABCIF",
+        "Z68A6F9O",
+        "Z69C9IOC",
+        "Z69DC89C",
+        "Z69FIDW9",
+        "Z6A8DU9D",
+        "Z6A9IAC6",
+        "Z6A9IAC7",
+        "Z6AAIBCO",
+        "Z6AB77ZA",
+        "Z6ACUB98",
+        "Z6AFC9WD",
+        "Z6B0U9OA",
+        "Z6B6BAIU",
+        "Z6B7O6W7",
+        "Z6B7UUWF",
+        "Z6BAZWBU",
+        "Z6BIZ6DC",
+        "Z6BU09EA",
+        "Z6BUI6EB",
+        "Z6BW9WB7",
+        "Z6O66IB8",
+        "Z6O6FOCC",
+        "Z6OF6Z76",
+        "Z6UCWZUD",
+        "Z6UFF9Z6",
+        "Z6ZZAIUA",
+        "Z7ODF7IB",
+        "ZZFDAZ89",
+        "ZZFWDA8B"
+      ],
+      "rankings": {
+        "RRF+MMR": [
+          "Z6ZAIB0D",
+          "Z6708WAZ",
+          "Z67ABCIF",
+          "Z6A7WAOO",
+          "Z66D9EZD",
+          "Z6UFF9Z6",
+          "ZW8WWEEB",
+          "Z67AIAIE",
+          "Z6786OZO",
+          "Z6C86FIW",
+          "Z6ZO8B0O",
+          "Z6ZE0ZOU",
+          "Z6ZU6E7O",
+          "Z67UIEA0",
+          "Z67ZU7F0",
+          "Z69BAE0A",
+          "Z66FFDED",
+          "Z6DI0O8D",
+          "Z6797BZD",
+          "Z6A0IUFO"
+        ],
+        "Conversational filtering": [
+          "Z6ZAIB0D",
+          "Z6708WAZ",
+          "Z67ABCIF",
+          "Z6A7WAOO",
+          "Z66D9EZD",
+          "Z6UFF9Z6",
+          "ZW8WWEEB",
+          "Z67AIAIE",
+          "Z6786OZO",
+          "Z6C86FIW",
+          "Z6ZO8B0O",
+          "Z6ZE0ZOU",
+          "Z6ZU6E7O",
+          "Z67UIEA0",
+          "Z67ZU7F0",
+          "Z69BAE0A",
+          "Z66FFDED",
+          "Z6DI0O8D",
+          "Z6797BZD",
+          "Z6A0IUFO"
+        ]
+      },
+      "metrics": {
+        "RRF+MMR": {
+          "ndcg10": 0.25469837558210445,
+          "recall10": 0.09375,
+          "hit10": 1.0,
+          "unique_artists": 10
+        },
+        "Conversational filtering": {
+          "ndcg10": 0.25469837558210445,
+          "recall10": 0.09375,
+          "hit10": 1.0,
+          "unique_artists": 10
+        }
+      }
+    },
+    {
+      "id": "8Ihijv7D2Jvs",
+      "targets": [
+        "ZWBO8BUF",
+        "ZWBO8O0I"
+      ],
+      "rankings": {
+        "RRF+MMR": [
+          "ZU8768CB",
+          "ZWBO8O0I",
+          "Z8FU0OWA",
+          "Z78EU9W6",
+          "ZW7867C9",
+          "Z7ZWFID7",
+          "Z6FAWEAZ",
+          "ZZEAWEUB",
+          "ZWBO8BUF",
+          "Z7WZD9FI",
+          "Z7ZWFIDZ",
+          "ZWBO8BZ0",
+          "ZWBIEWFZ",
+          "ZZDDAO6F",
+          "Z8W7U777",
+          "ZZD00DO6",
+          "ZW6UZ60I",
+          "ZWZFADIO",
+          "Z6FUOC0C",
+          "ZZD6II9D"
+        ],
+        "Conversational filtering": [
+          "ZU8768CB",
+          "ZWBO8O0I",
+          "Z8FU0OWA",
+          "ZW7867C9",
+          "Z6FAWEAZ",
+          "Z78EU9W6",
+          "Z7ZWFID7",
+          "ZZEAWEUB",
+          "ZWBO8BUF",
+          "ZWBIEWFZ",
+          "Z7WZD9FI",
+          "Z7ZWFIDZ",
+          "ZWBO8BZ0",
+          "ZZDDAO6F",
+          "Z8W7U777",
+          "ZZD00DO6",
+          "ZW6UZ60I",
+          "ZWZFADIO",
+          "Z6FUOC0C",
+          "ZZD6II9D"
+        ]
+      },
+      "metrics": {
+        "RRF+MMR": {
+          "ndcg10": 0.5714285040141098,
+          "recall10": 1.0,
+          "hit10": 1.0,
+          "unique_artists": 3
+        },
+        "Conversational filtering": {
+          "ndcg10": 0.5714285040141098,
+          "recall10": 1.0,
+          "hit10": 1.0,
+          "unique_artists": 4
+        }
+      }
+    },
+    {
+      "id": "CjPzkGUVCVr1",
+      "targets": [
+        "Z6WEIE6D"
+      ],
+      "rankings": {
+        "RRF+MMR": [
+          "Z60BUO0O",
+          "Z6UCWZUD",
+          "Z660707B",
+          "Z690E79D",
+          "Z6A7UO80",
+          "ZZF8O0U0",
+          "Z6UCDAFI",
+          "Z60ZDWIW",
+          "Z6OAZW86",
+          "Z6U807OW",
+          "Z6ZOFCFC",
+          "Z6UZAI8F",
+          "Z6W9DOAW",
+          "Z6ZOFBOB",
+          "ZZFDAZ89",
+          "Z6I77FCW",
+          "Z6UUABUW",
+          "Z6ZZ0A7I",
+          "Z6UO600Z",
+          "Z6Z8FDBA"
+        ],
+        "Conversational filtering": [
+          "Z60BUO0O",
+          "Z6UCWZUD",
+          "Z660707B",
+          "Z690E79D",
+          "ZZF8O0U0",
+          "Z6UCDAFI",
+          "Z6OAZW86",
+          "Z6U807OW",
+          "Z6ZOFCFC",
+          "Z6UZAI8F",
+          "Z6A7UO80",
+          "Z60ZDWIW",
+          "Z6W9DOAW",
+          "Z6ZOFBOB",
+          "ZZFDAZ89",
+          "Z6I77FCW",
+          "Z6UUABUW",
+          "Z6ZZ0A7I",
+          "Z6UO600Z",
+          "Z6Z8FDBA"
+        ]
+      },
+      "metrics": {
+        "RRF+MMR": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hit10": 0.0,
+          "unique_artists": 5
+        },
+        "Conversational filtering": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hit10": 0.0,
+          "unique_artists": 7
+        }
+      }
+    },
+    {
+      "id": "ESPEW5n2Ky7G",
+      "targets": [
+        "ZW7I6FU6",
+        "ZZDI9B7U",
+        "ZZEEWU9W",
+        "ZZEEWZ0C"
+      ],
+      "rankings": {
+        "RRF+MMR": [
+          "ZW6CFIWF",
+          "ZW6EOW9B",
+          "ZW6D0IBA",
+          "ZW6BC7BD",
+          "ZW78CCOZ",
+          "ZW9A8ACC",
+          "ZWAC8FAA",
+          "ZW6A796B",
+          "ZW707AF9",
+          "ZW6D6E08",
+          "ZW6BFZUA",
+          "ZW69WE89",
+          "ZW677U88",
+          "Z6Z8WUFI",
+          "ZW7WI6FE",
+          "ZW78E8BZ",
+          "Z6UDAIFU",
+          "ZW6C77IO",
+          "ZWAC8FA8",
+          "ZW6CI6DB"
+        ],
+        "Conversational filtering": [
+          "ZW6CFIWF",
+          "ZW6EOW9B",
+          "ZW6D0IBA",
+          "ZW6BC7BD",
+          "ZW78CCOZ",
+          "ZW9A8ACC",
+          "ZWAC8FAA",
+          "ZW6A796B",
+          "ZW707AF9",
+          "ZW6D6E08",
+          "ZW6BFZUA",
+          "ZW69WE89",
+          "ZW677U88",
+          "Z6Z8WUFI",
+          "ZW7WI6FE",
+          "ZW78E8BZ",
+          "Z6UDAIFU",
+          "ZW6C77IO",
+          "ZWAC8FA8",
+          "ZW6CI6DB"
+        ]
+      },
+      "metrics": {
+        "RRF+MMR": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hit10": 0.0,
+          "unique_artists": 7
+        },
+        "Conversational filtering": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hit10": 0.0,
+          "unique_artists": 7
+        }
+      }
+    },
+    {
+      "id": "LxouuoAQwMZs",
+      "targets": [
+        "ZZ9IAA0Z",
+        "ZZAOBCZ8",
+        "ZZEEOZ8C",
+        "ZZEEOZEC",
+        "ZZEEW8W8"
+      ],
+      "rankings": {
+        "RRF+MMR": [
+          "ZZFWDA8B",
+          "Z96UFDZ6",
+          "ZZCOFWFF",
+          "Z6I760F9",
+          "ZUWIB0AW",
+          "ZWBO8OWF",
+          "ZWBO8O0Z",
+          "Z8COFZ8W",
+          "ZOAC7EA9",
+          "ZZ060D0C",
+          "ZWAEB6CF",
+          "ZWDB0OZ9",
+          "ZWADIOCC",
+          "ZZFWDA89",
+          "ZO8E8876",
+          "Z6U7I876",
+          "ZOWEE0EZ",
+          "ZU6BUB60",
+          "Z8CU677A",
+          "ZZ9IBUAB"
+        ],
+        "Conversational filtering": [
+          "ZZFWDA8B",
+          "Z96UFDZ6",
+          "ZZCOFWFF",
+          "Z6I760F9",
+          "ZUWIB0AW",
+          "ZOAC7EA9",
+          "ZWBO8OWF",
+          "ZWAEB6CF",
+          "ZWDB0OZ9",
+          "ZWADIOCC",
+          "ZWBO8O0Z",
+          "Z8COFZ8W",
+          "ZZ060D0C",
+          "ZZFWDA89",
+          "ZO8E8876",
+          "Z6U7I876",
+          "ZOWEE0EZ",
+          "ZU6BUB60",
+          "Z8CU677A",
+          "ZZ9IBUAB"
+        ]
+      },
+      "metrics": {
+        "RRF+MMR": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hit10": 0.0,
+          "unique_artists": 4
+        },
+        "Conversational filtering": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hit10": 0.0,
+          "unique_artists": 7
+        }
+      }
+    },
+    {
+      "id": "RV4Iu2n0JqY4",
+      "targets": [
+        "ZW7WD9E0"
+      ],
+      "rankings": {
+        "RRF+MMR": [
+          "ZW7I7UEF",
+          "Z76C6DA7",
+          "ZZ8BOO70",
+          "Z7Z0Z7IU",
+          "Z68I9C0B",
+          "ZW8IZBIC",
+          "ZWBU7UAU",
+          "ZZADOFFI",
+          "ZW79DF7C",
+          "ZW9BU07I",
+          "ZW7W0F8E",
+          "Z6ID6ZBU",
+          "Z7WI7ZWB",
+          "ZO7ZUIAE",
+          "ZWADF9AD",
+          "ZWAED808",
+          "ZW9DUE68",
+          "ZZADUZEZ",
+          "Z9UUBO7O",
+          "ZWAU8U8F"
+        ],
+        "Conversational filtering": [
+          "ZW7I7UEF",
+          "Z76C6DA7",
+          "ZZ8BOO70",
+          "Z7Z0Z7IU",
+          "Z68I9C0B",
+          "ZW8IZBIC",
+          "ZWBU7UAU",
+          "ZZADOFFI",
+          "ZW79DF7C",
+          "ZW9BU07I",
+          "ZW7W0F8E",
+          "Z6ID6ZBU",
+          "Z7WI7ZWB",
+          "ZO7ZUIAE",
+          "ZWADF9AD",
+          "ZWAED808",
+          "ZW9DUE68",
+          "ZZADUZEZ",
+          "Z9UUBO7O",
+          "ZWAU8U8F"
+        ]
+      },
+      "metrics": {
+        "RRF+MMR": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hit10": 0.0,
+          "unique_artists": 9
+        },
+        "Conversational filtering": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hit10": 0.0,
+          "unique_artists": 9
+        }
+      }
+    },
+    {
+      "id": "T0wOCzFYwHmH",
+      "targets": [
+        "Z6AFC9WD",
+        "Z6B9OD70",
+        "Z70WZ89D",
+        "Z70WZ89E",
+        "Z70WZ8A0",
+        "Z7E7908Z",
+        "Z86FDDCE",
+        "Z87UBE9U",
+        "Z8ACU69W",
+        "Z8ADB7OF",
+        "Z8ADB7UI",
+        "Z8D00A7I",
+        "ZOI8BI99",
+        "ZUW6OFZA",
+        "ZZ9IOFED",
+        "ZZ9IOFEE",
+        "ZZ9IOFFO",
+        "ZZCOAAB7",
+        "ZZE6OZCD"
+      ],
+      "rankings": {
+        "RRF+MMR": [
+          "Z6AFC9WD",
+          "Z70WZ8AI",
+          "Z8ADB7UU",
+          "ZZCOAAB7",
+          "ZZ9IOFED",
+          "Z7O9AZ7B",
+          "ZW9C0CII",
+          "Z87UBE9U",
+          "Z700D686",
+          "ZW8W89U8",
+          "Z70WZ89E",
+          "Z60U0Z6Z",
+          "Z70WZ89D",
+          "ZZ9IAFW9",
+          "ZW6C77I7",
+          "Z8ADB7UI",
+          "Z87DAF7A",
+          "ZZE68UAD",
+          "Z7OFFBW6",
+          "Z7E7908Z"
+        ],
+        "Conversational filtering": [
+          "Z6AFC9WD",
+          "Z70WZ8AI",
+          "Z8ADB7UU",
+          "ZZCOAAB7",
+          "ZZ9IOFED",
+          "Z7O9AZ7B",
+          "ZW9C0CII",
+          "Z87UBE9U",
+          "Z60U0Z6Z",
+          "Z700D686",
+          "ZW8W89U8",
+          "Z70WZ89E",
+          "Z70WZ89D",
+          "ZZ9IAFW9",
+          "ZW6C77I7",
+          "Z8ADB7UI",
+          "Z87DAF7A",
+          "ZZE68UAD",
+          "Z7OFFBW6",
+          "Z7E7908Z"
+        ]
+      },
+      "metrics": {
+        "RRF+MMR": {
+          "ndcg10": 0.46945447024602915,
+          "recall10": 0.21052631578947367,
+          "hit10": 1.0,
+          "unique_artists": 2
+        },
+        "Conversational filtering": {
+          "ndcg10": 0.46945447024602915,
+          "recall10": 0.21052631578947367,
+          "hit10": 1.0,
+          "unique_artists": 3
+        }
+      }
+    },
+    {
+      "id": "V2VkCQYHw2qF",
+      "targets": [
+        "Z6B6600I",
+        "Z6O8FWO9",
+        "ZW8W6B09",
+        "ZZDB860A",
+        "ZZE6OO0C",
+        "ZZFFO8WI"
+      ],
+      "rankings": {
+        "RRF+MMR": [
+          "ZWAEWFC9",
+          "Z6O8FWO9",
+          "Z7UEF8ID",
+          "ZZFFO8WI",
+          "ZW8W6B09",
+          "Z6B6600I",
+          "ZW9BW0ED",
+          "Z79AOWB7",
+          "ZZEAO887",
+          "Z77UO6I9",
+          "Z6ZU70EF",
+          "Z8OFC0UB",
+          "Z766IWZA",
+          "ZW9DAO6B",
+          "ZZE6OO0C",
+          "Z8CFBO7D",
+          "Z7IW0DO7",
+          "Z80A6W9I",
+          "Z7BZ9C9D",
+          "Z77UFEBD"
+        ],
+        "Conversational filtering": [
+          "ZWAEWFC9",
+          "Z6O8FWO9",
+          "Z7UEF8ID",
+          "ZZFFO8WI",
+          "Z79AOWB7",
+          "ZW8W6B09",
+          "Z77UO6I9",
+          "Z6B6600I",
+          "Z8OFC0UB",
+          "ZW9BW0ED",
+          "ZZEAO887",
+          "Z6ZU70EF",
+          "Z766IWZA",
+          "ZW9DAO6B",
+          "ZZE6OO0C",
+          "Z8CFBO7D",
+          "Z7IW0DO7",
+          "Z80A6W9I",
+          "Z7BZ9C9D",
+          "Z77UFEBD"
+        ]
+      },
+      "metrics": {
+        "RRF+MMR": {
+          "ndcg10": 0.5460963797517798,
+          "recall10": 0.6666666666666666,
+          "hit10": 1.0,
+          "unique_artists": 3
+        },
+        "Conversational filtering": {
+          "ndcg10": 0.5244942197032836,
+          "recall10": 0.6666666666666666,
+          "hit10": 1.0,
+          "unique_artists": 4
+        }
+      }
+    },
+    {
+      "id": "WV4pUcgMaPXf",
+      "targets": [
+        "ZWZFAWZE"
+      ],
+      "rankings": {
+        "RRF+MMR": [
+          "ZW6UO6DF",
+          "ZOAC7EA9",
+          "ZW68AD6A",
+          "ZW9BZFUC",
+          "ZWAED808",
+          "ZW9E0BC0",
+          "ZW6UI9Z8",
+          "Z6I760F9",
+          "ZO8E8876",
+          "ZW66WEOF",
+          "Z7AD6WWI",
+          "ZW6UUIOU",
+          "ZW78DIA0",
+          "ZW7FZW0B",
+          "ZW77FFWI",
+          "ZWZA9OZ0",
+          "ZW6DZEA6",
+          "ZW7U8UU6",
+          "ZW667FDW",
+          "ZW6UI9ZO"
+        ],
+        "Conversational filtering": [
+          "ZW6UO6DF",
+          "ZOAC7EA9",
+          "ZW68AD6A",
+          "ZW9BZFUC",
+          "ZWAED808",
+          "ZW6UI9Z8",
+          "Z6I760F9",
+          "ZO8E8876",
+          "ZW66WEOF",
+          "Z7AD6WWI",
+          "ZW9E0BC0",
+          "ZW6UUIOU",
+          "ZW78DIA0",
+          "ZW7FZW0B",
+          "ZW77FFWI",
+          "ZWZA9OZ0",
+          "ZW6DZEA6",
+          "ZW7U8UU6",
+          "ZW667FDW",
+          "ZW6UI9ZO"
+        ]
+      },
+      "metrics": {
+        "RRF+MMR": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hit10": 0.0,
+          "unique_artists": 5
+        },
+        "Conversational filtering": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hit10": 0.0,
+          "unique_artists": 5
+        }
+      }
+    },
+    {
+      "id": "cHSO4XC56cyT",
+      "targets": [
+        "Z6IBA897",
+        "Z6IU9FZC",
+        "Z6IZBZUA",
+        "Z6O8DEAU",
+        "Z6ZZAIZZ",
+        "ZUDEW8ZC",
+        "ZWAEB6CF",
+        "ZZ060D0C",
+        "ZZA8CB0U",
+        "ZZA8CE0D",
+        "ZZA8CEII",
+        "ZZAD69AF",
+        "ZZBFZ0F8",
+        "ZZCDIFUC",
+        "ZZCZADBW",
+        "ZZDFDB6F",
+        "ZZEEACOA",
+        "ZZEEWOZ9",
+        "ZZEU7Z6C",
+        "ZZEWCBIO",
+        "ZZF78ZCU",
+        "ZZFDA0WD",
+        "ZZFW86D6",
+        "ZZUB0I0E",
+        "ZZZBIW69"
+      ],
+      "rankings": {
+        "RRF+MMR": [
+          "ZZ9IO8IC",
+          "ZZFDAUI8",
+          "ZZFDAZ89",
+          "Z9IDEEUW",
+          "ZZFDA0WD",
+          "ZZFDA0IO",
+          "Z6ZEWO9D",
+          "Z6UWAWOO",
+          "ZZ90AZ7I",
+          "Z7I7F8IA",
+          "Z6W9DOAW",
+          "Z6WIU9OE",
+          "ZZDWA6AE",
+          "ZUW7WFC8",
+          "Z67I0WBO",
+          "Z9IDEEU6",
+          "Z9IDEEUO",
+          "ZZE886WC",
+          "ZZAOBCZ8",
+          "Z6A8DU9D"
+        ],
+        "Conversational filtering": [
+          "ZZ9IO8IC",
+          "ZZFDAUI8",
+          "ZZFDAZ89",
+          "Z9IDEEUW",
+          "Z6ZEWO9D",
+          "Z6UWAWOO",
+          "ZZ90AZ7I",
+          "Z6W9DOAW",
+          "Z6WIU9OE",
+          "ZZDWA6AE",
+          "ZZFDA0WD",
+          "ZZFDA0IO",
+          "Z7I7F8IA",
+          "ZUW7WFC8",
+          "Z67I0WBO",
+          "Z9IDEEU6",
+          "Z9IDEEUO",
+          "ZZE886WC",
+          "ZZAOBCZ8",
+          "Z6A8DU9D"
+        ]
+      },
+      "metrics": {
+        "RRF+MMR": {
+          "ndcg10": 0.08514311764162098,
+          "recall10": 0.04,
+          "hit10": 1.0,
+          "unique_artists": 4
+        },
+        "Conversational filtering": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hit10": 0.0,
+          "unique_artists": 6
+        }
+      }
+    },
+    {
+      "id": "fszDmFGiekwg",
+      "targets": [
+        "Z7E7C697",
+        "ZZ86CEFE"
+      ],
+      "rankings": {
+        "RRF+MMR": [
+          "ZWAFIZAZ",
+          "ZWAEWICB",
+          "Z88EODE7",
+          "Z6F7W6ZA",
+          "Z6F7W660",
+          "Z6F7W6ZC",
+          "ZWAEWICZ",
+          "Z7ODFZF8",
+          "Z6F7W667",
+          "ZUODFUEI",
+          "ZW7WAFUE",
+          "ZW6976IF",
+          "Z9066ZUO",
+          "ZZI8FOWI",
+          "Z6F7W66Z",
+          "ZWAEWICE",
+          "ZZC7BEII",
+          "ZUBUBEOW",
+          "Z6F7W66O",
+          "ZZCIOB9U"
+        ],
+        "Conversational filtering": [
+          "ZWAFIZAZ",
+          "ZWAEWICB",
+          "Z88EODE7",
+          "Z6F7W6ZA",
+          "Z6F7W660",
+          "ZWAEWICZ",
+          "Z7ODFZF8",
+          "ZW7WAFUE",
+          "ZW6976IF",
+          "Z9066ZUO",
+          "Z6F7W6ZC",
+          "Z6F7W667",
+          "ZUODFUEI",
+          "ZZI8FOWI",
+          "Z6F7W66Z",
+          "ZWAEWICE",
+          "ZZC7BEII",
+          "ZUBUBEOW",
+          "Z6F7W66O",
+          "ZZCIOB9U"
+        ]
+      },
+      "metrics": {
+        "RRF+MMR": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hit10": 0.0,
+          "unique_artists": 3
+        },
+        "Conversational filtering": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hit10": 0.0,
+          "unique_artists": 5
+        }
+      }
+    },
+    {
+      "id": "j7yq2sgfG2Ds",
+      "targets": [
+        "Z6IWFZWB",
+        "Z6IZBZUA",
+        "ZW8WI679"
+      ],
+      "rankings": {
+        "RRF+MMR": [
+          "ZW6EOW9B",
+          "ZW7O777O",
+          "ZW7BOW7C",
+          "ZW7OFWUE",
+          "ZWAEOBCW",
+          "ZUZA99UI",
+          "ZZU9CBEU",
+          "ZWB0DFWZ",
+          "ZO88EZFO",
+          "ZZB8DBU0",
+          "ZW8W9CWD",
+          "ZW6O6EAA",
+          "ZZBUZA6U",
+          "Z8IZ6768",
+          "ZZ9I7E8C",
+          "Z8ZUBFUD",
+          "Z70AZA6O",
+          "ZW80C8IC",
+          "Z88FO96A",
+          "ZUDZFB90"
+        ],
+        "Conversational filtering": [
+          "ZW6EOW9B",
+          "ZW7O777O",
+          "ZW7BOW7C",
+          "ZW7OFWUE",
+          "ZWAEOBCW",
+          "ZUZA99UI",
+          "ZZU9CBEU",
+          "ZWB0DFWZ",
+          "ZO88EZFO",
+          "ZZB8DBU0",
+          "ZW8W9CWD",
+          "ZW6O6EAA",
+          "ZZBUZA6U",
+          "Z8IZ6768",
+          "ZZ9I7E8C",
+          "Z8ZUBFUD",
+          "Z70AZA6O",
+          "ZW80C8IC",
+          "Z88FO96A",
+          "ZUDZFB90"
+        ]
+      },
+      "metrics": {
+        "RRF+MMR": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hit10": 0.0,
+          "unique_artists": 5
+        },
+        "Conversational filtering": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hit10": 0.0,
+          "unique_artists": 5
+        }
+      }
+    },
+    {
+      "id": "kFxZPD3yawC0",
+      "targets": [
+        "Z60WCOC0",
+        "Z60WWZF8",
+        "Z67BU6BI",
+        "Z6I76BBO",
+        "Z6IBA897",
+        "Z6IBABBZ",
+        "Z6IWFZWB",
+        "Z6IWZ6UO",
+        "Z6IZBZUA",
+        "Z6WOOFBE",
+        "Z6Z7AA0E",
+        "Z6Z8WUDI",
+        "Z6ZZAW8Z",
+        "ZWAEB6CF"
+      ],
+      "rankings": {
+        "RRF+MMR": [
+          "Z6Z8WUDI",
+          "ZW9F08DB",
+          "Z6O66IB8",
+          "ZW6OE66F",
+          "ZWZBIU99",
+          "ZZ9O0AEA",
+          "ZZEEBI9W",
+          "Z7OUDWA7",
+          "ZW6IDCE6",
+          "Z6II06I7",
+          "ZZDA60O8",
+          "Z7IFAEED",
+          "ZW9A9OUO",
+          "ZW6IFO0U",
+          "ZZEEBIB9",
+          "Z6I76ID6",
+          "Z6IUD79A",
+          "Z7OUDWAA",
+          "Z6W9DOAW",
+          "Z9U70696"
+        ],
+        "Conversational filtering": [
+          "Z6Z8WUDI",
+          "ZW9F08DB",
+          "Z6O66IB8",
+          "ZW6OE66F",
+          "ZZEEBI9W",
+          "ZW6IDCE6",
+          "ZWZBIU99",
+          "ZZDA60O8",
+          "ZZ9O0AEA",
+          "Z7OUDWA7",
+          "Z6II06I7",
+          "Z7IFAEED",
+          "ZW9A9OUO",
+          "ZW6IFO0U",
+          "ZZEEBIB9",
+          "Z6I76ID6",
+          "Z6IUD79A",
+          "Z7OUDWAA",
+          "Z6W9DOAW",
+          "Z9U70696"
+        ]
+      },
+      "metrics": {
+        "RRF+MMR": {
+          "ndcg10": 0.22009176629808017,
+          "recall10": 0.07142857142857142,
+          "hit10": 1.0,
+          "unique_artists": 2
+        },
+        "Conversational filtering": {
+          "ndcg10": 0.22009176629808017,
+          "recall10": 0.07142857142857142,
+          "hit10": 1.0,
+          "unique_artists": 3
+        }
+      }
+    },
+    {
+      "id": "mP4sPG1B1nZe",
+      "targets": [
+        "ZW9BID0A",
+        "ZZB8DB88"
+      ],
+      "rankings": {
+        "RRF+MMR": [
+          "ZW67D8W6",
+          "ZW8IUU99",
+          "ZW79O8DI",
+          "Z6ZZAW8Z",
+          "ZU76UZOO",
+          "ZW699AD6",
+          "ZOF7U7CO",
+          "Z6ZZC0OB",
+          "Z78EU9WU",
+          "Z6ZZAWA0",
+          "ZW7OD6D9",
+          "ZW9E86WA",
+          "ZWA0FBAZ",
+          "ZW9A8ACC",
+          "ZWFIC7F7",
+          "ZUI0FO8O",
+          "ZOF7ZZFA",
+          "ZW9A7W00",
+          "Z89O60DO",
+          "Z8CWOUOE"
+        ],
+        "Conversational filtering": [
+          "ZW67D8W6",
+          "ZW8IUU99",
+          "ZW79O8DI",
+          "ZU76UZOO",
+          "ZOF7U7CO",
+          "Z6ZZAW8Z",
+          "ZW699AD6",
+          "Z6ZZC0OB",
+          "ZW9E86WA",
+          "ZWA0FBAZ",
+          "Z78EU9WU",
+          "Z6ZZAWA0",
+          "ZW7OD6D9",
+          "ZW9A8ACC",
+          "ZWFIC7F7",
+          "ZUI0FO8O",
+          "ZOF7ZZFA",
+          "ZW9A7W00",
+          "Z89O60DO",
+          "Z8CWOUOE"
+        ]
+      },
+      "metrics": {
+        "RRF+MMR": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hit10": 0.0,
+          "unique_artists": 2
+        },
+        "Conversational filtering": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hit10": 0.0,
+          "unique_artists": 4
+        }
+      }
+    },
+    {
+      "id": "n5KUdyTMTHCy",
+      "targets": [
+        "Z6E7B0FE",
+        "ZZ060D0C",
+        "ZZ7O60AF",
+        "ZZ90AWAF",
+        "ZZ9IZAOF",
+        "ZZEEW7CA",
+        "ZZEEWOZ9",
+        "ZZEEWU9W",
+        "ZZU9CBEU",
+        "ZZUB0I0E",
+        "ZZUUIFE8",
+        "ZZWWDZAA",
+        "ZZZBIW69",
+        "ZZZI8I77"
+      ],
+      "rankings": {
+        "RRF+MMR": [
+          "ZZ9IOCI9",
+          "ZUDFZI0D",
+          "Z7IOFDEE",
+          "ZZE6O86B",
+          "Z8IDEU8D",
+          "ZUZ06O9I",
+          "ZUWWFEAF",
+          "Z8ADZ7W6",
+          "ZODU89ZW",
+          "ZWB89DA0",
+          "ZOO0U8Z8",
+          "Z7AEF9ZI",
+          "Z6DCF9IZ",
+          "ZO9F97CW",
+          "Z7FWD8BF",
+          "Z77CIAE7",
+          "Z67UIEA0",
+          "ZU87BW0U",
+          "ZWDFFUBE",
+          "Z77Z7DC0"
+        ],
+        "Conversational filtering": [
+          "ZZ9IOCI9",
+          "ZUDFZI0D",
+          "Z7IOFDEE",
+          "ZZE6O86B",
+          "Z8IDEU8D",
+          "ZUZ06O9I",
+          "ZUWWFEAF",
+          "Z8ADZ7W6",
+          "ZODU89ZW",
+          "ZWB89DA0",
+          "ZOO0U8Z8",
+          "Z7AEF9ZI",
+          "Z6DCF9IZ",
+          "ZO9F97CW",
+          "Z7FWD8BF",
+          "Z77CIAE7",
+          "Z67UIEA0",
+          "ZU87BW0U",
+          "ZWDFFUBE",
+          "Z77Z7DC0"
+        ]
+      },
+      "metrics": {
+        "RRF+MMR": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hit10": 0.0,
+          "unique_artists": 9
+        },
+        "Conversational filtering": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hit10": 0.0,
+          "unique_artists": 9
+        }
+      }
+    },
+    {
+      "id": "nrvIZfkoJlOO",
+      "targets": [
+        "ZW6D6E08",
+        "ZZEEOZ8C",
+        "ZZEEOZEC"
+      ],
+      "rankings": {
+        "RRF+MMR": [
+          "ZZEEWU9W",
+          "ZW9A8ACC",
+          "Z70W609I",
+          "Z96O8E09",
+          "ZZ90AZ7I",
+          "ZZDI9B7U",
+          "ZO8ZFZZB",
+          "ZWAB0BDW",
+          "Z6CDF7Z7",
+          "Z8D0606O",
+          "Z6D88ZBO",
+          "Z8B6A7CF",
+          "Z88IAOAI",
+          "Z8D00A70",
+          "Z6A8DU9D",
+          "ZZ9IZDZ7",
+          "ZUU9I9F6",
+          "ZW8I8008",
+          "Z9UAACAF",
+          "ZW7ICIUC"
+        ],
+        "Conversational filtering": [
+          "ZZEEWU9W",
+          "ZW9A8ACC",
+          "Z70W609I",
+          "Z96O8E09",
+          "ZZ90AZ7I",
+          "ZZDI9B7U",
+          "ZO8ZFZZB",
+          "ZWAB0BDW",
+          "Z6CDF7Z7",
+          "Z8D0606O",
+          "Z6D88ZBO",
+          "Z8B6A7CF",
+          "Z88IAOAI",
+          "Z8D00A70",
+          "Z6A8DU9D",
+          "ZZ9IZDZ7",
+          "ZUU9I9F6",
+          "ZW8I8008",
+          "Z9UAACAF",
+          "ZW7ICIUC"
+        ]
+      },
+      "metrics": {
+        "RRF+MMR": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hit10": 0.0,
+          "unique_artists": 10
+        },
+        "Conversational filtering": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hit10": 0.0,
+          "unique_artists": 10
+        }
+      }
+    },
+    {
+      "id": "oE5RS3p8jPc8",
+      "targets": [
+        "Z6O6ZED0",
+        "Z6OAOZ0A",
+        "ZZCZCAE9",
+        "ZZE0UA6Z",
+        "ZZF8O0U0"
+      ],
+      "rankings": {
+        "RRF+MMR": [
+          "Z60ZDWIW",
+          "Z60ZD6OU",
+          "Z6O9AB60",
+          "Z6A7UO80",
+          "Z7UIW9ZD",
+          "ZZADU0O7",
+          "ZZADU7Z9",
+          "Z7EWUFBD",
+          "Z6W9DBZF",
+          "Z690E79D",
+          "Z6OU0887",
+          "Z7EF89UE",
+          "ZZADU99C",
+          "Z60BUO0O",
+          "Z7W8FUZZ",
+          "Z660707B",
+          "Z7UUCIEI",
+          "ZZEEW997",
+          "ZZFUCAOI",
+          "ZUZA9CEF"
+        ],
+        "Conversational filtering": [
+          "Z60ZDWIW",
+          "Z60ZD6OU",
+          "Z6O9AB60",
+          "Z6A7UO80",
+          "ZZADU0O7",
+          "ZZADU7Z9",
+          "Z7EWUFBD",
+          "Z6W9DBZF",
+          "Z6OU0887",
+          "Z7EF89UE",
+          "Z7UIW9ZD",
+          "Z690E79D",
+          "ZZADU99C",
+          "Z60BUO0O",
+          "Z7W8FUZZ",
+          "Z660707B",
+          "Z7UUCIEI",
+          "ZZEEW997",
+          "ZZFUCAOI",
+          "ZUZA9CEF"
+        ]
+      },
+      "metrics": {
+        "RRF+MMR": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hit10": 0.0,
+          "unique_artists": 5
+        },
+        "Conversational filtering": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hit10": 0.0,
+          "unique_artists": 7
+        }
+      }
+    },
+    {
+      "id": "r2pDk6PWaqIv",
+      "targets": [
+        "Z6IACUDO"
+      ],
+      "rankings": {
+        "RRF+MMR": [
+          "Z6IACUDO",
+          "ZW9CB8EZ",
+          "ZW9DZA66",
+          "ZW9C9676",
+          "Z6C787IW",
+          "Z8B6FEW8",
+          "Z8B6FEWI",
+          "Z8B6FA7B",
+          "Z8B77BCI",
+          "Z8B76D0I",
+          "ZW8IE90U",
+          "Z8B76FI7",
+          "ZO9EOO0F",
+          "Z8B76ECF",
+          "Z8B76F0B",
+          "Z9IO0UBE",
+          "Z8B76ED0",
+          "ZZ90A7DB",
+          "ZW7UWZE8",
+          "Z9IE89I8"
+        ],
+        "Conversational filtering": [
+          "Z6IACUDO",
+          "ZW9CB8EZ",
+          "ZW9DZA66",
+          "ZW9C9676",
+          "Z6C787IW",
+          "Z8B6FEW8",
+          "Z8B6FEWI",
+          "Z8B6FA7B",
+          "Z8B77BCI",
+          "Z8B76D0I",
+          "ZW8IE90U",
+          "Z8B76FI7",
+          "ZO9EOO0F",
+          "Z8B76ECF",
+          "Z8B76F0B",
+          "Z9IO0UBE",
+          "Z8B76ED0",
+          "ZZ90A7DB",
+          "ZW7UWZE8",
+          "Z9IE89I8"
+        ]
+      },
+      "metrics": {
+        "RRF+MMR": {
+          "ndcg10": 1.0,
+          "recall10": 1.0,
+          "hit10": 1.0,
+          "unique_artists": 1
+        },
+        "Conversational filtering": {
+          "ndcg10": 1.0,
+          "recall10": 1.0,
+          "hit10": 1.0,
+          "unique_artists": 1
+        }
+      }
+    },
+    {
+      "id": "rOAs77LFimBo",
+      "targets": [
+        "ZWBO8OBC",
+        "ZZEEOIIW"
+      ],
+      "rankings": {
+        "RRF+MMR": [
+          "Z8700IZD",
+          "Z6F68B8C",
+          "Z8D0606O",
+          "Z8700IZ9",
+          "Z8FD9IA7",
+          "ZWAEB7DW",
+          "Z8700IZZ",
+          "Z8700IZC",
+          "ZZEEOZF7",
+          "Z8700IZ7",
+          "Z6WOOBEO",
+          "Z8700IZ6",
+          "Z8700IZA",
+          "Z8700IZB",
+          "ZW9FU0A0",
+          "ZZEEWIDC",
+          "ZOADOC9W",
+          "Z8FE8B89",
+          "Z8AFUWU7",
+          "ZU9WWBEA"
+        ],
+        "Conversational filtering": [
+          "Z8700IZD",
+          "Z6F68B8C",
+          "Z8D0606O",
+          "Z8700IZ9",
+          "Z8FD9IA7",
+          "ZWAEB7DW",
+          "Z8700IZZ",
+          "Z8700IZC",
+          "ZZEEOZF7",
+          "Z8700IZ7",
+          "Z6WOOBEO",
+          "Z8700IZ6",
+          "Z8700IZA",
+          "Z8700IZB",
+          "ZW9FU0A0",
+          "ZZEEWIDC",
+          "ZOADOC9W",
+          "Z8FE8B89",
+          "Z8AFUWU7",
+          "ZU9WWBEA"
+        ]
+      },
+      "metrics": {
+        "RRF+MMR": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hit10": 0.0,
+          "unique_artists": 1
+        },
+        "Conversational filtering": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "hit10": 0.0,
+          "unique_artists": 1
+        }
+      }
+    }
+  ],
+  "paired_filter_minus_base": {
+    "ndcg10": {
+      "mean": -0.004641099030005097,
+      "ci95": [
+        -0.012984072740080671,
+        0.0
+      ],
+      "wins": 0,
+      "ties": 21,
+      "losses": 2
+    },
+    "recall10": {
+      "mean": -0.0017391304347826088,
+      "ci95": [
+        -0.005217391304347826,
+        0.0
+      ],
+      "wins": 0,
+      "ties": 22,
+      "losses": 1
+    },
+    "hit10": {
+      "mean": -0.043478260869565216,
+      "ci95": [
+        -0.13043478260869565,
+        0.0
+      ],
+      "wins": 0,
+      "ties": 22,
+      "losses": 1
+    },
+    "unique_artists": {
+      "mean": 0.7391304347826086,
+      "ci95": [
+        0.391304347826087,
+        1.1304347826086956
+      ],
+      "wins": 10,
+      "ties": 13,
+      "losses": 0
+    }
+  }
+}

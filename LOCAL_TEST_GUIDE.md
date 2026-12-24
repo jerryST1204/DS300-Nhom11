@@ -1,13 +1,13 @@
-# Hướng dẫn thử Web
+# Hướng dẫn chạy thử
 
-Chạy `run_test_web.bat` hoặc dùng lệnh `python -X utf8 -B -m music_conversation.lab --open` tại thư mục gốc sau khi cài thư viện theo README.
+Từ thư mục gốc, chạy `run_test_web.bat` hoặc dùng PowerShell.
 
-1. **Trợ lý khuyến nghị nhạc** nhận câu như “Chỉ 3 bài nhạc Việt không rap”. Có thể tiếp tục “Cho thêm 3 bài”.
-2. **Tìm nhạc** tìm theo tên, nghệ sĩ và lọc theo ngôn ngữ, thể loại, năm.
-3. **So sánh phương pháp** chọn bài mẫu và tên phương pháp để xem danh sách kết quả.
-4. **Playlist và cá nhân hóa** tạo danh sách và ghi nhận phản hồi trong phiên.
-5. **Debug** xem điều kiện, ứng viên và kết quả của lượt gần nhất.
-6. **Đánh giá** xem số liệu Full Test đã lưu.
-7. **Hệ thống** xem trạng thái máy chủ.
+```powershell
+python -X utf8 -B -m assistant.lab
+```
 
-Phiên lưu trong RAM và mất khi dừng máy chủ. Web chỉ lắng nghe trên máy cá nhân. Không cần cài Ollama.
+Mở [Web Local](http://127.0.0.1:8765). Nếu cổng đang dùng, thêm `--port 8766` và mở cổng tương ứng. Nhấn Ctrl+C để dừng.
+
+Trong AI Chat, thử “Bước Qua Nhau của Vũ.” rồi “Chỉ 3 bài nhạc Việt không remix”. Có thể chọn bài khi hệ thống hỏi lại. Tab Debug hiển thị trạng thái phiên và bằng chứng xếp hạng. Phiên được lưu trong bộ nhớ máy chủ.
+
+Luồng mặc định không cần Ollama. Các thử nghiệm dùng mô hình cục bộ cần cài Ollama và đúng model tương ứng. Xem [kết quả đánh giá](assistant/results/FINAL_AUDIT.md) để biết phạm vi kiểm thử.

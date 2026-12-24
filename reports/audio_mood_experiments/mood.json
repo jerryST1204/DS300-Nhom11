@@ -1,0 +1,114 @@
+{
+  "label_source": "Weak labels from train playlist titles, not listener ratings.",
+  "all_labeled": 2183,
+  "both_modalities": 362,
+  "both_class_counts": {
+    "thư giãn": 191,
+    "buồn": 151,
+    "năng động": 12,
+    "vui": 2,
+    "hoài niệm": 6
+  },
+  "evaluated_classes": [
+    "buồn",
+    "thư giãn"
+  ],
+  "evaluated": 342,
+  "folds": [
+    {
+      "train": 41,
+      "test": 114,
+      "train_classes": {
+        "buồn": 22,
+        "thư giãn": 19
+      },
+      "test_classes": {
+        "thư giãn": 64,
+        "buồn": 50
+      }
+    },
+    {
+      "train": 47,
+      "test": 114,
+      "train_classes": {
+        "thư giãn": 29,
+        "buồn": 18
+      },
+      "test_classes": {
+        "buồn": 50,
+        "thư giãn": 64
+      }
+    },
+    {
+      "train": 47,
+      "test": 114,
+      "train_classes": {
+        "thư giãn": 15,
+        "buồn": 32
+      },
+      "test_classes": {
+        "thư giãn": 63,
+        "buồn": 51
+      }
+    }
+  ],
+  "scores": {
+    "audio": {
+      "balanced_accuracy": 0.5350022537360009,
+      "macro_f1": 0.5262509833430242,
+      "confusion_matrix": [
+        [
+          92,
+          59
+        ],
+        [
+          103,
+          88
+        ]
+      ]
+    },
+    "lyrics": {
+      "balanced_accuracy": 0.5942928469886619,
+      "macro_f1": 0.5847385162636385,
+      "confusion_matrix": [
+        [
+          102,
+          49
+        ],
+        [
+          93,
+          98
+        ]
+      ]
+    },
+    "fusion": {
+      "balanced_accuracy": 0.5496342013106341,
+      "macro_f1": 0.537442218798151,
+      "confusion_matrix": [
+        [
+          98,
+          53
+        ],
+        [
+          105,
+          86
+        ]
+      ]
+    },
+    "majority": {
+      "balanced_accuracy": 0.501976353108422,
+      "macro_f1": 0.47632683074527443,
+      "confusion_matrix": [
+        [
+          101,
+          50
+        ],
+        [
+          127,
+          64
+        ]
+      ]
+    }
+  },
+  "protocol": "Three stratified playlist-group folds, purging shared playlist and credited artists from training. Audio scaler fit on training only. Binary pilot; rare classes excluded. Lyrics embeddings and audio compared on identical tracks and folds."
+}

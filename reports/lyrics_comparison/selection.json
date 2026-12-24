@@ -1,0 +1,5 @@
+{
+  "selected": "old",
+  "criterion": "Validation RRF+MMR NDCG@10; ties prefer none, old, expanded",
+  "test": "Previously inspected; exploratory replay"
+}

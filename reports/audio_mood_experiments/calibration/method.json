@@ -1,0 +1,70 @@
+{
+  "train_count": 11569,
+  "descriptions": {
+    "sad": [
+      "Sau chia tay, người ở lại cô đơn và đau lòng",
+      "Mất đi người thân yêu, chỉ còn tiếc nuối và nước mắt",
+      "Nỗi buồn trĩu nặng, bất lực trước điều đã mất"
+    ],
+    "happy": [
+      "Niềm vui khi gặp lại nhau, tiếng cười rộn rã",
+      "Hân hoan trước tin vui, lòng tràn đầy hy vọng",
+      "Cùng bạn bè ăn mừng, tận hưởng ngày hội đầy tiếng cười"
+    ],
+    "calm": [
+      "Tạm gác lo toan, thả lỏng và nghỉ ngơi",
+      "Ngắm mây trôi, nghe gió nhẹ, lòng thanh thản",
+      "An nhiên giữa khoảnh khắc tĩnh lặng, mọi muộn phiền lắng xuống"
+    ],
+    "energetic": [
+      "Đứng lên, chạy về phía trước, vượt qua giới hạn",
+      "Nhảy theo nhịp, giơ tay và cháy hết mình",
+      "Quyết tâm tiến lên, tràn đầy sức sống và khí thế"
+    ],
+    "nostalgic": [
+      "Nhớ lại những ngày thơ bé nơi quê nhà",
+      "Trở về chốn cũ, ký ức một thời ùa về",
+      "Bâng khuâng nhớ người xưa, năm tháng đã qua và kỷ niệm cũ"
+    ],
+    "romantic": [
+      "Rung động khi hai người trao nhau ánh mắt đầu tiên",
+      "Đôi tình nhân nắm tay, trao nụ hôn và lời yêu",
+      "Hạnh phúc bên người mình yêu, cùng hẹn ước tương lai"
+    ],
+    "tense": [
+      "Bất an chờ đợi, sợ điều nguy hiểm sắp xảy đến",
+      "Giằng co trong xung đột, tức giận và bức bối",
+      "Hoảng hốt tìm đường thoát giữa áp lực bủa vây"
+    ],
+    "solemn": [
+      "Thành kính nghiêng mình tưởng niệm người đã khuất",
+      "Trong giờ phút thiêng liêng, cùng trang trọng cất lời tuyên thệ",
+      "Lòng tôn kính và biết ơn trước sự hy sinh cao cả"
+    ]
+  },
+  "digest": "7907646426070047a77226ac3e684fbbe8410524f7b4a74d02837e43f2146bab",
+  "combined": {
+    "center": [
+      0.017934793184394948,
+      -0.003089208868914284,
+      0.0012642950605368242,
+      -0.01653334168076981,
+      0.01505503807857167,
+      0.006922438551555388,
+      -0.002340275517781265,
+      -0.025730924171512015
+    ],
+    "divisor": [
+      0.026521585925980667,
+      0.015172207615582661,
+      0.013070288765364313,
+      0.017768741339625305,
+      0.017513942460251973,
+      0.016345127537557298,
+      0.014743769027136013,
+      0.012681160153309539
+    ]
+  },
+  "score": "Partial robust standardization, not probability",
+  "validated": false
+}

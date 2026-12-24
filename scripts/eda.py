@@ -1,4 +1,4 @@
-"""Generate TV1 figures and train-only weak mood labels."""
+"""Generate the dataset figures and train-only weak mood labels."""
 import csv
 import json
 import re

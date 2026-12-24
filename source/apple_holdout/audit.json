@@ -1,0 +1,212 @@
+[
+  {
+    "id": "pl.02aa67ab310d4c188654e55f2c764a36",
+    "mapped": 55,
+    "max_jaccard": 0.17647058823529413,
+    "status": "accepted"
+  },
+  {
+    "id": "pl.083298cd6a7b4a0eb39a9c043921b24c",
+    "mapped": 54,
+    "max_jaccard": 0.675,
+    "status": "accepted"
+  },
+  {
+    "id": "pl.0fd6331f1ad448b093fec04d8ca4d807",
+    "mapped": 38,
+    "max_jaccard": 0.0958904109589041,
+    "status": "accepted"
+  },
+  {
+    "id": "pl.17c6852b7b9f471ea82b149b69bbfe89",
+    "mapped": 5,
+    "max_jaccard": 0.20833333333333334,
+    "status": "accepted"
+  },
+  {
+    "id": "pl.2b46b9a55626400a8e3506a1676dcd56",
+    "mapped": 6,
+    "max_jaccard": 0.125,
+    "status": "accepted"
+  },
+  {
+    "id": "pl.2bab3a320fc74e34ac8ec973bf9f8d67",
+    "mapped": 2,
+    "max_jaccard": 0.1111111111111111,
+    "status": "too_few"
+  },
+  {
+    "id": "pl.3037d4367a1543259ae1ddc5f121442b",
+    "mapped": 23,
+    "max_jaccard": 0.5294117647058824,
+    "status": "accepted"
+  },
+  {
+    "id": "pl.44709f2f7ded4428a8e87378c573c3e1",
+    "mapped": 14,
+    "max_jaccard": 0.5416666666666666,
+    "status": "accepted"
+  },
+  {
+    "id": "pl.5292a33c24134897a5890cf3a64e2ac7",
+    "mapped": 26,
+    "max_jaccard": 0.5652173913043478,
+    "status": "accepted"
+  },
+  {
+    "id": "pl.60ff867ef64f4d0fa8b9191bc15c0d31",
+    "mapped": 10,
+    "max_jaccard": 0.25,
+    "status": "accepted"
+  },
+  {
+    "id": "pl.6151356c0c2743b5bdb329391017536e",
+    "mapped": 66,
+    "max_jaccard": 0.12941176470588237,
+    "status": "accepted"
+  },
+  {
+    "id": "pl.61b508d6ec44476190f904cb6daaf5f1",
+    "mapped": 3,
+    "max_jaccard": 0.0625,
+    "status": "too_few"
+  },
+  {
+    "id": "pl.64f93af83c324b96afadcb2ab51df81d",
+    "mapped": 8,
+    "max_jaccard": 0.3333333333333333,
+    "status": "accepted"
+  },
+  {
+    "id": "pl.687c56bd2a024981add930b3c3922eb0",
+    "mapped": 96,
+    "max_jaccard": 0.14615384615384616,
+    "status": "accepted"
+  },
+  {
+    "id": "pl.704b28c27d7d4f4398403d63add0ef1e",
+    "mapped": 12,
+    "max_jaccard": 0.5217391304347826,
+    "status": "accepted"
+  },
+  {
+    "id": "pl.763bc759e5d842a5944a69c9c3912341",
+    "mapped": 13,
+    "max_jaccard": 0.25806451612903225,
+    "status": "accepted"
+  },
+  {
+    "id": "pl.83fefb570aaa48e3aeb06083339d1460",
+    "mapped": 8,
+    "max_jaccard": 0.16666666666666666,
+    "status": "accepted"
+  },
+  {
+    "id": "pl.899eb8b93af94ad28dffc5a7d2c7717b",
+    "mapped": 10,
+    "max_jaccard": 0.2631578947368421,
+    "status": "accepted"
+  },
+  {
+    "id": "pl.8f3d660ab42e40dc87c30287185fe787",
+    "mapped": 84,
+    "max_jaccard": 0.14215686274509803,
+    "status": "accepted"
+  },
+  {
+    "id": "pl.94081467739a4a15bef5e80d417b312e",
+    "mapped": 12,
+    "max_jaccard": 0.47368421052631576,
+    "status": "accepted"
+  },
+  {
+    "id": "pl.94485288969e4a3fac6b80424b2164a4",
+    "mapped": 5,
+    "max_jaccard": 0.13513513513513514,
+    "status": "accepted"
+  },
+  {
+    "id": "pl.97ff30ee70d14f1ba559da1cd1b6c9a9",
+    "mapped": 9,
+    "max_jaccard": 0.16326530612244897,
+    "status": "accepted"
+  },
+  {
+    "id": "pl.9801aedf0996462d8035e3f7eb99a563",
+    "mapped": 4,
+    "max_jaccard": 0.0967741935483871,
+    "status": "accepted"
+  },
+  {
+    "id": "pl.9d6686561d264b7fb9ce1cc599ff1c0c",
+    "mapped": 16,
+    "max_jaccard": 0.35714285714285715,
+    "status": "accepted"
+  },
+  {
+    "id": "pl.ac4a97e7858a4077af02c998dde4412c",
+    "mapped": 9,
+    "max_jaccard": 0.35714285714285715,
+    "status": "accepted"
+  },
+  {
+    "id": "pl.b005788389ab4660a32cdad1d0b477fd",
+    "mapped": 10,
+    "max_jaccard": 0.3076923076923077,
+    "status": "accepted"
+  },
+  {
+    "id": "pl.bcb2a38b5c984c2592c104528d8382b7",
+    "mapped": 8,
+    "max_jaccard": 0.09090909090909091,
+    "status": "accepted"
+  },
+  {
+    "id": "pl.be6fb4050f3c493a8909961af880707f",
+    "mapped": 16,
+    "max_jaccard": 0.24324324324324326,
+    "status": "accepted"
+  },
+  {
+    "id": "pl.c453279da6704ee4ba63ec6df6357d03",
+    "mapped": 18,
+    "max_jaccard": 0.42105263157894735,
+    "status": "accepted"
+  },
+  {
+    "id": "pl.c629f8c1955344839323cc0215fb8431",
+    "mapped": 116,
+    "max_jaccard": 0.4722222222222222,
+    "status": "accepted"
+  },
+  {
+    "id": "pl.d400b221dac241c290f45a84088c30ed",
+    "mapped": 23,
+    "max_jaccard": 0.5454545454545454,
+    "status": "accepted"
+  },
+  {
+    "id": "pl.d772435b2e584a9a8f359baa33169f04",
+    "mapped": 9,
+    "max_jaccard": 0.23529411764705882,
+    "status": "accepted"
+  },
+  {
+    "id": "pl.d8b239051f044250b36a86f99506cd0a",
+    "mapped": 47,
+    "max_jaccard": 0.08333333333333333,
+    "status": "accepted"
+  },
+  {
+    "id": "pl.e6f1bed053ae45a6b2800891178eb2d2",
+    "mapped": 12,
+    "max_jaccard": 0.2972972972972973,
+    "status": "accepted"
+  },
+  {
+    "id": "pl.e7baf08ab6414eb9af015e72fe52d45e",
+    "mapped": 11,
+    "max_jaccard": 0.35,
+    "status": "accepted"
+  }
+]

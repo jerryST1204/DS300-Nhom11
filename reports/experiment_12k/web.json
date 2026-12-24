@@ -1,0 +1,283 @@
+{
+  "scope": "Web default smoke tests and separate weak-label mood classification pilot. Audio is not connected to web ranking. Mood labels originate from train playlist titles, so pilot scores are not listener judgments or end-to-end relevance.",
+  "mood_pilot": {
+    "label_source": "Weak labels from train playlist titles, not listener ratings.",
+    "all_labeled": 2183,
+    "both_modalities": 789,
+    "both_class_counts": {
+      "thư giãn": 378,
+      "buồn": 347,
+      "hoài niệm": 33,
+      "năng động": 27,
+      "vui": 4
+    },
+    "evaluated_classes": [
+      "buồn",
+      "thư giãn"
+    ],
+    "evaluated": 725,
+    "folds": [
+      {
+        "train": 134,
+        "test": 241,
+        "train_classes": {
+          "thư giãn": 42,
+          "buồn": 92
+        },
+        "test_classes": {
+          "buồn": 115,
+          "thư giãn": 126
+        }
+      },
+      {
+        "train": 91,
+        "test": 242,
+        "train_classes": {
+          "thư giãn": 46,
+          "buồn": 45
+        },
+        "test_classes": {
+          "thư giãn": 126,
+          "buồn": 116
+        }
+      },
+      {
+        "train": 89,
+        "test": 242,
+        "train_classes": {
+          "buồn": 60,
+          "thư giãn": 29
+        },
+        "test_classes": {
+          "buồn": 116,
+          "thư giãn": 126
+        }
+      }
+    ],
+    "scores": {
+      "audio": {
+        "balanced_accuracy": 0.5227841056371316,
+        "macro_f1": 0.519120808746169,
+        "confusion_matrix": [
+          [
+            204,
+            143
+          ],
+          [
+            205,
+            173
+          ]
+        ]
+      },
+      "lyrics": {
+        "balanced_accuracy": 0.6083398136712257,
+        "macro_f1": 0.6048850574712643,
+        "confusion_matrix": [
+          [
+            234,
+            113
+          ],
+          [
+            173,
+            205
+          ]
+        ]
+      },
+      "fusion": {
+        "balanced_accuracy": 0.5625390726255279,
+        "macro_f1": 0.5565952632142257,
+        "confusion_matrix": [
+          [
+            227,
+            120
+          ],
+          [
+            200,
+            178
+          ]
+        ]
+      },
+      "majority": {
+        "balanced_accuracy": 0.4995196926032661,
+        "macro_f1": 0.48153905946366105,
+        "confusion_matrix": [
+          [
+            231,
+            116
+          ],
+          [
+            252,
+            126
+          ]
+        ]
+      }
+    },
+    "protocol": "Three stratified playlist-group folds, purging shared playlist and credited artists from training. Audio scaler fit on training only. Binary pilot; rare classes excluded. Lyrics embeddings and audio compared on identical tracks and folds."
+  },
+  "web_cases": [
+    [
+      {
+        "text": "Nhạc buồn rap",
+        "status": "ready",
+        "mode": "M7",
+        "count": 10,
+        "unique": true,
+        "excluded_overlap": 0,
+        "hard_constraints_valid": true,
+        "hard": {
+          "genres": [
+            "rap"
+          ]
+        },
+        "soft": {
+          "mood": [
+            "sad"
+          ]
+        },
+        "fallback": "cold_start",
+        "elapsed_ms": 59.1
+      }
+    ],
+    [
+      {
+        "text": "Nhạc thư giãn để học bài",
+        "status": "ready",
+        "mode": "M7",
+        "count": 10,
+        "unique": true,
+        "excluded_overlap": 0,
+        "hard_constraints_valid": true,
+        "hard": {},
+        "soft": {
+          "mood": [
+            "relaxing"
+          ],
+          "context": [
+            "study"
+          ]
+        },
+        "fallback": "cold_start",
+        "elapsed_ms": 190.8
+      }
+    ],
+    [
+      {
+        "text": "Nhạc Việt sau 2020, tránh rap",
+        "status": "ready",
+        "mode": "M7",
+        "count": 10,
+        "unique": true,
+        "excluded_overlap": 0,
+        "hard_constraints_valid": true,
+        "hard": {
+          "language": [
+            "vi"
+          ],
+          "year_min": 2021,
+          "exclude_genres": [
+            "rap"
+          ]
+        },
+        "soft": {},
+        "fallback": "cold_start",
+        "elapsed_ms": 152.4
+      }
+    ],
+    [
+      {
+        "text": "Bước Qua Nhau của Vũ.",
+        "status": "ready",
+        "mode": "M7",
+        "count": 10,
+        "unique": true,
+        "excluded_overlap": 0,
+        "hard_constraints_valid": true,
+        "hard": {
+          "artists": [
+            "Vũ."
+          ]
+        },
+        "soft": {},
+        "fallback": "cold_start",
+        "elapsed_ms": 151.7
+      },
+      {
+        "text": "Chỉ 3 bài nhạc Việt không remix",
+        "status": "ready",
+        "mode": "M7",
+        "count": 3,
+        "unique": true,
+        "excluded_overlap": 0,
+        "hard_constraints_valid": true,
+        "hard": {
+          "artists": [
+            "Vũ."
+          ],
+          "language": [
+            "vi"
+          ],
+          "exclude_versions": [
+            "remix"
+          ]
+        },
+        "soft": {},
+        "fallback": "cold_start",
+        "elapsed_ms": 178.6
+      },
+      {
+        "text": "Cho thêm 3 bài giống vậy",
+        "status": "ready",
+        "mode": "M7",
+        "count": 3,
+        "unique": true,
+        "excluded_overlap": 0,
+        "hard_constraints_valid": true,
+        "hard": {
+          "artists": [
+            "Vũ."
+          ],
+          "language": [
+            "vi"
+          ],
+          "exclude_versions": [
+            "remix"
+          ]
+        },
+        "soft": {},
+        "fallback": "cold_start",
+        "elapsed_ms": 198.4
+      }
+    ],
+    [
+      {
+        "text": "Nhạc nói về tình yêu đơn phương",
+        "status": "ready",
+        "mode": "Lyrics",
+        "count": 10,
+        "unique": true,
+        "excluded_overlap": 0,
+        "hard_constraints_valid": true,
+        "hard": {},
+        "soft": {},
+        "fallback": null,
+        "elapsed_ms": 3836.7
+      }
+    ],
+    [
+      {
+        "text": "Tôi nhớ một câu hát trong bài",
+        "status": "clarify",
+        "mode": "dialogue",
+        "count": 0,
+        "unique": true,
+        "excluded_overlap": 0,
+        "hard_constraints_valid": true,
+        "hard": {},
+        "soft": {},
+        "fallback": null,
+        "elapsed_ms": 0.2
+      }
+    ]
+  ],
+  "seconds": 10.0
+}

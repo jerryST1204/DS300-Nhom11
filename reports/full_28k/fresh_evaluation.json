@@ -1,0 +1,3972 @@
+{
+  "catalog": 28665,
+  "sources": {
+    "reports/final_12k/fresh/observations.jsonl": 1500,
+    "reports/final_12k/fresh/extension_observations.jsonl": 1000,
+    "reports/expanded_12k/observations.jsonl": 211
+  },
+  "checked": 2711,
+  "accepted": 205,
+  "rejected": {
+    "not_parsed_or_out_of_scope": 2490,
+    "too_few": 14,
+    "near_duplicate": 2
+  },
+  "locked_config": {
+    "tower_weights": [
+      0.8,
+      0.1,
+      0.1
+    ],
+    "flag_scale": 0.1,
+    "tower_checkpoint": "tower_28k_missing_modality.npz",
+    "subset": false,
+    "lyrics": 0.05,
+    "audio": 0.05,
+    "k": 10,
+    "lambda": 0.9
+  },
+  "scope": "Fresh public ZingMP3 playlists evaluated on full 28,665 catalog with Jaccard < 0.9 deduplication.",
+  "metrics": {
+    "V7": {
+      "ndcg10": 0.43263629003908355,
+      "recall100": 0.6022347098386345,
+      "hit10": 0.8634146341463415
+    },
+    "VieMuse 28k": {
+      "ndcg10": 0.4429119408178982,
+      "recall100": 0.5926403404171103,
+      "hit10": 0.8926829268292683
+    }
+  },
+  "paired_new_minus_old": {
+    "ndcg10": {
+      "mean": 0.01027565077881475,
+      "ci95": [
+        -0.006559730104988328,
+        0.02664449011904627
+      ],
+      "wins": 93,
+      "ties": 34,
+      "losses": 78
+    },
+    "recall100": {
+      "mean": -0.009594369421524085,
+      "ci95": [
+        -0.01935393282731808,
+        0.0002666052867409333
+      ],
+      "wins": 42,
+      "ties": 101,
+      "losses": 62
+    },
+    "hit10": {
+      "mean": 0.02926829268292683,
+      "ci95": [
+        0.004878048780487805,
+        0.05853658536585366
+      ],
+      "wins": 7,
+      "ties": 197,
+      "losses": 1
+    }
+  },
+  "elapsed_seconds": 135.6,
+  "rows": [
+    {
+      "id": "SKg6O3jP3jKE",
+      "seeds": [
+        "ZW66C76O",
+        "ZW7UD70U",
+        "ZWZ986UB"
+      ],
+      "target_count": 11,
+      "v7": {
+        "ndcg10": 0.17947710508581735,
+        "recall100": 0.45454545454545453,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.1731866333482261,
+        "recall100": 0.5454545454545454,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "Tpa3kvxsQWYQ",
+      "seeds": [
+        "Z96CZEO7",
+        "Z7FWD78D",
+        "Z7FWD78C"
+      ],
+      "target_count": 13,
+      "v7": {
+        "ndcg10": 0.2984900352767555,
+        "recall100": 1.0,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.3647442587311445,
+        "recall100": 1.0,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "j3FHOCx4zoq",
+      "seeds": [
+        "Z7I7F87U",
+        "Z7I7WDUU",
+        "Z8BA6DAU"
+      ],
+      "target_count": 11,
+      "v7": {
+        "ndcg10": 0.8572048559638628,
+        "recall100": 1.0,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.8572048559638628,
+        "recall100": 1.0,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "rlC8O7Iba7px",
+      "seeds": [
+        "ZW7966OZ",
+        "ZW9B0FBA",
+        "ZW60FFW8"
+      ],
+      "target_count": 24,
+      "v7": {
+        "ndcg10": 0.0,
+        "recall100": 0.0,
+        "hit10": 0.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.0,
+        "recall100": 0.041666666666666664,
+        "hit10": 0.0
+      }
+    },
+    {
+      "id": "uR1RimgV7tW2",
+      "seeds": [
+        "ZW7UDD8W",
+        "ZW7UAI88",
+        "ZW9AE9AI"
+      ],
+      "target_count": 12,
+      "v7": {
+        "ndcg10": 0.06625422345438903,
+        "recall100": 0.08333333333333333,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.0,
+        "recall100": 0.08333333333333333,
+        "hit10": 0.0
+      }
+    },
+    {
+      "id": "KiCur7YzAmPd",
+      "seeds": [
+        "ZW8WW6DW",
+        "ZW80UZCD",
+        "ZW8WW70I"
+      ],
+      "target_count": 12,
+      "v7": {
+        "ndcg10": 0.5302442049991305,
+        "recall100": 1.0,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.7257345305446319,
+        "recall100": 1.0,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "XuhuALrUOUol",
+      "seeds": [
+        "Z8IU0CCE",
+        "ZW6C86O8",
+        "Z7BZBE8I"
+      ],
+      "target_count": 17,
+      "v7": {
+        "ndcg10": 0.42257499837058643,
+        "recall100": 0.7647058823529411,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.3714891073940902,
+        "recall100": 0.6470588235294118,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "GKkI1m7dK7i",
+      "seeds": [
+        "Z6DBI9FI",
+        "ZW6I00IA",
+        "ZW68U7ZB"
+      ],
+      "target_count": 30,
+      "v7": {
+        "ndcg10": 0.06943122193677727,
+        "recall100": 0.06666666666666667,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.08514311764162098,
+        "recall100": 0.13333333333333333,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "o4rSoVTYhhoo",
+      "seeds": [
+        "ZW8I9FAO",
+        "ZW9EADOW",
+        "ZW6WZ8DZ"
+      ],
+      "target_count": 13,
+      "v7": {
+        "ndcg10": 0.0,
+        "recall100": 0.07692307692307693,
+        "hit10": 0.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.0,
+        "recall100": 0.23076923076923078,
+        "hit10": 0.0
+      }
+    },
+    {
+      "id": "JMufT0FTgKcK",
+      "seeds": [
+        "ZUIB9WC0",
+        "ZU0OII0U",
+        "ZZICEADO"
+      ],
+      "target_count": 34,
+      "v7": {
+        "ndcg10": 0.31516255047698366,
+        "recall100": 0.6176470588235294,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.3845937724137609,
+        "recall100": 0.5294117647058824,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "AEF8zhI9MN1m",
+      "seeds": [
+        "Z9666F97",
+        "Z96DF0UD",
+        "Z9U8O7E0"
+      ],
+      "target_count": 3,
+      "v7": {
+        "ndcg10": 0.3084274278260313,
+        "recall100": 1.0,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.16716045496620227,
+        "recall100": 1.0,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "K0S332WvMur",
+      "seeds": [
+        "ZW789FAA",
+        "ZW60F66D",
+        "ZW66CEF0"
+      ],
+      "target_count": 44,
+      "v7": {
+        "ndcg10": 0.677273373952691,
+        "recall100": 0.8636363636363636,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.37185395737611554,
+        "recall100": 0.7727272727272727,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "Xwv7XvCOJU81",
+      "seeds": [
+        "Z7I6BCCO",
+        "Z78BDBF8",
+        "Z7D9EEC8"
+      ],
+      "target_count": 24,
+      "v7": {
+        "ndcg10": 0.0,
+        "recall100": 0.16666666666666666,
+        "hit10": 0.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.06362078819895171,
+        "recall100": 0.16666666666666666,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "5YPN8GubrZEo",
+      "seeds": [
+        "ZWZFDF7U",
+        "ZWZ990B9",
+        "ZWZ99767"
+      ],
+      "target_count": 39,
+      "v7": {
+        "ndcg10": 0.0,
+        "recall100": 0.3076923076923077,
+        "hit10": 0.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.13698471029831175,
+        "recall100": 0.3333333333333333,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "10Smj2idLKCR",
+      "seeds": [
+        "ZW78C6I8",
+        "ZW60F6UZ",
+        "ZW7UAB9U"
+      ],
+      "target_count": 17,
+      "v7": {
+        "ndcg10": 0.0,
+        "recall100": 0.11764705882352941,
+        "hit10": 0.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.0,
+        "recall100": 0.11764705882352941,
+        "hit10": 0.0
+      }
+    },
+    {
+      "id": "bBjqqlz0DkXn",
+      "seeds": [
+        "Z9W9BB0D",
+        "Z8906WOW",
+        "Z7U7IF8E"
+      ],
+      "target_count": 27,
+      "v7": {
+        "ndcg10": 0.2489083270225946,
+        "recall100": 0.37037037037037035,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.39673781793804724,
+        "recall100": 0.37037037037037035,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "BVR1dNvJcgBY",
+      "seeds": [
+        "Z6A0FCC6",
+        "Z8UCABUE",
+        "ZZE6EUAC"
+      ],
+      "target_count": 49,
+      "v7": {
+        "ndcg10": 0.5926825204089028,
+        "recall100": 0.5306122448979592,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.3995688713838975,
+        "recall100": 0.32653061224489793,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "kaBPoNubuBI",
+      "seeds": [
+        "Z69U96OW",
+        "ZW6FODIE",
+        "ZWZ9Z0AD"
+      ],
+      "target_count": 43,
+      "v7": {
+        "ndcg10": 0.5801476231864474,
+        "recall100": 0.9767441860465116,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.4576359845799652,
+        "recall100": 0.8837209302325582,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "T3W752hPZ1rD",
+      "seeds": [
+        "ZWAE70C8",
+        "Z6UCDB78",
+        "ZOFZBD6F"
+      ],
+      "target_count": 31,
+      "v7": {
+        "ndcg10": 0.7799082337019199,
+        "recall100": 0.8064516129032258,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.933745776545611,
+        "recall100": 0.8709677419354839,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "9vYHTk76CNSo",
+      "seeds": [
+        "Z7ACCZ0O",
+        "ZW78667E",
+        "ZW7AAZAD"
+      ],
+      "target_count": 43,
+      "v7": {
+        "ndcg10": 0.7453016244178956,
+        "recall100": 0.5581395348837209,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.7183627972686238,
+        "recall100": 0.4883720930232558,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "ZWFgKDfOuuoR",
+      "seeds": [
+        "Z80AD00U",
+        "Z6DCFFD9",
+        "Z9UWEFZ9"
+      ],
+      "target_count": 26,
+      "v7": {
+        "ndcg10": 0.06362078819895171,
+        "recall100": 0.6538461538461539,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.22082856303278728,
+        "recall100": 0.5384615384615384,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "r9G4yYT3hb31",
+      "seeds": [
+        "ZWZBZCDB",
+        "Z7UBUAC7",
+        "ZWZ9ZWAE"
+      ],
+      "target_count": 30,
+      "v7": {
+        "ndcg10": 1.0,
+        "recall100": 0.9666666666666667,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 1.0,
+        "recall100": 0.9666666666666667,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "r9rRxQSRvysH",
+      "seeds": [
+        "ZZADU776",
+        "Z8UUZCUC",
+        "ZW9EI7F8"
+      ],
+      "target_count": 24,
+      "v7": {
+        "ndcg10": 0.22009176629808017,
+        "recall100": 0.3333333333333333,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.33013764944712026,
+        "recall100": 0.3333333333333333,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "mdZ8HA5GRmL",
+      "seeds": [
+        "Z8O97C9O",
+        "Z6CAW9FA",
+        "ZZ98C8I9"
+      ],
+      "target_count": 36,
+      "v7": {
+        "ndcg10": 0.07336392209936005,
+        "recall100": 0.2222222222222222,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.09478836436955078,
+        "recall100": 0.25,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "q3G6ygkmEsQM",
+      "seeds": [
+        "Z6UF089D",
+        "ZW7BOW7C",
+        "ZU0C6Z9U"
+      ],
+      "target_count": 33,
+      "v7": {
+        "ndcg10": 0.24936270394794902,
+        "recall100": 0.3333333333333333,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.4537425745411855,
+        "recall100": 0.3333333333333333,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "VR4o30P1Fjnx",
+      "seeds": [
+        "ZW7ODA08",
+        "ZWZBFOFI",
+        "ZWZ96O70"
+      ],
+      "target_count": 61,
+      "v7": {
+        "ndcg10": 0.0,
+        "recall100": 0.0,
+        "hit10": 0.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.0,
+        "recall100": 0.0,
+        "hit10": 0.0
+      }
+    },
+    {
+      "id": "ygrz6LuyrDAP",
+      "seeds": [
+        "Z7AOWCAZ",
+        "ZW9BU8IZ",
+        "ZOAUEUFZ"
+      ],
+      "target_count": 15,
+      "v7": {
+        "ndcg10": 0.2532954041105318,
+        "recall100": 0.6,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.09478836436955078,
+        "recall100": 0.6666666666666666,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "kTBnJGmEQV2P",
+      "seeds": [
+        "ZWZCC6WF",
+        "ZW6UOCF6",
+        "ZWZ9CI0E"
+      ],
+      "target_count": 26,
+      "v7": {
+        "ndcg10": 0.0,
+        "recall100": 0.0,
+        "hit10": 0.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.0,
+        "recall100": 0.0,
+        "hit10": 0.0
+      }
+    },
+    {
+      "id": "bnMiBHImWpNg",
+      "seeds": [
+        "Z8E9F887",
+        "Z9I98DEW",
+        "Z8AC8COZ"
+      ],
+      "target_count": 28,
+      "v7": {
+        "ndcg10": 0.21222636597291458,
+        "recall100": 0.25,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.15176219107803537,
+        "recall100": 0.2857142857142857,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "uXQ8G5sCzSi",
+      "seeds": [
+        "ZWEW6I9B",
+        "Z89AC76C",
+        "Z7ODF7I8"
+      ],
+      "target_count": 17,
+      "v7": {
+        "ndcg10": 0.44519897452998813,
+        "recall100": 0.47058823529411764,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.3222722491219547,
+        "recall100": 0.4117647058823529,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "yTWTzb1UuXi2",
+      "seeds": [
+        "Z7FAFOWF",
+        "Z7AWZABF",
+        "Z7EWUFC0"
+      ],
+      "target_count": 34,
+      "v7": {
+        "ndcg10": 0.1487639058405727,
+        "recall100": 0.47058823529411764,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.23992089480238082,
+        "recall100": 0.5,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "IjzK3TnetRbn",
+      "seeds": [
+        "Z7W0DDDB",
+        "Z7DFWAOD",
+        "ZW6F780I"
+      ],
+      "target_count": 43,
+      "v7": {
+        "ndcg10": 0.9266360779006401,
+        "recall100": 0.7674418604651163,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.762416491594312,
+        "recall100": 0.7209302325581395,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "uQcJNV1VDyXF",
+      "seeds": [
+        "Z76EZE8E",
+        "ZZFW86D6",
+        "Z8WC8W0B"
+      ],
+      "target_count": 29,
+      "v7": {
+        "ndcg10": 0.22009176629808017,
+        "recall100": 0.13793103448275862,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.28952298823485745,
+        "recall100": 0.13793103448275862,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "Gch3xvQSFIul",
+      "seeds": [
+        "ZW8I6BD8",
+        "ZZEEWEB9",
+        "ZZDOA09I"
+      ],
+      "target_count": 35,
+      "v7": {
+        "ndcg10": 0.42838543210841196,
+        "recall100": 0.2571428571428571,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.3589542101716347,
+        "recall100": 0.3142857142857143,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "CwkGuNlC7G14",
+      "seeds": [
+        "ZZI099IE",
+        "ZZIWUEWZ",
+        "ZZ060D0C"
+      ],
+      "target_count": 14,
+      "v7": {
+        "ndcg10": 0.18340980524840012,
+        "recall100": 0.42857142857142855,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.1731866333482261,
+        "recall100": 0.5714285714285714,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "MBW9xHsIt66r",
+      "seeds": [
+        "Z9OZF7E9",
+        "Z86O68FD",
+        "Z87W06F7"
+      ],
+      "target_count": 38,
+      "v7": {
+        "ndcg10": 0.40350157154648025,
+        "recall100": 0.34210526315789475,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.388244052766991,
+        "recall100": 0.34210526315789475,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "HX3iaccVjx7E",
+      "seeds": [
+        "Z6ZZ0A7I",
+        "ZZBDE0WC",
+        "Z8FZWOAC"
+      ],
+      "target_count": 22,
+      "v7": {
+        "ndcg10": 0.5079937796926363,
+        "recall100": 1.0,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.5017289690294563,
+        "recall100": 0.9090909090909091,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "Bo9KKKKrEbIJ",
+      "seeds": [
+        "Z869676I",
+        "Z88IAO9D",
+        "Z8OD76E7"
+      ],
+      "target_count": 29,
+      "v7": {
+        "ndcg10": 0.07336392209936005,
+        "recall100": 0.5862068965517241,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.18340980524840012,
+        "recall100": 0.6206896551724138,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "bB31egQVBbBJ",
+      "seeds": [
+        "Z897CA9E",
+        "Z8EIF0WU",
+        "Z8D0U0WW"
+      ],
+      "target_count": 4,
+      "v7": {
+        "ndcg10": 0.36331756126716835,
+        "recall100": 0.75,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.3764290720714305,
+        "recall100": 0.75,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "wdRkf8DymX1R",
+      "seeds": [
+        "ZW9BCIBZ",
+        "ZOABU8UA",
+        "ZO9DBWUA"
+      ],
+      "target_count": 17,
+      "v7": {
+        "ndcg10": 0.47289350335945435,
+        "recall100": 0.9411764705882353,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.5033242827953464,
+        "recall100": 0.8235294117647058,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "651pSrmi29yc",
+      "seeds": [
+        "ZWZCWO7U",
+        "ZW6UCBCO",
+        "ZW6WZ90D"
+      ],
+      "target_count": 7,
+      "v7": {
+        "ndcg10": 0.8269250618928119,
+        "recall100": 1.0,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.8069494904756505,
+        "recall100": 1.0,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "yjWKMnQ9mJmj",
+      "seeds": [
+        "Z7F0OAEC",
+        "Z7FU8DA9",
+        "Z7EAADB7"
+      ],
+      "target_count": 38,
+      "v7": {
+        "ndcg10": 0.3589542101716347,
+        "recall100": 0.2631578947368421,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.48153499054313026,
+        "recall100": 0.34210526315789475,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "C1i7nOUp2ADy",
+      "seeds": [
+        "ZWZE7898",
+        "ZWZA0OIW",
+        "ZW6A78BW"
+      ],
+      "target_count": 17,
+      "v7": {
+        "ndcg10": 0.22400556151517553,
+        "recall100": 0.7058823529411765,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.11004588314904008,
+        "recall100": 0.8235294117647058,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "ZMgJQfGj3cgr",
+      "seeds": [
+        "Z6OD6W9F",
+        "Z6UBC0UW",
+        "Z6ZU7BF7"
+      ],
+      "target_count": 63,
+      "v7": {
+        "ndcg10": 0.18340980524840012,
+        "recall100": 0.38095238095238093,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.17630010660342912,
+        "recall100": 0.3333333333333333,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "wYTPNEE8hM8",
+      "seeds": [
+        "ZW806A06",
+        "ZW806A09",
+        "ZW806A07"
+      ],
+      "target_count": 16,
+      "v7": {
+        "ndcg10": 0.8630152897016883,
+        "recall100": 0.625,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.7670273914429264,
+        "recall100": 0.8125,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "jhEzGUfgEncA",
+      "seeds": [
+        "ZW9FWZUO",
+        "ZW8II8CO",
+        "ZW7809OU"
+      ],
+      "target_count": 32,
+      "v7": {
+        "ndcg10": 0.24655055544758614,
+        "recall100": 0.21875,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.22400556151517553,
+        "recall100": 0.21875,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "addM2blOXA0",
+      "seeds": [
+        "Z887D87C",
+        "Z88U7IIA",
+        "Z6UF7WCA"
+      ],
+      "target_count": 25,
+      "v7": {
+        "ndcg10": 0.513528549750033,
+        "recall100": 0.44,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.5352543167750639,
+        "recall100": 0.56,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "CunkefypA3CK",
+      "seeds": [
+        "Z8BWD06A",
+        "Z8DUW778",
+        "Z8A6B6DC"
+      ],
+      "target_count": 2,
+      "v7": {
+        "ndcg10": 0.0,
+        "recall100": 1.0,
+        "hit10": 0.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.0,
+        "recall100": 1.0,
+        "hit10": 0.0
+      }
+    },
+    {
+      "id": "JX7qjnZLPhEU",
+      "seeds": [
+        "ZWZDW8IA",
+        "ZW78ZFUZ",
+        "ZW78CU8U"
+      ],
+      "target_count": 33,
+      "v7": {
+        "ndcg10": 0.11004588314904008,
+        "recall100": 0.09090909090909091,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.13886244387355454,
+        "recall100": 0.06060606060606061,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "qCuoB94ea9Bk",
+      "seeds": [
+        "ZWAU8U9C",
+        "ZWAU8UAU",
+        "Z8ZD7BOU"
+      ],
+      "target_count": 25,
+      "v7": {
+        "ndcg10": 0.8389574121760602,
+        "recall100": 0.96,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.8899541168509599,
+        "recall100": 0.92,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "OM8jb3rREkho",
+      "seeds": [
+        "Z6WUZFDZ",
+        "ZZEODU7U",
+        "Z8087IOO"
+      ],
+      "target_count": 19,
+      "v7": {
+        "ndcg10": 0.6627919420317119,
+        "recall100": 0.7368421052631579,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.20483424751859086,
+        "recall100": 0.7368421052631579,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "Jatu4WC0L3nn",
+      "seeds": [
+        "Z6FFBI7F",
+        "Z68I9C0B",
+        "Z7ZE66UU"
+      ],
+      "target_count": 14,
+      "v7": {
+        "ndcg10": 0.7682269253321375,
+        "recall100": 1.0,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.7116179486056782,
+        "recall100": 0.9285714285714286,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "R87PekHFWarb",
+      "seeds": [
+        "ZW6WZB7E",
+        "ZW6UE0DB",
+        "ZW6UEIBZ"
+      ],
+      "target_count": 15,
+      "v7": {
+        "ndcg10": 0.8415908474314976,
+        "recall100": 0.6666666666666666,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.9363792118010483,
+        "recall100": 0.8666666666666667,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "UxTnGgTRfQOO",
+      "seeds": [
+        "Z87U9BZU",
+        "Z8ZEBACU",
+        "Z86EB9U7"
+      ],
+      "target_count": 2,
+      "v7": {
+        "ndcg10": 1.0,
+        "recall100": 1.0,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 1.0,
+        "recall100": 1.0,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "fICCNYX13sjQ",
+      "seeds": [
+        "ZWZFUFB8",
+        "ZW7DZ0ZZ",
+        "ZW7WF7EO"
+      ],
+      "target_count": 27,
+      "v7": {
+        "ndcg10": 1.0,
+        "recall100": 1.0,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 1.0,
+        "recall100": 1.0,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "sfNdWTirfKUD",
+      "seeds": [
+        "Z60O7UO7",
+        "Z686ZDAI",
+        "Z69CCWOO"
+      ],
+      "target_count": 17,
+      "v7": {
+        "ndcg10": 0.0,
+        "recall100": 0.0,
+        "hit10": 0.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.0,
+        "recall100": 0.0,
+        "hit10": 0.0
+      }
+    },
+    {
+      "id": "khHgaGezK8R6",
+      "seeds": [
+        "ZW9DDAE6",
+        "Z89FEOE9",
+        "ZUFODW08"
+      ],
+      "target_count": 23,
+      "v7": {
+        "ndcg10": 0.6618313225363274,
+        "recall100": 0.6521739130434783,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.5587148206871071,
+        "recall100": 0.6521739130434783,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "xAkenQ7gb7gG",
+      "seeds": [
+        "ZOFEOIAW",
+        "Z66FF79A",
+        "Z77UAZE8"
+      ],
+      "target_count": 17,
+      "v7": {
+        "ndcg10": 0.8263333286520083,
+        "recall100": 0.9411764705882353,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.8389574121760602,
+        "recall100": 0.8823529411764706,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "UxXNwsXOslpl",
+      "seeds": [
+        "Z9UIOABZ",
+        "Z9IFO96W",
+        "Z9IFO960"
+      ],
+      "target_count": 18,
+      "v7": {
+        "ndcg10": 0.9363792118010483,
+        "recall100": 1.0,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.9363792118010483,
+        "recall100": 1.0,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "zoCGoiZRMzB0",
+      "seeds": [
+        "Z8BA97A8",
+        "Z8UI0A89",
+        "Z7F9IZAU"
+      ],
+      "target_count": 30,
+      "v7": {
+        "ndcg10": 0.5836175861945262,
+        "recall100": 0.3,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.3589542101716347,
+        "recall100": 0.2,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "B1HSogEjRFms",
+      "seeds": [
+        "Z8D7A76A",
+        "Z9IBCWW9",
+        "Z8DW7986"
+      ],
+      "target_count": 25,
+      "v7": {
+        "ndcg10": 0.0,
+        "recall100": 0.2,
+        "hit10": 0.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.0,
+        "recall100": 0.2,
+        "hit10": 0.0
+      }
+    },
+    {
+      "id": "KJ0XmomLDJRm",
+      "seeds": [
+        "ZWB0DF09",
+        "Z7BEU7EI",
+        "Z7ABFWC6"
+      ],
+      "target_count": 12,
+      "v7": {
+        "ndcg10": 0.13698471029831175,
+        "recall100": 0.5833333333333334,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.13886244387355454,
+        "recall100": 0.4166666666666667,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "in5KVrqxu1ON",
+      "seeds": [
+        "ZZ9ZC7CZ",
+        "ZW78A98B",
+        "ZW6698EU"
+      ],
+      "target_count": 14,
+      "v7": {
+        "ndcg10": 0.17630010660342912,
+        "recall100": 0.5714285714285714,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.20483424751859086,
+        "recall100": 0.5,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "Hqtk4GiR6WhL",
+      "seeds": [
+        "Z88OBWF0",
+        "Z6B7UU7Z",
+        "Z9ZO7EI7"
+      ],
+      "target_count": 18,
+      "v7": {
+        "ndcg10": 0.20248323207250624,
+        "recall100": 0.5,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.28165758790969186,
+        "recall100": 0.5,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "ia5QA2qoVzlP",
+      "seeds": [
+        "ZO9Z0BA6",
+        "ZO60CWIF",
+        "ZWFIC7F7"
+      ],
+      "target_count": 6,
+      "v7": {
+        "ndcg10": 0.0,
+        "recall100": 0.16666666666666666,
+        "hit10": 0.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.0,
+        "recall100": 0.16666666666666666,
+        "hit10": 0.0
+      }
+    },
+    {
+      "id": "ObJgaDEZkIdz",
+      "seeds": [
+        "Z8909UO7",
+        "Z8CU7EUB",
+        "Z7CDCU8Z"
+      ],
+      "target_count": 2,
+      "v7": {
+        "ndcg10": 0.2640681225725909,
+        "recall100": 1.0,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.38685280723454163,
+        "recall100": 1.0,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "boqv2Wn9Q2k0",
+      "seeds": [
+        "ZWZB06FF",
+        "ZWZB06FU",
+        "ZWZB7W7W"
+      ],
+      "target_count": 45,
+      "v7": {
+        "ndcg10": 1.0,
+        "recall100": 0.7111111111111111,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 1.0,
+        "recall100": 0.7111111111111111,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "m70MDnkrTfZz",
+      "seeds": [
+        "Z8700IZ6",
+        "ZWADIED6",
+        "Z87W06FB"
+      ],
+      "target_count": 23,
+      "v7": {
+        "ndcg10": 0.4131279133289227,
+        "recall100": 0.9565217391304348,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.642186726668901,
+        "recall100": 0.8260869565217391,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "79l4sCRp1viX",
+      "seeds": [
+        "Z6B9OB88",
+        "ZUWWFEAF",
+        "ZOFAUA80"
+      ],
+      "target_count": 24,
+      "v7": {
+        "ndcg10": 0.1584091525685025,
+        "recall100": 0.5,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.40853591842579556,
+        "recall100": 0.5,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "yZXeVdT9ILUW",
+      "seeds": [
+        "ZWBO6A6C",
+        "Z60AD0D9",
+        "ZWB0EUU6"
+      ],
+      "target_count": 9,
+      "v7": {
+        "ndcg10": 0.34954491927658526,
+        "recall100": 0.8888888888888888,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.3024762969187364,
+        "recall100": 0.8888888888888888,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "YaHTe8H5ECGl",
+      "seeds": [
+        "ZWZAC6IB",
+        "ZWZ96IDO",
+        "ZWZCA999"
+      ],
+      "target_count": 45,
+      "v7": {
+        "ndcg10": 0.9216017310213247,
+        "recall100": 0.8888888888888888,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.6975961695061491,
+        "recall100": 0.8666666666666667,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "weiM9jwU1EtG",
+      "seeds": [
+        "ZWZAB9EI",
+        "ZW6O7BOZ",
+        "ZW68EA0E"
+      ],
+      "target_count": 24,
+      "v7": {
+        "ndcg10": 0.8899541168509599,
+        "recall100": 0.9166666666666666,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.8553475075669357,
+        "recall100": 0.9166666666666666,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "6hnOEkzdyr3c",
+      "seeds": [
+        "ZW66W7BF",
+        "Z6C6OBUW",
+        "ZWZDDBF6"
+      ],
+      "target_count": 24,
+      "v7": {
+        "ndcg10": 0.8521705090845474,
+        "recall100": 0.9166666666666666,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.8899541168509599,
+        "recall100": 0.875,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "dNI0LrtU3nq7",
+      "seeds": [
+        "ZW78ZUWF",
+        "Z6I6C6DF",
+        "Z86DDZDZ"
+      ],
+      "target_count": 45,
+      "v7": {
+        "ndcg10": 1.0,
+        "recall100": 0.9555555555555556,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 1.0,
+        "recall100": 1.0,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "rN9PE66K2IsK",
+      "seeds": [
+        "Z7ZO7DUO",
+        "Z7860ZIW",
+        "Z8DFU8WW"
+      ],
+      "target_count": 2,
+      "v7": {
+        "ndcg10": 0.9197207891481876,
+        "recall100": 1.0,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.8503449055347546,
+        "recall100": 1.0,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "yHbTeJbqeM2p",
+      "seeds": [
+        "Z8C77CC6",
+        "Z8F8UB7U",
+        "Z78EU9WU"
+      ],
+      "target_count": 58,
+      "v7": {
+        "ndcg10": 0.2180164145324244,
+        "recall100": 0.20689655172413793,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.1884441521277154,
+        "recall100": 0.20689655172413793,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "ObXVUIKlA34T",
+      "seeds": [
+        "ZW7WE7IU",
+        "ZW7WE7IZ",
+        "ZW7WE7I0"
+      ],
+      "target_count": 4,
+      "v7": {
+        "ndcg10": 0.8318724637288826,
+        "recall100": 1.0,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.9619991470595832,
+        "recall100": 1.0,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "aRUPeeEecrQl",
+      "seeds": [
+        "Z7CUAIO6",
+        "ZWAICEBE",
+        "ZW9D6DB0"
+      ],
+      "target_count": 21,
+      "v7": {
+        "ndcg10": 0.5704044892860389,
+        "recall100": 0.8571428571428571,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.5111707781750245,
+        "recall100": 0.9047619047619048,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "xEY8Hhp23Lwr",
+      "seeds": [
+        "ZU0FE7B9",
+        "ZZA8CE0F",
+        "Z6BAZWBU"
+      ],
+      "target_count": 19,
+      "v7": {
+        "ndcg10": 0.40067051810063,
+        "recall100": 0.9473684210526315,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.40348266660099286,
+        "recall100": 0.9473684210526315,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "53ep7swYgtCB",
+      "seeds": [
+        "Z7E7UFWZ",
+        "Z77CBO6C",
+        "Z7ZBW660"
+      ],
+      "target_count": 4,
+      "v7": {
+        "ndcg10": 0.5078961547485289,
+        "recall100": 1.0,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.15101961822780524,
+        "recall100": 1.0,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "JC5yFsV40Qmb",
+      "seeds": [
+        "Z866CBED",
+        "Z66W6Z8A",
+        "ZUZI7CZB"
+      ],
+      "target_count": 17,
+      "v7": {
+        "ndcg10": 0.1884441521277154,
+        "recall100": 0.4117647058823529,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.19518900079066107,
+        "recall100": 0.4117647058823529,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "offxxHjz7XDM",
+      "seeds": [
+        "ZOF0W7FU",
+        "ZOF0W7F6",
+        "ZW9B8EW0"
+      ],
+      "target_count": 7,
+      "v7": {
+        "ndcg10": 0.4269034831500394,
+        "recall100": 1.0,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.5719511175495884,
+        "recall100": 1.0,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "Qv3pclASFdd5",
+      "seeds": [
+        "ZWDU0DFA",
+        "ZUD7CUIU",
+        "Z6ZIDD7E"
+      ],
+      "target_count": 17,
+      "v7": {
+        "ndcg10": 0.0,
+        "recall100": 0.0,
+        "hit10": 0.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.0,
+        "recall100": 0.058823529411764705,
+        "hit10": 0.0
+      }
+    },
+    {
+      "id": "1lQefux6RVfO",
+      "seeds": [
+        "Z8A9860I",
+        "Z8ZZIOAU",
+        "Z88FB7E7"
+      ],
+      "target_count": 109,
+      "v7": {
+        "ndcg10": 0.27454788926472085,
+        "recall100": 0.1926605504587156,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.3542454231505416,
+        "recall100": 0.21100917431192662,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "XYuxp40xgh18",
+      "seeds": [
+        "ZW9BFEIA",
+        "ZW8WZ8FO",
+        "ZW9D07U8"
+      ],
+      "target_count": 26,
+      "v7": {
+        "ndcg10": 0.23690530871965634,
+        "recall100": 0.3076923076923077,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.36288691033421744,
+        "recall100": 0.3076923076923077,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "KDSBNvNemAVy",
+      "seeds": [
+        "Z7EBAD9F",
+        "Z8860UZA",
+        "Z7EBADA0"
+      ],
+      "target_count": 6,
+      "v7": {
+        "ndcg10": 0.5842273861585909,
+        "recall100": 0.6666666666666666,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.5842273861585909,
+        "recall100": 0.6666666666666666,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "IK8gwnIS8ELd",
+      "seeds": [
+        "Z6D8FEZB",
+        "Z7AD6EZB",
+        "Z9OA80I6"
+      ],
+      "target_count": 55,
+      "v7": {
+        "ndcg10": 0.3340514446642156,
+        "recall100": 0.2727272727272727,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.20248323207250624,
+        "recall100": 0.2727272727272727,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "MBlh4xamGcIv",
+      "seeds": [
+        "ZW68WFDA",
+        "ZW6EWCCF",
+        "ZW6DCI9E"
+      ],
+      "target_count": 4,
+      "v7": {
+        "ndcg10": 0.3903800499921017,
+        "recall100": 0.5,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.5413996682199069,
+        "recall100": 0.75,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "wVmNKnoPZk4r",
+      "seeds": [
+        "Z9WZAI98",
+        "Z8E79C8C",
+        "Z8EUU8WO"
+      ],
+      "target_count": 15,
+      "v7": {
+        "ndcg10": 0.30623864348395513,
+        "recall100": 0.4,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.4729327934832575,
+        "recall100": 0.4,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "gqEnA7An2XcF",
+      "seeds": [
+        "Z8IB9U78",
+        "Z9ZUIZII",
+        "Z8EZ9CEF"
+      ],
+      "target_count": 3,
+      "v7": {
+        "ndcg10": 0.9674679834891693,
+        "recall100": 1.0,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 1.0,
+        "recall100": 1.0,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "ItAw2NfpaFpB",
+      "seeds": [
+        "Z96OI9B6",
+        "Z9Z799WI",
+        "Z9UCZDO7"
+      ],
+      "target_count": 3,
+      "v7": {
+        "ndcg10": 0.9060254355346823,
+        "recall100": 1.0,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.9060254355346823,
+        "recall100": 1.0,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "K3weNRh63zbB",
+      "seeds": [
+        "Z7DIDUAF",
+        "Z9I0I8DB",
+        "Z907CE7Z"
+      ],
+      "target_count": 27,
+      "v7": {
+        "ndcg10": 0.6530488081313035,
+        "recall100": 0.7407407407407407,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.6505132600483449,
+        "recall100": 0.7407407407407407,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "xTFWSgauxuSU",
+      "seeds": [
+        "Z8WW8WEF",
+        "Z9WWD0OE",
+        "Z8IDBUEB"
+      ],
+      "target_count": 22,
+      "v7": {
+        "ndcg10": 0.0,
+        "recall100": 0.22727272727272727,
+        "hit10": 0.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.0,
+        "recall100": 0.18181818181818182,
+        "hit10": 0.0
+      }
+    },
+    {
+      "id": "fMbXvrvEH1m",
+      "seeds": [
+        "Z7CUAIOW",
+        "Z7CUAIO9",
+        "Z7CUAIOB"
+      ],
+      "target_count": 9,
+      "v7": {
+        "ndcg10": 0.17537722349737475,
+        "recall100": 1.0,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.20845080532622157,
+        "recall100": 1.0,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "DXGKnaWMnIxX",
+      "seeds": [
+        "ZW79DZFD",
+        "ZW6EA6OD",
+        "ZZIC8A6I"
+      ],
+      "target_count": 7,
+      "v7": {
+        "ndcg10": 0.8981192674612326,
+        "recall100": 1.0,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.8735847991144785,
+        "recall100": 1.0,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "zFfMn2iW1MO1",
+      "seeds": [
+        "Z96DF0UC",
+        "Z97IU6IB",
+        "Z9ZO7F8B"
+      ],
+      "target_count": 2,
+      "v7": {
+        "ndcg10": 0.5109559939712153,
+        "recall100": 1.0,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.8175295903539445,
+        "recall100": 1.0,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "VQTBeblIQb6P",
+      "seeds": [
+        "Z7BZ9D8Z",
+        "Z86OBD6I",
+        "Z6OF6Z76"
+      ],
+      "target_count": 26,
+      "v7": {
+        "ndcg10": 0.38541299932114065,
+        "recall100": 0.5,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.5957616317188126,
+        "recall100": 0.5,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "rlaKd0bPoUX1",
+      "seeds": [
+        "ZWB07WF7",
+        "ZW78FZ8A",
+        "ZZOOFEWD"
+      ],
+      "target_count": 17,
+      "v7": {
+        "ndcg10": 0.0,
+        "recall100": 0.11764705882352941,
+        "hit10": 0.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.0,
+        "recall100": 0.11764705882352941,
+        "hit10": 0.0
+      }
+    },
+    {
+      "id": "nRrxYNDKyCTN",
+      "seeds": [
+        "Z7FU8B06",
+        "Z7ODOE0A",
+        "ZWZ9867D"
+      ],
+      "target_count": 35,
+      "v7": {
+        "ndcg10": 0.5473983622993502,
+        "recall100": 0.6857142857142857,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.36211082347570717,
+        "recall100": 0.3142857142857143,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "Xd3dlgWgiRCc",
+      "seeds": [
+        "Z6EI70AO",
+        "Z6CAIDEU",
+        "Z6DZFEU6"
+      ],
+      "target_count": 9,
+      "v7": {
+        "ndcg10": 0.5454162104553232,
+        "recall100": 1.0,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.6287514853238876,
+        "recall100": 1.0,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "ns9Kxj376Mlx",
+      "seeds": [
+        "ZU8DDADO",
+        "Z7FWD8BF",
+        "Z7WUI7FA"
+      ],
+      "target_count": 27,
+      "v7": {
+        "ndcg10": 0.09478836436955078,
+        "recall100": 0.48148148148148145,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.06625422345438903,
+        "recall100": 0.4444444444444444,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "k69W9epnUakb",
+      "seeds": [
+        "ZW6FEBZA",
+        "ZW67W08A",
+        "ZW7U86AD"
+      ],
+      "target_count": 44,
+      "v7": {
+        "ndcg10": 0.4162845266329952,
+        "recall100": 0.4090909090909091,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.4368897419958061,
+        "recall100": 0.4318181818181818,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "DXXXqYSNOE5R",
+      "seeds": [
+        "Z9WZEF9D",
+        "Z9UBBA0F",
+        "Z9IBCWWI"
+      ],
+      "target_count": 41,
+      "v7": {
+        "ndcg10": 0.9216017310213247,
+        "recall100": 1.0,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.8701249883466593,
+        "recall100": 1.0,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "Mdf66R0OaaZX",
+      "seeds": [
+        "ZZBZIFAU",
+        "ZW9A9I08",
+        "Z6W9WWZC"
+      ],
+      "target_count": 16,
+      "v7": {
+        "ndcg10": 0.8364586133797037,
+        "recall100": 0.9375,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.7542686714597936,
+        "recall100": 0.9375,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "536nL84GEuST",
+      "seeds": [
+        "ZW80COFO",
+        "ZW8IBBWI",
+        "Z8DUZ8CF"
+      ],
+      "target_count": 21,
+      "v7": {
+        "ndcg10": 0.0,
+        "recall100": 0.19047619047619047,
+        "hit10": 0.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.0,
+        "recall100": 0.23809523809523808,
+        "hit10": 0.0
+      }
+    },
+    {
+      "id": "rfNk535OGJzF",
+      "seeds": [
+        "Z6IABFBO",
+        "Z7WDD68I",
+        "Z897ECEA"
+      ],
+      "target_count": 21,
+      "v7": {
+        "ndcg10": 0.4131075281506069,
+        "recall100": 0.9523809523809523,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.47289350335945435,
+        "recall100": 0.8571428571428571,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "Crv7gDPwploL",
+      "seeds": [
+        "ZO07E7OF",
+        "ZWE7IIZB",
+        "ZOOIED06"
+      ],
+      "target_count": 6,
+      "v7": {
+        "ndcg10": 0.10778915452451095,
+        "recall100": 0.6666666666666666,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.3026024134988135,
+        "recall100": 0.6666666666666666,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "H7AbotT60u7",
+      "seeds": [
+        "Z900E9UC",
+        "Z900E9U8",
+        "Z7EWABBB"
+      ],
+      "target_count": 19,
+      "v7": {
+        "ndcg10": 0.5174612499126158,
+        "recall100": 0.7894736842105263,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.4440973278132557,
+        "recall100": 0.7894736842105263,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "iwTpP6ICIGlf",
+      "seeds": [
+        "Z9UEI8Z7",
+        "Z80869B8",
+        "Z6O7OOUU"
+      ],
+      "target_count": 46,
+      "v7": {
+        "ndcg10": 0.16421958630632802,
+        "recall100": 0.1956521739130435,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.07336392209936005,
+        "recall100": 0.21739130434782608,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "ueQLFVPoPeN9",
+      "seeds": [
+        "ZZDD76WA",
+        "ZZDD76WZ",
+        "Z7OFFE66"
+      ],
+      "target_count": 5,
+      "v7": {
+        "ndcg10": 0.7372449353281585,
+        "recall100": 1.0,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.7756199604526248,
+        "recall100": 0.8,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "3ChVWs8sSPgC",
+      "seeds": [
+        "Z7FCBC6O",
+        "Z8078Z9O",
+        "Z6ZAUO08"
+      ],
+      "target_count": 51,
+      "v7": {
+        "ndcg10": 0.4690000933206748,
+        "recall100": 0.47058823529411764,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.6911279212606076,
+        "recall100": 0.47058823529411764,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "BsTRQHCixyL1",
+      "seeds": [
+        "Z9IABE9I",
+        "Z8FW87F9",
+        "Z6DA0D09"
+      ],
+      "target_count": 27,
+      "v7": {
+        "ndcg10": 0.0,
+        "recall100": 0.18518518518518517,
+        "hit10": 0.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.06625422345438903,
+        "recall100": 0.25925925925925924,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "iBVgIiJs83Jh",
+      "seeds": [
+        "Z6FAU0E8",
+        "ZWZ988WW",
+        "ZW7COID9"
+      ],
+      "target_count": 23,
+      "v7": {
+        "ndcg10": 0.46270962158308354,
+        "recall100": 0.8695652173913043,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.5509662124799075,
+        "recall100": 0.6956521739130435,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "bzrO81GLSWdh",
+      "seeds": [
+        "ZWZ97COE",
+        "ZWZ9790W",
+        "Z8976ZFO"
+      ],
+      "target_count": 15,
+      "v7": {
+        "ndcg10": 0.67175898907361,
+        "recall100": 0.9333333333333333,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.7257345305446319,
+        "recall100": 0.9333333333333333,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "alVg6QvjMQV7",
+      "seeds": [
+        "Z7IBD086",
+        "Z887FFU9",
+        "Z87C0DF7"
+      ],
+      "target_count": 14,
+      "v7": {
+        "ndcg10": 0.4409203293308675,
+        "recall100": 0.7857142857142857,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.43810818083050457,
+        "recall100": 0.7857142857142857,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "iugdxyrt0c8E",
+      "seeds": [
+        "ZWZ98ZUO",
+        "ZWZ9800F",
+        "ZWZD9UAI"
+      ],
+      "target_count": 15,
+      "v7": {
+        "ndcg10": 0.1736666713479918,
+        "recall100": 0.9333333333333333,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.2710884709729799,
+        "recall100": 0.9333333333333333,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "L5awqfijXLqP",
+      "seeds": [
+        "ZW7O0ACD",
+        "ZW7FB7W8",
+        "ZW7FB7WO"
+      ],
+      "target_count": 16,
+      "v7": {
+        "ndcg10": 0.7720617383222417,
+        "recall100": 1.0,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.7222954974312066,
+        "recall100": 1.0,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "vyJS1v5xY7vd",
+      "seeds": [
+        "ZWBWU9EU",
+        "ZWBO0B99",
+        "ZWBW8IEO"
+      ],
+      "target_count": 17,
+      "v7": {
+        "ndcg10": 0.42836504693009625,
+        "recall100": 1.0,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.7721596254947203,
+        "recall100": 1.0,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "Lpbs6iBPbCsC",
+      "seeds": [
+        "Z8C9DI67",
+        "ZZ0AE608",
+        "Z9WFCEZO"
+      ],
+      "target_count": 14,
+      "v7": {
+        "ndcg10": 0.7849818707050383,
+        "recall100": 0.6428571428571429,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.6046855387118412,
+        "recall100": 0.7142857142857143,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "sbwWMQ3fVPB",
+      "seeds": [
+        "Z6ZEWO9D",
+        "Z6UFF9Z6",
+        "Z90DZWW6"
+      ],
+      "target_count": 33,
+      "v7": {
+        "ndcg10": 0.8200685179888283,
+        "recall100": 0.8787878787878788,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.8521705090845474,
+        "recall100": 0.8787878787878788,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "79lZqPYpZUhN",
+      "seeds": [
+        "ZW66WE08",
+        "ZWADIU87",
+        "ZW66WE0B"
+      ],
+      "target_count": 25,
+      "v7": {
+        "ndcg10": 0.0,
+        "recall100": 0.2,
+        "hit10": 0.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.0,
+        "recall100": 0.16,
+        "hit10": 0.0
+      }
+    },
+    {
+      "id": "3zbYQQL7GHTn",
+      "seeds": [
+        "Z7Z9Z77I",
+        "Z6B7ZAUC",
+        "ZWZ989FD"
+      ],
+      "target_count": 18,
+      "v7": {
+        "ndcg10": 0.0,
+        "recall100": 0.16666666666666666,
+        "hit10": 0.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.06362078819895171,
+        "recall100": 0.1111111111111111,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "intr7lZIhzhG",
+      "seeds": [
+        "ZWDWZE0E",
+        "Z7FA6AZE",
+        "ZWDWZE0B"
+      ],
+      "target_count": 17,
+      "v7": {
+        "ndcg10": 0.605504765619221,
+        "recall100": 0.7647058823529411,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.5388856921828065,
+        "recall100": 0.7058823529411765,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "kgqoba8vKJdJ",
+      "seeds": [
+        "ZW8I68DD",
+        "ZW70E7CF",
+        "Z7WF870C"
+      ],
+      "target_count": 17,
+      "v7": {
+        "ndcg10": 0.38898084950169814,
+        "recall100": 0.7058823529411765,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.3038377318600772,
+        "recall100": 0.7647058823529411,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "qbIfrXVZCjc5",
+      "seeds": [
+        "Z6ZZB09Z",
+        "ZWFCB076",
+        "Z9U79708"
+      ],
+      "target_count": 42,
+      "v7": {
+        "ndcg10": 0.5637884576902256,
+        "recall100": 0.30952380952380953,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.715550648768261,
+        "recall100": 0.30952380952380953,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "R47bY9W8yuJv",
+      "seeds": [
+        "ZW9COI9O",
+        "ZWACWBI7",
+        "ZWACWBI6"
+      ],
+      "target_count": 17,
+      "v7": {
+        "ndcg10": 0.36933625363427164,
+        "recall100": 1.0,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.4220949603708207,
+        "recall100": 1.0,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "79fO9ZT19cM7",
+      "seeds": [
+        "Z6ZBEO0D",
+        "ZOFCDO66",
+        "ZWACD68E"
+      ],
+      "target_count": 34,
+      "v7": {
+        "ndcg10": 0.1681522864689108,
+        "recall100": 0.38235294117647056,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.30523488393970116,
+        "recall100": 0.38235294117647056,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "XeHwZgDLw7tZ",
+      "seeds": [
+        "ZZADUO96",
+        "Z6O0CEU9",
+        "Z7O0AZB8"
+      ],
+      "target_count": 26,
+      "v7": {
+        "ndcg10": 0.6172839611614819,
+        "recall100": 0.9615384615384616,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.6809047493604335,
+        "recall100": 0.8846153846153846,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "MBn0x7WqWbHr",
+      "seeds": [
+        "Z89EI7UC",
+        "Z8A0ZWOU",
+        "Z8A0ZWOI"
+      ],
+      "target_count": 4,
+      "v7": {
+        "ndcg10": 0.9493885684853097,
+        "recall100": 1.0,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.9223260797603763,
+        "recall100": 1.0,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "uQLlbqk4UJoI",
+      "seeds": [
+        "ZW669D8A",
+        "ZWZABFE0",
+        "ZW66CFDZ"
+      ],
+      "target_count": 39,
+      "v7": {
+        "ndcg10": 0.22476126319537007,
+        "recall100": 0.2564102564102564,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.47684658870035296,
+        "recall100": 0.2564102564102564,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "GSAxnfsLyIw1",
+      "seeds": [
+        "Z9I8EB9U",
+        "Z97UWBEA",
+        "Z8ZD7OFB"
+      ],
+      "target_count": 48,
+      "v7": {
+        "ndcg10": 0.13886244387355454,
+        "recall100": 0.10416666666666667,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.09478836436955078,
+        "recall100": 0.10416666666666667,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "CeDgvKGfQin",
+      "seeds": [
+        "Z8D0608D",
+        "Z79ZC6ZA",
+        "Z7AFZ7DD"
+      ],
+      "target_count": 31,
+      "v7": {
+        "ndcg10": 0.1731866333482261,
+        "recall100": 0.2903225806451613,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.40350157154648025,
+        "recall100": 0.2903225806451613,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "UtQ1Q0zxgJbl",
+      "seeds": [
+        "Z8BO96D8",
+        "ZWZDEE8O",
+        "ZWZABA78"
+      ],
+      "target_count": 12,
+      "v7": {
+        "ndcg10": 0.4537425745411855,
+        "recall100": 0.4166666666666667,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.5541432109622958,
+        "recall100": 0.5,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "DwHglMrguZKV",
+      "seeds": [
+        "ZOEIUW0E",
+        "Z6A8BOIU",
+        "ZOW6ZD6E"
+      ],
+      "target_count": 40,
+      "v7": {
+        "ndcg10": 0.06625422345438903,
+        "recall100": 0.225,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.07839826897867533,
+        "recall100": 0.2,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "sxHJkqfnDMj1",
+      "seeds": [
+        "Z6ZU6E7O",
+        "Z69DC89C",
+        "Z6ODZO89"
+      ],
+      "target_count": 35,
+      "v7": {
+        "ndcg10": 0.14465249243306436,
+        "recall100": 0.34285714285714286,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.2520649403266671,
+        "recall100": 0.37142857142857144,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "Xn99eFUteWkD",
+      "seeds": [
+        "ZWZCC79F",
+        "ZW7WCZIZ",
+        "ZZEOBFUE"
+      ],
+      "target_count": 28,
+      "v7": {
+        "ndcg10": 0.06943122193677727,
+        "recall100": 0.17857142857142858,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.06625422345438903,
+        "recall100": 0.14285714285714285,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "CV1v1RBiDwzO",
+      "seeds": [
+        "ZWZ97FW9",
+        "ZW6I0AUI",
+        "ZW6I0A0D"
+      ],
+      "target_count": 14,
+      "v7": {
+        "ndcg10": 0.0,
+        "recall100": 0.0,
+        "hit10": 0.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.0,
+        "recall100": 0.0,
+        "hit10": 0.0
+      }
+    },
+    {
+      "id": "vEQSlNqGevHD",
+      "seeds": [
+        "ZWZFF0OZ",
+        "Z7UZZUID",
+        "ZW7WCZIA"
+      ],
+      "target_count": 23,
+      "v7": {
+        "ndcg10": 0.28371255449703187,
+        "recall100": 0.08695652173913043,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.07336392209936005,
+        "recall100": 0.08695652173913043,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "E5K0X7SHMMhW",
+      "seeds": [
+        "Z76E0U7Z",
+        "Z8B780ZZ",
+        "Z7EWA7C8"
+      ],
+      "target_count": 115,
+      "v7": {
+        "ndcg10": 0.13886244387355454,
+        "recall100": 0.11304347826086956,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.22009176629808017,
+        "recall100": 0.10434782608695652,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "xSRu4bSBAExt",
+      "seeds": [
+        "Z7ABD0FE",
+        "Z6Z8ZU9U",
+        "Z9O9FAD9"
+      ],
+      "target_count": 5,
+      "v7": {
+        "ndcg10": 0.0,
+        "recall100": 0.4,
+        "hit10": 0.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.13120507751234178,
+        "recall100": 0.6,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "SHO21pKlGw9W",
+      "seeds": [
+        "Z8FW8Z8B",
+        "Z8FEID67",
+        "Z8FW8Z88"
+      ],
+      "target_count": 6,
+      "v7": {
+        "ndcg10": 0.2987100207034456,
+        "recall100": 1.0,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.8201749498438574,
+        "recall100": 1.0,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "OWMKaNoykSfP",
+      "seeds": [
+        "ZWAE0AIZ",
+        "ZWAEA6U8",
+        "ZWAEEAFA"
+      ],
+      "target_count": 33,
+      "v7": {
+        "ndcg10": 0.45186484096594276,
+        "recall100": 0.3939393939393939,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.4131279133289227,
+        "recall100": 0.3333333333333333,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "VRljU6hFDqSw",
+      "seeds": [
+        "ZW6UEIBD",
+        "ZW6UDOWF",
+        "ZW6UEI8I"
+      ],
+      "target_count": 7,
+      "v7": {
+        "ndcg10": 0.8625618335428547,
+        "recall100": 1.0,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.8767055912339934,
+        "recall100": 1.0,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "EpkyP1RQHBS",
+      "seeds": [
+        "ZUUEFI87",
+        "ZUUEFI8W",
+        "ZUUEFI80"
+      ],
+      "target_count": 11,
+      "v7": {
+        "ndcg10": 0.0,
+        "recall100": 0.9090909090909091,
+        "hit10": 0.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.17947710508581735,
+        "recall100": 0.8181818181818182,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "cZ0bhOacNI4c",
+      "seeds": [
+        "Z7UCU6OW",
+        "Z798DWW8",
+        "Z7WDD6OF"
+      ],
+      "target_count": 30,
+      "v7": {
+        "ndcg10": 0.2180164145324244,
+        "recall100": 0.36666666666666664,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.22119341301481266,
+        "recall100": 0.43333333333333335,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "HP5rJPBLsJGo",
+      "seeds": [
+        "ZW8W6UEF",
+        "ZZDOA0B7",
+        "ZZ90AZ7O"
+      ],
+      "target_count": 56,
+      "v7": {
+        "ndcg10": 0.14279514403613733,
+        "recall100": 0.17857142857142858,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.15139734109601002,
+        "recall100": 0.16071428571428573,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "U65VPJ2KcCGz",
+      "seeds": [
+        "Z8UF8AWI",
+        "Z7DE6I0A",
+        "Z8DEE6WU"
+      ],
+      "target_count": 16,
+      "v7": {
+        "ndcg10": 0.33480714634441017,
+        "recall100": 1.0,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.5114531979843772,
+        "recall100": 1.0,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "SvrD8vVWAyX",
+      "seeds": [
+        "ZWZCC7EZ",
+        "ZWZAA8II",
+        "ZWZ9FAFC"
+      ],
+      "target_count": 12,
+      "v7": {
+        "ndcg10": 1.0,
+        "recall100": 1.0,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.9363792118010483,
+        "recall100": 1.0,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "7IuDOMnDNHv",
+      "seeds": [
+        "Z7IBO8EB",
+        "ZW78EW6W",
+        "ZWACDFWB"
+      ],
+      "target_count": 13,
+      "v7": {
+        "ndcg10": 0.1610425878239398,
+        "recall100": 0.7692307692307693,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.21222636597291458,
+        "recall100": 0.6923076923076923,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "KM3RG5Yzipxq",
+      "seeds": [
+        "ZZ9IZ7FC",
+        "Z6C879WU",
+        "Z90CEWCB"
+      ],
+      "target_count": 28,
+      "v7": {
+        "ndcg10": 0.0,
+        "recall100": 0.21428571428571427,
+        "hit10": 0.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.0,
+        "recall100": 0.14285714285714285,
+        "hit10": 0.0
+      }
+    },
+    {
+      "id": "QlwDiTFjuAiH",
+      "seeds": [
+        "ZW9DFW8O",
+        "Z6CZ6O98",
+        "Z6B6ZD9I"
+      ],
+      "target_count": 30,
+      "v7": {
+        "ndcg10": 0.2863459897524692,
+        "recall100": 0.43333333333333335,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.28952298823485745,
+        "recall100": 0.43333333333333335,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "zVZCHCjUjetB",
+      "seeds": [
+        "Z7ABZECU",
+        "ZOWUWO0I",
+        "Z6IEOWD0"
+      ],
+      "target_count": 14,
+      "v7": {
+        "ndcg10": 0.693761356516045,
+        "recall100": 0.6428571428571429,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.6785038377365556,
+        "recall100": 0.6428571428571429,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "ndCEUHwo1Fvg",
+      "seeds": [
+        "Z6BW76B7",
+        "Z8WBE0OI",
+        "ZW9C7DE6"
+      ],
+      "target_count": 7,
+      "v7": {
+        "ndcg10": 0.5208740607055115,
+        "recall100": 1.0,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.6671425800613312,
+        "recall100": 1.0,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "w1rOWmAUC2Ox",
+      "seeds": [
+        "ZWBU98FC",
+        "ZWAD0OUE",
+        "ZWCWOOWE"
+      ],
+      "target_count": 8,
+      "v7": {
+        "ndcg10": 0.6187976698388303,
+        "recall100": 0.625,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.5390031312763821,
+        "recall100": 0.625,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "izUaFPPUGs2z",
+      "seeds": [
+        "Z867C789",
+        "Z8870A6D",
+        "Z8C0DO87"
+      ],
+      "target_count": 14,
+      "v7": {
+        "ndcg10": 1.0,
+        "recall100": 1.0,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 1.0,
+        "recall100": 1.0,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "JnOC403IHm3s",
+      "seeds": [
+        "ZW69EU80",
+        "ZZCIO9ZD",
+        "ZZCIO89F"
+      ],
+      "target_count": 10,
+      "v7": {
+        "ndcg10": 0.9363792118010483,
+        "recall100": 1.0,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.9363792118010483,
+        "recall100": 1.0,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "wa4f8nnzZ0hl",
+      "seeds": [
+        "ZOB0W6U8",
+        "ZOFB06FZ",
+        "ZO9ZDBDI"
+      ],
+      "target_count": 58,
+      "v7": {
+        "ndcg10": 0.13886244387355454,
+        "recall100": 0.10344827586206896,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.07839826897867533,
+        "recall100": 0.1896551724137931,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "Z3scDdkRYJJ6",
+      "seeds": [
+        "Z87Z6AI6",
+        "Z7AUA87I",
+        "Z7EIFO0W"
+      ],
+      "target_count": 14,
+      "v7": {
+        "ndcg10": 0.6028078051365983,
+        "recall100": 0.8571428571428571,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.5116508161747901,
+        "recall100": 0.9285714285714286,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "IgWaD1hXGAdA",
+      "seeds": [
+        "ZW6UCBCW",
+        "ZW60FE88",
+        "ZW60FEAF"
+      ],
+      "target_count": 25,
+      "v7": {
+        "ndcg10": 0.07839826897867533,
+        "recall100": 0.28,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.09478836436955078,
+        "recall100": 0.4,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "ILWSNKKexrub",
+      "seeds": [
+        "ZWBIZCWI",
+        "ZW9CA969",
+        "ZZBBIIAE"
+      ],
+      "target_count": 70,
+      "v7": {
+        "ndcg10": 0.0,
+        "recall100": 0.04285714285714286,
+        "hit10": 0.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.06625422345438903,
+        "recall100": 0.02857142857142857,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "u1SpFXE58Rw9",
+      "seeds": [
+        "ZW799A0O",
+        "ZWAEIZZZ",
+        "ZW809AE8"
+      ],
+      "target_count": 27,
+      "v7": {
+        "ndcg10": 0.7093753650484099,
+        "recall100": 0.8888888888888888,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.39356081945565896,
+        "recall100": 0.8518518518518519,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "LpnPQh8WY3vZ",
+      "seeds": [
+        "Z7OZU06F",
+        "Z8BOW078",
+        "Z787D7B0"
+      ],
+      "target_count": 45,
+      "v7": {
+        "ndcg10": 0.9266360779006401,
+        "recall100": 0.9111111111111111,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.9216017310213247,
+        "recall100": 0.9111111111111111,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "U6JfBn8teBMm",
+      "seeds": [
+        "ZW60DB9W",
+        "ZWAFW8EE",
+        "ZWAFW8EF"
+      ],
+      "target_count": 20,
+      "v7": {
+        "ndcg10": 0.8263333286520083,
+        "recall100": 1.0,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.7670273914429264,
+        "recall100": 0.95,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "3wb7rbRHCfuf",
+      "seeds": [
+        "ZUCCWDEI",
+        "Z6E0O7DD",
+        "Z7D7ZW9W"
+      ],
+      "target_count": 84,
+      "v7": {
+        "ndcg10": 0.5727555047321237,
+        "recall100": 0.30952380952380953,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.6555476069276601,
+        "recall100": 0.2857142857142857,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "vLnA6RdWNdUF",
+      "seeds": [
+        "ZWZ97WCU",
+        "ZWZA9W0A",
+        "ZW66D08D"
+      ],
+      "target_count": 40,
+      "v7": {
+        "ndcg10": 0.8521705090845474,
+        "recall100": 0.8,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.804810999209339,
+        "recall100": 0.7,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "eRSN3G3J4Mul",
+      "seeds": [
+        "ZU67IB0C",
+        "ZUI98BWF",
+        "ZWBU8BCB"
+      ],
+      "target_count": 17,
+      "v7": {
+        "ndcg10": 0.0,
+        "recall100": 0.29411764705882354,
+        "hit10": 0.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.0,
+        "recall100": 0.29411764705882354,
+        "hit10": 0.0
+      }
+    },
+    {
+      "id": "OXSsOTRA60tg",
+      "seeds": [
+        "Z8078O68",
+        "Z8AIB06U",
+        "Z8WC8W07"
+      ],
+      "target_count": 45,
+      "v7": {
+        "ndcg10": 0.6293644814585829,
+        "recall100": 0.5777777777777777,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.5617131059245698,
+        "recall100": 0.6222222222222222,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "ua3u1jItXyPS",
+      "seeds": [
+        "ZWAFW8D6",
+        "ZUO8WCBF",
+        "ZUO8WCC0"
+      ],
+      "target_count": 17,
+      "v7": {
+        "ndcg10": 0.9305687780632227,
+        "recall100": 0.8823529411764706,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.8236998933965709,
+        "recall100": 0.8823529411764706,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "9cBNJVot1e17",
+      "seeds": [
+        "Z87I9OZD",
+        "Z6W9U6E0",
+        "Z6E7BZIU"
+      ],
+      "target_count": 27,
+      "v7": {
+        "ndcg10": 0.5181190644203317,
+        "recall100": 0.9629629629629629,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.36995731885538535,
+        "recall100": 0.8888888888888888,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "eQw5ik8N5UFG",
+      "seeds": [
+        "ZUEBF90W",
+        "Z6B6ZF60",
+        "ZWBUU0ZE"
+      ],
+      "target_count": 4,
+      "v7": {
+        "ndcg10": 0.9558295932317544,
+        "recall100": 1.0,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 1.0,
+        "recall100": 1.0,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "MndJNAZdoFUt",
+      "seeds": [
+        "ZWADEZAF",
+        "ZOFCF08F",
+        "ZOFCF08D"
+      ],
+      "target_count": 7,
+      "v7": {
+        "ndcg10": 0.21689524588991285,
+        "recall100": 1.0,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.42924861640074785,
+        "recall100": 0.8571428571428571,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "gPhvR6ZJC7nx",
+      "seeds": [
+        "ZZ9IZ897",
+        "Z9O7W887",
+        "Z8AOCAF8"
+      ],
+      "target_count": 20,
+      "v7": {
+        "ndcg10": 0.0,
+        "recall100": 0.15,
+        "hit10": 0.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.0,
+        "recall100": 0.05,
+        "hit10": 0.0
+      }
+    },
+    {
+      "id": "wnHgXJw7cilD",
+      "seeds": [
+        "Z9OA80II",
+        "Z89O608Z",
+        "Z9IAIU99"
+      ],
+      "target_count": 13,
+      "v7": {
+        "ndcg10": 0.4288398090337664,
+        "recall100": 0.7692307692307693,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.5388856921828065,
+        "recall100": 0.7692307692307693,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "udsb0bCFAnbn",
+      "seeds": [
+        "ZZ9O0AED",
+        "ZZADU0BU",
+        "Z7WEO76A"
+      ],
+      "target_count": 34,
+      "v7": {
+        "ndcg10": 0.15139734109601002,
+        "recall100": 0.20588235294117646,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.11004588314904008,
+        "recall100": 0.17647058823529413,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "nz0xr8dZJNwN",
+      "seeds": [
+        "Z8IWEID8",
+        "Z9WF8906",
+        "Z779IW98"
+      ],
+      "target_count": 62,
+      "v7": {
+        "ndcg10": 0.28952298823485745,
+        "recall100": 0.16129032258064516,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.22009176629808017,
+        "recall100": 0.16129032258064516,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "DBqSPWOneL0X",
+      "seeds": [
+        "Z7WAWIIE",
+        "Z67UBI08",
+        "Z6ZBB6IB"
+      ],
+      "target_count": 25,
+      "v7": {
+        "ndcg10": 0.9216017310213247,
+        "recall100": 0.6,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.8701249883466593,
+        "recall100": 0.6,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "b74eIoK6mV9o",
+      "seeds": [
+        "ZZ90EA6F",
+        "Z70F7CUA",
+        "ZW7WFEIW"
+      ],
+      "target_count": 8,
+      "v7": {
+        "ndcg10": 0.43802253610279657,
+        "recall100": 1.0,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.4597307900205735,
+        "recall100": 1.0,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "Mde4G3sDqvte",
+      "seeds": [
+        "Z9IFO96W",
+        "Z89CZ8IO",
+        "ZUWOOD6W"
+      ],
+      "target_count": 6,
+      "v7": {
+        "ndcg10": 0.4935232796777482,
+        "recall100": 0.5,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.25909036127391766,
+        "recall100": 0.5,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "xkgEuFoP6jOC",
+      "seeds": [
+        "Z8UOAFEO",
+        "Z7O9DOIB",
+        "Z767AC87"
+      ],
+      "target_count": 5,
+      "v7": {
+        "ndcg10": 0.9747429528567879,
+        "recall100": 1.0,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.943473299121064,
+        "recall100": 1.0,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "JXfi5YRSH753",
+      "seeds": [
+        "ZWZ97FWA",
+        "ZWZ978C6",
+        "ZWZAOEDE"
+      ],
+      "target_count": 18,
+      "v7": {
+        "ndcg10": 0.14201905717762703,
+        "recall100": 0.9444444444444444,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.30240383049385083,
+        "recall100": 0.8333333333333334,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "wQsWpIvf5nFL",
+      "seeds": [
+        "ZZADU08I",
+        "ZZADUZEZ",
+        "Z87IA78I"
+      ],
+      "target_count": 26,
+      "v7": {
+        "ndcg10": 0.2984900352767555,
+        "recall100": 0.38461538461538464,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.3679212572135327,
+        "recall100": 0.38461538461538464,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "ETdBg3OxEw9Q",
+      "seeds": [
+        "ZWEOZBEC",
+        "Z8CWE9C6",
+        "Z8D66WOI"
+      ],
+      "target_count": 22,
+      "v7": {
+        "ndcg10": 0.5206178632166882,
+        "recall100": 0.6363636363636364,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.3913817611255761,
+        "recall100": 0.6363636363636364,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "BzywG8epERP6",
+      "seeds": [
+        "ZW7UZBFA",
+        "ZW9AEZFW",
+        "ZWZBEU0F"
+      ],
+      "target_count": 42,
+      "v7": {
+        "ndcg10": 0.6090726157997783,
+        "recall100": 0.7142857142857143,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.28997736516021183,
+        "recall100": 0.42857142857142855,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "f6jkIhsMD0qe",
+      "seeds": [
+        "ZW7FBB0C",
+        "ZW666FOW",
+        "ZWZCAA8W"
+      ],
+      "target_count": 31,
+      "v7": {
+        "ndcg10": 0.4440973278132557,
+        "recall100": 0.3870967741935484,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.46692474155501895,
+        "recall100": 0.45161290322580644,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "d5hmmoOiOBc",
+      "seeds": [
+        "ZU9WZ0IO",
+        "ZW7FWWEA",
+        "Z6CWCDBC"
+      ],
+      "target_count": 26,
+      "v7": {
+        "ndcg10": 0.0,
+        "recall100": 0.038461538461538464,
+        "hit10": 0.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.0,
+        "recall100": 0.07692307692307693,
+        "hit10": 0.0
+      }
+    },
+    {
+      "id": "vytqOn5Xwy0",
+      "seeds": [
+        "Z77IIU9B",
+        "Z77IIU9A",
+        "Z77IIU9D"
+      ],
+      "target_count": 22,
+      "v7": {
+        "ndcg10": 0.5677211578528083,
+        "recall100": 0.8181818181818182,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.7759944384848244,
+        "recall100": 0.7727272727272727,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "wrQpkKYsYNp8",
+      "seeds": [
+        "ZW78E9WZ",
+        "ZW6I0AOF",
+        "Z6Z70DWW"
+      ],
+      "target_count": 44,
+      "v7": {
+        "ndcg10": 0.43780685607566444,
+        "recall100": 0.5681818181818182,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.55206785919664,
+        "recall100": 0.5454545454545454,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "DYqMEqWzyzTK",
+      "seeds": [
+        "Z87687AW",
+        "Z6900DOI",
+        "Z6B0Z77C"
+      ],
+      "target_count": 27,
+      "v7": {
+        "ndcg10": 0.5551469705065496,
+        "recall100": 0.5555555555555556,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.48649183542828267,
+        "recall100": 0.4074074074074074,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "iegoEQstyK4R",
+      "seeds": [
+        "Z8WW8WEE",
+        "Z9W9BB0E",
+        "ZW66WEOF"
+      ],
+      "target_count": 20,
+      "v7": {
+        "ndcg10": 0.1681522864689108,
+        "recall100": 0.25,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.07336392209936005,
+        "recall100": 0.15,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "QGE9VtBs2dBd",
+      "seeds": [
+        "Z7W0CFIE",
+        "ZU6B9W69",
+        "Z8BW7B88"
+      ],
+      "target_count": 39,
+      "v7": {
+        "ndcg10": 0.0,
+        "recall100": 0.15384615384615385,
+        "hit10": 0.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.0,
+        "recall100": 0.1794871794871795,
+        "hit10": 0.0
+      }
+    },
+    {
+      "id": "L3x3eOKt9Fi",
+      "seeds": [
+        "Z6DIE60B",
+        "ZZF0EFEZ",
+        "ZZEEO8U0"
+      ],
+      "target_count": 5,
+      "v7": {
+        "ndcg10": 0.7974049492783576,
+        "recall100": 0.8,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.6739577727076379,
+        "recall100": 0.8,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "XaZl4LAd7Zy",
+      "seeds": [
+        "ZW60EFEO",
+        "ZW60EFDD",
+        "ZW60EFEW"
+      ],
+      "target_count": 32,
+      "v7": {
+        "ndcg10": 1.0,
+        "recall100": 1.0,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 1.0,
+        "recall100": 0.96875,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "Hpfv3gdlWCY9",
+      "seeds": [
+        "ZWZFOA7B",
+        "ZW6FUCZ7",
+        "ZWZCCB7O"
+      ],
+      "target_count": 43,
+      "v7": {
+        "ndcg10": 1.0,
+        "recall100": 0.9767441860465116,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 1.0,
+        "recall100": 0.9069767441860465,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "7N59wivabe8",
+      "seeds": [
+        "ZZD9BWCB",
+        "Z70O7AFU",
+        "Z69DF8UE"
+      ],
+      "target_count": 53,
+      "v7": {
+        "ndcg10": 0.23944085680261515,
+        "recall100": 0.11320754716981132,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.3479118113640809,
+        "recall100": 0.11320754716981132,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "iz2W8NeeJwxs",
+      "seeds": [
+        "ZW7UD70I",
+        "ZWZ986I8",
+        "ZW6WZ7FI"
+      ],
+      "target_count": 8,
+      "v7": {
+        "ndcg10": 0.33273724133010535,
+        "recall100": 0.5,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.24390331138078206,
+        "recall100": 0.5,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "6WAW2XUedR3F",
+      "seeds": [
+        "Z9W0ZOF6",
+        "Z7IBO8FC",
+        "ZZ9IZAOF"
+      ],
+      "target_count": 30,
+      "v7": {
+        "ndcg10": 0.0,
+        "recall100": 0.1,
+        "hit10": 0.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.0,
+        "recall100": 0.13333333333333333,
+        "hit10": 0.0
+      }
+    },
+    {
+      "id": "2QBoDrCZtAP",
+      "seeds": [
+        "ZOB0B6FO",
+        "ZZO0CUZZ",
+        "ZW9DBCWZ"
+      ],
+      "target_count": 24,
+      "v7": {
+        "ndcg10": 0.22009176629808017,
+        "recall100": 0.16666666666666666,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.13886244387355454,
+        "recall100": 0.20833333333333334,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "svcO9IPUEgzq",
+      "seeds": [
+        "Z7ABCAOC",
+        "Z8A6U7IF",
+        "Z9WFB09Z"
+      ],
+      "target_count": 24,
+      "v7": {
+        "ndcg10": 0.696162268139923,
+        "recall100": 0.8333333333333334,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.6207622843987103,
+        "recall100": 0.7083333333333334,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "wrn0WPHgKitb",
+      "seeds": [
+        "Z7AF0FBB",
+        "Z89ZDF6B",
+        "Z6UCWZUD"
+      ],
+      "target_count": 39,
+      "v7": {
+        "ndcg10": 0.41528076708874123,
+        "recall100": 0.3333333333333333,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.4959389204699464,
+        "recall100": 0.3076923076923077,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "Rx6gY0Ijm7oQ",
+      "seeds": [
+        "Z6ACZF8D",
+        "Z700D6F6",
+        "Z90EF98O"
+      ],
+      "target_count": 35,
+      "v7": {
+        "ndcg10": 0.6253338941235216,
+        "recall100": 0.8,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.5455017237786198,
+        "recall100": 0.7714285714285715,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "fSFyUWEELtxT",
+      "seeds": [
+        "ZW7WFD9E",
+        "ZU68DE6W",
+        "ZZ9DWB8B"
+      ],
+      "target_count": 7,
+      "v7": {
+        "ndcg10": 0.7562251525126248,
+        "recall100": 0.8571428571428571,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.7032779342457538,
+        "recall100": 0.8571428571428571,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "UIVOnZgVgrtQ",
+      "seeds": [
+        "Z6I9ZBZ8",
+        "Z7EO67BA",
+        "Z768UCUO"
+      ],
+      "target_count": 20,
+      "v7": {
+        "ndcg10": 0.793584067764911,
+        "recall100": 1.0,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.866947989864271,
+        "recall100": 1.0,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "uRmvlPuDNpTg",
+      "seeds": [
+        "Z9666F9A",
+        "Z97IU6ID",
+        "Z9666F97"
+      ],
+      "target_count": 3,
+      "v7": {
+        "ndcg10": 0.46927872602275644,
+        "recall100": 1.0,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.6049306994552042,
+        "recall100": 1.0,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "QvAU3vLaWzJD",
+      "seeds": [
+        "Z89ZDF6B",
+        "ZW7UCBFU",
+        "Z7AD6WIC"
+      ],
+      "target_count": 43,
+      "v7": {
+        "ndcg10": 0.5423640154200349,
+        "recall100": 0.4883720930232558,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.6136525857537393,
+        "recall100": 0.46511627906976744,
+        "hit10": 1.0
+      }
+    },
+    {
+      "id": "uRhs01bi9uKn",
+      "seeds": [
+        "Z870ICIC",
+        "Z79ECWO0",
+        "Z90699OA"
+      ],
+      "target_count": 16,
+      "v7": {
+        "ndcg10": 0.7819835854675755,
+        "recall100": 0.9375,
+        "hit10": 1.0
+      },
+      "viemuse_28k": {
+        "ndcg10": 0.7967610662472993,
+        "recall100": 0.8125,
+        "hit10": 1.0
+      }
+    }
+  ]
+}

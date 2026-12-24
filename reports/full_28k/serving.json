@@ -1,0 +1,14 @@
+{
+  "catalog": "full_28665_missing_modality",
+  "tower_weights": [
+    0.8,
+    0.1,
+    0.1
+  ],
+  "flag_scale": 0.1,
+  "tower_checkpoint": "tower_28k_missing_modality.npz",
+  "rrf_k": 10,
+  "mmr_lambda": 0.9,
+  "content_lyrics": 0.0,
+  "content_audio": 0.0
+}

@@ -1,0 +1,397 @@
+{
+  "original_summary": {
+    "passed": 23,
+    "cases": 30,
+    "turns": 44,
+    "failed": [
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "27",
+      "29"
+    ],
+    "seed_correct": 7,
+    "asks_correct": 7,
+    "asks_total": 12,
+    "simulated": 4,
+    "live_calls": 0,
+    "fallbacks": 0,
+    "live_ms": null,
+    "llm_ms": null,
+    "dialogue_ms": {
+      "n": 9,
+      "p50": 0.54,
+      "p95": 0.91
+    },
+    "retrieval_ms": {
+      "n": 31,
+      "p50": 59.46,
+      "p95": 228.53
+    },
+    "m6": {
+      "turns": 31,
+      "items": 260,
+      "invalid": 0,
+      "repeated": 0,
+      "forbidden": 81,
+      "empty": 5,
+      "short": 5,
+      "satisfied": 17,
+      "constrained": 11,
+      "constrained_ok": 0
+    },
+    "pool": {
+      "turns": 31,
+      "items": 300,
+      "invalid": 60,
+      "repeated": 0,
+      "forbidden": 0,
+      "empty": 1,
+      "short": 1,
+      "satisfied": 30,
+      "constrained": 11,
+      "constrained_ok": 10
+    },
+    "items": {
+      "turns": 31,
+      "items": 300,
+      "invalid": 60,
+      "repeated": 0,
+      "forbidden": 0,
+      "empty": 1,
+      "short": 1,
+      "satisfied": 30,
+      "constrained": 11,
+      "constrained_ok": 10
+    },
+    "changed_order": 0
+  },
+  "legacy": 23,
+  "current": 30,
+  "checks": {
+    "01": true,
+    "02": true,
+    "03": true,
+    "04": true,
+    "05": true,
+    "06": true,
+    "07": true,
+    "08": true,
+    "09": true,
+    "10": true,
+    "11": true,
+    "12": true,
+    "13": true,
+    "14": true,
+    "15": true,
+    "16": true,
+    "17": true,
+    "18": true,
+    "19": true,
+    "20": true,
+    "21": true,
+    "22": true,
+    "23": true,
+    "24": true,
+    "25": true,
+    "26": true,
+    "27": true,
+    "28": true,
+    "29": true,
+    "30": true
+  },
+  "extra": {
+    "Nhạc của Vũ.": {
+      "status": "ready",
+      "hard": {
+        "artists": [
+          "Vũ."
+        ]
+      },
+      "soft": {},
+      "message": "",
+      "items": [
+        "Z7ACFBEU",
+        "Z7UZO6IA",
+        "Z7BF70E7",
+        "ZOWAFOA8",
+        "ZW78E6A9",
+        "Z7Z7A7OF",
+        "Z6WB6CWZ",
+        "ZW9ABCW9",
+        "Z6ZZAI6D",
+        "Z6ZZACB6"
+      ],
+      "lyrics": null
+    },
+    "Nhạc Indie Việt": {
+      "status": "shortfall",
+      "hard": {
+        "genres": [
+          "indie"
+        ],
+        "language": [
+          "vi"
+        ]
+      },
+      "soft": {},
+      "message": "Danh mục chưa có nhãn thể loại Indie. Bạn muốn đổi thể loại hay bỏ điều kiện này?",
+      "items": [],
+      "lyrics": null
+    },
+    "Nhạc Việt trước 1901": {
+      "status": "shortfall",
+      "hard": {
+        "language": [
+          "vi"
+        ],
+        "year_max": 1900
+      },
+      "soft": {},
+      "message": "Chỉ tìm được 0/10 bài chưa hiển thị phù hợp với các điều kiện (tiếng Việt, đến năm 1900). Bạn muốn nới điều kiện nào?",
+      "items": [],
+      "lyrics": null
+    },
+    "Ưu tiên nhạc nhẹ nhàng": {
+      "status": "ready",
+      "hard": {},
+      "soft": {
+        "mood": [
+          "gentle"
+        ]
+      },
+      "message": "",
+      "items": [
+        "Z7U00WDE",
+        "Z6FWCOO0",
+        "Z6708WAZ",
+        "Z70WEIW8",
+        "Z7D7ZWAA",
+        "Z69FIDW9",
+        "Z7UCU6OW",
+        "ZUW9EB6F",
+        "Z7D0A79E",
+        "Z6ZAIB0D"
+      ],
+      "lyrics": null
+    },
+    "Nhạc Việt từ 2020 đến 2024": {
+      "status": "ready",
+      "hard": {
+        "language": [
+          "vi"
+        ],
+        "year_min": 2020,
+        "year_max": 2024
+      },
+      "soft": {},
+      "message": "",
+      "items": [
+        "Z7U00WDE",
+        "Z6FWCOO0",
+        "Z6708WAZ",
+        "Z7E9OI09",
+        "Z6UFF9Z6",
+        "ZZFDAZ89",
+        "Z6AFC9WD",
+        "Z70WEIW8",
+        "Z7D7ZWAA",
+        "Z6AABFU6"
+      ],
+      "lyrics": null
+    },
+    "Đừng cho tôi nhạc rap": {
+      "status": "ready",
+      "hard": {
+        "language": [
+          "vi"
+        ],
+        "year_min": 2020,
+        "year_max": 2024,
+        "exclude_genres": [
+          "rap"
+        ]
+      },
+      "soft": {},
+      "message": "",
+      "items": [
+        "Z69FIDW9",
+        "Z7UCU6OW",
+        "Z76O07CO",
+        "ZZ909ZEI",
+        "ZZC7BEII",
+        "ZUW9EB6F",
+        "ZZBZA009",
+        "Z7D0A79E",
+        "ZWB0DFWZ",
+        "Z7UUAFUF"
+      ],
+      "lyrics": null
+    },
+    "Cho thêm 5 bài giống vậy": {
+      "status": "ready",
+      "hard": {
+        "language": [
+          "vi"
+        ],
+        "year_min": 2020,
+        "year_max": 2024,
+        "exclude_genres": [
+          "rap"
+        ]
+      },
+      "soft": {},
+      "message": "",
+      "items": [
+        "Z6EUB99Z",
+        "Z6ED68UB",
+        "Z6786OZO",
+        "Z60U0Z6Z",
+        "ZZDI9B7U"
+      ],
+      "lyrics": null
+    },
+    "Thôi chuyển sang nhạc Anh": {
+      "status": "ready",
+      "hard": {
+        "language": [
+          "en"
+        ],
+        "year_min": 2020,
+        "year_max": 2024,
+        "exclude_genres": [
+          "rap"
+        ]
+      },
+      "soft": {},
+      "message": "",
+      "items": [
+        "ZZADWAUD",
+        "Z76BU80W",
+        "ZUWIB0AW",
+        "ZU6BUB60",
+        "ZWBUA90E"
+      ],
+      "lyrics": null
+    },
+    "Nhạc nói về tình yêu đơn phương": {
+      "status": "clarify",
+      "hard": {
+        "language": [
+          "en"
+        ],
+        "year_min": 2020,
+        "year_max": 2024,
+        "exclude_genres": [
+          "rap"
+        ]
+      },
+      "soft": {},
+      "message": "Chưa có bài có vector lời phù hợp với bộ lọc. Chỉ tìm được 0/5 bài chưa hiển thị phù hợp với các điều kiện (tiếng Anh, loại Rap, từ năm 2020, đến năm 2024). Bạn muốn nới điều kiện nào?",
+      "items": [],
+      "lyrics": {
+        "kind": "topic",
+        "query": "tình yêu đơn phương",
+        "filters": "Nhạc"
+      }
+    },
+    "Tôi nhớ một câu hát trong bài": {
+      "status": "clarify",
+      "hard": {
+        "language": [
+          "en"
+        ],
+        "year_min": 2020,
+        "year_max": 2024,
+        "exclude_genres": [
+          "rap"
+        ]
+      },
+      "soft": {},
+      "message": "Bạn nhớ những từ nào trong câu hát?",
+      "items": [],
+      "lyrics": {
+        "kind": "quote",
+        "query": "",
+        "filters": "Tôi"
+      }
+    },
+    "Tìm bài có câu anh nhớ em": {
+      "status": "clarify",
+      "hard": {
+        "language": [
+          "en"
+        ],
+        "year_min": 2020,
+        "year_max": 2024,
+        "exclude_genres": [
+          "rap"
+        ]
+      },
+      "soft": {},
+      "message": "Chưa có văn bản để kiểm tra nguyên câu. Bạn có thể hỏi theo chủ đề, ví dụ “Nhạc nói về tình yêu đơn phương”.",
+      "items": [],
+      "lyrics": {
+        "kind": "quote",
+        "query": "anh nhớ em",
+        "filters": "Tìm bài"
+      }
+    },
+    "Nhạc không lời": {
+      "status": "ready",
+      "hard": {
+        "genres": [
+          "instrumental"
+        ]
+      },
+      "soft": {},
+      "message": "",
+      "items": [
+        "ZW66B0UW",
+        "ZWZA9DIF",
+        "ZWDIBAC0",
+        "ZW8IEFFC",
+        "ZW7UCWB6",
+        "ZW7UCUF7",
+        "ZW7UCUDE",
+        "ZW7UCOCO",
+        "ZW7UCOC6",
+        "ZW7UCO8C"
+      ],
+      "lyrics": null
+    },
+    "Nhạc của Đen Vâu": {
+      "status": "ready",
+      "hard": {
+        "artists": [
+          "Đen Vâu"
+        ]
+      },
+      "soft": {},
+      "message": "",
+      "items": [
+        "ZZ060D0C",
+        "ZW79DF7C",
+        "Z80CFEIO",
+        "ZOAC7BUF",
+        "Z88EOEWD",
+        "Z76IODOF",
+        "Z969C9D0",
+        "ZW9DAA78",
+        "Z88WEAEE",
+        "Z7IUDOW8"
+      ],
+      "lyrics": null
+    },
+    "Bài hát Đừng Làm Trái Tim Anh Đau của Sơn Tùng M-TP": {
+      "status": "clarify",
+      "hard": {},
+      "soft": {},
+      "message": "Chưa tìm thấy bản khớp cả tên bài và nghệ sĩ trong danh mục. Bạn kiểm tra lại tên bài hoặc chọn bản khác nhé.",
+      "items": [],
+      "lyrics": null
+    }
+  }
+}

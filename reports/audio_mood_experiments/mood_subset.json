@@ -1,0 +1,218 @@
+{
+  "protocol": "Exploratory content cosine on intersection only; same filtered seeds, targets and candidates for each variant. Mood is zero-shot from Lyrics, not independent audio mood. Test previously inspected. Fixed weights, no test tuning.",
+  "catalog": 12728,
+  "weights": {
+    "text": {
+      "song": 0.5,
+      "summary": 0.5
+    },
+    "text_lyrics": {
+      "song": 0.45,
+      "summary": 0.45,
+      "lyrics": 0.1
+    },
+    "audio_lyrics": {
+      "song": 0.405,
+      "summary": 0.405,
+      "lyrics": 0.09,
+      "audio": 0.1
+    },
+    "audio_lyrics_mood": {
+      "song": 0.3645,
+      "summary": 0.3645,
+      "lyrics": 0.081,
+      "audio": 0.09,
+      "mood": 0.1
+    }
+  },
+  "results": {
+    "val": {
+      "queries": 270,
+      "skipped": 71,
+      "metrics": {
+        "text": {
+          "ndcg10": 0.23409307225311413,
+          "recall100": 0.39971442989183414,
+          "coverage100": 0.6700188560653677
+        },
+        "text_lyrics": {
+          "ndcg10": 0.23104137355746143,
+          "recall100": 0.3983516214780605,
+          "coverage100": 0.6672690131992458
+        },
+        "audio_lyrics": {
+          "ndcg10": 0.21915436196749727,
+          "recall100": 0.36660652579675457,
+          "coverage100": 0.6480201131363922
+        },
+        "audio_lyrics_mood": {
+          "ndcg10": 0.21151525624670364,
+          "recall100": 0.34127156206262504,
+          "coverage100": 0.6425204274041484
+        }
+      },
+      "paired": {
+        "text_lyrics_minus_text": {
+          "ndcg10": {
+            "mean": -0.003051698695652769,
+            "ci95": [
+              -0.007849424124806735,
+              0.0016815415562801506
+            ],
+            "wins": 43,
+            "ties": 171,
+            "losses": 56
+          },
+          "recall100": {
+            "mean": -0.0013628084137736567,
+            "ci95": [
+              -0.012951999399545593,
+              0.009943020611134534
+            ],
+            "wins": 23,
+            "ties": 225,
+            "losses": 22
+          }
+        },
+        "audio_lyrics_minus_text_lyrics": {
+          "ndcg10": {
+            "mean": -0.011887011589964106,
+            "ci95": [
+              -0.027304479257770072,
+              0.0030852619804091768
+            ],
+            "wins": 72,
+            "ties": 126,
+            "losses": 72
+          },
+          "recall100": {
+            "mean": -0.03174509568130593,
+            "ci95": [
+              -0.05158342756316548,
+              -0.012436724369341717
+            ],
+            "wins": 63,
+            "ties": 135,
+            "losses": 72
+          }
+        },
+        "audio_lyrics_mood_minus_audio_lyrics": {
+          "ndcg10": {
+            "mean": -0.007639105720793641,
+            "ci95": [
+              -0.018365647321458473,
+              0.0026670442238394027
+            ],
+            "wins": 58,
+            "ties": 155,
+            "losses": 57
+          },
+          "recall100": {
+            "mean": -0.02533496373412956,
+            "ci95": [
+              -0.03954570231753657,
+              -0.012400883966307237
+            ],
+            "wins": 44,
+            "ties": 169,
+            "losses": 57
+          }
+        }
+      }
+    },
+    "test": {
+      "queries": 142,
+      "skipped": 16,
+      "metrics": {
+        "text": {
+          "ndcg10": 0.21912026579212054,
+          "recall100": 0.3551576170592448,
+          "coverage100": 0.4728158390949089
+        },
+        "text_lyrics": {
+          "ndcg10": 0.21396832014540162,
+          "recall100": 0.3545000121091002,
+          "coverage100": 0.4681803896920176
+        },
+        "audio_lyrics": {
+          "ndcg10": 0.1968973831125909,
+          "recall100": 0.30694117732932913,
+          "coverage100": 0.4453174104336895
+        },
+        "audio_lyrics_mood": {
+          "ndcg10": 0.1859743073742302,
+          "recall100": 0.31646663976282446,
+          "coverage100": 0.4468887492143306
+        }
+      },
+      "paired": {
+        "text_lyrics_minus_text": {
+          "ndcg10": {
+            "mean": -0.005151945646718914,
+            "ci95": [
+              -0.014566059813330362,
+              0.0039048919047532144
+            ],
+            "wins": 13,
+            "ties": 104,
+            "losses": 25
+          },
+          "recall100": {
+            "mean": -0.000657604950144626,
+            "ci95": [
+              -0.011755676392350875,
+              0.009698773899906133
+            ],
+            "wins": 15,
+            "ties": 118,
+            "losses": 9
+          }
+        },
+        "audio_lyrics_minus_text_lyrics": {
+          "ndcg10": {
+            "mean": -0.017070937032810707,
+            "ci95": [
+              -0.04015156396080019,
+              0.0047144301794624964
+            ],
+            "wins": 25,
+            "ties": 84,
+            "losses": 33
+          },
+          "recall100": {
+            "mean": -0.04755883477977107,
+            "ci95": [
+              -0.08464715717575803,
+              -0.015203799152277993
+            ],
+            "wins": 36,
+            "ties": 74,
+            "losses": 32
+          }
+        },
+        "audio_lyrics_mood_minus_audio_lyrics": {
+          "ndcg10": {
+            "mean": -0.010923075738360712,
+            "ci95": [
+              -0.026321557708690217,
+              0.0018045213958096324
+            ],
+            "wins": 21,
+            "ties": 98,
+            "losses": 23
+          },
+          "recall100": {
+            "mean": 0.009525462433495325,
+            "ci95": [
+              -0.013727860243444868,
+              0.03718417321763107
+            ],
+            "wins": 19,
+            "ties": 93,
+            "losses": 30
+          }
+        }
+      }
+    }
+  }
+}

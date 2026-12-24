@@ -1,0 +1,22 @@
+{
+  "reviews": 1,
+  "protocol": "Top 2, one row per certain review, macro over supported labels, descriptive only",
+  "support": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+  ],
+  "previous": {
+    "micro": 0.0,
+    "macro_supported": 0.0
+  },
+  "neighbors": {
+    "micro": 0.5,
+    "macro_supported": 0.5
+  }
+}

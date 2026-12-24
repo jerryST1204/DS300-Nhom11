@@ -1,0 +1,32 @@
+{
+  "seed": 3023,
+  "ids": [
+    "umOg7hWbZxWp",
+    "s0TxStHaitgy",
+    "j5K5ydkXdmQS",
+    "e4AI3KM8kbSB",
+    "kCx6JyZw98y",
+    "Q2bWShTsHXXr",
+    "MurKMTlobbrA",
+    "DYpqF0GJOCwg",
+    "Xd1zHzyPtepD",
+    "XezLELZqrwhS",
+    "UgawqRgwuA9X",
+    "o0JuJAnOYnrr",
+    "JYRnsvtH306Z",
+    "5C38XcUMtEzQ",
+    "7FSRNeJH0u3t",
+    "1lm96jZG24EH",
+    "5Ccgbh8tTjhf",
+    "VeWlKOw4XM9",
+    "5MA8GZqP9WGx",
+    "fEYVDpTZ7khX",
+    "YnNyZPKOVjvV",
+    "nRXRPtpLUDI5",
+    "kOjrIkApFrQW",
+    "YayUd4l1mlfs"
+  ],
+  "scenario": "Prefer the first seed's primary artist; simulated preference",
+  "primary": "NDCG@10",
+  "baseline": "M7 and artist-first"
+}

@@ -1,0 +1,137 @@
+[
+  {
+    "query": "Gợi ý 3 bài nhạc Việt sau 2020, tránh rap",
+    "status": "ready",
+    "state_ok": true,
+    "violations": 0,
+    "repeats": 0,
+    "count": 3,
+    "ms": 130.23
+  },
+  {
+    "query": "Cho thêm 3 bài, đừng trùng lần trước",
+    "status": "ready",
+    "state_ok": true,
+    "violations": 0,
+    "repeats": 0,
+    "count": 3,
+    "ms": 138.17
+  },
+  {
+    "query": "Đổi sang nhạc Anh trước 2010",
+    "status": "shortfall",
+    "state_ok": true,
+    "violations": 0,
+    "repeats": 0,
+    "count": 0,
+    "ms": 44.39
+  },
+  {
+    "query": "Gợi ý 3 bài nhạc pop",
+    "status": "ready",
+    "state_ok": true,
+    "violations": 0,
+    "repeats": 0,
+    "count": 3,
+    "ms": 96.07
+  },
+  {
+    "query": "Thêm jazz",
+    "status": "ready",
+    "state_ok": true,
+    "violations": 0,
+    "repeats": 0,
+    "count": 3,
+    "ms": 102.41
+  },
+  {
+    "query": "Chỉ rock",
+    "status": "ready",
+    "state_ok": true,
+    "violations": 0,
+    "repeats": 0,
+    "count": 3,
+    "ms": 36.21
+  },
+  {
+    "query": "Gợi ý 3 bài nhạc của Mỹ Tâm",
+    "status": "ready",
+    "state_ok": true,
+    "violations": 0,
+    "repeats": 0,
+    "count": 3,
+    "ms": 239.21
+  },
+  {
+    "query": "Không nghe Mỹ Tâm nữa",
+    "status": "ready",
+    "state_ok": true,
+    "violations": 0,
+    "repeats": 0,
+    "count": 3,
+    "ms": 365.1
+  },
+  {
+    "query": "Ưu tiên Sơn Tùng M-TP",
+    "status": "ready",
+    "state_ok": true,
+    "violations": 0,
+    "repeats": 0,
+    "count": 3,
+    "ms": 601.54
+  },
+  {
+    "query": "Gợi ý 3 bài nhạc Việt, tránh rap",
+    "status": "ready",
+    "state_ok": true,
+    "violations": 0,
+    "repeats": 0,
+    "count": 3,
+    "ms": 145.38
+  },
+  {
+    "query": "Không cần nhạc Việt nữa",
+    "status": "ready",
+    "state_ok": true,
+    "violations": 0,
+    "repeats": 0,
+    "count": 3,
+    "ms": 187.91
+  },
+  {
+    "query": "Cho rap cũng được",
+    "status": "ready",
+    "state_ok": true,
+    "violations": 0,
+    "repeats": 0,
+    "count": 3,
+    "ms": 258.92
+  },
+  {
+    "query": "Gợi ý 3 bài nhạc buồn",
+    "status": "ready",
+    "state_ok": true,
+    "violations": 0,
+    "repeats": 0,
+    "count": 3,
+    "ms": 135.65
+  },
+  {
+    "query": "Bớt buồn hơn",
+    "status": "ready",
+    "state_ok": true,
+    "violations": 0,
+    "repeats": 0,
+    "count": 3,
+    "ms": 143.96
+  },
+  {
+    "query": "Cho thêm 3 bài",
+    "status": "ready",
+    "state_ok": true,
+    "violations": 0,
+    "repeats": 0,
+    "count": 3,
+    "ms": 137.87
+  }
+]

@@ -20,6 +20,9 @@ def dump(path, value):
 
 
 def main():
+    manifest = DATA / 'manifest.json'
+    if manifest.exists() and json.loads(manifest.read_text(encoding='utf8')).get('version') == 7:
+        raise RuntimeError('V7 Zing-only is active. The V6 builder would overwrite the active dataset.')
     ids = json.loads((DATA / "processed/track_ids.json").read_text())
     index = {t: i for i, t in enumerate(ids)}
     with (DATA / "processed/tracks.csv").open(encoding="utf8", newline="") as f:

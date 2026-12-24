@@ -1,0 +1,5529 @@
+{
+  "planned": 2500,
+  "checked": 2500,
+  "accepted": 160,
+  "rejected": {
+    "not_parsed_or_out_of_scope": 2296,
+    "too_few": 42,
+    "near_duplicate": 2
+  },
+  "scope": "Fresh public Zing playlists; same platform and catalog, frozen settings. Not listener ratings.",
+  "rows": [
+    {
+      "id": "SKg6O3jP3jKE",
+      "seeds": [
+        "ZW66C76O",
+        "ZW7UD70U",
+        "ZWZCZ6DC"
+      ],
+      "targets": [
+        "ZW78E8EE",
+        "ZW7AAEIF",
+        "ZW7AAEWW"
+      ],
+      "scores": [
+        [
+          0.0,
+          0.6666666666666666
+        ],
+        [
+          0.0,
+          0.6666666666666666
+        ]
+      ]
+    },
+    {
+      "id": "Tpa3kvxsQWYQ",
+      "seeds": [
+        "Z7FWD78D",
+        "Z7FWD789",
+        "Z7FWD78A"
+      ],
+      "targets": [
+        "Z7FWD78B",
+        "Z7FWD788"
+      ],
+      "scores": [
+        [
+          0.8772153153380493,
+          1.0
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "j3FHOCx4zoq",
+      "seeds": [
+        "Z7I7F87U",
+        "Z7I7WDUU",
+        "Z7I7F87O"
+      ],
+      "targets": [
+        "Z6FAU0U6",
+        "Z7I7F878",
+        "Z7808I76",
+        "Z7I7F87Z",
+        "Z6DCUDBU",
+        "Z6CU9UEW",
+        "Z76699ID",
+        "ZUWAZW0C"
+      ],
+      "scores": [
+        [
+          0.7457912185292984,
+          1.0
+        ],
+        [
+          0.898497207519775,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "rlC8O7Iba7px",
+      "seeds": [
+        "ZW9B0FBA",
+        "ZWDCZIEZ",
+        "ZW6BUCZ7"
+      ],
+      "targets": [
+        "ZW7WFDEC",
+        "ZWZ96U9B",
+        "ZWZABFCO",
+        "ZWZABCFC",
+        "ZWZ9Z9WW",
+        "ZW78FB89",
+        "ZW68EBB8",
+        "ZUIB9WCW",
+        "ZWZB8FIE",
+        "ZW78EWFE",
+        "ZW790UID"
+      ],
+      "scores": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "uR1RimgV7tW2",
+      "seeds": [
+        "ZW7UDD8W",
+        "ZW7UAI88",
+        "ZW80Z00O"
+      ],
+      "targets": [
+        "ZW7UAI79",
+        "ZW8IZZ68",
+        "ZW8W9779"
+      ],
+      "scores": [
+        [
+          0.14126697285982898,
+          0.3333333333333333
+        ],
+        [
+          0.16716045496620227,
+          0.3333333333333333
+        ]
+      ]
+    },
+    {
+      "id": "GKkI1m7dK7i",
+      "seeds": [
+        "ZW6I00IA",
+        "Z7BFU78B",
+        "ZW9B8F80"
+      ],
+      "targets": [
+        "ZOFB0D70",
+        "Z6IE9DDO",
+        "Z6UUFO0C",
+        "ZWZAD0AD",
+        "ZWADZB70",
+        "ZW7UUI0A",
+        "ZWZABB7A",
+        "ZW78WA8E",
+        "ZUD7CA6U",
+        "ZW6DEOUB",
+        "ZWB0IFBE",
+        "ZWZCC79F",
+        "ZWZAEWID",
+        "ZWE66UZE"
+      ],
+      "scores": [
+        [
+          0.0,
+          0.07142857142857142
+        ],
+        [
+          0.0,
+          0.07142857142857142
+        ]
+      ]
+    },
+    {
+      "id": "o4rSoVTYhhoo",
+      "seeds": [
+        "ZW9EADOW",
+        "ZW6UBO66",
+        "ZW6WZ8EA"
+      ],
+      "targets": [
+        "ZWAFW8FO",
+        "ZW7WF0DA",
+        "ZW6WZ90Z",
+        "ZW6W8B89"
+      ],
+      "scores": [
+        [
+          0.0,
+          0.5
+        ],
+        [
+          0.0,
+          0.5
+        ]
+      ]
+    },
+    {
+      "id": "JMufT0FTgKcK",
+      "seeds": [
+        "ZUIB9WC0",
+        "ZU0OII0U",
+        "ZZICEADO"
+      ],
+      "targets": [
+        "Z6UUIDB7",
+        "Z76FCUB0",
+        "Z6DECUAD",
+        "ZOUDBU7Z",
+        "ZUIB9WCU",
+        "ZUC7BO8F",
+        "Z78E7FUZ",
+        "Z78CAZ8Z",
+        "ZU08OFAZ",
+        "ZOEEBW7B",
+        "Z6UUID8B",
+        "ZW6DDBZA",
+        "Z6IE9DDO",
+        "ZOA809IE",
+        "Z6UUIE08",
+        "ZOB0B6FO",
+        "ZW9DBI6Z",
+        "ZWFFEBEB"
+      ],
+      "scores": [
+        [
+          0.3340514446642156,
+          1.0
+        ],
+        [
+          0.40030566811860463,
+          0.8888888888888888
+        ]
+      ]
+    },
+    {
+      "id": "K0S332WvMur",
+      "seeds": [
+        "ZW6I00DW",
+        "ZWDIWOWA",
+        "ZW7870Z9"
+      ],
+      "targets": [
+        "ZW60F680",
+        "ZW60F6ZW",
+        "ZWZAIDFE",
+        "ZW70DFAZ",
+        "ZWZC9FUZ",
+        "ZW60F66A",
+        "ZWZAOAIW",
+        "ZWZCABWA",
+        "ZW66DO6U",
+        "ZWZ9Z6EZ",
+        "ZWZCA096",
+        "ZW66CFB9",
+        "ZW60F6ZI",
+        "ZW78BB7C"
+      ],
+      "scores": [
+        [
+          0.727329844310522,
+          1.0
+        ],
+        [
+          0.6840182226156365,
+          0.9285714285714286
+        ]
+      ]
+    },
+    {
+      "id": "Xwv7XvCOJU81",
+      "seeds": [
+        "Z7I6BCCO",
+        "Z78BDBF8",
+        "Z7D9EEC8"
+      ],
+      "targets": [
+        "Z70O7AFU",
+        "ZOZ0WD80",
+        "Z6DC6UA8",
+        "Z7AZBWDD",
+        "Z97OOIOZ",
+        "Z7AZBWDE",
+        "ZWBIEWBI",
+        "ZZUUABFD",
+        "Z7IBO8FC",
+        "Z7D9EEC6",
+        "Z7AWAAO9",
+        "Z9OZF7EE",
+        "Z6FCEEF9",
+        "ZU9AOO00",
+        "ZZ9IACU9",
+        "Z8ZE0Z0B",
+        "ZWAE6EZW",
+        "ZWAEO9WU",
+        "Z69FIDW9",
+        "ZWAD6W69"
+      ],
+      "scores": [
+        [
+          0.0,
+          0.15
+        ],
+        [
+          0.07336392209936005,
+          0.15
+        ]
+      ]
+    },
+    {
+      "id": "5YPN8GubrZEo",
+      "seeds": [
+        "ZWZFDF7U",
+        "ZWZ990B9",
+        "ZWZ99767"
+      ],
+      "targets": [
+        "ZWZ978D6",
+        "ZW6UC6F8",
+        "ZWZ9FBO6",
+        "ZWZ97W7I",
+        "ZWZ979EW",
+        "ZWZAUDW9",
+        "ZWZ9Z6C7",
+        "ZW6OW6EE",
+        "ZWZ98ZWD",
+        "ZWZBFA6C",
+        "ZWZ9CUCE",
+        "ZWZ97W7W",
+        "ZW6UCWEO",
+        "ZWZ97OUE",
+        "ZWZCWE9I",
+        "ZWZAUD99",
+        "Z6O90ZF0",
+        "ZWZDW8ZU",
+        "ZW60I76E",
+        "ZWZ9ZFBA",
+        "ZW6UZDUE",
+        "ZWZDDDWI",
+        "ZWZB7U0U",
+        "ZWZBW7C7",
+        "ZW60CDBU"
+      ],
+      "scores": [
+        [
+          0.06625422345438903,
+          0.52
+        ],
+        [
+          0.22476126319537007,
+          0.48
+        ]
+      ]
+    },
+    {
+      "id": "10Smj2idLKCR",
+      "seeds": [
+        "ZW78C6I8",
+        "ZW7UAB9U",
+        "ZWZ966OW"
+      ],
+      "targets": [
+        "ZWZ97WCU",
+        "ZW9B0FBA",
+        "ZWZ97ZZ0"
+      ],
+      "scores": [
+        [
+          0.14126697285982898,
+          0.3333333333333333
+        ],
+        [
+          0.0,
+          0.3333333333333333
+        ]
+      ]
+    },
+    {
+      "id": "bBjqqlz0DkXn",
+      "seeds": [
+        "Z6DCUDBU",
+        "Z6DAF7B9",
+        "Z8IO0UO9"
+      ],
+      "targets": [
+        "ZZ9I69I8",
+        "Z7AB8Z9D",
+        "Z7IWBICB",
+        "ZZFDIAE6",
+        "ZO7Z068Z",
+        "Z8B6A7CF",
+        "ZWCO687D",
+        "Z7UW7UU0",
+        "ZZA8CEII",
+        "Z76BDBI9",
+        "ZZ86CEFE",
+        "Z8B6FE7I"
+      ],
+      "scores": [
+        [
+          0.07839826897867533,
+          0.8333333333333334
+        ],
+        [
+          0.08514311764162098,
+          0.8333333333333334
+        ]
+      ]
+    },
+    {
+      "id": "BVR1dNvJcgBY",
+      "seeds": [
+        "Z6A0FCC6",
+        "ZZE6EUAC",
+        "Z6F700BU"
+      ],
+      "targets": [
+        "Z6UFF96I",
+        "Z6UFFZ96",
+        "Z67EIF89",
+        "Z87W06F7",
+        "ZZCOAABU",
+        "ZWB89DAI",
+        "ZW9A8ACC",
+        "Z7WAUOEO",
+        "Z7O06DF8",
+        "Z7WO8WFF",
+        "Z7FWD789",
+        "Z7AUB6II",
+        "ZZECU9AZ",
+        "ZOEIUW0E",
+        "Z6E80DFE",
+        "Z7IBO9I6",
+        "ZZE070IF",
+        "ZZEEWZ0C"
+      ],
+      "scores": [
+        [
+          0.7655934900767002,
+          0.7777777777777778
+        ],
+        [
+          0.727329844310522,
+          0.7222222222222222
+        ]
+      ]
+    },
+    {
+      "id": "kaBPoNubuBI",
+      "seeds": [
+        "Z69U96OW",
+        "ZW6FODIE",
+        "ZWZ9Z0AD"
+      ],
+      "targets": [
+        "ZWZ9BO9O",
+        "ZWZ9Z0AF",
+        "Z69AWWUW",
+        "Z96FOUUA",
+        "ZWZ9Z0DC",
+        "ZW6I7ZFI",
+        "ZWZ9Z0BC",
+        "Z96FOUUO",
+        "ZWZ9Z09F",
+        "ZW6FODWU",
+        "Z69AWWU0",
+        "ZWZ9Z0AU",
+        "ZW6U9UEU",
+        "ZWZ9Z0BO",
+        "ZWZ9Z0A0",
+        "ZW6FODID",
+        "Z69AWWOD",
+        "Z69AWWOE",
+        "ZWZ9Z0AI"
+      ],
+      "scores": [
+        [
+          0.6848374495230163,
+          1.0
+        ],
+        [
+          0.727329844310522,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "T3W752hPZ1rD",
+      "seeds": [
+        "Z6UCDB78",
+        "ZOFZBD6F",
+        "ZW6FIBAW"
+      ],
+      "targets": [
+        "ZW9DIOEF",
+        "ZW7U7AI0",
+        "ZW7WFACA",
+        "ZW7W9A9C",
+        "ZW9FAU0F",
+        "ZW7OCFB9",
+        "ZW9BZCBB",
+        "Z9OFA8ZO",
+        "ZW787CFI",
+        "ZWAF06Z6",
+        "ZWB00D8D",
+        "ZW7FABUZ",
+        "Z6B6ZU0D",
+        "Z8EEZWAW",
+        "Z78CBCIZ",
+        "Z96FCEUB",
+        "Z6F600U8"
+      ],
+      "scores": [
+        [
+          0.6947651160602989,
+          0.9411764705882353
+        ],
+        [
+          0.7471589728148227,
+          0.9411764705882353
+        ]
+      ]
+    },
+    {
+      "id": "9vYHTk76CNSo",
+      "seeds": [
+        "ZW78667E",
+        "ZW7AAZAD",
+        "Z6CD79OZ"
+      ],
+      "targets": [
+        "ZW7AAZA7",
+        "ZW7WZI6F",
+        "Z7W8FW9O",
+        "ZW77FDUD",
+        "ZW6AD7B0",
+        "Z7W8FW8B",
+        "ZW7UZBFA",
+        "ZW6DWWI0",
+        "ZW808U7Z",
+        "Z7W8FW9Z",
+        "ZW6DWW0F",
+        "ZW6IUI8D",
+        "Z7W8FW90",
+        "ZW77F768",
+        "Z6BIW87Z",
+        "Z6CD7A9O",
+        "Z8UZWUDE",
+        "ZW7AAZA6",
+        "ZW7OW09W",
+        "ZW7WC6A6",
+        "ZW78IDOZ",
+        "ZW7AAZAA",
+        "Z7W8FW8A",
+        "ZW7OW08C"
+      ],
+      "scores": [
+        [
+          0.8236998933965709,
+          0.7916666666666666
+        ],
+        [
+          0.7859162856301584,
+          0.9166666666666666
+        ]
+      ]
+    },
+    {
+      "id": "ZWFgKDfOuuoR",
+      "seeds": [
+        "Z80AD00U",
+        "Z6DCFFD9",
+        "Z8IFA76D"
+      ],
+      "targets": [
+        "Z7IU009I",
+        "Z90WUCZO",
+        "Z7IU0090",
+        "Z7IU009O",
+        "Z67DFOCI",
+        "Z6CF0DOE",
+        "Z797WIWZ",
+        "Z7WE6F9A",
+        "Z68I9EA6",
+        "Z6BO8W8F"
+      ],
+      "scores": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.22212782793993274,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "r9G4yYT3hb31",
+      "seeds": [
+        "ZWZBZCDB",
+        "Z7UBUAC7",
+        "ZWZ9ZWAE"
+      ],
+      "targets": [
+        "ZWZBZCAE",
+        "ZW7U0Z7U",
+        "ZW6OF66B",
+        "ZZBWFWEU",
+        "ZWZB8F7E",
+        "ZW6C0O6Z",
+        "ZZ9I9DU7",
+        "ZW78ADIA",
+        "ZW9DB9AA",
+        "ZW7I0UIF",
+        "ZW9CBEEA",
+        "ZWZBZC9F",
+        "Z6FCEAC6",
+        "ZW60FADO",
+        "ZWZAOEB7",
+        "ZWZAF69O",
+        "Z66FDDDC",
+        "ZWZAOEBB",
+        "Z7Z8WBBB",
+        "ZW78CZ0B",
+        "ZW9B7WD0"
+      ],
+      "scores": [
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "r9rRxQSRvysH",
+      "seeds": [
+        "ZZADU776",
+        "Z8UUZCUC",
+        "ZW9EI7F8"
+      ],
+      "targets": [
+        "Z68I9C0B",
+        "ZW80IAZZ",
+        "Z6WB6CW6",
+        "Z6B9OBC0",
+        "Z6DW0898",
+        "Z8EIBEF9",
+        "ZW8WZUAF",
+        "Z7W6I6ZZ",
+        "Z6ZAUU9Z",
+        "Z69AOI69",
+        "Z88OZDBA",
+        "Z6WB6CWZ",
+        "ZZCBDDI6",
+        "ZUDOZWZB",
+        "ZZADUZEZ",
+        "ZZ9IZ897",
+        "Z9UUUBE6"
+      ],
+      "scores": [
+        [
+          0.0,
+          0.5294117647058824
+        ],
+        [
+          0.07839826897867533,
+          0.5294117647058824
+        ]
+      ]
+    },
+    {
+      "id": "mdZ8HA5GRmL",
+      "seeds": [
+        "Z8O97C9O",
+        "Z6CAW9FA",
+        "ZZ98C8I9"
+      ],
+      "targets": [
+        "ZOAUEUF6",
+        "ZWADC86I",
+        "Z6O7OOUU",
+        "ZZE070OZ",
+        "ZZA8AEA6",
+        "ZW9FWOUA",
+        "ZWAE9Z07",
+        "ZW8I9WD8",
+        "ZZCEOICC",
+        "ZZE070IF",
+        "ZO8ZFZZB",
+        "ZOWUA7ZO",
+        "Z6CU8CUC",
+        "ZWA868OZ",
+        "ZOFEI0FF",
+        "ZW9B6A97",
+        "ZWDFFAUW",
+        "ZWD97BFE",
+        "ZZE070WU",
+        "Z78EU9WO",
+        "ZWADC8Z6",
+        "ZOFEI0F8",
+        "ZO9B8778",
+        "ZO8A7ZUU",
+        "ZWBO6CAD"
+      ],
+      "scores": [
+        [
+          0.07839826897867533,
+          0.28
+        ],
+        [
+          0.0,
+          0.2
+        ]
+      ]
+    },
+    {
+      "id": "q3G6ygkmEsQM",
+      "seeds": [
+        "Z6UF089D",
+        "ZW7BOW7C",
+        "ZU0C6Z9U"
+      ],
+      "targets": [
+        "ZZ9I7E8C",
+        "ZW7O9CIU",
+        "Z8WC999U",
+        "Z77UO6I9",
+        "Z8OAF6BA",
+        "Z8E6O9FU",
+        "Z8IFI0BD",
+        "ZWAE0OZB",
+        "ZWAD6W69",
+        "Z8IAUCA8",
+        "Z9U7AW6A",
+        "Z68IU886",
+        "ZZEEWZ0W",
+        "ZWB0DFWZ",
+        "Z9WE6W8Z",
+        "Z6708WAZ",
+        "Z6IWDOZZ",
+        "ZW8I87UD",
+        "ZO88EZFO",
+        "ZW79ZBE8"
+      ],
+      "scores": [
+        [
+          0.14465249243306436,
+          0.4
+        ],
+        [
+          0.15850703974098102,
+          0.35
+        ]
+      ]
+    },
+    {
+      "id": "VR4o30P1Fjnx",
+      "seeds": [
+        "ZW7ODA08",
+        "ZW7UCBIZ",
+        "ZWZ990D8"
+      ],
+      "targets": [
+        "ZW7W9B8F",
+        "ZWZD7BUA",
+        "ZW7WCZIO",
+        "ZW6CICW9",
+        "ZW9CO99A",
+        "ZW80DBAU",
+        "ZW78E8BA",
+        "ZWZAOE97",
+        "ZW78DZD9",
+        "ZW9A9CF9",
+        "ZW7I0ZWA",
+        "ZW669EI6",
+        "ZW68EC8A",
+        "ZW9CDBZB",
+        "ZW7OOF7D",
+        "ZW6867A6",
+        "ZW7UAWZ7",
+        "ZW78D6B8",
+        "ZW7WC6A0",
+        "ZWZCCZUO",
+        "ZWZ9Z9WW",
+        "ZW7UF090",
+        "ZW6D068C",
+        "ZWZDOA79",
+        "ZW7WFDEC",
+        "ZWZCDBC6",
+        "ZW78DZD8",
+        "ZWZ97WW6",
+        "ZWZ9ZD78",
+        "ZWZ9696D",
+        "ZW68ECB6",
+        "ZW7I0WID",
+        "ZW7UC6AA",
+        "ZW77EFUI",
+        "ZW78WI80",
+        "ZW9CDBZD",
+        "ZW666DIA",
+        "ZW78D6B6",
+        "ZWZ986OF",
+        "ZW7U00ZZ",
+        "ZW7WDD6B",
+        "ZW6DCI8B"
+      ],
+      "scores": [
+        [
+          0.0,
+          0.023809523809523808
+        ],
+        [
+          0.0,
+          0.023809523809523808
+        ]
+      ]
+    },
+    {
+      "id": "ygrz6LuyrDAP",
+      "seeds": [
+        "ZOAUEUFZ",
+        "ZW7WAAWI",
+        "ZW7WAAWO"
+      ],
+      "targets": [
+        "Z6W9IZ0O",
+        "Z7998AOZ",
+        "Z7FA6AZD",
+        "Z6E0UFBW",
+        "ZW6FIDD8"
+      ],
+      "scores": [
+        [
+          0.0,
+          0.8
+        ],
+        [
+          0.21398626473452756,
+          0.8
+        ]
+      ]
+    },
+    {
+      "id": "kTBnJGmEQV2P",
+      "seeds": [
+        "ZW6UOCF6",
+        "ZW9CCBEI",
+        "ZU0AE877"
+      ],
+      "targets": [
+        "ZW780CBD",
+        "ZW6ECEDE",
+        "ZWFOF8UF",
+        "ZWBIEWFU",
+        "ZW79B9W6",
+        "ZWZDZZUE",
+        "ZW7UACB8",
+        "ZWZACWIA"
+      ],
+      "scores": [
+        [
+          0.0,
+          0.125
+        ],
+        [
+          0.0,
+          0.125
+        ]
+      ]
+    },
+    {
+      "id": "bnMiBHImWpNg",
+      "seeds": [
+        "Z8E9F887",
+        "Z9I98DEW",
+        "Z8AC8COZ"
+      ],
+      "targets": [
+        "ZZ9IAA0U",
+        "ZW9BII7D",
+        "Z78Z6DC6",
+        "Z69FIDW9",
+        "Z8ADB7UO",
+        "Z8AOCAF0",
+        "Z8OAF6BA",
+        "Z787EO9W",
+        "Z7CUAIOW",
+        "Z8F6Z6IB",
+        "ZWBIEWBI",
+        "ZU9AOO00",
+        "Z6UFF9Z6",
+        "Z7E7868U"
+      ],
+      "scores": [
+        [
+          0.13886244387355454,
+          0.35714285714285715
+        ],
+        [
+          0.2051166673279436,
+          0.42857142857142855
+        ]
+      ]
+    },
+    {
+      "id": "uXQ8G5sCzSi",
+      "seeds": [
+        "Z89AC76C",
+        "ZW9D8O0B",
+        "ZU9FZ96I"
+      ],
+      "targets": [
+        "ZW8IW6EI",
+        "ZW9C60I8",
+        "Z6IBA897",
+        "Z89AC76E",
+        "ZW9C60I9",
+        "ZOWEE0EZ",
+        "Z89AC76D"
+      ],
+      "scores": [
+        [
+          0.3785242784377222,
+          0.7142857142857143
+        ],
+        [
+          0.3727892582642587,
+          0.5714285714285714
+        ]
+      ]
+    },
+    {
+      "id": "yTWTzb1UuXi2",
+      "seeds": [
+        "Z7FAFOWF",
+        "Z7AWZABF",
+        "Z7EWUFC0"
+      ],
+      "targets": [
+        "Z7967W0B",
+        "Z7BUD7U6",
+        "Z7EWUFCZ",
+        "Z7DEDIAU",
+        "Z69C9IBB",
+        "Z6Z8WZWB",
+        "Z699AC87",
+        "Z6IC87BE",
+        "Z6FE8WO6",
+        "Z7EWUFC6",
+        "Z6FE8WOZ",
+        "Z8UCADDU",
+        "Z8700IZB",
+        "ZZB6BBZU",
+        "Z6BZDO0O",
+        "Z77I9I6A",
+        "ZZEEOZF7",
+        "Z7CID8U9",
+        "Z78Z7FED",
+        "Z8I6OO0B",
+        "Z7A6ID8Z"
+      ],
+      "scores": [
+        [
+          0.15176219107803537,
+          0.7619047619047619
+        ],
+        [
+          0.1584091525685025,
+          0.7619047619047619
+        ]
+      ]
+    },
+    {
+      "id": "IjzK3TnetRbn",
+      "seeds": [
+        "ZW6F780I",
+        "ZW7WB7DE",
+        "Z8FOA7FA"
+      ],
+      "targets": [
+        "Z8EEWFWC",
+        "ZW7WC7OW",
+        "Z67980A9",
+        "ZW7WB7A8",
+        "ZOEEBW7D",
+        "ZW7WB7AA",
+        "Z7ZUZAD7",
+        "Z8OWCFFU",
+        "Z6IE9DDO",
+        "ZWAFZ8I6",
+        "Z7CEICZ9",
+        "ZOEEBW7A",
+        "Z8OBAAOA",
+        "Z6U0ID7I"
+      ],
+      "scores": [
+        [
+          0.4789015552876929,
+          0.8571428571428571
+        ],
+        [
+          0.3647442587311445,
+          0.7857142857142857
+        ]
+      ]
+    },
+    {
+      "id": "uQcJNV1VDyXF",
+      "seeds": [
+        "Z76EZE8E",
+        "Z8WIZ9FF",
+        "Z80ZEEWO"
+      ],
+      "targets": [
+        "ZZEEBWO9",
+        "Z6A9IAC7",
+        "Z76ZD9EO",
+        "Z7WF870C",
+        "ZWBOU8OF",
+        "ZWAEE7F7",
+        "Z7WO8WFF",
+        "Z7799E7O",
+        "ZWDZCE80",
+        "ZW7U86AD",
+        "Z6UFFZ96",
+        "Z6CAW9E0",
+        "Z678ZB77",
+        "ZW9DB8D6",
+        "ZW6D8UZA",
+        "ZWFWO7D8",
+        "Z7ZBW660",
+        "ZWABWOFZ",
+        "ZZA07BED"
+      ],
+      "scores": [
+        [
+          0.06625422345438903,
+          0.15789473684210525
+        ],
+        [
+          0.0,
+          0.15789473684210525
+        ]
+      ]
+    },
+    {
+      "id": "Gch3xvQSFIul",
+      "seeds": [
+        "ZW8I6BD8",
+        "ZZEEWEB9",
+        "ZZDOA09I"
+      ],
+      "targets": [
+        "ZWADAI6E",
+        "ZZADUZEZ",
+        "ZUEW60FC",
+        "Z88OZDBA",
+        "ZW9D07U8",
+        "ZZEF6967",
+        "ZZCU68F0",
+        "Z6AAIC00",
+        "Z8DECWU7",
+        "Z6EC86WF",
+        "ZU7BII9Z",
+        "ZW7U9WBU",
+        "ZZAA8FOD",
+        "Z67BU6BU",
+        "Z69WBO0I",
+        "ZWAEO6C0",
+        "ZZ9DF7DE",
+        "Z8AOCAEF",
+        "Z8UUZCUB",
+        "ZUOEWC8I",
+        "Z6U7F7FO",
+        "ZZCU8ZZE",
+        "ZZ76W877",
+        "ZZBZIBDZ",
+        "Z6B9OBC0",
+        "ZZ9IZ7FC",
+        "Z8OUBECO"
+      ],
+      "scores": [
+        [
+          0.42520843362602373,
+          0.4074074074074074
+        ],
+        [
+          0.3589542101716347,
+          0.37037037037037035
+        ]
+      ]
+    },
+    {
+      "id": "CwkGuNlC7G14",
+      "seeds": [
+        "ZZIWUEWZ",
+        "ZOUEFIB9",
+        "ZZID07BI"
+      ],
+      "targets": [
+        "ZUFOCIC7",
+        "ZO89BB89",
+        "ZZI7CAAI",
+        "ZZW766IA",
+        "ZZI08F00",
+        "ZZIB68UO",
+        "ZZ00U8FZ",
+        "ZO9A9AEE",
+        "ZUFCDB8U"
+      ],
+      "scores": [
+        [
+          0.0,
+          0.7777777777777778
+        ],
+        [
+          0.0,
+          0.8888888888888888
+        ]
+      ]
+    },
+    {
+      "id": "MBW9xHsIt66r",
+      "seeds": [
+        "Z9OZF7E9",
+        "Z87W06F7",
+        "ZW78IEEA"
+      ],
+      "targets": [
+        "Z88IAO9D",
+        "Z809U6F8",
+        "ZW78IEED",
+        "Z9OZF7ED",
+        "ZZI0B7WW",
+        "ZU9FZ96I",
+        "Z9OZF7EF",
+        "Z87D0CFZ",
+        "Z9OZF7E8",
+        "Z9OZF7E7",
+        "Z6OZW098",
+        "Z6WD008Z",
+        "ZW78IEEB",
+        "Z6OZW0FF",
+        "Z9OZF7EB",
+        "ZW77F6I6",
+        "Z6OZW0A9",
+        "Z9OZF7EE",
+        "Z9OZF7EC",
+        "Z6BCBAD9",
+        "Z9OZF7EA"
+      ],
+      "scores": [
+        [
+          0.9266360779006401,
+          0.9523809523809523
+        ],
+        [
+          0.8263333286520083,
+          0.9523809523809523
+        ]
+      ]
+    },
+    {
+      "id": "HX3iaccVjx7E",
+      "seeds": [
+        "Z6ZZ0A7I",
+        "Z6C70OIW",
+        "Z6766I7A"
+      ],
+      "targets": [
+        "Z6BDA7F0",
+        "ZZAO9EFW",
+        "ZZ9ADICA",
+        "Z8EA8Z87",
+        "Z6O9C098",
+        "ZZFC6DZD",
+        "Z7W7D6CZ",
+        "Z67WD6D8",
+        "Z69W0BEA",
+        "ZZFC77C7",
+        "Z686ZCIO"
+      ],
+      "scores": [
+        [
+          0.4636440365082036,
+          1.0
+        ],
+        [
+          0.3531437764338092,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "Bo9KKKKrEbIJ",
+      "seeds": [
+        "Z88IAO9D",
+        "Z8IUWW8E",
+        "Z7EIFUOZ"
+      ],
+      "targets": [
+        "Z870AWF8",
+        "Z8WIZ9FF",
+        "Z7D7ZWAA",
+        "Z7EZOZUC",
+        "Z7FIIW80",
+        "Z8ZI9OID",
+        "Z7DWU076",
+        "Z7E9OI09",
+        "Z8WOFZ6O",
+        "Z8WC999U",
+        "Z8Z9UE6A",
+        "Z8UUZDZ8",
+        "Z8UOW9OB"
+      ],
+      "scores": [
+        [
+          0.2578753740644926,
+          0.8461538461538461
+        ],
+        [
+          0.5100691314582919,
+          0.6153846153846154
+        ]
+      ]
+    },
+    {
+      "id": "wdRkf8DymX1R",
+      "seeds": [
+        "ZW9BCIBZ",
+        "ZW9AF8O9",
+        "ZW9CZOC6"
+      ],
+      "targets": [
+        "ZZ9IAFOI",
+        "ZW9DCFIC",
+        "ZUFZZE8F",
+        "ZZEAO887",
+        "ZW8W6B09",
+        "ZUUABI97",
+        "Z6ZO8D76"
+      ],
+      "scores": [
+        [
+          0.7288898835959807,
+          1.0
+        ],
+        [
+          0.5350178183966501,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "651pSrmi29yc",
+      "seeds": [
+        "ZWZCWO7U",
+        "ZW6UCEO6",
+        "ZW6UCBBF"
+      ],
+      "targets": [
+        "ZWZBFA6C",
+        "ZW6UZDZD",
+        "ZWZD8AEA",
+        "ZW6OWZZZ"
+      ],
+      "scores": [
+        [
+          0.9058653015743079,
+          1.0
+        ],
+        [
+          0.9558295932317544,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "C1i7nOUp2ADy",
+      "seeds": [
+        "ZWZE7898",
+        "ZWZCOEBF",
+        "ZW68CIAD"
+      ],
+      "targets": [
+        "ZW9ACDIZ"
+      ],
+      "scores": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.3562071871080222,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "ZMgJQfGj3cgr",
+      "seeds": [
+        "Z6OD6W9F",
+        "Z6UBC0UW",
+        "Z6ZU7BF7"
+      ],
+      "targets": [
+        "Z6OF8E8F",
+        "Z700D6WC",
+        "ZUI7WC8D",
+        "ZZBO09FA",
+        "Z6IAIIWI",
+        "Z7A8OIUZ",
+        "Z6WOOBEO",
+        "Z66D9E0A",
+        "Z6AC6E0D",
+        "Z896A890",
+        "Z68OU0ID",
+        "Z7AUAA7W",
+        "ZOF7U7BE",
+        "Z776ODAF",
+        "Z6IAWZO0",
+        "Z6F8ZOCO",
+        "Z8700IZZ",
+        "Z7CID8U9",
+        "Z69W0DFF",
+        "Z89EBCDW",
+        "Z6B66I9O",
+        "Z6DD0DA0",
+        "ZZ98C8I6",
+        "Z7OFFEFE",
+        "Z7I8AF78",
+        "ZUI7WC89",
+        "ZZ9IO8IC",
+        "ZODWBB8E",
+        "Z89DB0C8",
+        "Z7ZWF7F7",
+        "Z8C6OW6D",
+        "ZZAZUC86",
+        "ZZD9BWCB",
+        "Z6UCWZUD",
+        "Z7997E7D",
+        "ZZEEOO78",
+        "ZWFIC7F7",
+        "Z6WIU9OE",
+        "Z8700IZ9",
+        "Z77I9I6A",
+        "ZU6B9W69",
+        "Z6D8F9FD",
+        "Z6CCOI80",
+        "Z6W9DBZF",
+        "ZZADU7Z9",
+        "Z6BFU6WZ"
+      ],
+      "scores": [
+        [
+          0.1610425878239398,
+          0.4782608695652174
+        ],
+        [
+          0.32542886242602714,
+          0.5
+        ]
+      ]
+    },
+    {
+      "id": "wYTPNEE8hM8",
+      "seeds": [
+        "ZW806A09",
+        "ZW806A07",
+        "ZW806A0B"
+      ],
+      "targets": [
+        "Z6EI87FF",
+        "ZW9EZU97",
+        "ZW806A0A",
+        "ZW7FCU9F",
+        "ZW806A0Z"
+      ],
+      "scores": [
+        [
+          0.8687949224876582,
+          0.8
+        ],
+        [
+          0.8687949224876582,
+          0.8
+        ]
+      ]
+    },
+    {
+      "id": "jhEzGUfgEncA",
+      "seeds": [
+        "ZW9FWZUO",
+        "ZW8II8CO",
+        "ZW7809OU"
+      ],
+      "targets": [
+        "ZWADO97U",
+        "ZW8WOA0A",
+        "ZW80IAZZ",
+        "ZOFBBWF9",
+        "ZW9B6A8O",
+        "ZWAD7D99",
+        "ZW79DF7C",
+        "ZW9CZDUC",
+        "ZWBWCA8B",
+        "ZW6FF8W8",
+        "ZW9ABC8Z",
+        "ZW9BFEIA",
+        "Z6IB86ID",
+        "ZW8WZ8FO",
+        "ZW9D07U8",
+        "ZW78O9A7",
+        "ZW8I76Z8",
+        "Z6IB86IZ",
+        "ZW8IFZOZ",
+        "ZOI9DICZ",
+        "ZWAE6EZW",
+        "ZW8WU69O",
+        "ZW8WZUAF",
+        "Z6IBC8Z7",
+        "ZOFZWUO6",
+        "ZW7F90DU"
+      ],
+      "scores": [
+        [
+          0.13568544539116628,
+          0.2692307692307692
+        ],
+        [
+          0.23365080824310533,
+          0.3076923076923077
+        ]
+      ]
+    },
+    {
+      "id": "addM2blOXA0",
+      "seeds": [
+        "ZZFC7Z0O",
+        "Z6UF0A6C",
+        "Z6UF7WFA"
+      ],
+      "targets": [
+        "ZZADUOC9",
+        "Z6UF0AO7",
+        "ZZBZIZW6",
+        "ZZADU8DW"
+      ],
+      "scores": [
+        [
+          0.9349366583346498,
+          1.0
+        ],
+        [
+          0.5413996682199069,
+          0.75
+        ]
+      ]
+    },
+    {
+      "id": "JX7qjnZLPhEU",
+      "seeds": [
+        "ZWZDW8IA",
+        "ZW78ZFUZ",
+        "ZW78CU8U"
+      ],
+      "targets": [
+        "ZWZAD0AD",
+        "ZW6DC76A",
+        "ZWZCC809",
+        "ZW6BUC0C",
+        "ZW7UBA7D",
+        "ZWZA0OW8",
+        "ZUI08E89",
+        "ZW6A7CWZ",
+        "ZW67FBAE",
+        "ZWZADOO7",
+        "ZW60O0Z0",
+        "ZWZ9EZBO",
+        "ZZEAAWF6",
+        "ZW9DO8IO",
+        "ZW9DO8W0",
+        "ZW9A706B",
+        "ZWZAC6DU",
+        "ZW9F8ICO",
+        "ZWZADU6B",
+        "ZW66DUZO",
+        "ZW8I9W80",
+        "ZW78CU80",
+        "ZW6A8U9O",
+        "ZWZAIBI6"
+      ],
+      "scores": [
+        [
+          0.13886244387355454,
+          0.125
+        ],
+        [
+          0.13886244387355454,
+          0.08333333333333333
+        ]
+      ]
+    },
+    {
+      "id": "qCuoB94ea9Bk",
+      "seeds": [
+        "ZWAU8U9C",
+        "ZWAU8U9D",
+        "ZWAU8UAF"
+      ],
+      "targets": [
+        "ZWAU8UA0",
+        "ZWAU8UAI",
+        "Z6E0E0B9",
+        "ZWAU8UAO",
+        "ZWAU8UAZ",
+        "ZWAU8UAD",
+        "ZWA7WW97",
+        "ZWAU8U9F",
+        "ZWAU8UAW"
+      ],
+      "scores": [
+        [
+          0.9188391237257152,
+          1.0
+        ],
+        [
+          0.921651483528505,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "OM8jb3rREkho",
+      "seeds": [
+        "Z6WUZFDZ",
+        "ZZEODU7U",
+        "Z8087IOO"
+      ],
+      "targets": [
+        "Z6W086FW",
+        "Z7EZIZBF",
+        "Z7DA9IAU",
+        "Z7F8BABO",
+        "Z7FU8B0O",
+        "ZW6DF70U",
+        "Z8WFU7D0",
+        "Z7FDDIO0",
+        "ZW69OD08",
+        "ZW6DF70W",
+        "Z7WOEAIA",
+        "Z67UAFOE",
+        "Z8087IO6"
+      ],
+      "scores": [
+        [
+          0.6172839611614819,
+          0.8461538461538461
+        ],
+        [
+          0.5352543167750639,
+          0.9230769230769231
+        ]
+      ]
+    },
+    {
+      "id": "fICCNYX13sjQ",
+      "seeds": [
+        "ZWZFUFB8",
+        "ZW7DZ0Z6",
+        "ZWZFW8CI"
+      ],
+      "targets": [
+        "ZW6DU7IW",
+        "ZWZFW8BC",
+        "ZWZFW8BD",
+        "ZW787EA0",
+        "ZW6BDAAA",
+        "ZW7DZ0ZO",
+        "ZWZFW8B9",
+        "ZZ99C8BE",
+        "ZW6BOAUA",
+        "ZWZFW8BA"
+      ],
+      "scores": [
+        [
+          0.933745776545611,
+          1.0
+        ],
+        [
+          0.8643145546088337,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "sfNdWTirfKUD",
+      "seeds": [
+        "Z686ZDAI",
+        "Z69CCWOO",
+        "Z699AF9B"
+      ],
+      "targets": [
+        "Z60BC0IC",
+        "Z6ZBD7U8",
+        "Z6ZAIB0D",
+        "Z69CCIIC",
+        "Z6ZBB8ZZ",
+        "ZZED99WA",
+        "Z6UF7AIW",
+        "Z678EE0D"
+      ],
+      "scores": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.125
+        ]
+      ]
+    },
+    {
+      "id": "khHgaGezK8R6",
+      "seeds": [
+        "Z89FEOE9",
+        "ZUFODW08",
+        "ZZ9FU97B"
+      ],
+      "targets": [
+        "Z6O7I66E",
+        "Z8CF0AO9",
+        "Z9WEAF79",
+        "Z8COE8ZD",
+        "ZUCAA79Z",
+        "Z7I96DIF",
+        "Z6AD609W",
+        "Z8E9F8ZA",
+        "Z8A9UA06",
+        "Z8FF0U6A"
+      ],
+      "scores": [
+        [
+          0.5173633627401372,
+          0.8
+        ],
+        [
+          0.3995688713838975,
+          0.4
+        ]
+      ]
+    },
+    {
+      "id": "xAkenQ7gb7gG",
+      "seeds": [
+        "Z66FF79A",
+        "Z77UAZE8",
+        "Z6ZOEWU6"
+      ],
+      "targets": [
+        "Z6AWDIE8",
+        "ZW6ZWIOC",
+        "ZWZ97W6D",
+        "ZWZ97W79",
+        "Z6WOW6WO",
+        "ZWZFUD87",
+        "ZW6CU0DC",
+        "ZWZ97W6C"
+      ],
+      "scores": [
+        [
+          0.7223225410410924,
+          1.0
+        ],
+        [
+          0.6380083067852066,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "zoCGoiZRMzB0",
+      "seeds": [
+        "Z8UI0A89",
+        "Z7F9IZAU",
+        "Z8Z8CZZF"
+      ],
+      "targets": [
+        "Z7E7868U",
+        "Z7FAB06I",
+        "Z88OZDBA",
+        "Z89DWCOF",
+        "Z86D9C0U",
+        "Z886I7IU",
+        "Z86DOBI8",
+        "Z7ECDA0Z",
+        "Z87997D8",
+        "Z8U96FCE",
+        "Z8OUBECO",
+        "Z8UUZCUA",
+        "Z879F9CC",
+        "Z8A67AED",
+        "Z8ZI980C",
+        "Z89CDA8C",
+        "Z8WODE89",
+        "Z8Z0IADB"
+      ],
+      "scores": [
+        [
+          0.09478836436955078,
+          0.16666666666666666
+        ],
+        [
+          0.2082936658103318,
+          0.16666666666666666
+        ]
+      ]
+    },
+    {
+      "id": "B1HSogEjRFms",
+      "seeds": [
+        "Z7AB8Z9D",
+        "Z80BD9OI",
+        "Z9OZF7EC"
+      ],
+      "targets": [
+        "Z8ED0CUI",
+        "Z7BZFEOI",
+        "Z7C98Z6F",
+        "Z96UF8UB",
+        "Z8906WOU",
+        "Z7OFFDC6",
+        "Z8E6O9FU",
+        "Z87W06FZ",
+        "Z7DI7W0A",
+        "Z80DEOZE",
+        "Z7FWD788",
+        "Z8EAZEO9"
+      ],
+      "scores": [
+        [
+          0.07839826897867533,
+          0.6666666666666666
+        ],
+        [
+          0.09478836436955078,
+          0.6666666666666666
+        ]
+      ]
+    },
+    {
+      "id": "KJ0XmomLDJRm",
+      "seeds": [
+        "ZWB0DF09",
+        "Z6OO8UF9",
+        "Z6ZEWO7U"
+      ],
+      "targets": [
+        "Z6OZ8F0O",
+        "ZZ9IU76A",
+        "Z6IEIB0Z",
+        "ZZEEAA7B",
+        "Z6867DIW",
+        "Z66BECOU",
+        "Z6866C6I"
+      ],
+      "scores": [
+        [
+          0.08274602130532004,
+          0.8571428571428571
+        ],
+        [
+          0.0,
+          0.8571428571428571
+        ]
+      ]
+    },
+    {
+      "id": "in5KVrqxu1ON",
+      "seeds": [
+        "ZZ9ZC7CZ",
+        "ZW6698EU",
+        "ZW78A98D"
+      ],
+      "targets": [
+        "ZW78A98C",
+        "ZW78A98E",
+        "Z76C00BO",
+        "ZW78A988"
+      ],
+      "scores": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.32531670832675136,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "Hqtk4GiR6WhL",
+      "seeds": [
+        "Z6B7UU7Z",
+        "Z9ZO7EI7",
+        "Z7FWD788"
+      ],
+      "targets": [
+        "Z8EAZEO9",
+        "Z80DEOZE",
+        "Z87W06FZ",
+        "Z96UF8UB"
+      ],
+      "scores": [
+        [
+          0.369417425616138,
+          1.0
+        ],
+        [
+          0.49958026644179554,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "ia5QA2qoVzlP",
+      "seeds": [
+        "ZO9Z0BA6",
+        "ZO60CWIF",
+        "ZWFIC7F7"
+      ],
+      "targets": [
+        "ZO7WE79B",
+        "ZOBIC7DE",
+        "ZW9B8EW0",
+        "ZO8E09ZZ"
+      ],
+      "scores": [
+        [
+          0.0,
+          0.25
+        ],
+        [
+          0.0,
+          0.25
+        ]
+      ]
+    },
+    {
+      "id": "ObJgaDEZkIdz",
+      "seeds": [
+        "Z8909UO7",
+        "Z8CU7EUB",
+        "Z7CDCU8Z"
+      ],
+      "targets": [
+        "Z800D0WU",
+        "Z809FZDO"
+      ],
+      "scores": [
+        [
+          0.21840743681816419,
+          1.0
+        ],
+        [
+          0.38685280723454163,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "boqv2Wn9Q2k0",
+      "seeds": [
+        "ZWZB06FU",
+        "ZWZB7W7W",
+        "ZOB0UW6C"
+      ],
+      "targets": [
+        "ZW8WI660",
+        "ZW6E7FI8",
+        "ZWZD7DC6",
+        "ZWAEF8OB",
+        "ZWZ9EZ97",
+        "ZWA97A8F",
+        "ZW7OACFD",
+        "ZWZB0707",
+        "ZW6FDFW0",
+        "ZWZ9EZ9B",
+        "ZW7IOEZ8",
+        "ZW6FDEEW",
+        "ZW7OACFF",
+        "ZWAEIO89",
+        "ZW6E7FI9",
+        "ZZCIU0WE",
+        "ZWZ9EZ9F",
+        "ZWZ9EZAI",
+        "ZWZA08DF",
+        "Z6DZ8D8A",
+        "ZOFZIO7E",
+        "ZWZ9EZ98",
+        "ZW6CI99O",
+        "ZZI9WO8F",
+        "ZW6FDFUC"
+      ],
+      "scores": [
+        [
+          0.9305687780632227,
+          0.68
+        ],
+        [
+          0.9305687780632227,
+          0.68
+        ]
+      ]
+    },
+    {
+      "id": "m70MDnkrTfZz",
+      "seeds": [
+        "Z8700IZ6",
+        "ZWADIED6",
+        "ZW9CCIAZ"
+      ],
+      "targets": [
+        "ZWAFE897",
+        "ZWADUZCO",
+        "ZUUA8I89",
+        "ZW8WD9BE",
+        "Z6DA8OBE",
+        "ZW9DIEUI",
+        "ZU0DOC8F",
+        "ZW9BOWIF",
+        "Z6DA8OBF",
+        "Z9IDUZAU",
+        "ZUI8CZZE",
+        "Z6DA8OBD",
+        "ZWAF8DOB",
+        "Z87W06F9"
+      ],
+      "scores": [
+        [
+          0.7065836017263629,
+          0.9285714285714286
+        ],
+        [
+          0.7791714369672127,
+          0.8571428571428571
+        ]
+      ]
+    },
+    {
+      "id": "79l4sCRp1viX",
+      "seeds": [
+        "Z6B9OB88",
+        "ZUWWFEAF",
+        "ZOFAUA80"
+      ],
+      "targets": [
+        "Z7IUDUUO",
+        "ZZZCI9FE",
+        "ZOWID7W7",
+        "Z87FB0F7",
+        "Z776ODAF",
+        "ZOWE9A67",
+        "Z67AII86",
+        "Z7IOFDEE",
+        "Z7ACC99O",
+        "ZU0C7BOE",
+        "ZZ9F6CC7",
+        "Z7W0Z7FZ",
+        "ZU8777CO",
+        "ZZE6O86B",
+        "ZZDB7EA8",
+        "ZOO0U8Z8"
+      ],
+      "scores": [
+        [
+          0.20248323207250624,
+          0.625
+        ],
+        [
+          0.494639655562801,
+          0.625
+        ]
+      ]
+    },
+    {
+      "id": "yZXeVdT9ILUW",
+      "seeds": [
+        "ZWBO6A6C",
+        "ZWB0EUU6",
+        "Z6708WAZ"
+      ],
+      "targets": [
+        "ZWB00D7D",
+        "Z6W7ZIIU",
+        "ZZ9IBUAB",
+        "Z6FWCOO0"
+      ],
+      "scores": [
+        [
+          0.36331756126716835,
+          1.0
+        ],
+        [
+          0.36331756126716835,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "YaHTe8H5ECGl",
+      "seeds": [
+        "ZWZCA999",
+        "ZW6E60FW",
+        "ZWZAC6DU"
+      ],
+      "targets": [
+        "ZW6UBCEO",
+        "ZW6IUBOW",
+        "ZW7WFW0F",
+        "ZW6Z0E7U",
+        "ZW6FFC6U",
+        "ZW6FFCZD",
+        "ZWZ96IBW",
+        "ZW6EZC8U",
+        "ZW78ZOFW",
+        "ZWZB6EWI",
+        "ZWZ96IE0",
+        "ZW7860O7",
+        "ZWZACZ87",
+        "ZW78U67A",
+        "ZWZCDDBU",
+        "ZW6EZC8I",
+        "ZW78E76D",
+        "ZWZCC6CO",
+        "ZW6UDI0F",
+        "ZWZCAA8W",
+        "ZWZCAA88",
+        "ZW68O8O9",
+        "ZWZB6EO9",
+        "ZWZB6EWB",
+        "ZWZCA9CZ",
+        "ZW6UBCD8",
+        "ZW786BDW"
+      ],
+      "scores": [
+        [
+          0.7948833326720564,
+          1.0
+        ],
+        [
+          0.9363792118010483,
+          0.9259259259259259
+        ]
+      ]
+    },
+    {
+      "id": "weiM9jwU1EtG",
+      "seeds": [
+        "ZW6O7BOZ",
+        "ZW9D89FI",
+        "ZW9D89FW"
+      ],
+      "targets": [
+        "ZWZAB9E8",
+        "ZWZAB9EW",
+        "ZW9D89FU",
+        "ZW6O7BOI",
+        "ZW6O7BO9"
+      ],
+      "scores": [
+        [
+          0.7447855140948257,
+          1.0
+        ],
+        [
+          0.6608397947263839,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "6hnOEkzdyr3c",
+      "seeds": [
+        "ZW66W7BF",
+        "ZWZA6EBE",
+        "ZW6UID60"
+      ],
+      "targets": [
+        "Z68DE60A",
+        "ZWZACEF0",
+        "ZW6CFA97",
+        "ZWZACEEB",
+        "ZWZACEE6",
+        "ZW67D7O8",
+        "ZW60B0ZI",
+        "Z69W0EI0",
+        "ZWZA9EIF",
+        "ZWZA6EC0",
+        "ZWZACEE7"
+      ],
+      "scores": [
+        [
+          0.8364586133797037,
+          1.0
+        ],
+        [
+          0.7720617383222417,
+          0.9090909090909091
+        ]
+      ]
+    },
+    {
+      "id": "dNI0LrtU3nq7",
+      "seeds": [
+        "Z6I6C6DF",
+        "ZW60DCO6",
+        "ZW78Z90O"
+      ],
+      "targets": [
+        "ZW6UA68C",
+        "Z6I6CU7A",
+        "ZWZCEIF9",
+        "ZW6UA68D",
+        "ZWZCAACD",
+        "ZW78Z6OW",
+        "ZW78E7ID",
+        "ZWZ9A6OC",
+        "ZWZA8AU7",
+        "ZWZCAACB",
+        "ZWZCDDU6",
+        "ZW6078FU",
+        "ZW6Z0EW0",
+        "ZWZCACCA",
+        "ZWZCDEIB",
+        "ZWZCDAFI",
+        "ZW78Z8FB"
+      ],
+      "scores": [
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "yHbTeJbqeM2p",
+      "seeds": [
+        "Z8F8UB7U",
+        "Z78EU9WU",
+        "Z6ZU6E7O"
+      ],
+      "targets": [
+        "Z8E9F8ZA",
+        "Z6UBADAF",
+        "Z9WZAI98",
+        "ZW9C0DWE",
+        "Z90CFC9O",
+        "ZWADIED6",
+        "ZWDZCE80",
+        "Z8AIA6D7",
+        "Z8DI8FDU",
+        "ZWAEIZZZ",
+        "Z8D0U0WW",
+        "Z8AIIICB",
+        "ZZDA60O8",
+        "Z76ZD9EO",
+        "Z8C986ZU",
+        "ZW6EO0Z8",
+        "Z8AOAC0O",
+        "ZWABWOFZ",
+        "Z8C8U87C",
+        "Z90CUIWF",
+        "Z90D6B8E",
+        "ZW9C0DOU",
+        "Z7IFAEED",
+        "Z8EE0099",
+        "ZW79ABDE",
+        "Z7WO8WFF",
+        "Z8E79C8C",
+        "Z6BUI6EB",
+        "Z6AFC9WD",
+        "Z6W9DOAW",
+        "ZWFWO7D8",
+        "Z8Z9UE6A",
+        "Z7799E7O",
+        "Z60U0Z6Z",
+        "Z696WZ06",
+        "Z6AABFU6"
+      ],
+      "scores": [
+        [
+          0.3647442587311445,
+          0.2222222222222222
+        ],
+        [
+          0.23365080824310533,
+          0.3055555555555556
+        ]
+      ]
+    },
+    {
+      "id": "aRUPeeEecrQl",
+      "seeds": [
+        "Z7CUAIO6",
+        "ZWAICEBE",
+        "Z6WCFBUO"
+      ],
+      "targets": [
+        "Z7CUAIO8",
+        "ZW80IUAA",
+        "Z7CUAIO7",
+        "ZWADB6O0",
+        "ZOBBB9A6",
+        "Z7CUAIOO",
+        "ZWAEB6CF",
+        "ZZ90EA6F",
+        "Z7CWWFD6",
+        "Z7CUAIOW",
+        "ZZ90FD0B",
+        "Z7CUAIO9"
+      ],
+      "scores": [
+        [
+          0.5166851630541054,
+          1.0
+        ],
+        [
+          0.30523488393970116,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "xEY8Hhp23Lwr",
+      "seeds": [
+        "ZZA8CE0F",
+        "Z6BAZWBU",
+        "Z6CU8CUA"
+      ],
+      "targets": [
+        "ZZA8CEI0",
+        "ZZADU0IZ",
+        "Z6C879W6",
+        "ZZA8CEIW",
+        "Z6EECEW9",
+        "ZZA8CEII",
+        "Z6B6BAIU",
+        "Z7OF6B9E"
+      ],
+      "scores": [
+        [
+          0.6224254398102115,
+          1.0
+        ],
+        [
+          0.3088492562861898,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "53ep7swYgtCB",
+      "seeds": [
+        "Z7E7UFWZ",
+        "Z77CBO6C",
+        "Z7ZBW660"
+      ],
+      "targets": [
+        "Z6B0U0OD",
+        "Z7BU9Z7U"
+      ],
+      "scores": [
+        [
+          0.4911492931622974,
+          1.0
+        ],
+        [
+          0.23719771276929622,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "JC5yFsV40Qmb",
+      "seeds": [
+        "Z866CBED",
+        "Z66W6Z8A",
+        "ZUZI7CZB"
+      ],
+      "targets": [
+        "ZW7O8W7U",
+        "ZW6FC0CO",
+        "ZZ9UWZO7",
+        "Z6UCD69U",
+        "ZWADZEDW",
+        "ZW78E8UZ",
+        "ZWZ9ZU0W",
+        "Z87AZA0I",
+        "ZW9BZ70W"
+      ],
+      "scores": [
+        [
+          0.22244584585522367,
+          0.4444444444444444
+        ],
+        [
+          0.19215663883127906,
+          0.4444444444444444
+        ]
+      ]
+    },
+    {
+      "id": "offxxHjz7XDM",
+      "seeds": [
+        "ZW9B8EW0",
+        "ZWZCZDUZ",
+        "ZWC0FAFA"
+      ],
+      "targets": [
+        "ZW6OBD89",
+        "ZWZD9OFW"
+      ],
+      "scores": [
+        [
+          0.6509209298071326,
+          1.0
+        ],
+        [
+          0.5437713091520254,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "Qv3pclASFdd5",
+      "seeds": [
+        "ZUD7CUIU",
+        "ZW9D9DFE",
+        "ZWZADO09"
+      ],
+      "targets": [
+        "ZWDUIEZ9",
+        "ZW78WIO7",
+        "ZW7FZ9EO",
+        "ZO97OZFE",
+        "ZW780WWE",
+        "ZUO6E0F7",
+        "ZUWOIEBA",
+        "ZUDDCBZA",
+        "ZW7W9DUZ"
+      ],
+      "scores": [
+        [
+          0.0,
+          0.2222222222222222
+        ],
+        [
+          0.0,
+          0.2222222222222222
+        ]
+      ]
+    },
+    {
+      "id": "1lQefux6RVfO",
+      "seeds": [
+        "Z8ZZIOAU",
+        "Z868OWEO",
+        "Z88WECDF"
+      ],
+      "targets": [
+        "Z8I9WFDZ",
+        "Z7FAB06I",
+        "Z87ZO7CW",
+        "Z870AWF8",
+        "Z86AC6Z9",
+        "Z7FIIW79",
+        "Z87W06F7",
+        "Z80ZEEWO",
+        "Z8Z99BIO",
+        "Z8OAF6BA",
+        "Z8UCADDU",
+        "Z8UUZDZ8",
+        "Z8AOOBCA",
+        "Z8OFZU7B",
+        "Z8ZI9OID",
+        "Z8A6WD9Z",
+        "Z8IUWW8E",
+        "Z89EBCDW",
+        "Z80DEOZE",
+        "Z87UBE9U",
+        "Z87ZO7CO",
+        "Z86I6FF9",
+        "Z8086970",
+        "Z87D0CFZ",
+        "Z887FFUF",
+        "Z8WOFZ6O",
+        "Z8WIZ9FF",
+        "Z8BZFEU7",
+        "Z8WC999U",
+        "Z88IAO9D",
+        "Z89A0IZO",
+        "Z8I89C0A",
+        "Z8WBE0OI",
+        "Z8ZUBFUW",
+        "Z8Z9UE6A",
+        "Z87W06FZ",
+        "Z80BD9OW",
+        "Z80BD9OI",
+        "Z8IWE0DO",
+        "Z7FIIW80",
+        "Z7E9OI09",
+        "Z8ACU69W",
+        "Z8OW87W8",
+        "Z88IAOBO",
+        "Z8WE900U",
+        "Z7FWD788",
+        "Z8IAUCA8",
+        "Z8IFI0BD",
+        "Z8II7F0C",
+        "Z89AI86A",
+        "Z890F6ZE",
+        "Z7DWU076",
+        "Z87997D8",
+        "Z80ABE8B",
+        "Z8700IZZ",
+        "Z89BWI00",
+        "Z88IIO98"
+      ],
+      "scores": [
+        [
+          0.43810818083050457,
+          0.2807017543859649
+        ],
+        [
+          0.5958595188912912,
+          0.3333333333333333
+        ]
+      ]
+    },
+    {
+      "id": "XYuxp40xgh18",
+      "seeds": [
+        "ZW9BFEIA",
+        "ZW8WZ8FO",
+        "ZW9D07U8"
+      ],
+      "targets": [
+        "ZOFBBWF9",
+        "ZW7809OU",
+        "ZWAE6EZW",
+        "Z6IB86IZ",
+        "ZOI9DICZ",
+        "ZW80IAZZ",
+        "ZW8WZUAF",
+        "ZW8WU69O",
+        "Z6IB86ID",
+        "ZW8WOA0A",
+        "ZW80ZD69",
+        "Z6IBC8Z7",
+        "ZWAD7D99",
+        "ZWBWCA8B",
+        "ZW8IFZOZ",
+        "ZWAE7DF0",
+        "ZOFZWUO6",
+        "ZWADO97U",
+        "ZW79DF7C",
+        "ZW9ABC8Z"
+      ],
+      "scores": [
+        [
+          0.2941924851321473,
+          0.4
+        ],
+        [
+          0.6015720654566381,
+          0.4
+        ]
+      ]
+    },
+    {
+      "id": "KDSBNvNemAVy",
+      "seeds": [
+        "Z7EBADA0",
+        "Z87UODUZ",
+        "Z87W06F8"
+      ],
+      "targets": [
+        "Z8ZUBFUW",
+        "Z7EBADAI"
+      ],
+      "scores": [
+        [
+          0.45749452618986164,
+          1.0
+        ],
+        [
+          0.430624116386567,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "IK8gwnIS8ELd",
+      "seeds": [
+        "Z6D8FEZB",
+        "ZWB06IIB",
+        "Z67AIAIE"
+      ],
+      "targets": [
+        "Z8IUWW8E",
+        "Z7FWD788",
+        "Z9II09BU",
+        "ZW9C88A9",
+        "ZUAE700W",
+        "ZW7WZI7U",
+        "ZWDUE6WI",
+        "Z6FWCOO0",
+        "Z7Z0DCU9",
+        "Z7U00WDE",
+        "Z80BD9OI",
+        "ZW9E0EZ6",
+        "ZW9DC99A",
+        "Z7DA9IA8",
+        "ZW9D89D8",
+        "ZWBI9WA8",
+        "ZO7Z068Z",
+        "ZW8I8008",
+        "ZUODB9AE",
+        "Z6A0OUEE",
+        "ZUIOWFBW",
+        "Z80DEOZE",
+        "ZW9EIWWU",
+        "ZW9A7W00",
+        "ZZDFDB6F",
+        "Z6W7ZIIU",
+        "ZW8W6B09",
+        "ZW8IA607",
+        "ZZ9IU76A",
+        "ZO6CZAF6",
+        "ZWAEIZCW",
+        "ZWB0IC9Z",
+        "ZW70DE98",
+        "Z7AB8Z9D",
+        "Z80Z608Z",
+        "Z79IAZA8",
+        "Z7I0ICUW",
+        "ZUWEADBF",
+        "Z76FIWZ0"
+      ],
+      "scores": [
+        [
+          0.06362078819895171,
+          0.07692307692307693
+        ],
+        [
+          0.06362078819895171,
+          0.15384615384615385
+        ]
+      ]
+    },
+    {
+      "id": "wVmNKnoPZk4r",
+      "seeds": [
+        "Z9WZAI98",
+        "Z8E79C8C",
+        "Z8C9Z6IA"
+      ],
+      "targets": [
+        "Z8D0U0WW",
+        "Z8C986ZU",
+        "Z8BWC0WD",
+        "Z8EEZWAW",
+        "Z90CFC9O",
+        "Z8FA7AZA",
+        "Z9IODC0F"
+      ],
+      "scores": [
+        [
+          0.2561736782935595,
+          0.5714285714285714
+        ],
+        [
+          0.539929434207294,
+          0.5714285714285714
+        ]
+      ]
+    },
+    {
+      "id": "K3weNRh63zbB",
+      "seeds": [
+        "Z7DIDUAF",
+        "Z909DB8F",
+        "Z909DB7E"
+      ],
+      "targets": [
+        "ZZFAF6AI",
+        "Z909DB8Z",
+        "Z7FIIW77",
+        "Z909E9D7",
+        "Z7799E7O"
+      ],
+      "scores": [
+        [
+          0.6739577727076379,
+          1.0
+        ],
+        [
+          0.6548086577531307,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "xTFWSgauxuSU",
+      "seeds": [
+        "Z9WWD0OE",
+        "Z8IDBUEB",
+        "Z90699OW"
+      ],
+      "targets": [
+        "Z7C76UUB",
+        "Z8EDCE9F",
+        "Z6ZAUZUE",
+        "Z9I98DEW",
+        "ZZC7DIEU",
+        "Z8DII6CD",
+        "Z8C6OWF9",
+        "Z9WEAF79",
+        "Z897EECD",
+        "Z8U0CIZE",
+        "ZUDZ00OU"
+      ],
+      "scores": [
+        [
+          0.0,
+          0.45454545454545453
+        ],
+        [
+          0.0,
+          0.36363636363636365
+        ]
+      ]
+    },
+    {
+      "id": "fMbXvrvEH1m",
+      "seeds": [
+        "Z7CUAIOW",
+        "Z7CUAIO9",
+        "Z7CUAIOB"
+      ],
+      "targets": [
+        "Z7CUAIO8",
+        "Z7CUAIO6",
+        "Z7CUAIO7",
+        "Z7CWWFD6",
+        "Z7CUAIOA",
+        "Z7CUAIOO"
+      ],
+      "scores": [
+        [
+          0.31866295117805,
+          1.0
+        ],
+        [
+          0.3990758625403563,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "DXGKnaWMnIxX",
+      "seeds": [
+        "ZW6EA6OD",
+        "ZZIC8A6I",
+        "ZW78BW97"
+      ],
+      "targets": [
+        "ZW9BZW0F",
+        "Z6O68ZZA",
+        "ZW78UACF"
+      ],
+      "scores": [
+        [
+          0.7328286204777911,
+          1.0
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "VQTBeblIQb6P",
+      "seeds": [
+        "Z7BZ9D8Z",
+        "Z6OF6Z76",
+        "Z7EC099A"
+      ],
+      "targets": [
+        "Z7WEO76A",
+        "Z6EF8O96",
+        "Z6F6089C",
+        "Z6B9OD70",
+        "Z6WOZID9",
+        "Z7O0EU89",
+        "ZZ97U9IC",
+        "Z96A6WWW",
+        "Z7OUW7E0",
+        "Z89DA8EW",
+        "Z9W0ZOF8",
+        "ZZCEOICC",
+        "Z7FO6EA8",
+        "ZW9AADZU",
+        "Z86076OI"
+      ],
+      "scores": [
+        [
+          0.22212782793993274,
+          0.6
+        ],
+        [
+          0.2684550357175426,
+          0.4
+        ]
+      ]
+    },
+    {
+      "id": "rlaKd0bPoUX1",
+      "seeds": [
+        "ZW9AE7UC",
+        "ZW9A7WAW",
+        "ZZI7CAAI"
+      ],
+      "targets": [
+        "ZWA8UZFI",
+        "ZWB0U7ED",
+        "ZW9AD9D6",
+        "ZZOWA6WE",
+        "ZZ0AECW8",
+        "ZW7OAUAD",
+        "ZZW8CBDI",
+        "ZWA7UEOD",
+        "ZW78EADA",
+        "ZW69E8UA"
+      ],
+      "scores": [
+        [
+          0.0,
+          0.8
+        ],
+        [
+          0.0,
+          0.7
+        ]
+      ]
+    },
+    {
+      "id": "nRrxYNDKyCTN",
+      "seeds": [
+        "Z7FU8B06",
+        "ZWZ9867D",
+        "Z70ACOIW"
+      ],
+      "targets": [
+        "ZW696W8D",
+        "ZW9C7FC8",
+        "Z70ACOIO",
+        "ZZ90AII6",
+        "Z697FW7C",
+        "ZWZ9867I",
+        "ZWZ98676",
+        "ZZ90AIIZ",
+        "ZWZ9C06C",
+        "Z7EZIZBF",
+        "Z7DO8BOD",
+        "ZZ6E7FD0",
+        "Z7FDDIOI",
+        "Z6BIUO9Z",
+        "Z80FOIBI",
+        "Z8087IOU",
+        "ZZA8W0O9",
+        "ZWZ9CDFF",
+        "Z76WEEBW",
+        "ZWAEFI8Z"
+      ],
+      "scores": [
+        [
+          0.642186726668901,
+          0.8
+        ],
+        [
+          0.47479014188018454,
+          0.7
+        ]
+      ]
+    },
+    {
+      "id": "Xd3dlgWgiRCc",
+      "seeds": [
+        "Z6CAIDEU",
+        "Z6DZFEU6",
+        "Z6D98AC9"
+      ],
+      "targets": [
+        "Z6CZ6O8I",
+        "Z6E0EW9A",
+        "Z6CDF7Z7",
+        "Z6DCFCU6",
+        "Z6DI0O6F"
+      ],
+      "scores": [
+        [
+          0.8940043068327738,
+          1.0
+        ],
+        [
+          0.8539316501572937,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "ns9Kxj376Mlx",
+      "seeds": [
+        "ZU8DDADO",
+        "Z7WUI7FA",
+        "ZZDB9F97"
+      ],
+      "targets": [
+        "ZU87BW0U",
+        "Z7WEO7BU",
+        "Z6A9IAC8",
+        "Z69ODCF0",
+        "ZZADU8IW",
+        "ZZ9A8ZEF",
+        "ZOFAUA80",
+        "ZODU89ZW",
+        "Z77Z7DC0",
+        "Z767U8ZU",
+        "ZZ9IOCI9",
+        "ZU9AOO00",
+        "ZZADUUAI"
+      ],
+      "scores": [
+        [
+          0.17630010660342912,
+          0.6153846153846154
+        ],
+        [
+          0.1635413866202963,
+          0.6153846153846154
+        ]
+      ]
+    },
+    {
+      "id": "k69W9epnUakb",
+      "seeds": [
+        "ZW6FEBZA",
+        "ZW67W08A",
+        "ZW7U86AD"
+      ],
+      "targets": [
+        "ZW7WW7BF",
+        "ZW9DFW9A",
+        "ZW9AFD7C",
+        "ZW6EOW7A",
+        "ZW78BW9D",
+        "ZW79O8DI",
+        "ZW8WCF66",
+        "ZWZC7FFA",
+        "ZW78D0FZ",
+        "ZW6B769F",
+        "ZW9CF998",
+        "ZW6W8W9E",
+        "ZW9B8EW0",
+        "ZW8W6UEF",
+        "ZW6EO0Z8",
+        "ZW8IZECW",
+        "ZW79C8FO",
+        "ZWZB77AW",
+        "ZW9CFD0A",
+        "ZW7DAIDA",
+        "ZW6OBD89",
+        "ZW7WI6FE",
+        "ZW7FC0FB",
+        "ZW7IU0UC",
+        "ZW6EZDII",
+        "ZW8IFZUI",
+        "ZWAEB6CF",
+        "ZW677U88",
+        "ZW7O6BUI",
+        "ZW6D0IBA",
+        "ZW7O777O",
+        "ZW7O66F6",
+        "ZW6UO6DF"
+      ],
+      "scores": [
+        [
+          0.3347092591719316,
+          0.48484848484848486
+        ],
+        [
+          0.3594085870969891,
+          0.5151515151515151
+        ]
+      ]
+    },
+    {
+      "id": "Mdf66R0OaaZX",
+      "seeds": [
+        "ZW9A9I08",
+        "Z6W9WWZC",
+        "ZWAWZ66A"
+      ],
+      "targets": [
+        "ZW8W8W7E",
+        "ZW9CI6I7",
+        "Z70C687W",
+        "Z6ZBEOIU",
+        "ZW9A9I0A",
+        "ZW8W6UUA"
+      ],
+      "scores": [
+        [
+          0.3026024134988135,
+          1.0
+        ],
+        [
+          0.3774737024918601,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "536nL84GEuST",
+      "seeds": [
+        "ZW8IBBWI",
+        "Z8DW9UW0",
+        "ZZ980W67"
+      ],
+      "targets": [
+        "ZW9CF998",
+        "ZWB89DAI",
+        "ZWB08CEO",
+        "ZW78D0FZ",
+        "ZW8I87UD",
+        "Z6IEOWD0",
+        "ZW8IC98I",
+        "ZU0DOC8F",
+        "ZW7AUI8C",
+        "ZW7UI8DC",
+        "ZW7O777O"
+      ],
+      "scores": [
+        [
+          0.0,
+          0.09090909090909091
+        ],
+        [
+          0.0,
+          0.09090909090909091
+        ]
+      ]
+    },
+    {
+      "id": "rfNk535OGJzF",
+      "seeds": [
+        "Z7WDD68I",
+        "Z897ECEA",
+        "Z760UCAD"
+      ],
+      "targets": [
+        "Z897ECED",
+        "Z897ECE8",
+        "Z67EIIE7",
+        "Z78O967E",
+        "Z69FBU97",
+        "Z8Z8CZZF",
+        "Z687U8CB",
+        "Z80DO708",
+        "Z77DU706",
+        "Z6CDE6AU",
+        "Z766IW8E",
+        "Z897ECEB"
+      ],
+      "scores": [
+        [
+          0.3785988060390612,
+          1.0
+        ],
+        [
+          0.2934367834519528,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "H7AbotT60u7",
+      "seeds": [
+        "Z900E9UC",
+        "Z900E9U8",
+        "Z7EWABBB"
+      ],
+      "targets": [
+        "ZW706C9E",
+        "Z7EWABBC",
+        "Z900E9U9",
+        "Z900E9U7",
+        "Z7EWABBE",
+        "Z8FEI6ZD",
+        "Z68EWCCZ",
+        "ZW707BDO",
+        "ZW707BDW",
+        "ZW707BDI",
+        "Z900E9UB",
+        "Z900E9UA",
+        "ZW6AFIDI",
+        "ZW66WEOF",
+        "Z7EWABBD"
+      ],
+      "scores": [
+        [
+          0.4642913062995817,
+          1.0
+        ],
+        [
+          0.5370079586075637,
+          0.9333333333333333
+        ]
+      ]
+    },
+    {
+      "id": "iwTpP6ICIGlf",
+      "seeds": [
+        "Z6O7OOUU",
+        "ZZD7D99Z",
+        "Z6EE0E8F"
+      ],
+      "targets": [
+        "Z8O97C9O",
+        "Z7OOA76O",
+        "Z7F7EWAB",
+        "ZZCEOICC",
+        "Z7DA9IAU",
+        "Z7IU8U7I",
+        "ZZ98C8I9",
+        "Z909DB7E",
+        "ZZA8AEA6",
+        "Z7EZIZCU",
+        "Z6W086FW",
+        "Z7CEDEZZ",
+        "Z78EU9WO",
+        "Z7EIUC9F",
+        "ZZECU80O",
+        "Z6IIBEDO",
+        "Z6I76A7C",
+        "Z6WUZFDZ",
+        "Z7EIUC99",
+        "Z6WOW6WO",
+        "Z6UFEZOW",
+        "Z6BZ7OO6"
+      ],
+      "scores": [
+        [
+          0.06625422345438903,
+          0.2727272727272727
+        ],
+        [
+          0.06362078819895171,
+          0.22727272727272727
+        ]
+      ]
+    },
+    {
+      "id": "ueQLFVPoPeN9",
+      "seeds": [
+        "ZZDD76WA",
+        "ZZDD76WZ",
+        "ZZDD76W6"
+      ],
+      "targets": [
+        "ZZDD76W8",
+        "ZZDD76WB"
+      ],
+      "scores": [
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "3ChVWs8sSPgC",
+      "seeds": [
+        "Z8078Z9O",
+        "Z6ZAUO08",
+        "Z8066C96"
+      ],
+      "targets": [
+        "Z7OAOAUE",
+        "Z6ZAUOFU",
+        "Z7O67766",
+        "Z6ZD70OF",
+        "ZZWZ9IU0",
+        "ZUFOCIC7",
+        "Z7O8AE8U",
+        "Z8C898EZ",
+        "ZZA9OZIO",
+        "ZZW8CBDI",
+        "ZO88EU98",
+        "Z8CUE6W0",
+        "Z80CIDID",
+        "Z6ZCFBBB",
+        "Z80IE6AC",
+        "Z7O8W07D",
+        "Z8CED7BB",
+        "Z7OZF86B",
+        "Z8CF0AW6",
+        "Z7U00WA9",
+        "Z80AIDAE",
+        "ZZEEWD88",
+        "ZOUEFIB9",
+        "Z80BWE86",
+        "Z80FOIBZ",
+        "Z6Z8FBF8",
+        "Z80CIDWZ",
+        "Z8D0Z967",
+        "ZWA7UB8U",
+        "Z8C9ZUBE",
+        "Z8BB8ZEO"
+      ],
+      "scores": [
+        [
+          0.3589542101716347,
+          0.6451612903225806
+        ],
+        [
+          0.5730379245414764,
+          0.6451612903225806
+        ]
+      ]
+    },
+    {
+      "id": "BsTRQHCixyL1",
+      "seeds": [
+        "Z6DA0D09",
+        "Z8BB07B9",
+        "Z8FA7AZA"
+      ],
+      "targets": [
+        "Z8ZI9OID",
+        "Z9I96A9C",
+        "Z8FIIB9Z",
+        "Z9IWAZBI",
+        "Z9OW6EZZ",
+        "Z877Z7EW",
+        "Z8FA9IFE",
+        "Z8AIA6D7",
+        "Z6C7WZWB",
+        "Z8CAU9WI"
+      ],
+      "scores": [
+        [
+          0.0,
+          0.5
+        ],
+        [
+          0.0,
+          0.6
+        ]
+      ]
+    },
+    {
+      "id": "iBVgIiJs83Jh",
+      "seeds": [
+        "ZWZ988WW",
+        "ZW7COID9",
+        "ZWZBOAZC"
+      ],
+      "targets": [
+        "ZWZA9C06",
+        "ZW66CWFC",
+        "ZWZA9C0Z",
+        "ZWZFAWZE",
+        "ZWZ9AIZI",
+        "ZWZ9C09B",
+        "Z86EB9U7",
+        "ZWZCAE7F",
+        "ZWZBOOIW",
+        "ZW67CAZF",
+        "ZWZ9880D",
+        "ZWZ9C09Z",
+        "ZW7FW90A"
+      ],
+      "scores": [
+        [
+          0.6405914129030109,
+          0.9230769230769231
+        ],
+        [
+          0.542042305486879,
+          0.9230769230769231
+        ]
+      ]
+    },
+    {
+      "id": "bzrO81GLSWdh",
+      "seeds": [
+        "Z8976ZFO",
+        "Z8O6A9D0",
+        "Z78EAWCA"
+      ],
+      "targets": [
+        "ZWZ97C89",
+        "ZWZ9798D",
+        "ZW6I78DE",
+        "ZWZ979CZ",
+        "ZWZ979C9",
+        "ZW6UCBCU"
+      ],
+      "scores": [
+        [
+          0.6904759031429468,
+          1.0
+        ],
+        [
+          0.6812024645294942,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "alVg6QvjMQV7",
+      "seeds": [
+        "Z7IBD086",
+        "Z887FFU9",
+        "Z887FFUF"
+      ],
+      "targets": [
+        "Z88UWE9D",
+        "Z8OD6I6Z",
+        "Z887FFUD",
+        "Z87W06F7",
+        "Z7067UWD",
+        "Z887FFUE",
+        "Z7CFIICA"
+      ],
+      "scores": [
+        [
+          0.5546406709327603,
+          0.8571428571428571
+        ],
+        [
+          0.6724559848537957,
+          0.8571428571428571
+        ]
+      ]
+    },
+    {
+      "id": "iugdxyrt0c8E",
+      "seeds": [
+        "ZWZ98ZUO",
+        "ZW9BI00B",
+        "ZWZD9UAW"
+      ],
+      "targets": [
+        "ZWZ97FDF",
+        "ZWZCW0AF",
+        "ZWZ96CBW"
+      ],
+      "scores": [
+        [
+          0.23463936301137822,
+          1.0
+        ],
+        [
+          0.16716045496620227,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "L5awqfijXLqP",
+      "seeds": [
+        "ZW7FB7WI",
+        "ZW7U9ODW",
+        "ZW7FB7W7"
+      ],
+      "targets": [
+        "ZW7U9OCF",
+        "ZW7FB7WW",
+        "ZW7FB7W9",
+        "ZW7WFACB",
+        "ZW7O0ACE",
+        "ZW7FB7W6",
+        "ZW7FB7WU",
+        "ZW7O0ACF",
+        "ZW7U9ODI"
+      ],
+      "scores": [
+        [
+          0.5970654448786714,
+          1.0
+        ],
+        [
+          0.7713707099946515,
+          0.8888888888888888
+        ]
+      ]
+    },
+    {
+      "id": "vyJS1v5xY7vd",
+      "seeds": [
+        "ZWBWU9EU",
+        "ZWBO0B99",
+        "ZWBW8IEO"
+      ],
+      "targets": [
+        "ZWBICDCO",
+        "ZWBWIW00",
+        "ZWBWUBIO",
+        "ZWBWWU6U",
+        "ZWBWCA8B",
+        "ZWBIC768",
+        "ZWBWAIDA",
+        "ZWBW6WE8",
+        "ZWBWO7C6",
+        "ZWBOU8OF",
+        "ZWBWCCBU",
+        "ZWBO66Z7",
+        "ZWBW66ZW",
+        "ZWBWWFEC"
+      ],
+      "scores": [
+        [
+          0.2934556883974402,
+          1.0
+        ],
+        [
+          0.7133080652109929,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "Lpbs6iBPbCsC",
+      "seeds": [
+        "ZZ0AE608",
+        "ZZE8IO8U",
+        "ZU0C7BOE"
+      ],
+      "targets": [
+        "Z6I6CDEF",
+        "Z7OZ6ZC8",
+        "Z68A709O",
+        "ZUE7WB0A",
+        "ZU0C7BOF"
+      ],
+      "scores": [
+        [
+          0.8748551918782664,
+          1.0
+        ],
+        [
+          0.9565912771023182,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "sbwWMQ3fVPB",
+      "seeds": [
+        "Z6ZEWO9D",
+        "Z6UFF9Z6",
+        "Z90DZWW6"
+      ],
+      "targets": [
+        "Z8E9F88B",
+        "Z8E9F88A",
+        "Z6ODZ7A6",
+        "Z8E9F888",
+        "Z8B77DWD",
+        "Z9WOFZIC",
+        "Z9IOFBDC",
+        "Z6UBB9ZI",
+        "Z9IOFBD9",
+        "Z8E9F887",
+        "ZUW9EB6F",
+        "Z9IOFBD7",
+        "ZZECU9AZ",
+        "Z8E9C779",
+        "Z8ADB7UI",
+        "Z787EO9O",
+        "Z76UCBII",
+        "Z7O8AOU0",
+        "Z7D9EECC",
+        "ZZEU7FFU",
+        "Z8E9F88Z",
+        "Z7DU699I",
+        "ZUO9AOBC",
+        "Z8E9F886",
+        "Z7WIE7U6",
+        "Z9IOFBD8",
+        "Z69FIDW9",
+        "Z7ZE0Z0I",
+        "Z6AFC9WD"
+      ],
+      "scores": [
+        [
+          0.8200685179888283,
+          0.896551724137931
+        ],
+        [
+          0.933745776545611,
+          0.9310344827586207
+        ]
+      ]
+    },
+    {
+      "id": "79lZqPYpZUhN",
+      "seeds": [
+        "ZW66WE08",
+        "ZWADIU87",
+        "ZW78U6CA"
+      ],
+      "targets": [
+        "ZW7AIB00",
+        "ZW60C9ID",
+        "ZW7076EU",
+        "ZWAEIZWI",
+        "ZOI6FI8U",
+        "ZW7UWZ0D",
+        "ZW786ZA9",
+        "ZW9CA9U9",
+        "ZW9CA96A",
+        "ZWZFEFEW",
+        "ZWZCEW8Z",
+        "Z66090D8",
+        "ZW79B9W7",
+        "ZWZD9Z9C",
+        "ZW6W9CZU",
+        "ZW78COIO"
+      ],
+      "scores": [
+        [
+          0.09478836436955078,
+          0.25
+        ],
+        [
+          0.11004588314904008,
+          0.25
+        ]
+      ]
+    },
+    {
+      "id": "3zbYQQL7GHTn",
+      "seeds": [
+        "Z7Z9Z77I",
+        "Z6FAWEA9",
+        "Z7Z9Z76B"
+      ],
+      "targets": [
+        "Z790FZAO",
+        "ZWZ9ZU67",
+        "ZWZ9ZU7I",
+        "Z6B7Z9DE",
+        "ZW60FEAF",
+        "ZWZ9ZUAB",
+        "Z6IEBI8Z"
+      ],
+      "scores": [
+        [
+          0.0,
+          0.2857142857142857
+        ],
+        [
+          0.0,
+          0.2857142857142857
+        ]
+      ]
+    },
+    {
+      "id": "intr7lZIhzhG",
+      "seeds": [
+        "Z7080CF7",
+        "Z7FA6A6U",
+        "Z6EI87FD"
+      ],
+      "targets": [
+        "ZZFOUBBB",
+        "Z7FA6AZA"
+      ],
+      "scores": [
+        [
+          0.6131471927654584,
+          1.0
+        ],
+        [
+          0.6131471927654584,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "kgqoba8vKJdJ",
+      "seeds": [
+        "ZW70E7CF",
+        "Z7WF870C",
+        "ZW6FOWCI"
+      ],
+      "targets": [
+        "ZW66Z8UE",
+        "ZZEEBWO9",
+        "ZW7C8D97",
+        "ZW6U9Z00",
+        "ZW78706B",
+        "ZW78679U",
+        "Z8AABZ9O"
+      ],
+      "scores": [
+        [
+          0.47912593929448855,
+          0.8571428571428571
+        ],
+        [
+          0.4123144993714363,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "R47bY9W8yuJv",
+      "seeds": [
+        "ZW9COI9O",
+        "ZWACWBI7",
+        "ZWACWBI6"
+      ],
+      "targets": [
+        "ZWACWBIB",
+        "ZWA7WBFO",
+        "ZW9C0DOO",
+        "ZWACWBI8",
+        "ZW9CIAUI",
+        "ZW9DO8Z8",
+        "ZW9DO8Z7",
+        "ZWACWBIA",
+        "ZW9B9CW6"
+      ],
+      "scores": [
+        [
+          0.17198436893338082,
+          1.0
+        ],
+        [
+          0.397098790473396,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "79fO9ZT19cM7",
+      "seeds": [
+        "Z6ZBEO0D",
+        "ZOFCDO66",
+        "ZWACD68E"
+      ],
+      "targets": [
+        "ZWAEZFWB",
+        "Z8ID8EEA",
+        "Z680ED60",
+        "ZWAFIZAZ",
+        "ZWCW788Z",
+        "ZWADDODI",
+        "ZOEOOC6D",
+        "ZZB8DB0C",
+        "ZW9DZAOA",
+        "Z7BZ9DAF",
+        "Z7D9EEC6",
+        "ZW78IUDO",
+        "ZWADWD8C",
+        "ZZ97ZBDC",
+        "ZWAFUA7B",
+        "Z6ZBEOUI",
+        "ZWCO6880",
+        "Z6UFF96I",
+        "Z77DUWO0",
+        "Z6IFOO9O",
+        "ZOEFE9D0",
+        "Z6BU0W9E",
+        "ZUW9EB6F",
+        "ZWBIEWBI",
+        "ZZ9I90FC",
+        "Z6ODBZ68",
+        "ZUAU70A7"
+      ],
+      "scores": [
+        [
+          0.2618080742270754,
+          0.4444444444444444
+        ],
+        [
+          0.3932783996463063,
+          0.4074074074074074
+        ]
+      ]
+    },
+    {
+      "id": "XeHwZgDLw7tZ",
+      "seeds": [
+        "ZZADUO96",
+        "ZW706B7C",
+        "ZZFC7Z0O"
+      ],
+      "targets": [
+        "Z89U8077",
+        "Z7ZWF7F7"
+      ],
+      "scores": [
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "uQLlbqk4UJoI",
+      "seeds": [
+        "ZW669D8A",
+        "ZWZABFE0",
+        "ZW669DDI"
+      ],
+      "targets": [
+        "ZWZA9IFD",
+        "ZW78DOE8",
+        "ZW666FB7",
+        "ZW78EBZU",
+        "ZW78E6U9",
+        "ZW78DUFW",
+        "ZWAD0U9U",
+        "ZW78DI6D",
+        "ZW78DOCI"
+      ],
+      "scores": [
+        [
+          0.2350455494144854,
+          0.7777777777777778
+        ],
+        [
+          0.32597358003346427,
+          0.8888888888888888
+        ]
+      ]
+    },
+    {
+      "id": "GSAxnfsLyIw1",
+      "seeds": [
+        "Z8ZD7OFB",
+        "Z88ADC0F",
+        "Z87AZA0I"
+      ],
+      "targets": [
+        "Z8CWE9C6",
+        "Z87ZO7CW",
+        "Z76C0CZ9",
+        "Z87FD7C8",
+        "Z6ZAIE0E",
+        "Z6B0U8DD",
+        "ZOFZWUO6",
+        "Z9IEUIBW",
+        "Z9OZF7EF",
+        "Z7ZCFZ99",
+        "Z9WIOF86",
+        "Z7Z7O6C7",
+        "Z8OFZU7B",
+        "Z8086970"
+      ],
+      "scores": [
+        [
+          0.09478836436955078,
+          0.2857142857142857
+        ],
+        [
+          0.07336392209936005,
+          0.2857142857142857
+        ]
+      ]
+    },
+    {
+      "id": "CeDgvKGfQin",
+      "seeds": [
+        "Z79ZC6ZA",
+        "ZZAEZ0CZ",
+        "ZZ9F6CC7"
+      ],
+      "targets": [
+        "ZZADU8IW",
+        "Z7IOFDEE",
+        "ZO9F97CW",
+        "ZWEWZ66O",
+        "Z7WEO7BU",
+        "Z87CEEU0",
+        "Z77Z7DC0"
+      ],
+      "scores": [
+        [
+          0.19783987238813036,
+          0.8571428571428571
+        ],
+        [
+          0.20424960638019765,
+          0.7142857142857143
+        ]
+      ]
+    },
+    {
+      "id": "DwHglMrguZKV",
+      "seeds": [
+        "ZOEIUW0E",
+        "Z6A8BOIU",
+        "ZOW6ZD6E"
+      ],
+      "targets": [
+        "Z6AED8AW",
+        "Z6B9ACCF",
+        "ZZCEOICC",
+        "ZZAZWZ8Z",
+        "ZZF0IFIB",
+        "Z7ZAWZU8",
+        "Z6AB77AW",
+        "ZOW6ZD6D",
+        "Z7DZOEBO",
+        "ZUDZFB8D",
+        "Z8AIUW8E",
+        "ZWBO0DUZ",
+        "Z6BFUI6U",
+        "Z9W0ZOF7",
+        "Z6C7WZ6O",
+        "Z7OUW7E0",
+        "Z6A8BOIW",
+        "ZOW6ZD6A",
+        "Z6E68CIW",
+        "ZZ9IO6FE",
+        "ZZ9DOCUA",
+        "Z7ECU6OZ",
+        "Z6A8BOIO",
+        "ZZ97U9IC",
+        "Z7DIAUEE",
+        "ZU08ZBU9",
+        "ZUIEFWUZ",
+        "Z6ODF0IF",
+        "ZZBFZ0F8",
+        "ZW7F6COC",
+        "Z6B9BZ9O",
+        "Z7AWIAA6",
+        "Z7808I76",
+        "Z6B9OD70"
+      ],
+      "scores": [
+        [
+          0.06943122193677727,
+          0.2647058823529412
+        ],
+        [
+          0.20248323207250624,
+          0.35294117647058826
+        ]
+      ]
+    },
+    {
+      "id": "sxHJkqfnDMj1",
+      "seeds": [
+        "Z6ZU6E7O",
+        "Z69DC89C",
+        "Z6ODZO89"
+      ],
+      "targets": [
+        "Z6EUB99Z",
+        "Z6B0U0BC",
+        "Z6A9IAC6",
+        "Z696WZ06",
+        "Z6Z7AWZU",
+        "Z67ZWI8F",
+        "Z6UBADAF",
+        "Z6989WZI",
+        "Z6B7O6W7",
+        "Z6UBB9ZI",
+        "Z6F7W707",
+        "Z6DA0D09",
+        "Z6BFOB66",
+        "Z6E6BI6D",
+        "Z6D60FUU",
+        "Z6AFC9WD",
+        "Z6E0ZI9U",
+        "Z6600ZCO",
+        "Z6UFEZOW",
+        "Z6UFFZ96",
+        "Z6U6BOC0",
+        "Z6U6B7C8",
+        "Z680BOWA",
+        "Z6FCEEF9",
+        "Z6UCDAFI",
+        "Z6AABFU6",
+        "Z6DOZCO8",
+        "Z6BAUD7B",
+        "Z678ZB77",
+        "Z70UUZU0",
+        "Z67UB8AD"
+      ],
+      "scores": [
+        [
+          0.19518900079066107,
+          0.3548387096774194
+        ],
+        [
+          0.3190952506395664,
+          0.41935483870967744
+        ]
+      ]
+    },
+    {
+      "id": "Xn99eFUteWkD",
+      "seeds": [
+        "ZWZCC79F",
+        "ZW7WCZIZ",
+        "ZW6DC76A"
+      ],
+      "targets": [
+        "ZZWF9IIW",
+        "ZW7IOEZ8",
+        "ZWZAC0Z8",
+        "Z6ODEOUB",
+        "Z6IE9D8F",
+        "ZW9CBEZC",
+        "ZW6I7889",
+        "ZW686799",
+        "Z6IE9D6U",
+        "Z7BFU78Z",
+        "ZW780WDA",
+        "ZWADU7AA",
+        "ZW60O0Z0",
+        "ZW6FFEDO",
+        "ZW6CI9ID",
+        "ZW7OD7U7",
+        "ZW78IEED",
+        "ZZWZEUO0",
+        "Z7BFU78C"
+      ],
+      "scores": [
+        [
+          0.09478836436955078,
+          0.2631578947368421
+        ],
+        [
+          0.2934556883974402,
+          0.15789473684210525
+        ]
+      ]
+    },
+    {
+      "id": "CV1v1RBiDwzO",
+      "seeds": [
+        "ZW6I0A07",
+        "ZWZABZ0A",
+        "ZW6I0AI0"
+      ],
+      "targets": [
+        "ZWZ97807",
+        "ZWZDW87Z"
+      ],
+      "scores": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "vEQSlNqGevHD",
+      "seeds": [
+        "ZWZFF0OZ",
+        "ZW7WCZIA",
+        "ZW7IZEEA"
+      ],
+      "targets": [
+        "ZW9F7FF8",
+        "Z7O80IBC",
+        "ZW780WDA",
+        "Z6ODEOUB",
+        "ZW6UBCDF",
+        "Z6WBAEIU",
+        "ZW6D068C",
+        "ZWZ97I7Z",
+        "ZW78IEEB",
+        "Z7BFU78C"
+      ],
+      "scores": [
+        [
+          0.0,
+          0.2
+        ],
+        [
+          0.0,
+          0.1
+        ]
+      ]
+    },
+    {
+      "id": "E5K0X7SHMMhW",
+      "seeds": [
+        "Z76E0U7Z",
+        "Z8UUZDZ8",
+        "Z8BIWOZ6"
+      ],
+      "targets": [
+        "Z6E6BI6D",
+        "Z7ECU6O6",
+        "Z7ZUF0OC",
+        "Z9IU0WOW",
+        "Z96FCEUB",
+        "Z89BWI00",
+        "Z8COE8ZD",
+        "Z8F8UB7U",
+        "Z8WE900U",
+        "Z6FUUFZA",
+        "Z7AWAAWC",
+        "Z8C8U87C",
+        "Z8E79C8C",
+        "Z8FEIEIW",
+        "Z6FCEEF9",
+        "Z8I89C0A",
+        "Z7ZBW660",
+        "Z7CCBFUZ",
+        "Z90F06OD",
+        "Z8Z9UE6A",
+        "Z8C9Z6IA",
+        "Z88IIO98",
+        "Z8DU6CCW",
+        "Z76ZD9EO",
+        "Z90CUIWF",
+        "Z88D8WAO",
+        "Z7F7CEBF",
+        "Z7OUDWA7",
+        "Z9I8ZEC6",
+        "Z96F7U80",
+        "Z908ODO8",
+        "ZWFWO7D8",
+        "Z6AABFU6",
+        "Z8COE8UW",
+        "Z7UUAFUF",
+        "Z678ZB77",
+        "Z7U6DOBB",
+        "Z696WZ06",
+        "Z8AOAC0O",
+        "Z6AFC9WD",
+        "Z7E7UFWZ",
+        "Z7DIDUAF",
+        "Z7EC099A",
+        "Z9I9DDC6",
+        "Z7OUDWAA",
+        "Z8EW8IAO",
+        "Z8AIIICB",
+        "Z7D9EECA",
+        "Z7BU9Z7U",
+        "Z9WZ66I9",
+        "Z8ADB7UU",
+        "Z8C9CU9E",
+        "Z9U7ZBOO",
+        "Z8WIZ9FF",
+        "Z89AI86A",
+        "Z7CWZDF6",
+        "Z876FCC9",
+        "Z870AWF8",
+        "Z7Z9BI6W",
+        "Z9WZAI98",
+        "Z8II7F0C"
+      ],
+      "scores": [
+        [
+          0.1731866333482261,
+          0.2786885245901639
+        ],
+        [
+          0.3932783996463063,
+          0.3114754098360656
+        ]
+      ]
+    },
+    {
+      "id": "xSRu4bSBAExt",
+      "seeds": [
+        "Z9O9FAD9",
+        "Z8A06D70",
+        "ZUO9AOBC"
+      ],
+      "targets": [
+        "Z7C6CA8C",
+        "Z86Z0U89"
+      ],
+      "scores": [
+        [
+          0.2640681225725909,
+          1.0
+        ],
+        [
+          0.8315546295836225,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "OWMKaNoykSfP",
+      "seeds": [
+        "ZWAE0AIZ",
+        "ZOB0UW6C",
+        "ZWADZFOF"
+      ],
+      "targets": [
+        "ZW9DWUFI",
+        "Z66EF8FZ",
+        "ZWADAODZ",
+        "ZWA8ZDOI",
+        "Z8078OUD",
+        "ZWAD7CU6",
+        "ZZDBA8BE",
+        "ZZFOI00Z",
+        "Z898UOBA",
+        "Z7OAO909",
+        "ZW786AOU",
+        "ZW9DWUEE",
+        "ZO7ZUIAE",
+        "ZWBO0B99",
+        "ZWAE66U8",
+        "ZWBWWUW6",
+        "ZO66CI8Z",
+        "Z77C98EI",
+        "ZW7OAZZI"
+      ],
+      "scores": [
+        [
+          0.4818998405251556,
+          0.5263157894736842
+        ],
+        [
+          0.6274092458891772,
+          0.6842105263157895
+        ]
+      ]
+    },
+    {
+      "id": "EpkyP1RQHBS",
+      "seeds": [
+        "ZUUEFI87",
+        "ZUUEFI80",
+        "ZUUEFI88"
+      ],
+      "targets": [
+        "ZUUEFI8Z",
+        "ZUUEFI7F",
+        "Z6ZD9WEF",
+        "ZUUEFI8U",
+        "Z6IC98OU",
+        "ZUUEFI7D"
+      ],
+      "scores": [
+        [
+          0.09109240322345807,
+          0.8333333333333334
+        ],
+        [
+          0.15130120674940675,
+          0.8333333333333334
+        ]
+      ]
+    },
+    {
+      "id": "cZ0bhOacNI4c",
+      "seeds": [
+        "Z7UCU6OW",
+        "Z798DWW8",
+        "Z7WDD6OF"
+      ],
+      "targets": [
+        "Z7I6BCCO",
+        "Z7Z0DCU9",
+        "Z7U00WDE",
+        "Z7WIE7U6",
+        "Z7EIAIBE",
+        "Z7799E7O",
+        "Z7Z9ZBCU",
+        "Z6B0U8DD",
+        "Z779IW98",
+        "Z7C76UUB",
+        "Z7CWWFD6",
+        "Z7D7ZWAA",
+        "Z7D0A79E",
+        "Z7BUD987",
+        "Z7WWD9F0",
+        "Z6UF089D",
+        "Z78O967E"
+      ],
+      "scores": [
+        [
+          0.14279514403613733,
+          0.47058823529411764
+        ],
+        [
+          0.2426178552850034,
+          0.47058823529411764
+        ]
+      ]
+    },
+    {
+      "id": "HP5rJPBLsJGo",
+      "seeds": [
+        "ZW8W6UEF",
+        "ZZDOA0B7",
+        "ZZ90AZ7O"
+      ],
+      "targets": [
+        "ZUZ06O9I",
+        "Z69FIDW9",
+        "Z7UCU6OW",
+        "Z60U0Z6Z",
+        "ZZ9IZ897",
+        "ZZ9IZ898",
+        "ZZF0WUZU",
+        "ZZCU8ZZE",
+        "ZW8WOA0A",
+        "ZU0WF99U",
+        "Z7IBO8FC",
+        "ZZ9IU6WB",
+        "ZZECU7EA",
+        "ZZ9IAEC7",
+        "Z69WBO0I",
+        "Z7O06DF7",
+        "ZUEW60FC",
+        "ZW9BII7D",
+        "ZW7AUI8C",
+        "ZZ9U67ZO",
+        "ZOWUA7ZO",
+        "ZWB0ECDU",
+        "ZWBUCZ9U",
+        "ZZE070IF",
+        "ZOU7OB7I",
+        "ZZE80DC6",
+        "ZUO9AOB9",
+        "Z7EIEE06",
+        "Z7IBD0CU",
+        "ZWBIEWBI",
+        "ZU9AOO00",
+        "ZZ9IZ7FC",
+        "ZW7809OU",
+        "Z8OAF6BA",
+        "ZW9CFDU9",
+        "ZZ9O0AE8",
+        "Z6UFF9Z6",
+        "ZW9E6908",
+        "Z6AFC9WD",
+        "Z70BB67A",
+        "Z7D7ZWBW",
+        "ZZAZEZFB",
+        "Z7BZECA8",
+        "ZZ909ZEI",
+        "Z6ZU6E7O",
+        "ZOW6ZD6A",
+        "ZUACDWCU",
+        "ZZ9IU6WF",
+        "Z7BFZAIZ",
+        "Z6UBADAF",
+        "Z6A9IACZ",
+        "Z7W0CFIE",
+        "Z8UUZCUA",
+        "ZW7OCEOD",
+        "Z8B8WA6D"
+      ],
+      "scores": [
+        [
+          0.2032389337527008,
+          0.21818181818181817
+        ],
+        [
+          0.15139734109601002,
+          0.21818181818181817
+        ]
+      ]
+    },
+    {
+      "id": "U65VPJ2KcCGz",
+      "seeds": [
+        "Z7DE6I0A",
+        "Z6FCEA79",
+        "Z6EWIA7O"
+      ],
+      "targets": [
+        "Z6FCEA78",
+        "Z8W877FC",
+        "Z6FCEA77",
+        "Z8ZDE8F9",
+        "Z6DD0006",
+        "Z6FCEA7A"
+      ],
+      "scores": [
+        [
+          0.43444082469062006,
+          1.0
+        ],
+        [
+          0.6209936610035455,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "7IuDOMnDNHv",
+      "seeds": [
+        "Z7IBO8EB",
+        "ZWACDFWB",
+        "ZW6067EZ"
+      ],
+      "targets": [
+        "Z6O0CDBF",
+        "ZW66WEOW",
+        "ZW669EEU",
+        "Z6WB6C06",
+        "Z777FAWB",
+        "Z7WEZU0W",
+        "ZW8IBW76",
+        "ZW7WAFUE"
+      ],
+      "scores": [
+        [
+          0.3260595412115671,
+          0.875
+        ],
+        [
+          0.2529427027676571,
+          0.75
+        ]
+      ]
+    },
+    {
+      "id": "KM3RG5Yzipxq",
+      "seeds": [
+        "ZZ9IZ7FC",
+        "Z6C879WU",
+        "Z67CZDWA"
+      ],
+      "targets": [
+        "Z6E0O7DD",
+        "ZW8I76Z8",
+        "Z6A8BOIW",
+        "Z89DA8EW",
+        "ZW9BII7D",
+        "ZZWOFAW6",
+        "Z69BBZ98",
+        "Z8AOCAF0",
+        "ZOW6ZD6E",
+        "ZW8WZUAF",
+        "Z7WFBO87",
+        "Z6B9OD70",
+        "Z8F6Z6IB",
+        "ZUZ6ABAW",
+        "ZW78E8AC",
+        "Z6ZC6DOZ"
+      ],
+      "scores": [
+        [
+          0.0,
+          0.3125
+        ],
+        [
+          0.0,
+          0.25
+        ]
+      ]
+    },
+    {
+      "id": "QlwDiTFjuAiH",
+      "seeds": [
+        "ZW9DFW8O",
+        "Z6CZ6O98",
+        "Z6B6ZD9I"
+      ],
+      "targets": [
+        "ZUO80WOW",
+        "Z7BEOCWO",
+        "Z79AAO80",
+        "Z8IF8I96",
+        "Z6Z0B6BI",
+        "Z87Z6AI6",
+        "ZUO8O6E9",
+        "ZZD9BWCB",
+        "Z607O9FF",
+        "Z7W0CFIE",
+        "Z7EECZCC",
+        "Z69BBZ98",
+        "Z87CFIW7",
+        "ZWBWCA8B",
+        "ZUWIO0BO",
+        "Z8D0OFUB",
+        "Z7ODOEE0",
+        "Z6DIE60B",
+        "ZZADU0BU",
+        "ZZEEB07C",
+        "ZZCU8ZZE",
+        "Z68F0EFC",
+        "Z6CUFZAE",
+        "Z6Z0B66E",
+        "Z6Z0B6ZO",
+        "Z87997D8"
+      ],
+      "scores": [
+        [
+          0.22009176629808017,
+          0.5
+        ],
+        [
+          0.22009176629808017,
+          0.5
+        ]
+      ]
+    },
+    {
+      "id": "zVZCHCjUjetB",
+      "seeds": [
+        "Z7ABZECU",
+        "ZOWUWO0I",
+        "Z6IEOWD0"
+      ],
+      "targets": [
+        "ZWAEZFWB",
+        "ZUC90UU9",
+        "ZOADOC9W",
+        "ZW9BADUZ",
+        "ZW8IIUCB",
+        "Z87W06F7",
+        "ZWDEZFOA",
+        "ZZ9F8BDU",
+        "Z7BU9Z6A",
+        "Z7BOE0IU",
+        "Z7BZFEOI"
+      ],
+      "scores": [
+        [
+          0.70844095012329,
+          0.8181818181818182
+        ],
+        [
+          0.6489315753318465,
+          0.7272727272727273
+        ]
+      ]
+    },
+    {
+      "id": "ndCEUHwo1Fvg",
+      "seeds": [
+        "Z6BW76B7",
+        "Z8WBE0OI",
+        "Z9UIIW9F"
+      ],
+      "targets": [
+        "ZZB6IAWB",
+        "Z6BW76BO",
+        "ZZ9O0AE7"
+      ],
+      "scores": [
+        [
+          0.6797310500037655,
+          1.0
+        ],
+        [
+          0.9134015924715543,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "izUaFPPUGs2z",
+      "seeds": [
+        "Z8C0DO87",
+        "Z88EOECE",
+        "Z8UB6UZB"
+      ],
+      "targets": [
+        "Z88BAC9O"
+      ],
+      "scores": [
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "JnOC403IHm3s",
+      "seeds": [
+        "ZW69EU7E",
+        "ZZCIOBCO",
+        "ZW6AD7AA"
+      ],
+      "targets": [
+        "ZW6AD7B0"
+      ],
+      "scores": [
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "wa4f8nnzZ0hl",
+      "seeds": [
+        "ZOB0W6U8",
+        "ZO9ZDBDI",
+        "ZWAFCEAD"
+      ],
+      "targets": [
+        "ZWCOOAFW",
+        "ZW80ZOO7",
+        "ZW78DZDB",
+        "ZWZC9FW0",
+        "ZZBAU8DI",
+        "ZW7UBA7B",
+        "ZOB0B6FO",
+        "Z6FBAU0Z",
+        "ZWB0W098",
+        "ZOF979FD",
+        "ZW7F7W69",
+        "ZWAD0UO9",
+        "ZUC0AZEA",
+        "ZWDCZIDE",
+        "ZW9ACWB8",
+        "ZWZADO09",
+        "ZWADIW6I",
+        "ZW8WW68A",
+        "ZWADIW66",
+        "ZW70W0OA",
+        "ZWZ98Z0D",
+        "ZW67FW0D",
+        "ZWZD6CF9",
+        "ZW786ZA9",
+        "ZWZDZZZ8",
+        "ZOWB0UA6",
+        "ZW9CDBZD",
+        "ZW6I0788",
+        "ZW9AD6AU",
+        "ZUD69CUO",
+        "ZZWF9IIB",
+        "ZWZBA0E7",
+        "Z66090D8",
+        "ZW7UF08C",
+        "ZWZB06AZ",
+        "ZW7FZ9EO",
+        "ZW7I0ZWB",
+        "ZWZAIBI8",
+        "ZWZCEIZZ",
+        "ZW780WWE"
+      ],
+      "scores": [
+        [
+          0.0,
+          0.1
+        ],
+        [
+          0.06625422345438903,
+          0.15
+        ]
+      ]
+    },
+    {
+      "id": "Z3scDdkRYJJ6",
+      "seeds": [
+        "Z87Z6AI6",
+        "Z7AUA87I",
+        "Z7EIFO0W"
+      ],
+      "targets": [
+        "Z8DO0AI0",
+        "Z886I7IU",
+        "ZUO8O6E9",
+        "Z8ID7I8F",
+        "Z8CUIA6O",
+        "Z87CDUUA",
+        "Z6I9ZI8B"
+      ],
+      "scores": [
+        [
+          0.6695113240185051,
+          0.8571428571428571
+        ],
+        [
+          0.5119946377060679,
+          0.8571428571428571
+        ]
+      ]
+    },
+    {
+      "id": "IgWaD1hXGAdA",
+      "seeds": [
+        "ZW60FEAF",
+        "ZWZE6OOZ",
+        "Z8WC7BW6"
+      ],
+      "targets": [
+        "ZWZABZ86",
+        "ZW6UC0DW",
+        "ZWZAUDC9",
+        "ZW6078O6",
+        "Z7EICCUB",
+        "ZWZA6BA8",
+        "ZWZAUDCW",
+        "ZWZAIEZ7",
+        "Z8WC7BO0",
+        "Z76WED9F",
+        "ZWZFDF7U",
+        "Z7U7AA7E"
+      ],
+      "scores": [
+        [
+          0.06362078819895171,
+          0.5
+        ],
+        [
+          0.07336392209936005,
+          0.4166666666666667
+        ]
+      ]
+    },
+    {
+      "id": "ILWSNKKexrub",
+      "seeds": [
+        "ZZBBIIAE",
+        "ZW9CCBEI",
+        "ZWZCC79C"
+      ],
+      "targets": [
+        "ZWZB8F7W",
+        "ZW66WE08",
+        "Z7ZUF8E0",
+        "ZW7FDFD7",
+        "ZW6E7FEW",
+        "ZW78CA7W",
+        "ZW780WWE",
+        "ZWC0I767",
+        "ZUO6E0F7",
+        "ZW666CEB",
+        "Z698979U",
+        "ZZBAU8DI",
+        "ZWZDZZZ8",
+        "ZW8WW68A",
+        "ZW7FDFDA",
+        "ZWDUIEZ6",
+        "ZOOI6BBA",
+        "Z6609I8I",
+        "ZW7UD70W",
+        "ZOB0W6U8",
+        "ZW60C9ID",
+        "ZW78U6CA",
+        "Z6698AIW",
+        "ZWFFEBEA",
+        "ZWDUIEZ0",
+        "Z6BCCF9E",
+        "ZW9D9DFE",
+        "ZW7966OO",
+        "Z7C76UFU",
+        "ZOOI6BB7",
+        "ZW67FBBF",
+        "ZW78DZD9",
+        "ZOUAEFDI",
+        "ZOI6FI8U",
+        "Z6FIFD76",
+        "ZW7UBA76",
+        "Z80D6BEE",
+        "Z76OEU8U",
+        "ZW78DZD8",
+        "ZW8IBCC0",
+        "ZWADIWZD",
+        "ZUIB9WCW",
+        "ZWAEB9FF",
+        "ZOWB0UA6"
+      ],
+      "scores": [
+        [
+          0.40350157154648025,
+          0.25
+        ],
+        [
+          0.3557772116892465,
+          0.29545454545454547
+        ]
+      ]
+    },
+    {
+      "id": "u1SpFXE58Rw9",
+      "seeds": [
+        "ZW799A0O",
+        "ZWAEIZZZ",
+        "ZW809AE8"
+      ],
+      "targets": [
+        "ZW9ACF7O",
+        "ZW9ABW0E",
+        "ZW9D8ZZZ",
+        "ZW9CZDUC",
+        "ZW7C8D97",
+        "ZWABIBIB",
+        "Z7ZAWZUZ",
+        "ZW9DW0BI",
+        "ZW78D0FZ",
+        "ZW9CFDU9",
+        "Z7E7C789",
+        "ZW9C0CII",
+        "ZW78BW9D",
+        "ZW9BBUF6",
+        "ZW7FOEUD",
+        "ZW78679U",
+        "ZW9BADUZ",
+        "ZWAE0OZB",
+        "ZW7DAIDA",
+        "ZW9B8EW0",
+        "ZW6EO0Z8",
+        "ZW9BC87F"
+      ],
+      "scores": [
+        [
+          0.7026305163854645,
+          0.9545454545454546
+        ],
+        [
+          0.693761356516045,
+          0.9545454545454546
+        ]
+      ]
+    },
+    {
+      "id": "LpnPQh8WY3vZ",
+      "seeds": [
+        "ZWAECC9C",
+        "ZWAEW0AB",
+        "ZWAEU8W7"
+      ],
+      "targets": [
+        "Z6ABF989",
+        "ZWAE6A0C",
+        "ZW8IWOFZ",
+        "ZW8IWOEF",
+        "Z77C98UA",
+        "Z6F60I9D",
+        "ZW8IWOE7",
+        "ZW8IWOEU",
+        "ZW8IWOFU",
+        "Z7IC7EFO",
+        "Z6B0AFC8",
+        "ZW8IWOFO",
+        "Z6F86A79",
+        "ZW8IWOEO",
+        "Z7IC7FB0",
+        "ZWAE6A0D",
+        "ZW8IWOEZ",
+        "Z7IC7EEZ"
+      ],
+      "scores": [
+        [
+          1.0,
+          0.9444444444444444
+        ],
+        [
+          0.9305687780632227,
+          0.8888888888888888
+        ]
+      ]
+    },
+    {
+      "id": "U6JfBn8teBMm",
+      "seeds": [
+        "ZWAFW8EE",
+        "ZWAFW8EF",
+        "ZWAFE07O"
+      ],
+      "targets": [
+        "ZWAFE070",
+        "ZWAFE06C",
+        "ZWAFE06F",
+        "ZWAFW8FW",
+        "ZWAFE06D",
+        "ZWAFW8ED",
+        "ZWAFE07W",
+        "ZWAFW8F0"
+      ],
+      "scores": [
+        [
+          0.7973123008848119,
+          1.0
+        ],
+        [
+          0.7036341014013556,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "3wb7rbRHCfuf",
+      "seeds": [
+        "ZUCCWDEI",
+        "Z6E0O7DD",
+        "Z7D7ZW9W"
+      ],
+      "targets": [
+        "Z6U8DU9O",
+        "ZOEIUW0E",
+        "Z7OUDWA8",
+        "Z9W0ZOF8",
+        "Z79AIB9W",
+        "Z6ODF0IF",
+        "Z7AUAA6B",
+        "Z7DIAUEE",
+        "Z79ZDB8A",
+        "Z7Z0BA7W",
+        "ZZFDCI7E",
+        "Z7UCU9FF",
+        "Z77UFECI",
+        "Z7UABOAC",
+        "Z69BBZ98",
+        "Z7DZOEBO",
+        "Z6EF8O96",
+        "Z67EIZ7C",
+        "Z7I8B0II",
+        "Z89DA8EW",
+        "ZZC0ZIW0",
+        "Z7BEO07A",
+        "Z6CWO7UE",
+        "Z778AO8W",
+        "Z7AZBWDD",
+        "Z6E68CIW",
+        "Z6BZ7OO8",
+        "Z6B9OD70",
+        "Z6ZU6E7O",
+        "Z8F6Z6IB",
+        "ZUIEFWUZ",
+        "ZUO9AOBC",
+        "Z6OF6Z76",
+        "Z6C879WU",
+        "Z6B9BZ9O",
+        "Z6O6FBEB",
+        "Z88IA8U0",
+        "Z7OUW7E0",
+        "Z6AB77AW",
+        "ZUW8IOB0",
+        "Z6E9F6IZ",
+        "Z6ZC6DOZ",
+        "ZO89BOBW",
+        "Z7BZ9D8Z",
+        "ZZ9U67ZW",
+        "Z8AOOBCA",
+        "ZU7BII9Z",
+        "Z6BFUI6U",
+        "ZZF0IFIB",
+        "ZZE070WU",
+        "Z7O0EU89",
+        "Z67CZDWA",
+        "Z6UFF7EC",
+        "Z6A8BOIO",
+        "ZZAZWZ8Z",
+        "Z67ED799",
+        "Z6WB87BB",
+        "Z700C78F",
+        "Z7II6E6E",
+        "Z86076OI"
+      ],
+      "scores": [
+        [
+          0.6136525857537393,
+          0.48333333333333334
+        ],
+        [
+          0.6122496142821665,
+          0.4
+        ]
+      ]
+    },
+    {
+      "id": "vLnA6RdWNdUF",
+      "seeds": [
+        "ZWZ97WCU",
+        "ZWZA9W0A",
+        "ZWAD0EBF"
+      ],
+      "targets": [
+        "ZWAD08Z6",
+        "ZWZADU8Z",
+        "ZWZ97WC9",
+        "ZW78D7B7",
+        "ZW78D6B7",
+        "ZW78E90W",
+        "ZW78CU8U",
+        "ZWZ97WC8",
+        "ZW78D7CF",
+        "ZWZ97866",
+        "ZWADIU87",
+        "ZWZ9696W",
+        "ZW78D6BB",
+        "ZWZABEFE",
+        "ZW78D7CC",
+        "ZWZACWI9",
+        "ZWADIUZ6",
+        "ZW78D6B6",
+        "ZOFAF87A",
+        "ZW78D7UC",
+        "ZW78D8OO",
+        "ZWZADOO7"
+      ],
+      "scores": [
+        [
+          0.9216017310213247,
+          0.8181818181818182
+        ],
+        [
+          0.7967610662472993,
+          0.7727272727272727
+        ]
+      ]
+    },
+    {
+      "id": "eRSN3G3J4Mul",
+      "seeds": [
+        "ZU67IB0C",
+        "ZUZAC09I",
+        "ZOE6DIW6"
+      ],
+      "targets": [
+        "ZWAEA7DD",
+        "ZU6IEI66",
+        "ZOFBAAWC",
+        "ZWA868UD",
+        "ZO7Z068Z",
+        "ZU6DFUCU",
+        "ZOEDZI0D"
+      ],
+      "scores": [
+        [
+          0.08671382849411974,
+          0.42857142857142855
+        ],
+        [
+          0.22018418776246548,
+          0.42857142857142855
+        ]
+      ]
+    },
+    {
+      "id": "OXSsOTRA60tg",
+      "seeds": [
+        "Z8IOZFEZ",
+        "ZOAUEUF6",
+        "Z8IOZFE7"
+      ],
+      "targets": [
+        "Z7F7EWAB",
+        "ZOAUEUFZ",
+        "ZO8ZFZZB",
+        "Z7F7EWAC",
+        "Z8IWE9CA",
+        "ZO9F0BEI",
+        "ZO8ZZBZO",
+        "ZO9F0BEO",
+        "ZO9B8778",
+        "ZOA9F9FB",
+        "ZO8ZZBZW",
+        "ZO8A7ZUO",
+        "Z7F7EWAA",
+        "Z8IWE9CB",
+        "ZO8ZZBZU",
+        "ZO6E0ZZB",
+        "ZO8A7ZUU",
+        "ZO9F0BEW",
+        "ZZBOIC89"
+      ],
+      "scores": [
+        [
+          0.8205228949141826,
+          0.7368421052631579
+        ],
+        [
+          0.7753366239771086,
+          0.7368421052631579
+        ]
+      ]
+    },
+    {
+      "id": "ua3u1jItXyPS",
+      "seeds": [
+        "ZWABWFEC",
+        "Z8B9UA69",
+        "ZWA7WAZI"
+      ],
+      "targets": [
+        "ZWA7W6UU",
+        "ZWZD0EI0",
+        "ZW9D99EE"
+      ],
+      "scores": [
+        [
+          1.0,
+          1.0
+        ],
+        [
+          0.7844801364718913,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "9cBNJVot1e17",
+      "seeds": [
+        "Z87I9OZD",
+        "Z6W9U6E0",
+        "Z87I9OZ9"
+      ],
+      "targets": [
+        "ZZD7F7WW",
+        "Z7UFAE9W",
+        "Z6I968WA",
+        "Z7E860W0",
+        "Z7E79ZDC",
+        "ZZB8D9BD",
+        "Z6U76BFC",
+        "Z87I9OZC",
+        "Z7E860IF",
+        "ZZEBC6O6",
+        "Z87I9OZ8",
+        "Z7E860WI"
+      ],
+      "scores": [
+        [
+          0.4826366372598628,
+          0.9166666666666666
+        ],
+        [
+          0.45484422125791796,
+          0.9166666666666666
+        ]
+      ]
+    },
+    {
+      "id": "eQw5ik8N5UFG",
+      "seeds": [
+        "ZUEBF90W",
+        "Z6B6ZF60",
+        "ZWBUU0ZE"
+      ],
+      "targets": [
+        "ZWC9A0WC",
+        "ZZWZBUO6",
+        "ZU0AFUDI",
+        "ZUAE700W"
+      ],
+      "scores": [
+        [
+          0.9558295932317544,
+          1.0
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "MndJNAZdoFUt",
+      "seeds": [
+        "ZWADEZAF",
+        "ZOACFBBU",
+        "ZO880D9W"
+      ],
+      "targets": [
+        "ZW8IC9BZ",
+        "ZWCI07BC"
+      ],
+      "scores": [
+        [
+          0.5802792108518124,
+          1.0
+        ],
+        [
+          0.5437713091520254,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "gPhvR6ZJC7nx",
+      "seeds": [
+        "ZZ9IZ897",
+        "Z8AOCAF8",
+        "Z9OEUOCB"
+      ],
+      "targets": [
+        "ZOIWBBUA",
+        "Z7UF0F60",
+        "ZW8WZUAF",
+        "ZW8WZ8FO",
+        "Z6WB6CWZ"
+      ],
+      "scores": [
+        [
+          0.0,
+          0.2
+        ],
+        [
+          0.0,
+          0.4
+        ]
+      ]
+    },
+    {
+      "id": "udsb0bCFAnbn",
+      "seeds": [
+        "ZZ9O0AED",
+        "ZZADU0BU",
+        "Z7WEO76A"
+      ],
+      "targets": [
+        "Z88WECDF",
+        "ZZB8UW0E",
+        "ZUUABI97",
+        "Z6FCEA79",
+        "Z79AAO8I",
+        "Z7W0Z7FZ",
+        "Z6ZU6E7O",
+        "Z6A0WFWW",
+        "Z8C986ZU",
+        "Z9IU0WOW",
+        "ZZADU8ZD",
+        "ZW9BCU0D",
+        "Z6C0DZZ9",
+        "ZUO8O6E9",
+        "Z7W0CFIE",
+        "Z9ZZCDCZ",
+        "Z96FFIBE",
+        "Z6AFC9WD",
+        "Z7WDD68I",
+        "ZU0WF99U",
+        "ZUFZZE8F",
+        "Z7E9OI09"
+      ],
+      "scores": [
+        [
+          0.1487639058405727,
+          0.3181818181818182
+        ],
+        [
+          0.1681522864689108,
+          0.36363636363636365
+        ]
+      ]
+    },
+    {
+      "id": "nz0xr8dZJNwN",
+      "seeds": [
+        "Z8IWEID8",
+        "Z779IW98",
+        "ZZD0EODC"
+      ],
+      "targets": [
+        "Z779OW9F",
+        "Z7B08D68",
+        "Z7EZIZCZ",
+        "Z7907AUI",
+        "Z7A9B7I8",
+        "Z6BW76BO",
+        "Z69W9BED",
+        "ZZ9DC87I",
+        "ZW9E86OB",
+        "Z9U0977D",
+        "Z79FWIZE",
+        "Z7WEZU00",
+        "Z6BZ7OO6",
+        "Z7W8EC89",
+        "ZW79008D",
+        "Z6OZU0DE",
+        "Z6BW76B7",
+        "Z7B08D6F",
+        "Z7EZIZCU",
+        "ZO8DWUIO",
+        "Z6BCWIC7",
+        "ZUC076BU",
+        "Z7O7OU90",
+        "Z7A9B7I7"
+      ],
+      "scores": [
+        [
+          0.06625422345438903,
+          0.2916666666666667
+        ],
+        [
+          0.11004588314904008,
+          0.3333333333333333
+        ]
+      ]
+    },
+    {
+      "id": "DBqSPWOneL0X",
+      "seeds": [
+        "Z7WAWIIE",
+        "Z67UBI08",
+        "Z6ZFEOI8"
+      ],
+      "targets": [
+        "Z67WOB8O",
+        "Z6Z8UAAU",
+        "ZZCBE7BU",
+        "Z69AO98C",
+        "Z70OZ0OA",
+        "Z6WOZUCE",
+        "Z7W99698",
+        "Z60ZEZD6",
+        "Z68ODIE0",
+        "Z6II9CBZ",
+        "Z7I9U7IW"
+      ],
+      "scores": [
+        [
+          0.7917267193679839,
+          0.8181818181818182
+        ],
+        [
+          0.7222954974312066,
+          0.8181818181818182
+        ]
+      ]
+    },
+    {
+      "id": "b74eIoK6mV9o",
+      "seeds": [
+        "ZZ90EA6F",
+        "Z70F7CUA",
+        "ZWAFW89F"
+      ],
+      "targets": [
+        "ZW80687A",
+        "ZW809AE8",
+        "ZW7UOFIA",
+        "ZZDI9B7U",
+        "ZWCO6C7A",
+        "ZW7OCCEI",
+        "Z70WU9F8"
+      ],
+      "scores": [
+        [
+          0.6018528690261677,
+          1.0
+        ],
+        [
+          0.6813099484589352,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "JXfi5YRSH753",
+      "seeds": [
+        "ZWZAOEDE",
+        "ZWZ978D6",
+        "ZW9BI00B"
+      ],
+      "targets": [
+        "ZWZ97FZO",
+        "ZW6UAODW",
+        "ZW7WWAC8",
+        "ZWZ97FZC",
+        "ZWZ96CBW",
+        "ZW7O997B",
+        "ZWZ979OU",
+        "ZW6UCCDO",
+        "ZWZ98UF0"
+      ],
+      "scores": [
+        [
+          0.3525683241217281,
+          1.0
+        ],
+        [
+          0.22664574704164425,
+          0.8888888888888888
+        ]
+      ]
+    },
+    {
+      "id": "wQsWpIvf5nFL",
+      "seeds": [
+        "ZZADU08I",
+        "ZZADUZEZ",
+        "ZZADUIWA"
+      ],
+      "targets": [
+        "ZZADUIW6",
+        "Z6IB86ID",
+        "ZZADUIW8",
+        "Z6B9OBAW",
+        "ZW9C0WDF",
+        "ZW9DOC8Z",
+        "Z6O6F7WI",
+        "ZOFZWUOW",
+        "Z8AOCAF0",
+        "Z66B689B",
+        "ZOFZWUWE",
+        "ZW8II8CO",
+        "Z7OOFA07",
+        "ZW8IDZ6B",
+        "Z68I9C08",
+        "Z6A9ID08",
+        "ZW9CO9IO"
+      ],
+      "scores": [
+        [
+          0.3030820301798826,
+          0.47058823529411764
+        ],
+        [
+          0.38363315291837646,
+          0.47058823529411764
+        ]
+      ]
+    },
+    {
+      "id": "ETdBg3OxEw9Q",
+      "seeds": [
+        "Z8CWE9C6",
+        "ZO89BOBW",
+        "ZW9FU9OW"
+      ],
+      "targets": [
+        "ZZ9IOBOI",
+        "ZZ98CW7W",
+        "Z7EOAI9F",
+        "Z887D90C",
+        "Z76O8IFC",
+        "Z6FAWEZ7",
+        "Z6FAWEZ8",
+        "Z86AC6Z9",
+        "Z6FAWEZ9",
+        "Z86076OI",
+        "Z6FAWEZA"
+      ],
+      "scores": [
+        [
+          0.576669299949219,
+          1.0
+        ],
+        [
+          0.78180487222265,
+          0.9090909090909091
+        ]
+      ]
+    },
+    {
+      "id": "BzywG8epERP6",
+      "seeds": [
+        "ZW7UZBFA",
+        "ZW78A8CD",
+        "ZW6BEZBB"
+      ],
+      "targets": [
+        "ZW6BEZC6",
+        "ZW78FEFW",
+        "Z9WIUD7I",
+        "ZW7UAI8U",
+        "ZW79B9W7",
+        "ZW6IIW0E",
+        "ZW78IDOZ",
+        "ZW808U7Z",
+        "ZW6EBE89",
+        "Z6BIZIIU",
+        "ZW7O7EB7",
+        "ZW7OOF87",
+        "ZW9AEZEB",
+        "ZW6BEZ9A",
+        "ZW78A8CB",
+        "ZW7FIZBD",
+        "ZWZBEUIA",
+        "ZW7UAI8A",
+        "ZW7UAI9O",
+        "ZW7OOF78",
+        "ZW789D9F",
+        "ZWZBEUIE",
+        "ZW6BEZA8",
+        "ZWZBEUIB"
+      ],
+      "scores": [
+        [
+          0.6175852859163219,
+          0.875
+        ],
+        [
+          0.40112489502598436,
+          0.9166666666666666
+        ]
+      ]
+    },
+    {
+      "id": "f6jkIhsMD0qe",
+      "seeds": [
+        "ZW666FOW",
+        "ZWZCAA8W",
+        "ZW6FFCZA"
+      ],
+      "targets": [
+        "ZW6UDI0F",
+        "ZW6UBCD8",
+        "ZWZBIUDU",
+        "ZW78U67A",
+        "ZW7076E7",
+        "ZW66CEDO",
+        "ZW68O8O9",
+        "ZW7U80IE",
+        "ZW7O6WUZ",
+        "ZW7WFIFZ",
+        "ZW786ZC0",
+        "ZW7W98DO",
+        "ZWZAC6AA",
+        "ZW6Z0E7U",
+        "ZW6UDIII",
+        "ZW9CA987",
+        "ZWZCAAA6"
+      ],
+      "scores": [
+        [
+          0.4658230948382866,
+          0.5882352941176471
+        ],
+        [
+          0.2489083270225946,
+          0.5294117647058824
+        ]
+      ]
+    },
+    {
+      "id": "d5hmmoOiOBc",
+      "seeds": [
+        "Z6CWCDBC",
+        "ZWADIWOW",
+        "ZZUUI8O9"
+      ],
+      "targets": [
+        "ZZAFW996",
+        "ZWZAIBIE",
+        "ZO7B7A70",
+        "ZZCIOW09",
+        "ZUFBWUWZ",
+        "Z8B7DF9D",
+        "ZW6CIBFA",
+        "ZWZAIBI6",
+        "ZW78FEFW",
+        "ZW9E070E",
+        "Z7OAUCOZ",
+        "ZW9E07I8",
+        "ZWZ97I9I",
+        "Z6BCCF9F"
+      ],
+      "scores": [
+        [
+          0.31488013066763093,
+          0.35714285714285715
+        ],
+        [
+          0.22009176629808017,
+          0.35714285714285715
+        ]
+      ]
+    },
+    {
+      "id": "vytqOn5Xwy0",
+      "seeds": [
+        "Z77IIU9A",
+        "Z69C9IBB",
+        "Z6DBIDDW"
+      ],
+      "targets": [
+        "Z7I7Z7EW",
+        "Z69OIDOW",
+        "Z6AZZBIA",
+        "Z6D60A9C",
+        "Z70UODEU",
+        "Z6WEIE6D",
+        "Z86I6DEA"
+      ],
+      "scores": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.09791292534996782,
+          0.7142857142857143
+        ]
+      ]
+    },
+    {
+      "id": "wrQpkKYsYNp8",
+      "seeds": [
+        "ZW6I0AOF",
+        "ZW78E70C",
+        "ZWZCDAC0"
+      ],
+      "targets": [
+        "ZWZAEW0E",
+        "ZWZAEWZA",
+        "Z6Z70DIE",
+        "ZW78E8AW",
+        "ZWZAEBC9",
+        "Z6Z70DO0",
+        "Z6Z70DW9",
+        "ZW78E6UI",
+        "Z6Z70DI9",
+        "Z6Z70DWC",
+        "ZWZAA87D",
+        "ZW78E8F7",
+        "ZW6UBO96"
+      ],
+      "scores": [
+        [
+          0.42838543210841196,
+          0.38461538461538464
+        ],
+        [
+          0.5473983622993502,
+          0.38461538461538464
+        ]
+      ]
+    },
+    {
+      "id": "DYqMEqWzyzTK",
+      "seeds": [
+        "Z6900DOI",
+        "Z6B0Z77C",
+        "Z77Z7E6I"
+      ],
+      "targets": [
+        "Z7UF7FC6",
+        "Z7UF7FCU",
+        "Z6C87970",
+        "Z6A7ZOCU",
+        "Z7OOA7Z9",
+        "Z778IOZU",
+        "Z76EZE8E",
+        "Z7BCDFA9",
+        "Z7UF7FCZ",
+        "Z6AD6O8F",
+        "Z69OIDO6",
+        "Z6AA07CB",
+        "Z6AB77BW",
+        "Z8WAUZC8"
+      ],
+      "scores": [
+        [
+          0.933745776545611,
+          0.9285714285714286
+        ],
+        [
+          0.866947989864271,
+          0.8571428571428571
+        ]
+      ]
+    }
+  ],
+  "v7": {
+    "ndcg10": 0.40111889159260716,
+    "recall100": 0.690345947413002
+  },
+  "viemuse": {
+    "ndcg10": 0.42497483705673356,
+    "recall100": 0.6771418480853679
+  },
+  "paired": {
+    "ndcg10": {
+      "mean": 0.02385594546412633,
+      "ci95": [
+        0.003721588823871582,
+        0.04444795682859444
+      ],
+      "wins": 70,
+      "ties": 32,
+      "losses": 58
+    },
+    "recall100": {
+      "mean": -0.013204099327634172,
+      "ci95": [
+        -0.02465531904308506,
+        -0.002215774684537509
+      ],
+      "wins": 25,
+      "ties": 96,
+      "losses": 39
+    }
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "protocol": "Full catalog; validation selects audio weight by NDCG@10, then Recall@100. Existing 0.45/0.45/0.10 weights scaled by (1-audio_weight); missing modalities renormalized per candidate. Test is historically reused.",
+  "validation": {
+    "0.0": {
+      "queries": 341,
+      "audio_seed_queries": 184,
+      "ndcg@10": 0.3593025485873222,
+      "recall@100": 0.47624878777175644,
+      "catalog_coverage@100": 0.4712018140589569,
+      "audio_seed_only": {
+        "ndcg@10": 0.25395379360644166,
+        "recall@100": 0.34455333945135225
+      },
+      "minus_baseline": {
+        "ndcg@10": {
+          "mean": 0.0,
+          "paired_bootstrap_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "recall@100": {
+          "mean": 0.0,
+          "paired_bootstrap_95ci": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "0.1": {
+      "queries": 341,
+      "audio_seed_queries": 184,
+      "ndcg@10": 0.3394973214702574,
+      "recall@100": 0.4438406712940372,
+      "catalog_coverage@100": 0.45724751439037153,
+      "audio_seed_only": {
+        "ndcg@10": 0.21724954117753348,
+        "recall@100": 0.28449264532688345
+      },
+      "minus_baseline": {
+        "ndcg@10": {
+          "mean": -0.01980522711706485,
+          "paired_bootstrap_95ci": [
+            -0.028304776049335352,
+            -0.01242725066376195
+          ]
+        },
+        "recall@100": {
+          "mean": -0.032408116477719254,
+          "paired_bootstrap_95ci": [
+            -0.042812154525015404,
+            -0.02235902302856898
+          ]
+        }
+      }
+    },
+    "0.2": {
+      "queries": 341,
+      "audio_seed_queries": 184,
+      "ndcg@10": 0.33120176657585976,
+      "recall@100": 0.42566397824476493,
+      "catalog_coverage@100": 0.45504971219256934,
+      "audio_seed_only": {
+        "ndcg@10": 0.20187571390041617,
+        "recall@100": 0.250806491360569
+      },
+      "minus_baseline": {
+        "ndcg@10": {
+          "mean": -0.028100782011462447,
+          "paired_bootstrap_95ci": [
+            -0.03968011772621755,
+            -0.01749281148375874
+          ]
+        },
+        "recall@100": {
+          "mean": -0.050584809526991556,
+          "paired_bootstrap_95ci": [
+            -0.06648731932804355,
+            -0.03587496222226766
+          ]
+        }
+      }
+    },
+    "0.3": {
+      "queries": 341,
+      "audio_seed_queries": 184,
+      "ndcg@10": 0.32935019886545147,
+      "recall@100": 0.4168549325418208,
+      "catalog_coverage@100": 0.4571777428920286,
+      "audio_seed_only": {
+        "ndcg@10": 0.19844427591536604,
+        "recall@100": 0.23448103166109122
+      },
+      "minus_baseline": {
+        "ndcg@10": {
+          "mean": -0.029952349721870712,
+          "paired_bootstrap_95ci": [
+            -0.042064406687863654,
+            -0.01939185523467762
+          ]
+        },
+        "recall@100": {
+          "mean": -0.05939385522993559,
+          "paired_bootstrap_95ci": [
+            -0.07777678071180714,
+            -0.042790382697986434
+          ]
+        }
+      }
+    }
+  },
+  "selected_audio_weight": 0.0,
+  "best_nonzero_on_validation": 0.1,
+  "test": {
+    "0.0": {
+      "queries": 158,
+      "audio_seed_queries": 109,
+      "ndcg@10": 0.2958524339719398,
+      "recall@100": 0.415266880011488,
+      "catalog_coverage@100": 0.2741671027385313,
+      "audio_seed_only": {
+        "ndcg@10": 0.21618113318230064,
+        "recall@100": 0.3139124459328925
+      },
+      "minus_baseline": {
+        "ndcg@10": {
+          "mean": 0.0,
+          "paired_bootstrap_95ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "recall@100": {
+          "mean": 0.0,
+          "paired_bootstrap_95ci": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "0.1": {
+      "queries": 158,
+      "audio_seed_queries": 109,
+      "ndcg@10": 0.27333493235996004,
+      "recall@100": 0.3787564691222534,
+      "catalog_coverage@100": 0.265864294435723,
+      "audio_seed_only": {
+        "ndcg@10": 0.18354108497410968,
+        "recall@100": 0.26098909803840575
+      },
+      "minus_baseline": {
+        "ndcg@10": {
+          "mean": -0.022517501611979813,
+          "paired_bootstrap_95ci": [
+            -0.03641011267289205,
+            -0.01097508715942746
+          ]
+        },
+        "recall@100": {
+          "mean": -0.03651041088923455,
+          "paired_bootstrap_95ci": [
+            -0.057887747027446305,
+            -0.0201689370243388
+          ]
+        }
+      }
+    }
+  }
+}

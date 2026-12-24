@@ -1,0 +1,31 @@
+{
+  "source": "https://raw.githubusercontent.com/JiayuLi-997/SiTunes_dataset/main/SiTunes/",
+  "sha256": {
+    "music_metadata/music_info_withname.csv": "88f9d88a2a57777243ecd7f90dfc73bfb22205f3ded206ca9e76693d730470e8",
+    "Stage1/interactions.csv": "032453ab294a4e1b20f32ad652a55b256dc5ac527e3dd5eeb761c4579ee75f74",
+    "Stage2/interactions.csv": "cc58be9e8ecec613f01e22e9d1ad4f76cac6d152f2b0c4dafb69b306f0b12f87",
+    "Stage3/interactions.csv": "074c335396510c563d24c22942d0e042534d1d6ad5ce2b352a4b6a22298adfd3"
+  },
+  "metadata_rows": 936,
+  "unique_matched_items": 0,
+  "stages": {
+    "1": {
+      "interactions": 600,
+      "matched_ratings": 0,
+      "matched_users": 0,
+      "ratings": {}
+    },
+    "2": {
+      "interactions": 897,
+      "matched_ratings": 0,
+      "matched_users": 0,
+      "ratings": {}
+    },
+    "3": {
+      "interactions": 509,
+      "matched_ratings": 0,
+      "matched_users": 0,
+      "ratings": {}
+    }
+  }
+}

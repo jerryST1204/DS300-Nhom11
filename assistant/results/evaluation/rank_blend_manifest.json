@@ -1,0 +1,37 @@
+{
+  "seed": 3022,
+  "test": [
+    "zQv85w2Ek2ra",
+    "9UAQuNjWl2bK",
+    "xjgP8mtErW2J",
+    "ofglc7Fs9ETZ",
+    "2YjbfCKzqA2",
+    "QFsjzdFciw6V",
+    "Z3nXw1ZGnx8m",
+    "3mXbB27mmaIN",
+    "kHmKjhD32mem",
+    "k6M2mbdRSSNF",
+    "cZFLiJ3Nh3ZF",
+    "uebITpNyVPAa",
+    "3eylZaM5K3zo",
+    "tqYkGYwSqFat",
+    "9ICxxh7wbirg",
+    "tgNxFJo28U1B",
+    "ftofTauNOQEC",
+    "7GSMFMUuuCCC",
+    "nyQIDFMNMnI",
+    "MMm0MLuOBz9",
+    "adkl7XnxbllJ",
+    "GkACYCJiMX0T",
+    "Yu8qSsDi51LV",
+    "nQvY9vI5xX1I"
+  ],
+  "weights": [
+    0.1,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "selection": "Best nonzero weight on exposed NCT V3, ties prefer smaller"
+}

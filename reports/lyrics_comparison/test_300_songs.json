@@ -1,0 +1,1066 @@
+{
+  "unique_songs": 300,
+  "queries": 19,
+  "seed_slots": 57,
+  "target_slots": 291,
+  "catalog_size": 28665,
+  "protocol": "Test playlist subset; all seeds and targets have lyrics. Candidates from full catalog. Exploratory, selected subset.",
+  "summary": {
+    "content": {
+      "ndcg10": {
+        "off": 0.03835224834325617,
+        "on": 0.03642880533087966,
+        "paired": {
+          "mean": -0.0019234430123765032,
+          "ci95": [
+            -0.026712533781661683,
+            0.028853825240672728
+          ],
+          "wins": 2,
+          "ties": 12,
+          "losses": 5
+        }
+      },
+      "recall100": {
+        "off": 0.10144179695882058,
+        "on": 0.14713250074574644,
+        "paired": {
+          "mean": 0.04569070378692579,
+          "ci95": [
+            0.007723235176286856,
+            0.08316307121223449
+          ],
+          "wins": 10,
+          "ties": 7,
+          "losses": 2
+        }
+      }
+    },
+    "rrf_mmr": {
+      "ndcg10": {
+        "off": 0.21455100555687745,
+        "on": 0.21073489710397975,
+        "paired": {
+          "mean": -0.003816108452897715,
+          "ci95": [
+            -0.019985996805356003,
+            0.00684279571635495
+          ],
+          "wins": 3,
+          "ties": 15,
+          "losses": 1
+        }
+      },
+      "recall100": {
+        "off": 0.3940214733606046,
+        "on": 0.43795938823401714,
+        "paired": {
+          "mean": 0.04393791487341252,
+          "ci95": [
+            0.005390118369736267,
+            0.09581057930629984
+          ],
+          "wins": 6,
+          "ties": 12,
+          "losses": 1
+        }
+      }
+    }
+  },
+  "rows": [
+    {
+      "playlist_id": "Mru51g5ukPrJ",
+      "seed_ids": [
+        "Z7F7BEE7",
+        "Z7WAIFAF",
+        "Z8DIE7WB"
+      ],
+      "excluded_ids": [
+        "Z7F7BEE7",
+        "Z7WAIFAF",
+        "Z8DIE7WB"
+      ],
+      "target_ids": [
+        "ZZ90EA6F",
+        "Z6ZC6DOZ",
+        "ZU07809A",
+        "ZZ9I7F9B",
+        "Z8DW0UW7",
+        "Z7FCFIZ6",
+        "ZOEIUW0E",
+        "Z8087IO7",
+        "Z6UFF9Z6",
+        "Z7F8BAA6",
+        "Z7IBO8FC",
+        "Z7BZECA8",
+        "ZZBFZ0F8",
+        "Z7EF89UE",
+        "ZZCOAABI",
+        "ZOU7OB7I",
+        "ZW78DOZW",
+        "ZUFCEDEC",
+        "Z7BEO07A"
+      ],
+      "metrics": {
+        "off": {
+          "content": {
+            "ndcg10": 0.09478836436955078,
+            "recall100": 0.10526315789473684
+          },
+          "rrf_mmr": {
+            "ndcg10": 0.23365080824310533,
+            "recall100": 0.2631578947368421
+          }
+        },
+        "on": {
+          "content": {
+            "ndcg10": 0.08514311764162098,
+            "recall100": 0.10526315789473684
+          },
+          "rrf_mmr": {
+            "ndcg10": 0.23365080824310533,
+            "recall100": 0.2631578947368421
+          }
+        }
+      }
+    },
+    {
+      "playlist_id": "KhqovkDYo3Cp",
+      "seed_ids": [
+        "Z6D78OFD",
+        "Z6D78U0O",
+        "Z6786OZO"
+      ],
+      "excluded_ids": [
+        "Z6D78OFD",
+        "Z6D78U0O",
+        "Z6786OZO"
+      ],
+      "target_ids": [
+        "Z6D78U00",
+        "Z6D78U0I",
+        "Z66EWOAF"
+      ],
+      "metrics": {
+        "off": {
+          "content": {
+            "ndcg10": 0.38364913903790027,
+            "recall100": 1.0
+          },
+          "rrf_mmr": {
+            "ndcg10": 0.9217868789962071,
+            "recall100": 1.0
+          }
+        },
+        "on": {
+          "content": {
+            "ndcg10": 0.3235866969737877,
+            "recall100": 1.0
+          },
+          "rrf_mmr": {
+            "ndcg10": 0.9325210919548239,
+            "recall100": 1.0
+          }
+        }
+      }
+    },
+    {
+      "playlist_id": "wzdfn5rjlM9s",
+      "seed_ids": [
+        "ZW8WZUAF",
+        "ZZ9IZ7FC",
+        "ZZ9IZ897"
+      ],
+      "excluded_ids": [
+        "ZW8WZUAF",
+        "ZZ9IZ7FC",
+        "ZZ9IZ897"
+      ],
+      "target_ids": [
+        "Z7DIAUEE",
+        "Z7Z0BA7W",
+        "Z776WCD0",
+        "Z8AOCAF0",
+        "ZUW8IOB0",
+        "ZUO9AOBC",
+        "ZZFDCI7E"
+      ],
+      "metrics": {
+        "off": {
+          "content": {
+            "ndcg10": 0.0,
+            "recall100": 0.0
+          },
+          "rrf_mmr": {
+            "ndcg10": 0.0,
+            "recall100": 0.42857142857142855
+          }
+        },
+        "on": {
+          "content": {
+            "ndcg10": 0.0,
+            "recall100": 0.14285714285714285
+          },
+          "rrf_mmr": {
+            "ndcg10": 0.0,
+            "recall100": 0.5714285714285714
+          }
+        }
+      }
+    },
+    {
+      "playlist_id": "XngK7v4PQrcB",
+      "seed_ids": [
+        "ZWB00D7F",
+        "Z7U7IF8E",
+        "Z6ZBB8ZZ"
+      ],
+      "excluded_ids": [
+        "ZWB00D7F",
+        "Z7U7IF8E",
+        "Z6ZBB8ZZ"
+      ],
+      "target_ids": [
+        "ZOEFE9D0",
+        "Z9WD67AW",
+        "ZWBUOF07",
+        "Z8E9C779",
+        "ZZ9I90FC",
+        "ZUEW60FC",
+        "Z7ABCAOB",
+        "ZZ9IOEIW",
+        "Z8E9F887",
+        "ZWBUC79I",
+        "ZWC6DUFW",
+        "Z6BU0W9E",
+        "ZZDOA09I",
+        "Z6WIW6ZO",
+        "ZZC7DIEU",
+        "Z8C6OWF9",
+        "ZZA9C0C7",
+        "ZWCW788Z",
+        "ZZC7BEII",
+        "ZW77F8E7",
+        "Z7D0A79E",
+        "Z89EBCDW",
+        "ZZ98CW7W"
+      ],
+      "metrics": {
+        "off": {
+          "content": {
+            "ndcg10": 0.0,
+            "recall100": 0.043478260869565216
+          },
+          "rrf_mmr": {
+            "ndcg10": 0.07839826897867533,
+            "recall100": 0.391304347826087
+          }
+        },
+        "on": {
+          "content": {
+            "ndcg10": 0.0,
+            "recall100": 0.043478260869565216
+          },
+          "rrf_mmr": {
+            "ndcg10": 0.08514311764162098,
+            "recall100": 0.34782608695652173
+          }
+        }
+      }
+    },
+    {
+      "playlist_id": "1lbGLNc9wBCX",
+      "seed_ids": [
+        "Z70WEIW8",
+        "Z70UUZU0",
+        "Z6FWCOO0"
+      ],
+      "excluded_ids": [
+        "Z70WEIW8",
+        "Z70UUZU0",
+        "Z6FWCOO0"
+      ],
+      "target_ids": [
+        "Z69C9IB7",
+        "Z70WU9F8",
+        "Z706FCB6",
+        "Z6FCEEF9",
+        "Z6FW00U6",
+        "Z6FE8WOF",
+        "Z70WEIWI",
+        "Z70OZIIB",
+        "Z6C86FIW",
+        "Z6F688A7",
+        "Z700DDZW",
+        "Z6EUB99Z",
+        "Z700D686",
+        "Z6ED68UB",
+        "Z70U0B98",
+        "Z6FZF06U",
+        "Z6EWUA0Z",
+        "Z6AABFU6",
+        "Z6E0ZI9U",
+        "Z70ACF6A",
+        "Z6DA0D09",
+        "Z6E89ZAF",
+        "Z6DCE9OI"
+      ],
+      "metrics": {
+        "off": {
+          "content": {
+            "ndcg10": 0.07839826897867533,
+            "recall100": 0.043478260869565216
+          },
+          "rrf_mmr": {
+            "ndcg10": 0.677273373952691,
+            "recall100": 0.8695652173913043
+          }
+        },
+        "on": {
+          "content": {
+            "ndcg10": 0.0,
+            "recall100": 0.13043478260869565
+          },
+          "rrf_mmr": {
+            "ndcg10": 0.7183627972686238,
+            "recall100": 0.8695652173913043
+          }
+        }
+      }
+    },
+    {
+      "playlist_id": "elXo7VOMhQ1f",
+      "seed_ids": [
+        "Z7E9OI08",
+        "Z7AWZA89",
+        "Z8WIZBU8"
+      ],
+      "excluded_ids": [
+        "Z7E9OI08",
+        "Z7AWZA89",
+        "Z8WIZBU8"
+      ],
+      "target_ids": [
+        "Z8700IZ9",
+        "Z890F6ZE",
+        "Z8DW9UW0",
+        "Z7W0IBI9",
+        "Z7AF0FBB",
+        "Z77Z8ID8",
+        "ZZBEUO99",
+        "Z8D6EOUW",
+        "Z7I0OFE0"
+      ],
+      "metrics": {
+        "off": {
+          "content": {
+            "ndcg10": 0.0,
+            "recall100": 0.0
+          },
+          "rrf_mmr": {
+            "ndcg10": 0.0,
+            "recall100": 0.2222222222222222
+          }
+        },
+        "on": {
+          "content": {
+            "ndcg10": 0.0,
+            "recall100": 0.1111111111111111
+          },
+          "rrf_mmr": {
+            "ndcg10": 0.0,
+            "recall100": 0.2222222222222222
+          }
+        }
+      }
+    },
+    {
+      "playlist_id": "IT8i2mzLjJcK",
+      "seed_ids": [
+        "Z8IZ6768",
+        "Z6IWFZWB",
+        "ZZA07BED"
+      ],
+      "excluded_ids": [
+        "Z8IZ6768",
+        "Z6IWFZWB",
+        "ZZA07BED"
+      ],
+      "target_ids": [
+        "Z6A8B8FI",
+        "ZZO0F8BW",
+        "ZW7BOW7C",
+        "ZW7DAIDA",
+        "ZO6CWUFO",
+        "ZWADIOCC",
+        "ZWB0O08F"
+      ],
+      "metrics": {
+        "off": {
+          "content": {
+            "ndcg10": 0.0,
+            "recall100": 0.0
+          },
+          "rrf_mmr": {
+            "ndcg10": 0.0,
+            "recall100": 0.14285714285714285
+          }
+        },
+        "on": {
+          "content": {
+            "ndcg10": 0.0,
+            "recall100": 0.0
+          },
+          "rrf_mmr": {
+            "ndcg10": 0.0,
+            "recall100": 0.14285714285714285
+          }
+        }
+      }
+    },
+    {
+      "playlist_id": "OiFFEz4u595t",
+      "seed_ids": [
+        "ZOU7OB7I",
+        "ZUI0IOUA",
+        "ZU0C7D9C"
+      ],
+      "excluded_ids": [
+        "ZOU7OB7I",
+        "ZUI0IOUA",
+        "ZU0C7D9C"
+      ],
+      "target_ids": [
+        "ZOEOOC6D",
+        "ZU0WU9EF",
+        "ZU0C7BOF",
+        "ZU0E8DO0",
+        "ZU0DOC8F"
+      ],
+      "metrics": {
+        "off": {
+          "content": {
+            "ndcg10": 0.0,
+            "recall100": 0.0
+          },
+          "rrf_mmr": {
+            "ndcg10": 0.0,
+            "recall100": 0.2
+          }
+        },
+        "on": {
+          "content": {
+            "ndcg10": 0.0,
+            "recall100": 0.2
+          },
+          "rrf_mmr": {
+            "ndcg10": 0.0,
+            "recall100": 0.6
+          }
+        }
+      }
+    },
+    {
+      "playlist_id": "SHm0ffJnWwzx",
+      "seed_ids": [
+        "Z6W7ZIIU",
+        "Z9U7AW6A",
+        "ZZ9I7EZ7"
+      ],
+      "excluded_ids": [
+        "Z6W7ZIIU",
+        "Z9U7AW6A",
+        "ZZ9I7EZ7"
+      ],
+      "target_ids": [
+        "Z7DWZOAC",
+        "ZW9D6DB0",
+        "Z8COACCZ",
+        "Z9OZF7E9",
+        "Z7CWWFD6",
+        "Z69C9IB7",
+        "Z90CFC9O",
+        "ZZZBIW69",
+        "Z79IAZA8",
+        "ZOAA9DE6",
+        "Z8DEBIBI"
+      ],
+      "metrics": {
+        "off": {
+          "content": {
+            "ndcg10": 0.0,
+            "recall100": 0.0
+          },
+          "rrf_mmr": {
+            "ndcg10": 0.0,
+            "recall100": 0.2727272727272727
+          }
+        },
+        "on": {
+          "content": {
+            "ndcg10": 0.0,
+            "recall100": 0.09090909090909091
+          },
+          "rrf_mmr": {
+            "ndcg10": 0.0,
+            "recall100": 0.36363636363636365
+          }
+        }
+      }
+    },
+    {
+      "playlist_id": "BfESdQ56czA",
+      "seed_ids": [
+        "Z7U0AAZ7",
+        "Z7U00WDE",
+        "Z7O06DF8"
+      ],
+      "excluded_ids": [
+        "Z7U0AAZ7",
+        "Z7U00WDE",
+        "Z7O06DF8"
+      ],
+      "target_ids": [
+        "Z7BZ6UBE",
+        "Z77WI7B9",
+        "Z87W06FZ",
+        "ZUWEADBF",
+        "ZWBO8O0Z",
+        "Z6FWCOO0",
+        "Z7BW9E67",
+        "Z7ADZCFD",
+        "Z6D8FEZB",
+        "ZWBI9WA8",
+        "Z88IAO9D",
+        "Z6DIFD78",
+        "Z7I0ICUW",
+        "ZZ9IU76A",
+        "Z7Z0DCU9",
+        "Z80DEOZE",
+        "Z87ZO7CO",
+        "Z7ECD9EI",
+        "Z7AB8Z9D",
+        "Z7W00D9D",
+        "ZZF8O0U0",
+        "Z7FDDIO0",
+        "ZW8I8008",
+        "Z7DI7W0A",
+        "Z76BDBI9",
+        "ZZEEOWEW",
+        "Z6A0IUFO",
+        "Z7FWD788",
+        "Z8IUWW8E",
+        "Z79IAZA8",
+        "Z6708WAZ",
+        "ZWCO687D",
+        "Z7CUC98C",
+        "Z7ODF6U6",
+        "ZW9EIWWU",
+        "ZW9COI89",
+        "Z6B7UU7Z",
+        "Z7DWZOAC",
+        "Z6I760F9",
+        "ZZAF09FD",
+        "ZWBO8O09",
+        "Z78BZ0D8",
+        "ZZFDAZ89"
+      ],
+      "metrics": {
+        "off": {
+          "content": {
+            "ndcg10": 0.0,
+            "recall100": 0.0
+          },
+          "rrf_mmr": {
+            "ndcg10": 0.3686580539482399,
+            "recall100": 0.2558139534883721
+          }
+        },
+        "on": {
+          "content": {
+            "ndcg10": 0.0,
+            "recall100": 0.023255813953488372
+          },
+          "rrf_mmr": {
+            "ndcg10": 0.23758350840568812,
+            "recall100": 0.27906976744186046
+          }
+        }
+      }
+    },
+    {
+      "playlist_id": "OPxgCOK8wYNc",
+      "seed_ids": [
+        "Z8B66IB0",
+        "Z7C7UD6D",
+        "Z7ECD9EI"
+      ],
+      "excluded_ids": [
+        "Z8B66IB0",
+        "Z7C7UD6D",
+        "Z7ECD9EI"
+      ],
+      "target_ids": [
+        "Z7A6WEOC",
+        "Z7FAFOO7",
+        "Z78CCCBO",
+        "Z8768707",
+        "Z8EZE000",
+        "Z7CIA686",
+        "Z7BWWABU"
+      ],
+      "metrics": {
+        "off": {
+          "content": {
+            "ndcg10": 0.08671382849411974,
+            "recall100": 0.14285714285714285
+          },
+          "rrf_mmr": {
+            "ndcg10": 0.4459588566518219,
+            "recall100": 0.8571428571428571
+          }
+        },
+        "on": {
+          "content": {
+            "ndcg10": 0.0,
+            "recall100": 0.0
+          },
+          "rrf_mmr": {
+            "ndcg10": 0.4459588566518219,
+            "recall100": 0.8571428571428571
+          }
+        }
+      }
+    },
+    {
+      "playlist_id": "KOa2qNdhutyS",
+      "seed_ids": [
+        "Z8BB07B9",
+        "Z6E89ZAF",
+        "Z7I6BCCO"
+      ],
+      "excluded_ids": [
+        "Z8BB07B9",
+        "Z6E89ZAF",
+        "Z7I6BCCO"
+      ],
+      "target_ids": [
+        "Z7BDWE7D",
+        "ZZFDIEB6",
+        "Z7799E7O",
+        "Z7Z8WEF0",
+        "Z76O07CO",
+        "Z8UOW9OB",
+        "Z76OECEF",
+        "Z6Z8ZDU7",
+        "Z8O06997",
+        "Z80ZEBZ8",
+        "Z7IBDFI7",
+        "Z7FZ8B9I",
+        "Z8UCI6BD"
+      ],
+      "metrics": {
+        "off": {
+          "content": {
+            "ndcg10": 0.0,
+            "recall100": 0.0
+          },
+          "rrf_mmr": {
+            "ndcg10": 0.0,
+            "recall100": 0.46153846153846156
+          }
+        },
+        "on": {
+          "content": {
+            "ndcg10": 0.0,
+            "recall100": 0.07692307692307693
+          },
+          "rrf_mmr": {
+            "ndcg10": 0.0,
+            "recall100": 0.46153846153846156
+          }
+        }
+      }
+    },
+    {
+      "playlist_id": "tZqPY57di6v5",
+      "seed_ids": [
+        "Z89CZ8II",
+        "Z6BEUAW6",
+        "Z6FE8WO9"
+      ],
+      "excluded_ids": [
+        "Z89CZ8II",
+        "Z6BEUAW6",
+        "Z6FE8WO9"
+      ],
+      "target_ids": [
+        "Z77W88Z6",
+        "Z7ABD0FE",
+        "Z87ZO7CW",
+        "Z87W06F7",
+        "Z7ABCAOC"
+      ],
+      "metrics": {
+        "off": {
+          "content": {
+            "ndcg10": 0.0,
+            "recall100": 0.2
+          },
+          "rrf_mmr": {
+            "ndcg10": 0.0,
+            "recall100": 0.0
+          }
+        },
+        "on": {
+          "content": {
+            "ndcg10": 0.21398626473452756,
+            "recall100": 0.4
+          },
+          "rrf_mmr": {
+            "ndcg10": 0.0,
+            "recall100": 0.2
+          }
+        }
+      }
+    },
+    {
+      "playlist_id": "XlRm2nqfsi2",
+      "seed_ids": [
+        "ZWC6DUFW",
+        "ZW9FWZUO",
+        "ZW9DZAOA"
+      ],
+      "excluded_ids": [
+        "ZWC6DUFW",
+        "ZW9FWZUO",
+        "ZW9DZAOA"
+      ],
+      "target_ids": [
+        "ZW78UACE"
+      ],
+      "metrics": {
+        "off": {
+          "content": {
+            "ndcg10": 0.0,
+            "recall100": 0.0
+          },
+          "rrf_mmr": {
+            "ndcg10": 0.0,
+            "recall100": 0.0
+          }
+        },
+        "on": {
+          "content": {
+            "ndcg10": 0.0,
+            "recall100": 0.0
+          },
+          "rrf_mmr": {
+            "ndcg10": 0.0,
+            "recall100": 0.0
+          }
+        }
+      }
+    },
+    {
+      "playlist_id": "EpNl0XgZ1unS",
+      "seed_ids": [
+        "ZWBO8O0Z",
+        "Z87D0CFZ",
+        "Z6BCBAD9"
+      ],
+      "excluded_ids": [
+        "ZWBO8O0Z",
+        "Z87D0CFZ",
+        "Z6BCBAD9"
+      ],
+      "target_ids": [
+        "ZWBO8OOO",
+        "Z9OZF7E9",
+        "ZOWEE0EZ",
+        "Z6A0IUFO",
+        "Z6DAF7B9",
+        "Z69AOWCD",
+        "Z88IAO9D",
+        "ZWDB08FB",
+        "Z80DEOZE",
+        "ZWDAAU8Z",
+        "ZZFWDA8B",
+        "Z7U7W0CE",
+        "Z7EIFUOZ",
+        "Z6AWDIE8",
+        "Z9OZF7EA",
+        "Z69C9IOC",
+        "ZZZBIW69"
+      ],
+      "metrics": {
+        "off": {
+          "content": {
+            "ndcg10": 0.08514311764162098,
+            "recall100": 0.29411764705882354
+          },
+          "rrf_mmr": {
+            "ndcg10": 0.3714891073940902,
+            "recall100": 0.5294117647058824
+          }
+        },
+        "on": {
+          "content": {
+            "ndcg10": 0.0,
+            "recall100": 0.23529411764705882
+          },
+          "rrf_mmr": {
+            "ndcg10": 0.3714891073940902,
+            "recall100": 0.5294117647058824
+          }
+        }
+      }
+    },
+    {
+      "playlist_id": "bmLci1Cms8qa",
+      "seed_ids": [
+        "Z7E9OI09",
+        "Z8OCF07D",
+        "Z870AWF8"
+      ],
+      "excluded_ids": [
+        "Z7E9OI09",
+        "Z8OCF07D",
+        "Z870AWF8"
+      ],
+      "target_ids": [
+        "Z8ZI9OID",
+        "Z8Z99BIO",
+        "Z8700IZZ",
+        "Z87W06F7",
+        "Z8O8B7BF",
+        "Z8WIZC8I",
+        "Z87ZO7CO",
+        "Z87W06F6",
+        "Z8700IZ9",
+        "Z87ZO7CW",
+        "Z8Z9UE6A",
+        "Z8UUZDZ8",
+        "Z8WIZ9FF",
+        "Z87W06FZ",
+        "Z8UOW9OB",
+        "Z8U96AD8",
+        "Z8W76DBI"
+      ],
+      "metrics": {
+        "off": {
+          "content": {
+            "ndcg10": 0.0,
+            "recall100": 0.0
+          },
+          "rrf_mmr": {
+            "ndcg10": 0.48068140169045714,
+            "recall100": 0.7058823529411765
+          }
+        },
+        "on": {
+          "content": {
+            "ndcg10": 0.0,
+            "recall100": 0.0
+          },
+          "rrf_mmr": {
+            "ndcg10": 0.48068140169045714,
+            "recall100": 0.7058823529411765
+          }
+        }
+      }
+    },
+    {
+      "playlist_id": "VFl3OMATFkDB",
+      "seed_ids": [
+        "ZW9BID0A",
+        "Z67UIEA0",
+        "Z7U7IF8E"
+      ],
+      "excluded_ids": [
+        "ZW9BID0A",
+        "Z67UIEA0",
+        "Z7U7IF8E"
+      ],
+      "target_ids": [
+        "ZWACD68E",
+        "ZUCO7WW0",
+        "Z77DIZ8D",
+        "ZUI0IOUA",
+        "ZWAEIADU",
+        "ZUWEADBF",
+        "Z8IUWW8E",
+        "ZUDZ00OU",
+        "ZOFCDO66",
+        "ZWBUOF07",
+        "Z8IAUCA8",
+        "Z9OZF7EA",
+        "Z6708WAZ",
+        "ZO7Z068Z",
+        "ZW8WWEEB",
+        "ZOADOC9W",
+        "Z80870F8",
+        "Z8DEBIBI",
+        "Z7808I79",
+        "Z66D9DCE",
+        "Z7I9OFZE",
+        "Z69FIDW9",
+        "Z6ZAUZUE",
+        "Z7D0A79E",
+        "Z79ECBF0",
+        "ZZC7BEII",
+        "ZWBIC768",
+        "ZZ97ZBDC",
+        "Z799889A",
+        "ZOAA9DE6",
+        "ZWDB0OZ9",
+        "ZOE6DIW6",
+        "Z79B9Z8U",
+        "ZW9BB9F7",
+        "Z6ZBB8ZZ",
+        "ZZZBIW69",
+        "Z7FIIW79",
+        "Z7U0AAZ7",
+        "Z7D7ZWAA",
+        "Z8E9F88Z",
+        "ZWAFUA7B",
+        "Z7I7F8I8",
+        "ZWC6DUFW",
+        "ZUWW8WCA",
+        "Z6IFOO9O",
+        "ZOEFE9D0",
+        "Z7AB8Z9D"
+      ],
+      "metrics": {
+        "off": {
+          "content": {
+            "ndcg10": 0.0,
+            "recall100": 0.02127659574468085
+          },
+          "rrf_mmr": {
+            "ndcg10": 0.20904936749052638,
+            "recall100": 0.3404255319148936
+          }
+        },
+        "on": {
+          "content": {
+            "ndcg10": 0.0,
+            "recall100": 0.06382978723404255
+          },
+          "rrf_mmr": {
+            "ndcg10": 0.20904936749052638,
+            "recall100": 0.3617021276595745
+          }
+        }
+      }
+    },
+    {
+      "playlist_id": "zl7xi5qKMkRg",
+      "seed_ids": [
+        "Z77WW8FA",
+        "Z8BWC0WD",
+        "ZWABWOFZ"
+      ],
+      "excluded_ids": [
+        "Z77WW8FA",
+        "Z8BWC0WD",
+        "ZWABWOFZ"
+      ],
+      "target_ids": [
+        "Z8Z99BIO",
+        "Z7OOA7Z9",
+        "Z76EZE8E",
+        "Z8F8UB7U",
+        "Z80ZEEWO",
+        "Z8U96AD8",
+        "Z8E79C8C",
+        "Z6Z7AWZU",
+        "Z79ZD0CW",
+        "Z8ZI9OID",
+        "Z7I6C9FZ",
+        "ZOFZI7CB",
+        "Z8EEZWAW"
+      ],
+      "metrics": {
+        "off": {
+          "content": {
+            "ndcg10": 0.0,
+            "recall100": 0.07692307692307693
+          },
+          "rrf_mmr": {
+            "ndcg10": 0.0,
+            "recall100": 0.3076923076923077
+          }
+        },
+        "on": {
+          "content": {
+            "ndcg10": 0.06943122193677727,
+            "recall100": 0.07692307692307693
+          },
+          "rrf_mmr": {
+            "ndcg10": 0.0,
+            "recall100": 0.3076923076923077
+          }
+        }
+      }
+    },
+    {
+      "playlist_id": "thzrPpAkLmcq",
+      "seed_ids": [
+        "ZW78BW9D",
+        "Z7ACFBEU",
+        "Z78Z6DC6"
+      ],
+      "excluded_ids": [
+        "ZW78BW9D",
+        "Z7ACFBEU",
+        "Z78Z6DC6"
+      ],
+      "target_ids": [
+        "ZUW8IOB0",
+        "ZZ9IAA0U",
+        "ZW7F6COC",
+        "Z7UCU6OW",
+        "ZU0C6Z9U",
+        "ZZAA8FOD",
+        "Z8WC999U",
+        "ZW8I87UD",
+        "Z8ZUBFUW",
+        "ZZZEWDOF",
+        "Z8AOCAEF",
+        "ZW78679U",
+        "ZWB0DFWZ",
+        "Z6UFF9Z6",
+        "Z77DUWO0",
+        "Z8AOCAF0",
+        "Z7FIIW79",
+        "Z7BEO07A",
+        "Z7BZECA8",
+        "Z7IBO8FC",
+        "Z6FCEEF9"
+      ],
+      "metrics": {
+        "off": {
+          "content": {
+            "ndcg10": 0.0,
+            "recall100": 0.0
+          },
+          "rrf_mmr": {
+            "ndcg10": 0.28952298823485745,
+            "recall100": 0.23809523809523808
+          }
+        },
+        "on": {
+          "content": {
+            "ndcg10": 0.0,
+            "recall100": 0.09523809523809523
+          },
+          "rrf_mmr": {
+            "ndcg10": 0.28952298823485745,
+            "recall100": 0.23809523809523808
+          }
+        }
+      }
+    }
+  ]
+}

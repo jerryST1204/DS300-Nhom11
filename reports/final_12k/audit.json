@@ -1,0 +1,16 @@
+{
+  "id_overlap": {
+    "train_val": 0,
+    "train_test": 0,
+    "val_test": 0
+  },
+  "original_id_overlap": 0,
+  "train_rows": 2702,
+  "train_interactions": 42050,
+  "feature_masks": {
+    "emotion": 12728,
+    "summary": 12728,
+    "lyrics": 12728,
+    "audio": 12728
+  }
+}

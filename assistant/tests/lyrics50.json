@@ -1,0 +1,331 @@
+[
+  {
+    "group": "Tình yêu",
+    "text": "Nhạc nói về tình yêu đơn phương",
+    "topic": "tình yêu đơn phương",
+    "hard": {}
+  },
+  {
+    "group": "Tình yêu",
+    "text": "Nhạc nói về hai người yêu xa",
+    "topic": "hai người yêu xa",
+    "hard": {}
+  },
+  {
+    "group": "Tình yêu",
+    "text": "Nhạc nói về lần đầu rung động",
+    "topic": "lần đầu rung động",
+    "hard": {}
+  },
+  {
+    "group": "Tình yêu",
+    "text": "Nhạc nói về lời tỏ tình vụng về",
+    "topic": "lời tỏ tình vụng về",
+    "hard": {}
+  },
+  {
+    "group": "Tình yêu",
+    "text": "Nhạc nói về hạnh phúc ngày cưới",
+    "topic": "hạnh phúc ngày cưới",
+    "hard": {}
+  },
+  {
+    "group": "Tình yêu",
+    "text": "Nhạc nói về yêu thầm người bạn thân",
+    "topic": "yêu thầm người bạn thân",
+    "hard": {}
+  },
+  {
+    "group": "Tình yêu",
+    "text": "Nhạc nói về chờ người yêu trở về",
+    "topic": "chờ người yêu trở về",
+    "hard": {}
+  },
+  {
+    "group": "Tình yêu",
+    "text": "Nhạc nói về tình yêu vượt qua định kiến",
+    "topic": "tình yêu vượt qua định kiến",
+    "hard": {}
+  },
+  {
+    "group": "Tình yêu",
+    "text": "Nhạc nói về cùng nhau đi đến tuổi già",
+    "topic": "cùng nhau đi đến tuổi già",
+    "hard": {}
+  },
+  {
+    "group": "Tình yêu",
+    "text": "Nhạc nói về lời hứa thủy chung",
+    "topic": "lời hứa thủy chung",
+    "hard": {}
+  },
+  {
+    "group": "Chia tay",
+    "text": "Nhạc nói về học cách quên người cũ",
+    "topic": "học cách quên người cũ",
+    "hard": {}
+  },
+  {
+    "group": "Chia tay",
+    "text": "Nhạc nói về chia tay trong mưa",
+    "topic": "chia tay trong mưa",
+    "hard": {}
+  },
+  {
+    "group": "Chia tay",
+    "text": "Nhạc nói về nuối tiếc vì đánh mất nhau",
+    "topic": "nuối tiếc vì đánh mất nhau",
+    "hard": {}
+  },
+  {
+    "group": "Chia tay",
+    "text": "Nhạc nói về gặp lại người yêu cũ",
+    "topic": "gặp lại người yêu cũ",
+    "hard": {}
+  },
+  {
+    "group": "Chia tay",
+    "text": "Nhạc nói về đau lòng khi người mình yêu kết hôn",
+    "topic": "đau lòng khi người mình yêu kết hôn",
+    "hard": {}
+  },
+  {
+    "group": "Chia tay",
+    "text": "Nhạc nói về tình yêu bị phản bội",
+    "topic": "tình yêu bị phản bội",
+    "hard": {}
+  },
+  {
+    "group": "Chia tay",
+    "text": "Nhạc nói về chia tay dù vẫn còn thương",
+    "topic": "chia tay dù vẫn còn thương",
+    "hard": {}
+  },
+  {
+    "group": "Chia tay",
+    "text": "Nhạc nói về cô đơn sau đổ vỡ",
+    "topic": "cô đơn sau đổ vỡ",
+    "hard": {}
+  },
+  {
+    "group": "Chia tay",
+    "text": "Nhạc nói về buông tay để người ấy hạnh phúc",
+    "topic": "buông tay để người ấy hạnh phúc",
+    "hard": {}
+  },
+  {
+    "group": "Chia tay",
+    "text": "Nhạc nói về bắt đầu lại sau một mối tình",
+    "topic": "bắt đầu lại sau một mối tình",
+    "hard": {}
+  },
+  {
+    "group": "Gia đình",
+    "text": "Nhạc nói về nỗi nhớ mẹ",
+    "topic": "nỗi nhớ mẹ",
+    "hard": {}
+  },
+  {
+    "group": "Gia đình",
+    "text": "Nhạc nói về sự hy sinh của cha",
+    "topic": "sự hy sinh của cha",
+    "hard": {}
+  },
+  {
+    "group": "Gia đình",
+    "text": "Nhạc nói về bữa cơm gia đình",
+    "topic": "bữa cơm gia đình",
+    "hard": {}
+  },
+  {
+    "group": "Gia đình",
+    "text": "Nhạc nói về anh em ruột thịt",
+    "topic": "anh em ruột thịt",
+    "hard": {}
+  },
+  {
+    "group": "Gia đình",
+    "text": "Nhạc nói về về nhà ăn Tết",
+    "topic": "về nhà ăn Tết",
+    "hard": {}
+  },
+  {
+    "group": "Quê hương",
+    "text": "Nhạc nói về nỗi nhớ quê khi xa xứ",
+    "topic": "nỗi nhớ quê khi xa xứ",
+    "hard": {}
+  },
+  {
+    "group": "Quê hương",
+    "text": "Nhạc nói về dòng sông tuổi thơ",
+    "topic": "dòng sông tuổi thơ",
+    "hard": {}
+  },
+  {
+    "group": "Quê hương",
+    "text": "Nhạc nói về cánh đồng lúa quê nhà",
+    "topic": "cánh đồng lúa quê nhà",
+    "hard": {}
+  },
+  {
+    "group": "Quê hương",
+    "text": "Nhạc nói về tình yêu đất nước Việt Nam",
+    "topic": "tình yêu đất nước Việt Nam",
+    "hard": {}
+  },
+  {
+    "group": "Quê hương",
+    "text": "Nhạc nói về trở về ngôi làng xưa",
+    "topic": "trở về ngôi làng xưa",
+    "hard": {}
+  },
+  {
+    "group": "Tuổi trẻ và trưởng thành",
+    "text": "Nhạc nói về những năm tháng học trò",
+    "topic": "những năm tháng học trò",
+    "hard": {}
+  },
+  {
+    "group": "Tuổi trẻ và trưởng thành",
+    "text": "Nhạc nói về ngày tốt nghiệp",
+    "topic": "ngày tốt nghiệp",
+    "hard": {}
+  },
+  {
+    "group": "Tuổi trẻ và trưởng thành",
+    "text": "Nhạc nói về ước mơ thời thanh xuân",
+    "topic": "ước mơ thời thanh xuân",
+    "hard": {}
+  },
+  {
+    "group": "Tuổi trẻ và trưởng thành",
+    "text": "Nhạc nói về lần đầu sống tự lập",
+    "topic": "lần đầu sống tự lập",
+    "hard": {}
+  },
+  {
+    "group": "Tuổi trẻ và trưởng thành",
+    "text": "Nhạc nói về trưởng thành sau những sai lầm",
+    "topic": "trưởng thành sau những sai lầm",
+    "hard": {}
+  },
+  {
+    "group": "Động lực cuộc sống",
+    "text": "Nhạc nói về đứng dậy sau thất bại",
+    "topic": "đứng dậy sau thất bại",
+    "hard": {}
+  },
+  {
+    "group": "Động lực cuộc sống",
+    "text": "Nhạc nói về theo đuổi đam mê",
+    "topic": "theo đuổi đam mê",
+    "hard": {}
+  },
+  {
+    "group": "Động lực cuộc sống",
+    "text": "Nhạc nói về tin vào chính mình",
+    "topic": "tin vào chính mình",
+    "hard": {}
+  },
+  {
+    "group": "Động lực cuộc sống",
+    "text": "Nhạc nói về vượt qua nghịch cảnh",
+    "topic": "vượt qua nghịch cảnh",
+    "hard": {}
+  },
+  {
+    "group": "Động lực cuộc sống",
+    "text": "Nhạc nói về hy vọng vào ngày mai",
+    "topic": "hy vọng vào ngày mai",
+    "hard": {}
+  },
+  {
+    "group": "Tình bạn",
+    "text": "Nhạc nói về tình bạn thời thơ ấu",
+    "topic": "tình bạn thời thơ ấu",
+    "hard": {}
+  },
+  {
+    "group": "Tình bạn",
+    "text": "Nhạc nói về bạn bè bên nhau lúc khó khăn",
+    "topic": "bạn bè bên nhau lúc khó khăn",
+    "hard": {}
+  },
+  {
+    "group": "Tình bạn",
+    "text": "Nhạc nói về chia tay bạn bè cuối cấp",
+    "topic": "chia tay bạn bè cuối cấp",
+    "hard": {}
+  },
+  {
+    "group": "Tình bạn",
+    "text": "Nhạc nói về hội ngộ bạn cũ",
+    "topic": "hội ngộ bạn cũ",
+    "hard": {}
+  },
+  {
+    "group": "Tình bạn",
+    "text": "Nhạc nói về tình bạn giữa những người xa quê",
+    "topic": "tình bạn giữa những người xa quê",
+    "hard": {}
+  },
+  {
+    "group": "Kết hợp điều kiện",
+    "text": "Nhạc Việt nói về chia tay từ 2020 đến 2024, tránh rap",
+    "topic": "chia tay",
+    "hard": {
+      "language": [
+        "vi"
+      ],
+      "year_min": 2020,
+      "year_max": 2024,
+      "exclude_genres": [
+        "rap"
+      ]
+    }
+  },
+  {
+    "group": "Kết hợp điều kiện",
+    "text": "Nhạc rap Việt nói về tuổi trẻ",
+    "topic": "tuổi trẻ",
+    "hard": {
+      "language": [
+        "vi"
+      ],
+      "genres": [
+        "rap"
+      ]
+    }
+  },
+  {
+    "group": "Kết hợp điều kiện",
+    "text": "Nhạc của Vũ. nói về tình yêu",
+    "topic": "tình yêu",
+    "hard": {
+      "artists": [
+        "Vũ."
+      ]
+    }
+  },
+  {
+    "group": "Kết hợp điều kiện",
+    "text": "Nhạc tiếng Anh nói về tình bạn",
+    "topic": "tình bạn",
+    "hard": {
+      "language": [
+        "en"
+      ]
+    }
+  },
+  {
+    "group": "Kết hợp điều kiện",
+    "text": "Nhạc trữ tình nói về quê hương trước 2015",
+    "topic": "quê hương",
+    "hard": {
+      "genres": [
+        "tru_tinh"
+      ],
+      "year_max": 2014
+    }
+  }
+]

@@ -1,0 +1,83 @@
+{
+  "protocol": "Same seeds, targets intersected with 12728, same candidate catalog. First two use full validation configuration. Test reused for diagnosis.",
+  "queries": 53,
+  "results": {
+    "full_training": {
+      "ndcg10": 0.4469569582837298,
+      "recall100": 0.6537070851635074,
+      "hit10": 0.8490566037735849,
+      "ild10": 0.3847078686615206,
+      "queries": 53,
+      "unique": 3156,
+      "coverage": 0.11009942438513867,
+      "objective": 0.44161048956794485,
+      "coverage_within_subset": 0.24795725958516657
+    },
+    "subset_training": {
+      "ndcg10": 0.43035155828681043,
+      "recall100": 0.6415407359109748,
+      "hit10": 0.7924528301886793,
+      "ild10": 0.38357461623425754,
+      "queries": 53,
+      "unique": 3211,
+      "coverage": 0.11201814058956916,
+      "objective": 0.43004162803461154,
+      "coverage_within_subset": 0.2522784412319296,
+      "paired_vs_full_training": [
+        {
+          "mean": -0.016605399996919422,
+          "ci95": [
+            -0.037291535200534555,
+            0.004391026505614552
+          ],
+          "wins": 12,
+          "ties": 14,
+          "losses": 27
+        },
+        {
+          "mean": -0.012166349252532417,
+          "ci95": [
+            -0.04510465354096604,
+            0.015538682349514115
+          ],
+          "wins": 11,
+          "ties": 32,
+          "losses": 10
+        }
+      ]
+    },
+    "subset_own_config": {
+      "ndcg10": 0.42970997967029867,
+      "recall100": 0.6415407359109748,
+      "hit10": 0.7735849056603774,
+      "ild10": 0.38479826866455796,
+      "queries": 53,
+      "unique": 3211,
+      "coverage": 0.11201814058956916,
+      "objective": 0.42972083872635564,
+      "coverage_within_subset": 0.2522784412319296,
+      "paired_vs_full_training": [
+        {
+          "mean": -0.017246978613431285,
+          "ci95": [
+            -0.03767081623881611,
+            0.003376442329917235
+          ],
+          "wins": 11,
+          "ties": 16,
+          "losses": 26
+        },
+        {
+          "mean": -0.012166349252532417,
+          "ci95": [
+            -0.04510465354096604,
+            0.015538682349514115
+          ],
+          "wins": 11,
+          "ties": 32,
+          "losses": 10
+        }
+      ]
+    }
+  }
+}

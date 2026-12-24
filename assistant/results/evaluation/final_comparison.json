@@ -1,0 +1,628 @@
+{
+  "summary": {
+    "n": 27,
+    "methods": {
+      "M6": {
+        "ndcg10": 0.1338428747642037,
+        "recall10": 0.13066149169219343,
+        "unique_artists": 4.814814814814815
+      },
+      "M7": {
+        "ndcg10": 0.13339707124258246,
+        "recall10": 0.13066149169219343,
+        "unique_artists": 5.37037037037037
+      },
+      "M8": {
+        "ndcg10": 0.12645867322680787,
+        "recall10": 0.11945291469414275,
+        "unique_artists": 4.962962962962963
+      }
+    },
+    "M7_minus_M6": {
+      "ndcg10": {
+        "mean": -0.0004458035216212254,
+        "ci95": [
+          -0.002116500728473963,
+          0.0007790901636102866
+        ],
+        "wins": 1,
+        "ties": 25,
+        "losses": 1
+      },
+      "recall10": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "wins": 0,
+        "ties": 27,
+        "losses": 0
+      },
+      "unique_artists": {
+        "mean": 0.5555555555555556,
+        "ci95": [
+          0.25925925925925924,
+          0.8888888888888888
+        ],
+        "wins": 10,
+        "ties": 17,
+        "losses": 0
+      }
+    },
+    "M8_minus_M7": {
+      "ndcg10": {
+        "mean": -0.006938398015774596,
+        "ci95": [
+          -0.01708067202104924,
+          0.00018645729182649193
+        ],
+        "wins": 1,
+        "ties": 23,
+        "losses": 3
+      },
+      "recall10": {
+        "mean": -0.011208576998050682,
+        "ci95": [
+          -0.03167641325536062,
+          0.0
+        ],
+        "wins": 0,
+        "ties": 25,
+        "losses": 2
+      },
+      "unique_artists": {
+        "mean": -0.4074074074074074,
+        "ci95": [
+          -0.7777777777777778,
+          -0.037037037037037035
+        ],
+        "wins": 2,
+        "ties": 16,
+        "losses": 9
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "0fpY5Dr9EGr9",
+      "metrics": {
+        "M6": {
+          "ndcg10": 0.17342765698823948,
+          "recall10": 0.14285714285714285,
+          "unique_artists": 6
+        },
+        "M7": {
+          "ndcg10": 0.17342765698823948,
+          "recall10": 0.14285714285714285,
+          "unique_artists": 6
+        },
+        "M8": {
+          "ndcg10": 0.17342765698823948,
+          "recall10": 0.14285714285714285,
+          "unique_artists": 6
+        }
+      }
+    },
+    {
+      "id": "3fnKAyImIUp3",
+      "metrics": {
+        "M6": {
+          "ndcg10": 0.22009176629808017,
+          "recall10": 0.05263157894736842,
+          "unique_artists": 6
+        },
+        "M7": {
+          "ndcg10": 0.22009176629808017,
+          "recall10": 0.05263157894736842,
+          "unique_artists": 6
+        },
+        "M8": {
+          "ndcg10": 0.22009176629808017,
+          "recall10": 0.05263157894736842,
+          "unique_artists": 6
+        }
+      }
+    },
+    {
+      "id": "4VbCHjjBzywH",
+      "metrics": {
+        "M6": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "unique_artists": 3
+        },
+        "M7": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "unique_artists": 4
+        },
+        "M8": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "unique_artists": 5
+        }
+      }
+    },
+    {
+      "id": "72iI4I2TxFeL",
+      "metrics": {
+        "M6": {
+          "ndcg10": 0.4637257479802832,
+          "recall10": 0.75,
+          "unique_artists": 1
+        },
+        "M7": {
+          "ndcg10": 0.4637257479802832,
+          "recall10": 0.75,
+          "unique_artists": 1
+        },
+        "M8": {
+          "ndcg10": 0.369453583111095,
+          "recall10": 0.5,
+          "unique_artists": 1
+        }
+      }
+    },
+    {
+      "id": "80rWoXjznLzv",
+      "metrics": {
+        "M6": {
+          "ndcg10": 0.2520649403266671,
+          "recall10": 0.09375,
+          "unique_artists": 10
+        },
+        "M7": {
+          "ndcg10": 0.2520649403266671,
+          "recall10": 0.09375,
+          "unique_artists": 10
+        },
+        "M8": {
+          "ndcg10": 0.2520649403266671,
+          "recall10": 0.09375,
+          "unique_artists": 10
+        }
+      }
+    },
+    {
+      "id": "8Ihijv7D2Jvs",
+      "metrics": {
+        "M6": {
+          "ndcg10": 0.38685280723454163,
+          "recall10": 0.5,
+          "unique_artists": 3
+        },
+        "M7": {
+          "ndcg10": 0.38685280723454163,
+          "recall10": 0.5,
+          "unique_artists": 5
+        },
+        "M8": {
+          "ndcg10": 0.38685280723454163,
+          "recall10": 0.5,
+          "unique_artists": 3
+        }
+      }
+    },
+    {
+      "id": "9Hv5DQge5zD8",
+      "metrics": {
+        "M6": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "unique_artists": 4
+        },
+        "M7": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "unique_artists": 6
+        },
+        "M8": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "unique_artists": 4
+        }
+      }
+    },
+    {
+      "id": "CjPzkGUVCVr1",
+      "metrics": {
+        "M6": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "unique_artists": 9
+        },
+        "M7": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "unique_artists": 9
+        },
+        "M8": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "unique_artists": 7
+        }
+      }
+    },
+    {
+      "id": "ESPEW5n2Ky7G",
+      "metrics": {
+        "M6": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "unique_artists": 8
+        },
+        "M7": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "unique_artists": 8
+        },
+        "M8": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "unique_artists": 8
+        }
+      }
+    },
+    {
+      "id": "Ec1ayGDRiGSt",
+      "metrics": {
+        "M6": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "unique_artists": 7
+        },
+        "M7": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "unique_artists": 7
+        },
+        "M8": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "unique_artists": 5
+        }
+      }
+    },
+    {
+      "id": "LxouuoAQwMZs",
+      "metrics": {
+        "M6": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "unique_artists": 5
+        },
+        "M7": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "unique_artists": 6
+        },
+        "M8": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "unique_artists": 6
+        }
+      }
+    },
+    {
+      "id": "RV4Iu2n0JqY4",
+      "metrics": {
+        "M6": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "unique_artists": 8
+        },
+        "M7": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "unique_artists": 8
+        },
+        "M8": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "unique_artists": 7
+        }
+      }
+    },
+    {
+      "id": "T0wOCzFYwHmH",
+      "metrics": {
+        "M6": {
+          "ndcg10": 0.44988737637276544,
+          "recall10": 0.21052631578947367,
+          "unique_artists": 2
+        },
+        "M7": {
+          "ndcg10": 0.456899187845258,
+          "recall10": 0.21052631578947367,
+          "unique_artists": 2
+        },
+        "M8": {
+          "ndcg10": 0.4440973278132557,
+          "recall10": 0.15789473684210525,
+          "unique_artists": 1
+        }
+      }
+    },
+    {
+      "id": "V2VkCQYHw2qF",
+      "metrics": {
+        "M6": {
+          "ndcg10": 0.4995550369640121,
+          "recall10": 0.6666666666666666,
+          "unique_artists": 3
+        },
+        "M7": {
+          "ndcg10": 0.48050653040774643,
+          "recall10": 0.6666666666666666,
+          "unique_artists": 4
+        },
+        "M8": {
+          "ndcg10": 0.39520946200370755,
+          "recall10": 0.6666666666666666,
+          "unique_artists": 4
+        }
+      }
+    },
+    {
+      "id": "WV4pUcgMaPXf",
+      "metrics": {
+        "M6": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "unique_artists": 6
+        },
+        "M7": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "unique_artists": 6
+        },
+        "M8": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "unique_artists": 6
+        }
+      }
+    },
+    {
+      "id": "cHSO4XC56cyT",
+      "metrics": {
+        "M6": {
+          "ndcg10": 0.09478836436955078,
+          "recall10": 0.04,
+          "unique_artists": 5
+        },
+        "M7": {
+          "ndcg10": 0.09478836436955078,
+          "recall10": 0.04,
+          "unique_artists": 7
+        },
+        "M8": {
+          "ndcg10": 0.09478836436955078,
+          "recall10": 0.04,
+          "unique_artists": 5
+        }
+      }
+    },
+    {
+      "id": "fszDmFGiekwg",
+      "metrics": {
+        "M6": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "unique_artists": 5
+        },
+        "M7": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "unique_artists": 5
+        },
+        "M8": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "unique_artists": 5
+        }
+      }
+    },
+    {
+      "id": "j7yq2sgfG2Ds",
+      "metrics": {
+        "M6": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "unique_artists": 4
+        },
+        "M7": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "unique_artists": 5
+        },
+        "M8": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "unique_artists": 5
+        }
+      }
+    },
+    {
+      "id": "kFxZPD3yawC0",
+      "metrics": {
+        "M6": {
+          "ndcg10": 0.07336392209936005,
+          "recall10": 0.07142857142857142,
+          "unique_artists": 2
+        },
+        "M7": {
+          "ndcg10": 0.07336392209936005,
+          "recall10": 0.07142857142857142,
+          "unique_artists": 3
+        },
+        "M8": {
+          "ndcg10": 0.07839826897867533,
+          "recall10": 0.07142857142857142,
+          "unique_artists": 2
+        }
+      }
+    },
+    {
+      "id": "mP4sPG1B1nZe",
+      "metrics": {
+        "M6": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "unique_artists": 2
+        },
+        "M7": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "unique_artists": 5
+        },
+        "M8": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "unique_artists": 7
+        }
+      }
+    },
+    {
+      "id": "n5KUdyTMTHCy",
+      "metrics": {
+        "M6": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "unique_artists": 9
+        },
+        "M7": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "unique_artists": 9
+        },
+        "M8": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "unique_artists": 9
+        }
+      }
+    },
+    {
+      "id": "nrvIZfkoJlOO",
+      "metrics": {
+        "M6": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "unique_artists": 10
+        },
+        "M7": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "unique_artists": 10
+        },
+        "M8": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "unique_artists": 10
+        }
+      }
+    },
+    {
+      "id": "oE5RS3p8jPc8",
+      "metrics": {
+        "M6": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "unique_artists": 6
+        },
+        "M7": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "unique_artists": 6
+        },
+        "M8": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "unique_artists": 6
+        }
+      }
+    },
+    {
+      "id": "r2pDk6PWaqIv",
+      "metrics": {
+        "M6": {
+          "ndcg10": 1.0,
+          "recall10": 1.0,
+          "unique_artists": 1
+        },
+        "M7": {
+          "ndcg10": 1.0,
+          "recall10": 1.0,
+          "unique_artists": 1
+        },
+        "M8": {
+          "ndcg10": 1.0,
+          "recall10": 1.0,
+          "unique_artists": 1
+        }
+      }
+    },
+    {
+      "id": "rOAs77LFimBo",
+      "metrics": {
+        "M6": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "unique_artists": 2
+        },
+        "M7": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "unique_artists": 2
+        },
+        "M8": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "unique_artists": 2
+        }
+      }
+    },
+    {
+      "id": "rfDGO18BGECZ",
+      "metrics": {
+        "M6": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "unique_artists": 2
+        },
+        "M7": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "unique_artists": 3
+        },
+        "M8": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "unique_artists": 2
+        }
+      }
+    },
+    {
+      "id": "ztmDYOq1c6TG",
+      "metrics": {
+        "M6": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "unique_artists": 1
+        },
+        "M7": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "unique_artists": 1
+        },
+        "M8": {
+          "ndcg10": 0.0,
+          "recall10": 0.0,
+          "unique_artists": 1
+        }
+      }
+    }
+  ]
+}

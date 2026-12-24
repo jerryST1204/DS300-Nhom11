@@ -1,0 +1,167 @@
+{
+  "seed": "ds300-nct-holdout-1",
+  "date": "2026-12-21",
+  "rule": "12 hashed IDs per category, pages 1–3",
+  "urls": [
+    {
+      "id": "4dyEhKPQyy4d",
+      "genre": "tru-tinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/4dyEhKPQyy4d"
+    },
+    {
+      "id": "5g6ffe6R0W31",
+      "genre": "tru-tinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/5g6ffe6R0W31"
+    },
+    {
+      "id": "7MnbLavcghMM",
+      "genre": "tien-chien-moi",
+      "url": "https://www.nhaccuatui.com/playlist/7MnbLavcghMM"
+    },
+    {
+      "id": "Adq2cvbJ1Ygu",
+      "genre": "rbhip-hoprap-moi",
+      "url": "https://www.nhaccuatui.com/playlist/Adq2cvbJ1Ygu"
+    },
+    {
+      "id": "AjYIzJuEKgPv",
+      "genre": "pop-moi",
+      "url": "https://www.nhaccuatui.com/playlist/AjYIzJuEKgPv"
+    },
+    {
+      "id": "DEclvrCg4YnL",
+      "genre": "tien-chien-moi",
+      "url": "https://www.nhaccuatui.com/playlist/DEclvrCg4YnL"
+    },
+    {
+      "id": "Ec1ayGDRiGSt",
+      "genre": "nhac-trinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/Ec1ayGDRiGSt"
+    },
+    {
+      "id": "GOqRDq0KbwNf",
+      "genre": "tru-tinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/GOqRDq0KbwNf"
+    },
+    {
+      "id": "IwGyrwlN8AmK",
+      "genre": "nhac-tre-moi",
+      "url": "https://www.nhaccuatui.com/playlist/IwGyrwlN8AmK"
+    },
+    {
+      "id": "Jqtsd3cbphad",
+      "genre": "nhac-tre-moi",
+      "url": "https://www.nhaccuatui.com/playlist/Jqtsd3cbphad"
+    },
+    {
+      "id": "PgsFlE7oq6D8",
+      "genre": "nhac-trinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/PgsFlE7oq6D8"
+    },
+    {
+      "id": "PnyTZ2J0OQz9",
+      "genre": "pop-moi",
+      "url": "https://www.nhaccuatui.com/playlist/PnyTZ2J0OQz9"
+    },
+    {
+      "id": "PxaWOavdcbJy",
+      "genre": "pop-moi",
+      "url": "https://www.nhaccuatui.com/playlist/PxaWOavdcbJy"
+    },
+    {
+      "id": "RDytFH1g5j2u",
+      "genre": "rock-viet-moi",
+      "url": "https://www.nhaccuatui.com/playlist/RDytFH1g5j2u"
+    },
+    {
+      "id": "RM1VRhEMsvYN",
+      "genre": "rbhip-hoprap-moi",
+      "url": "https://www.nhaccuatui.com/playlist/RM1VRhEMsvYN"
+    },
+    {
+      "id": "RvYQkVC6p9QI",
+      "genre": "tru-tinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/RvYQkVC6p9QI"
+    },
+    {
+      "id": "SF8aUWb3VfBS",
+      "genre": "tien-chien-moi",
+      "url": "https://www.nhaccuatui.com/playlist/SF8aUWb3VfBS"
+    },
+    {
+      "id": "TgjZPnB7tkLx",
+      "genre": "pop-moi",
+      "url": "https://www.nhaccuatui.com/playlist/TgjZPnB7tkLx"
+    },
+    {
+      "id": "WV4pUcgMaPXf",
+      "genre": "rap-viet-moi",
+      "url": "https://www.nhaccuatui.com/playlist/WV4pUcgMaPXf"
+    },
+    {
+      "id": "WYJLUjhb5UGV",
+      "genre": "rock-viet-moi",
+      "url": "https://www.nhaccuatui.com/playlist/WYJLUjhb5UGV"
+    },
+    {
+      "id": "XBfLQJ7v3lGR",
+      "genre": "rap-viet-moi",
+      "url": "https://www.nhaccuatui.com/playlist/XBfLQJ7v3lGR"
+    },
+    {
+      "id": "YUOiRb8i1Ej1",
+      "genre": "rock-viet-moi",
+      "url": "https://www.nhaccuatui.com/playlist/YUOiRb8i1Ej1"
+    },
+    {
+      "id": "aIJLXTSNBta2",
+      "genre": "nhac-tre-moi",
+      "url": "https://www.nhaccuatui.com/playlist/aIJLXTSNBta2"
+    },
+    {
+      "id": "fszDmFGiekwg",
+      "genre": "rap-viet-moi",
+      "url": "https://www.nhaccuatui.com/playlist/fszDmFGiekwg"
+    },
+    {
+      "id": "gaOlHAcnZJkm",
+      "genre": "rbhip-hoprap-moi",
+      "url": "https://www.nhaccuatui.com/playlist/gaOlHAcnZJkm"
+    },
+    {
+      "id": "hvlBwUdHfYbE",
+      "genre": "nhac-trinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/hvlBwUdHfYbE"
+    },
+    {
+      "id": "j1A1nYvTA1Hz",
+      "genre": "nhac-tre-moi",
+      "url": "https://www.nhaccuatui.com/playlist/j1A1nYvTA1Hz"
+    },
+    {
+      "id": "jmyHerqUpDWZ",
+      "genre": "nhac-trinh-moi",
+      "url": "https://www.nhaccuatui.com/playlist/jmyHerqUpDWZ"
+    },
+    {
+      "id": "l9fvFeTQOGuu",
+      "genre": "rap-viet-moi",
+      "url": "https://www.nhaccuatui.com/playlist/l9fvFeTQOGuu"
+    },
+    {
+      "id": "tLFQecM6EjaQ",
+      "genre": "rbhip-hoprap-moi",
+      "url": "https://www.nhaccuatui.com/playlist/tLFQecM6EjaQ"
+    },
+    {
+      "id": "uKMSRtpTNcbl",
+      "genre": "rock-viet-moi",
+      "url": "https://www.nhaccuatui.com/playlist/uKMSRtpTNcbl"
+    },
+    {
+      "id": "yITGkcaMODTy",
+      "genre": "tien-chien-moi",
+      "url": "https://www.nhaccuatui.com/playlist/yITGkcaMODTy"
+    }
+  ]
+}

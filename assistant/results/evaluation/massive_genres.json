@@ -1,0 +1,1141 @@
+{
+  "source": "Amazon MASSIVE 1.0 vi-VN test, play_music; supported exact genre labels only",
+  "n": 166,
+  "positive_n": 31,
+  "exact": 165,
+  "micro": {
+    "tp": 32,
+    "fp": 1,
+    "fn": 0,
+    "precision": 0.9696969696969697,
+    "recall": 1.0,
+    "f1": 0.9846153846153847
+  },
+  "positive_exact": 31,
+  "rows": [
+    {
+      "id": "151",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "182",
+      "expected": [
+        "rock"
+      ],
+      "predicted": [
+        "rock"
+      ],
+      "correct": true
+    },
+    {
+      "id": "185",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "220",
+      "expected": [],
+      "predicted": [
+        "rock"
+      ],
+      "correct": false
+    },
+    {
+      "id": "250",
+      "expected": [
+        "jazz"
+      ],
+      "predicted": [
+        "jazz"
+      ],
+      "correct": true
+    },
+    {
+      "id": "254",
+      "expected": [
+        "jazz"
+      ],
+      "predicted": [
+        "jazz"
+      ],
+      "correct": true
+    },
+    {
+      "id": "296",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "297",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "329",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "362",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "391",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "397",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "400",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "407",
+      "expected": [
+        "rock"
+      ],
+      "predicted": [
+        "rock"
+      ],
+      "correct": true
+    },
+    {
+      "id": "437",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "473",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "506",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "540",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "555",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "576",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "614",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "625",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "779",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "781",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "782",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "783",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "827",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "891",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "936",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "1007",
+      "expected": [
+        "rock"
+      ],
+      "predicted": [
+        "rock"
+      ],
+      "correct": true
+    },
+    {
+      "id": "1047",
+      "expected": [
+        "rock"
+      ],
+      "predicted": [
+        "rock"
+      ],
+      "correct": true
+    },
+    {
+      "id": "1115",
+      "expected": [
+        "pop"
+      ],
+      "predicted": [
+        "pop"
+      ],
+      "correct": true
+    },
+    {
+      "id": "1121",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "1123",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "1124",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "1127",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "1144",
+      "expected": [
+        "rap"
+      ],
+      "predicted": [
+        "rap"
+      ],
+      "correct": true
+    },
+    {
+      "id": "1238",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "1318",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "1440",
+      "expected": [
+        "rock"
+      ],
+      "predicted": [
+        "rock"
+      ],
+      "correct": true
+    },
+    {
+      "id": "1467",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "1489",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "1546",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "1671",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "1692",
+      "expected": [
+        "jazz"
+      ],
+      "predicted": [
+        "jazz"
+      ],
+      "correct": true
+    },
+    {
+      "id": "1777",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "1811",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "1832",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "1833",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "1940",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "1962",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "1994",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "1995",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "2007",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "2062",
+      "expected": [
+        "jazz"
+      ],
+      "predicted": [
+        "jazz"
+      ],
+      "correct": true
+    },
+    {
+      "id": "2108",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "2225",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "2271",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "2396",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "2408",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "2527",
+      "expected": [
+        "pop"
+      ],
+      "predicted": [
+        "pop"
+      ],
+      "correct": true
+    },
+    {
+      "id": "2531",
+      "expected": [
+        "rap",
+        "rock"
+      ],
+      "predicted": [
+        "rap",
+        "rock"
+      ],
+      "correct": true
+    },
+    {
+      "id": "2560",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "2573",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "2605",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "2704",
+      "expected": [
+        "indie_rock"
+      ],
+      "predicted": [
+        "indie_rock"
+      ],
+      "correct": true
+    },
+    {
+      "id": "2708",
+      "expected": [
+        "rock"
+      ],
+      "predicted": [
+        "rock"
+      ],
+      "correct": true
+    },
+    {
+      "id": "2717",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "2770",
+      "expected": [
+        "jazz"
+      ],
+      "predicted": [
+        "jazz"
+      ],
+      "correct": true
+    },
+    {
+      "id": "2781",
+      "expected": [
+        "jazz"
+      ],
+      "predicted": [
+        "jazz"
+      ],
+      "correct": true
+    },
+    {
+      "id": "2798",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "2931",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "2962",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "3002",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "3031",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "3116",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "3117",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "3124",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "3146",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "3174",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "3205",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "3207",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "3400",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "3401",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "3433",
+      "expected": [
+        "pop"
+      ],
+      "predicted": [
+        "pop"
+      ],
+      "correct": true
+    },
+    {
+      "id": "3434",
+      "expected": [
+        "rap"
+      ],
+      "predicted": [
+        "rap"
+      ],
+      "correct": true
+    },
+    {
+      "id": "3481",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "3489",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "3492",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "3513",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "3539",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "3546",
+      "expected": [
+        "jazz"
+      ],
+      "predicted": [
+        "jazz"
+      ],
+      "correct": true
+    },
+    {
+      "id": "3550",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "3554",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "3562",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "3631",
+      "expected": [
+        "jazz"
+      ],
+      "predicted": [
+        "jazz"
+      ],
+      "correct": true
+    },
+    {
+      "id": "3686",
+      "expected": [
+        "rock"
+      ],
+      "predicted": [
+        "rock"
+      ],
+      "correct": true
+    },
+    {
+      "id": "3714",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "3717",
+      "expected": [
+        "tru_tinh"
+      ],
+      "predicted": [
+        "tru_tinh"
+      ],
+      "correct": true
+    },
+    {
+      "id": "3723",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "3727",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "3779",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "3780",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "3859",
+      "expected": [
+        "rap"
+      ],
+      "predicted": [
+        "rap"
+      ],
+      "correct": true
+    },
+    {
+      "id": "3907",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "3911",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "3912",
+      "expected": [
+        "pop"
+      ],
+      "predicted": [
+        "pop"
+      ],
+      "correct": true
+    },
+    {
+      "id": "3967",
+      "expected": [
+        "rap"
+      ],
+      "predicted": [
+        "rap"
+      ],
+      "correct": true
+    },
+    {
+      "id": "3980",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "3982",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "4031",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "4040",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "4058",
+      "expected": [
+        "rap"
+      ],
+      "predicted": [
+        "rap"
+      ],
+      "correct": true
+    },
+    {
+      "id": "4116",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "4136",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "4152",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "4205",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "4232",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "4273",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "4305",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "4361",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "4452",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "4477",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "4547",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "4587",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "4692",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "4838",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "4909",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "4928",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "4960",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "4973",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "4998",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "5062",
+      "expected": [
+        "pop"
+      ],
+      "predicted": [
+        "pop"
+      ],
+      "correct": true
+    },
+    {
+      "id": "5118",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "5134",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "5158",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "5159",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "5160",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "5278",
+      "expected": [
+        "pop"
+      ],
+      "predicted": [
+        "pop"
+      ],
+      "correct": true
+    },
+    {
+      "id": "5279",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "5318",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "5328",
+      "expected": [
+        "rock"
+      ],
+      "predicted": [
+        "rock"
+      ],
+      "correct": true
+    },
+    {
+      "id": "5378",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "5401",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "5413",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "5414",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "5593",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "5619",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "5627",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "5658",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "5683",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "5707",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "5813",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "5820",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "5948",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "5970",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "6027",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "6045",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "6059",
+      "expected": [
+        "rap"
+      ],
+      "predicted": [
+        "rap"
+      ],
+      "correct": true
+    },
+    {
+      "id": "9457",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "9656",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "9706",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "9707",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "9793",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "9795",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    },
+    {
+      "id": "11335",
+      "expected": [],
+      "predicted": [],
+      "correct": true
+    }
+  ]
+}

@@ -1,0 +1,762 @@
+[
+  {
+    "text": "Mở nhạc cho lúc giải đề cương ôn thi",
+    "expected": "study",
+    "hard": {},
+    "enabled": false,
+    "label_ok": true,
+    "hard_ok": true,
+    "intent": "recommend",
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Mở nhạc cho lúc giải đề cương ôn thi",
+    "expected": "study",
+    "hard": {},
+    "enabled": true,
+    "label_ok": true,
+    "hard_ok": true,
+    "intent": "recommend",
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Có playlist nào cho giờ học bài không",
+    "expected": "study",
+    "hard": {},
+    "enabled": false,
+    "label_ok": true,
+    "hard_ok": true,
+    "intent": "recommend",
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Có playlist nào cho giờ học bài không",
+    "expected": "study",
+    "hard": {},
+    "enabled": true,
+    "label_ok": true,
+    "hard_ok": true,
+    "intent": "recommend",
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Nhạc để làm bài tập",
+    "expected": "study",
+    "hard": {},
+    "enabled": false,
+    "label_ok": true,
+    "hard_ok": true,
+    "intent": "recommend",
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Nhạc để làm bài tập",
+    "expected": "study",
+    "hard": {},
+    "enabled": true,
+    "label_ok": true,
+    "hard_ok": true,
+    "intent": "recommend",
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Cho nhạc lúc ôn môn đại số",
+    "expected": "study",
+    "hard": {},
+    "enabled": false,
+    "label_ok": true,
+    "hard_ok": true,
+    "intent": "recommend",
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Cho nhạc lúc ôn môn đại số",
+    "expected": "study",
+    "hard": {},
+    "enabled": true,
+    "label_ok": true,
+    "hard_ok": true,
+    "intent": "recommend",
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Nhạc nghe khi làm việc",
+    "expected": "work",
+    "hard": {},
+    "enabled": false,
+    "label_ok": true,
+    "hard_ok": true,
+    "intent": "recommend",
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Nhạc nghe khi làm việc",
+    "expected": "work",
+    "hard": {},
+    "enabled": true,
+    "label_ok": true,
+    "hard_ok": true,
+    "intent": "recommend",
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Bật nhạc lúc chạy deadline",
+    "expected": "work",
+    "hard": {},
+    "enabled": false,
+    "label_ok": true,
+    "hard_ok": true,
+    "intent": "recommend",
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Bật nhạc lúc chạy deadline",
+    "expected": "work",
+    "hard": {},
+    "enabled": true,
+    "label_ok": true,
+    "hard_ok": true,
+    "intent": "recommend",
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Playlist để làm việc ở nhà",
+    "expected": "work",
+    "hard": {},
+    "enabled": false,
+    "label_ok": true,
+    "hard_ok": true,
+    "intent": "recommend",
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Playlist để làm việc ở nhà",
+    "expected": "work",
+    "hard": {},
+    "enabled": true,
+    "label_ok": true,
+    "hard_ok": true,
+    "intent": "recommend",
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Mình muốn nghe nhạc để dễ ngủ",
+    "expected": "sleep",
+    "hard": {},
+    "enabled": false,
+    "label_ok": true,
+    "hard_ok": true,
+    "intent": "recommend",
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Mình muốn nghe nhạc để dễ ngủ",
+    "expected": "sleep",
+    "hard": {},
+    "enabled": true,
+    "label_ok": true,
+    "hard_ok": true,
+    "intent": "recommend",
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Mở nhạc lúc đi ngủ",
+    "expected": "sleep",
+    "hard": {},
+    "enabled": false,
+    "label_ok": true,
+    "hard_ok": true,
+    "intent": "recommend",
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Mở nhạc lúc đi ngủ",
+    "expected": "sleep",
+    "hard": {},
+    "enabled": true,
+    "label_ok": true,
+    "hard_ok": true,
+    "intent": "recommend",
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Nhạc cho lúc tập gym",
+    "expected": "exercise",
+    "hard": {},
+    "enabled": false,
+    "label_ok": true,
+    "hard_ok": true,
+    "intent": "recommend",
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Nhạc cho lúc tập gym",
+    "expected": "exercise",
+    "hard": {},
+    "enabled": true,
+    "label_ok": true,
+    "hard_ok": true,
+    "intent": "recommend",
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Bật nhạc lúc chạy bộ",
+    "expected": "exercise",
+    "hard": {},
+    "enabled": false,
+    "label_ok": true,
+    "hard_ok": true,
+    "intent": "recommend",
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Bật nhạc lúc chạy bộ",
+    "expected": "exercise",
+    "hard": {},
+    "enabled": true,
+    "label_ok": true,
+    "hard_ok": true,
+    "intent": "recommend",
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Playlist khi lái xe",
+    "expected": "drive",
+    "hard": {},
+    "enabled": false,
+    "label_ok": true,
+    "hard_ok": true,
+    "intent": "recommend",
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Playlist khi lái xe",
+    "expected": "drive",
+    "hard": {},
+    "enabled": true,
+    "label_ok": true,
+    "hard_ok": true,
+    "intent": "recommend",
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Nhạc cho chuyến đi phượt",
+    "expected": "drive",
+    "hard": {},
+    "enabled": false,
+    "label_ok": true,
+    "hard_ok": true,
+    "intent": "recommend",
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Nhạc cho chuyến đi phượt",
+    "expected": "drive",
+    "hard": {},
+    "enabled": true,
+    "label_ok": true,
+    "hard_ok": true,
+    "intent": "recommend",
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Nhạc cho buổi tiệc",
+    "expected": "party",
+    "hard": {},
+    "enabled": false,
+    "label_ok": true,
+    "hard_ok": true,
+    "intent": "recommend",
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Nhạc cho buổi tiệc",
+    "expected": "party",
+    "hard": {},
+    "enabled": true,
+    "label_ok": true,
+    "hard_ok": true,
+    "intent": "recommend",
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Bật nhạc lúc trời mưa",
+    "expected": "rain",
+    "hard": {},
+    "enabled": false,
+    "label_ok": true,
+    "hard_ok": true,
+    "intent": "recommend",
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Bật nhạc lúc trời mưa",
+    "expected": "rain",
+    "hard": {},
+    "enabled": true,
+    "label_ok": true,
+    "hard_ok": true,
+    "intent": "recommend",
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Nhạc ngày mưa",
+    "expected": "rain",
+    "hard": {},
+    "enabled": false,
+    "label_ok": true,
+    "hard_ok": true,
+    "intent": "recommend",
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Nhạc ngày mưa",
+    "expected": "rain",
+    "hard": {},
+    "enabled": true,
+    "label_ok": true,
+    "hard_ok": true,
+    "intent": "recommend",
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Nhạc cho đám cưới",
+    "expected": "wedding",
+    "hard": {},
+    "enabled": false,
+    "label_ok": true,
+    "hard_ok": true,
+    "intent": "recommend",
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Nhạc cho đám cưới",
+    "expected": "wedding",
+    "hard": {},
+    "enabled": true,
+    "label_ok": true,
+    "hard_ok": true,
+    "intent": "recommend",
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Nhạc nghe lúc khuya",
+    "expected": "night",
+    "hard": {},
+    "enabled": false,
+    "label_ok": true,
+    "hard_ok": true,
+    "intent": "recommend",
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Nhạc nghe lúc khuya",
+    "expected": "night",
+    "hard": {},
+    "enabled": true,
+    "label_ok": true,
+    "hard_ok": true,
+    "intent": "recommend",
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Nhạc pop tiếng Việt",
+    "expected": "none",
+    "hard": {
+      "genres": [
+        "pop"
+      ],
+      "language": [
+        "vi"
+      ]
+    },
+    "enabled": false,
+    "label_ok": true,
+    "hard_ok": true,
+    "intent": "recommend",
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Nhạc pop tiếng Việt",
+    "expected": "none",
+    "hard": {
+      "genres": [
+        "pop"
+      ],
+      "language": [
+        "vi"
+      ]
+    },
+    "enabled": true,
+    "label_ok": true,
+    "hard_ok": true,
+    "intent": "recommend",
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Nhạc Việt sau 2020 tránh rap",
+    "expected": "none",
+    "hard": {
+      "language": [
+        "vi"
+      ],
+      "year_min": 2021,
+      "exclude_genres": [
+        "rap"
+      ]
+    },
+    "enabled": false,
+    "label_ok": true,
+    "hard_ok": true,
+    "intent": "recommend",
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Nhạc Việt sau 2020 tránh rap",
+    "expected": "none",
+    "hard": {
+      "language": [
+        "vi"
+      ],
+      "year_min": 2021,
+      "exclude_genres": [
+        "rap"
+      ]
+    },
+    "enabled": true,
+    "label_ok": true,
+    "hard_ok": true,
+    "intent": "recommend",
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Chỉ nghe jazz",
+    "expected": "none",
+    "hard": {
+      "genres": [
+        "jazz"
+      ]
+    },
+    "enabled": false,
+    "label_ok": true,
+    "hard_ok": true,
+    "intent": "recommend",
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Chỉ nghe jazz",
+    "expected": "none",
+    "hard": {
+      "genres": [
+        "jazz"
+      ]
+    },
+    "enabled": true,
+    "label_ok": true,
+    "hard_ok": true,
+    "intent": "recommend",
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Nhạc không lời",
+    "expected": "none",
+    "hard": {
+      "genres": [
+        "instrumental"
+      ]
+    },
+    "enabled": false,
+    "label_ok": true,
+    "hard_ok": true,
+    "intent": "recommend",
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Nhạc không lời",
+    "expected": "none",
+    "hard": {
+      "genres": [
+        "instrumental"
+      ]
+    },
+    "enabled": true,
+    "label_ok": true,
+    "hard_ok": true,
+    "intent": "recommend",
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Tránh rock và jazz, chỉ nghe pop",
+    "expected": "none",
+    "hard": {
+      "genres": [
+        "pop"
+      ],
+      "exclude_genres": [
+        "rock",
+        "jazz"
+      ]
+    },
+    "enabled": false,
+    "label_ok": true,
+    "hard_ok": true,
+    "intent": "recommend",
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Tránh rock và jazz, chỉ nghe pop",
+    "expected": "none",
+    "hard": {
+      "genres": [
+        "pop"
+      ],
+      "exclude_genres": [
+        "rock",
+        "jazz"
+      ]
+    },
+    "enabled": true,
+    "label_ok": true,
+    "hard_ok": true,
+    "intent": "recommend",
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Đừng nghe nhạc của Đen Vâu",
+    "expected": "none",
+    "hard": {
+      "exclude_artists": [
+        "Đen Vâu"
+      ]
+    },
+    "enabled": false,
+    "label_ok": true,
+    "hard_ok": true,
+    "intent": "recommend",
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Đừng nghe nhạc của Đen Vâu",
+    "expected": "none",
+    "hard": {
+      "exclude_artists": [
+        "Đen Vâu"
+      ]
+    },
+    "enabled": true,
+    "label_ok": true,
+    "hard_ok": true,
+    "intent": "recommend",
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Nhạc trước 2010",
+    "expected": "none",
+    "hard": {
+      "year_max": 2009
+    },
+    "enabled": false,
+    "label_ok": true,
+    "hard_ok": true,
+    "intent": "recommend",
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Nhạc trước 2010",
+    "expected": "none",
+    "hard": {
+      "year_max": 2009
+    },
+    "enabled": true,
+    "label_ok": true,
+    "hard_ok": true,
+    "intent": "recommend",
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Nhạc từ 2015 đến 2020",
+    "expected": "none",
+    "hard": {
+      "year_min": 2015,
+      "year_max": 2020
+    },
+    "enabled": false,
+    "label_ok": true,
+    "hard_ok": true,
+    "intent": "recommend",
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Nhạc từ 2015 đến 2020",
+    "expected": "none",
+    "hard": {
+      "year_min": 2015,
+      "year_max": 2020
+    },
+    "enabled": true,
+    "label_ok": true,
+    "hard_ok": true,
+    "intent": "recommend",
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Nhạc để làm bài lúc khuya",
+    "expected": "study",
+    "hard": {},
+    "enabled": false,
+    "label_ok": true,
+    "hard_ok": true,
+    "intent": "recommend",
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Nhạc để làm bài lúc khuya",
+    "expected": "study",
+    "hard": {},
+    "enabled": true,
+    "label_ok": true,
+    "hard_ok": true,
+    "intent": "recommend",
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Nhạc để học bài không rap",
+    "expected": "study",
+    "hard": {
+      "exclude_genres": [
+        "rap"
+      ]
+    },
+    "enabled": false,
+    "label_ok": true,
+    "hard_ok": true,
+    "intent": "recommend",
+    "info": {
+      "source": "rules"
+    }
+  },
+  {
+    "text": "Nhạc để học bài không rap",
+    "expected": "study",
+    "hard": {
+      "exclude_genres": [
+        "rap"
+      ]
+    },
+    "enabled": true,
+    "label_ok": true,
+    "hard_ok": true,
+    "intent": "recommend",
+    "info": {
+      "source": "rules"
+    }
+  }
+]

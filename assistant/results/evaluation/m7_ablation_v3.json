@@ -1,0 +1,2502 @@
+{
+  "rows": [
+    {
+      "id": "0fpY5Dr9EGr9",
+      "mood": "none",
+      "before": {
+        "ndcg10": 0.17342765698823948,
+        "artists": 6,
+        "known_mood": 0,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.17342765698823948,
+        "artists": 6,
+        "known_mood": 0,
+        "matches": 0
+      },
+      "diverse": {
+        "ndcg10": 0.17342765698823948,
+        "artists": 6,
+        "known_mood": 0,
+        "matches": 0
+      }
+    },
+    {
+      "id": "0fpY5Dr9EGr9",
+      "mood": "sad",
+      "before": {
+        "ndcg10": 0.17342765698823948,
+        "artists": 6,
+        "known_mood": 0,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.17342765698823948,
+        "artists": 6,
+        "known_mood": 0,
+        "matches": 0
+      },
+      "diverse": {
+        "ndcg10": 0.17342765698823948,
+        "artists": 6,
+        "known_mood": 0,
+        "matches": 0
+      }
+    },
+    {
+      "id": "0fpY5Dr9EGr9",
+      "mood": "relaxing",
+      "before": {
+        "ndcg10": 0.17342765698823948,
+        "artists": 6,
+        "known_mood": 0,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.17342765698823948,
+        "artists": 6,
+        "known_mood": 0,
+        "matches": 0
+      },
+      "diverse": {
+        "ndcg10": 0.17342765698823948,
+        "artists": 6,
+        "known_mood": 0,
+        "matches": 0
+      }
+    },
+    {
+      "id": "0fpY5Dr9EGr9",
+      "mood": "energetic",
+      "before": {
+        "ndcg10": 0.17342765698823948,
+        "artists": 6,
+        "known_mood": 0,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.17342765698823948,
+        "artists": 6,
+        "known_mood": 0,
+        "matches": 0
+      },
+      "diverse": {
+        "ndcg10": 0.17342765698823948,
+        "artists": 6,
+        "known_mood": 0,
+        "matches": 0
+      }
+    },
+    {
+      "id": "3fnKAyImIUp3",
+      "mood": "none",
+      "before": {
+        "ndcg10": 0.22009176629808017,
+        "artists": 6,
+        "known_mood": 3,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.22009176629808017,
+        "artists": 6,
+        "known_mood": 3,
+        "matches": 0
+      },
+      "diverse": {
+        "ndcg10": 0.22009176629808017,
+        "artists": 6,
+        "known_mood": 3,
+        "matches": 0
+      }
+    },
+    {
+      "id": "3fnKAyImIUp3",
+      "mood": "sad",
+      "before": {
+        "ndcg10": 0.22009176629808017,
+        "artists": 6,
+        "known_mood": 3,
+        "matches": 1
+      },
+      "preference": {
+        "ndcg10": 0.11004588314904008,
+        "artists": 6,
+        "known_mood": 3,
+        "matches": 2
+      },
+      "diverse": {
+        "ndcg10": 0.11004588314904008,
+        "artists": 6,
+        "known_mood": 4,
+        "matches": 2
+      }
+    },
+    {
+      "id": "3fnKAyImIUp3",
+      "mood": "relaxing",
+      "before": {
+        "ndcg10": 0.22009176629808017,
+        "artists": 6,
+        "known_mood": 3,
+        "matches": 1
+      },
+      "preference": {
+        "ndcg10": 0.08514311764162098,
+        "artists": 6,
+        "known_mood": 5,
+        "matches": 4
+      },
+      "diverse": {
+        "ndcg10": 0.08514311764162098,
+        "artists": 6,
+        "known_mood": 5,
+        "matches": 4
+      }
+    },
+    {
+      "id": "3fnKAyImIUp3",
+      "mood": "energetic",
+      "before": {
+        "ndcg10": 0.22009176629808017,
+        "artists": 6,
+        "known_mood": 3,
+        "matches": 1
+      },
+      "preference": {
+        "ndcg10": 0.13886244387355454,
+        "artists": 6,
+        "known_mood": 3,
+        "matches": 1
+      },
+      "diverse": {
+        "ndcg10": 0.13886244387355454,
+        "artists": 6,
+        "known_mood": 3,
+        "matches": 1
+      }
+    },
+    {
+      "id": "4VbCHjjBzywH",
+      "mood": "none",
+      "before": {
+        "ndcg10": 0.0,
+        "artists": 3,
+        "known_mood": 1,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.0,
+        "artists": 3,
+        "known_mood": 1,
+        "matches": 0
+      },
+      "diverse": {
+        "ndcg10": 0.0,
+        "artists": 5,
+        "known_mood": 1,
+        "matches": 0
+      }
+    },
+    {
+      "id": "4VbCHjjBzywH",
+      "mood": "sad",
+      "before": {
+        "ndcg10": 0.0,
+        "artists": 3,
+        "known_mood": 1,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.0,
+        "artists": 3,
+        "known_mood": 1,
+        "matches": 0
+      },
+      "diverse": {
+        "ndcg10": 0.0,
+        "artists": 5,
+        "known_mood": 1,
+        "matches": 0
+      }
+    },
+    {
+      "id": "4VbCHjjBzywH",
+      "mood": "relaxing",
+      "before": {
+        "ndcg10": 0.0,
+        "artists": 3,
+        "known_mood": 1,
+        "matches": 1
+      },
+      "preference": {
+        "ndcg10": 0.0,
+        "artists": 3,
+        "known_mood": 1,
+        "matches": 1
+      },
+      "diverse": {
+        "ndcg10": 0.0,
+        "artists": 5,
+        "known_mood": 1,
+        "matches": 1
+      }
+    },
+    {
+      "id": "4VbCHjjBzywH",
+      "mood": "energetic",
+      "before": {
+        "ndcg10": 0.0,
+        "artists": 3,
+        "known_mood": 1,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.0,
+        "artists": 3,
+        "known_mood": 1,
+        "matches": 0
+      },
+      "diverse": {
+        "ndcg10": 0.0,
+        "artists": 5,
+        "known_mood": 1,
+        "matches": 0
+      }
+    },
+    {
+      "id": "72iI4I2TxFeL",
+      "mood": "none",
+      "before": {
+        "ndcg10": 0.4637257479802832,
+        "artists": 1,
+        "known_mood": 1,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.4637257479802832,
+        "artists": 1,
+        "known_mood": 1,
+        "matches": 0
+      },
+      "diverse": {
+        "ndcg10": 0.312706129752478,
+        "artists": 5,
+        "known_mood": 1,
+        "matches": 0
+      }
+    },
+    {
+      "id": "72iI4I2TxFeL",
+      "mood": "sad",
+      "before": {
+        "ndcg10": 0.4637257479802832,
+        "artists": 1,
+        "known_mood": 1,
+        "matches": 1
+      },
+      "preference": {
+        "ndcg10": 0.6760236910196463,
+        "artists": 1,
+        "known_mood": 1,
+        "matches": 1
+      },
+      "diverse": {
+        "ndcg10": 0.5135312443624667,
+        "artists": 5,
+        "known_mood": 1,
+        "matches": 1
+      }
+    },
+    {
+      "id": "72iI4I2TxFeL",
+      "mood": "relaxing",
+      "before": {
+        "ndcg10": 0.4637257479802832,
+        "artists": 1,
+        "known_mood": 1,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.4200288571308283,
+        "artists": 1,
+        "known_mood": 2,
+        "matches": 1
+      },
+      "diverse": {
+        "ndcg10": 0.23599633571930026,
+        "artists": 5,
+        "known_mood": 2,
+        "matches": 1
+      }
+    },
+    {
+      "id": "72iI4I2TxFeL",
+      "mood": "energetic",
+      "before": {
+        "ndcg10": 0.4637257479802832,
+        "artists": 1,
+        "known_mood": 1,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.4637257479802832,
+        "artists": 1,
+        "known_mood": 1,
+        "matches": 0
+      },
+      "diverse": {
+        "ndcg10": 0.312706129752478,
+        "artists": 5,
+        "known_mood": 1,
+        "matches": 0
+      }
+    },
+    {
+      "id": "80rWoXjznLzv",
+      "mood": "none",
+      "before": {
+        "ndcg10": 0.2520649403266671,
+        "artists": 10,
+        "known_mood": 4,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.2520649403266671,
+        "artists": 10,
+        "known_mood": 4,
+        "matches": 0
+      },
+      "diverse": {
+        "ndcg10": 0.2520649403266671,
+        "artists": 10,
+        "known_mood": 4,
+        "matches": 0
+      }
+    },
+    {
+      "id": "80rWoXjznLzv",
+      "mood": "sad",
+      "before": {
+        "ndcg10": 0.2520649403266671,
+        "artists": 10,
+        "known_mood": 4,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.2520649403266671,
+        "artists": 10,
+        "known_mood": 4,
+        "matches": 0
+      },
+      "diverse": {
+        "ndcg10": 0.2520649403266671,
+        "artists": 10,
+        "known_mood": 4,
+        "matches": 0
+      }
+    },
+    {
+      "id": "80rWoXjznLzv",
+      "mood": "relaxing",
+      "before": {
+        "ndcg10": 0.2520649403266671,
+        "artists": 10,
+        "known_mood": 4,
+        "matches": 4
+      },
+      "preference": {
+        "ndcg10": 0.2742654694553681,
+        "artists": 10,
+        "known_mood": 5,
+        "matches": 5
+      },
+      "diverse": {
+        "ndcg10": 0.2742654694553681,
+        "artists": 10,
+        "known_mood": 5,
+        "matches": 5
+      }
+    },
+    {
+      "id": "80rWoXjznLzv",
+      "mood": "energetic",
+      "before": {
+        "ndcg10": 0.2520649403266671,
+        "artists": 10,
+        "known_mood": 4,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.2520649403266671,
+        "artists": 10,
+        "known_mood": 4,
+        "matches": 0
+      },
+      "diverse": {
+        "ndcg10": 0.2520649403266671,
+        "artists": 10,
+        "known_mood": 4,
+        "matches": 0
+      }
+    },
+    {
+      "id": "8Ihijv7D2Jvs",
+      "mood": "none",
+      "before": {
+        "ndcg10": 0.38685280723454163,
+        "artists": 3,
+        "known_mood": 0,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.38685280723454163,
+        "artists": 3,
+        "known_mood": 0,
+        "matches": 0
+      },
+      "diverse": {
+        "ndcg10": 0.38685280723454163,
+        "artists": 7,
+        "known_mood": 0,
+        "matches": 0
+      }
+    },
+    {
+      "id": "8Ihijv7D2Jvs",
+      "mood": "sad",
+      "before": {
+        "ndcg10": 0.38685280723454163,
+        "artists": 3,
+        "known_mood": 0,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.38685280723454163,
+        "artists": 3,
+        "known_mood": 0,
+        "matches": 0
+      },
+      "diverse": {
+        "ndcg10": 0.38685280723454163,
+        "artists": 7,
+        "known_mood": 0,
+        "matches": 0
+      }
+    },
+    {
+      "id": "8Ihijv7D2Jvs",
+      "mood": "relaxing",
+      "before": {
+        "ndcg10": 0.38685280723454163,
+        "artists": 3,
+        "known_mood": 0,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.38685280723454163,
+        "artists": 3,
+        "known_mood": 0,
+        "matches": 0
+      },
+      "diverse": {
+        "ndcg10": 0.38685280723454163,
+        "artists": 7,
+        "known_mood": 0,
+        "matches": 0
+      }
+    },
+    {
+      "id": "8Ihijv7D2Jvs",
+      "mood": "energetic",
+      "before": {
+        "ndcg10": 0.38685280723454163,
+        "artists": 3,
+        "known_mood": 0,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.38685280723454163,
+        "artists": 3,
+        "known_mood": 0,
+        "matches": 0
+      },
+      "diverse": {
+        "ndcg10": 0.38685280723454163,
+        "artists": 7,
+        "known_mood": 0,
+        "matches": 0
+      }
+    },
+    {
+      "id": "9Hv5DQge5zD8",
+      "mood": "none",
+      "before": {
+        "ndcg10": 0.0,
+        "artists": 4,
+        "known_mood": 2,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.0,
+        "artists": 4,
+        "known_mood": 2,
+        "matches": 0
+      },
+      "diverse": {
+        "ndcg10": 0.0,
+        "artists": 8,
+        "known_mood": 1,
+        "matches": 0
+      }
+    },
+    {
+      "id": "9Hv5DQge5zD8",
+      "mood": "sad",
+      "before": {
+        "ndcg10": 0.0,
+        "artists": 4,
+        "known_mood": 2,
+        "matches": 2
+      },
+      "preference": {
+        "ndcg10": 0.0,
+        "artists": 4,
+        "known_mood": 3,
+        "matches": 3
+      },
+      "diverse": {
+        "ndcg10": 0.0,
+        "artists": 8,
+        "known_mood": 3,
+        "matches": 3
+      }
+    },
+    {
+      "id": "9Hv5DQge5zD8",
+      "mood": "relaxing",
+      "before": {
+        "ndcg10": 0.0,
+        "artists": 4,
+        "known_mood": 2,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.0,
+        "artists": 4,
+        "known_mood": 2,
+        "matches": 0
+      },
+      "diverse": {
+        "ndcg10": 0.0,
+        "artists": 8,
+        "known_mood": 1,
+        "matches": 0
+      }
+    },
+    {
+      "id": "9Hv5DQge5zD8",
+      "mood": "energetic",
+      "before": {
+        "ndcg10": 0.0,
+        "artists": 4,
+        "known_mood": 2,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.0,
+        "artists": 4,
+        "known_mood": 2,
+        "matches": 0
+      },
+      "diverse": {
+        "ndcg10": 0.0,
+        "artists": 8,
+        "known_mood": 1,
+        "matches": 0
+      }
+    },
+    {
+      "id": "CjPzkGUVCVr1",
+      "mood": "none",
+      "before": {
+        "ndcg10": 0.0,
+        "artists": 9,
+        "known_mood": 2,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.0,
+        "artists": 9,
+        "known_mood": 2,
+        "matches": 0
+      },
+      "diverse": {
+        "ndcg10": 0.0,
+        "artists": 9,
+        "known_mood": 2,
+        "matches": 0
+      }
+    },
+    {
+      "id": "CjPzkGUVCVr1",
+      "mood": "sad",
+      "before": {
+        "ndcg10": 0.0,
+        "artists": 9,
+        "known_mood": 2,
+        "matches": 2
+      },
+      "preference": {
+        "ndcg10": 0.0,
+        "artists": 9,
+        "known_mood": 3,
+        "matches": 3
+      },
+      "diverse": {
+        "ndcg10": 0.0,
+        "artists": 9,
+        "known_mood": 3,
+        "matches": 3
+      }
+    },
+    {
+      "id": "CjPzkGUVCVr1",
+      "mood": "relaxing",
+      "before": {
+        "ndcg10": 0.0,
+        "artists": 9,
+        "known_mood": 2,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.0,
+        "artists": 9,
+        "known_mood": 2,
+        "matches": 0
+      },
+      "diverse": {
+        "ndcg10": 0.0,
+        "artists": 9,
+        "known_mood": 2,
+        "matches": 0
+      }
+    },
+    {
+      "id": "CjPzkGUVCVr1",
+      "mood": "energetic",
+      "before": {
+        "ndcg10": 0.0,
+        "artists": 9,
+        "known_mood": 2,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.0,
+        "artists": 9,
+        "known_mood": 2,
+        "matches": 0
+      },
+      "diverse": {
+        "ndcg10": 0.0,
+        "artists": 9,
+        "known_mood": 2,
+        "matches": 0
+      }
+    },
+    {
+      "id": "ESPEW5n2Ky7G",
+      "mood": "none",
+      "before": {
+        "ndcg10": 0.0,
+        "artists": 8,
+        "known_mood": 2,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.0,
+        "artists": 8,
+        "known_mood": 2,
+        "matches": 0
+      },
+      "diverse": {
+        "ndcg10": 0.0,
+        "artists": 8,
+        "known_mood": 2,
+        "matches": 0
+      }
+    },
+    {
+      "id": "ESPEW5n2Ky7G",
+      "mood": "sad",
+      "before": {
+        "ndcg10": 0.0,
+        "artists": 8,
+        "known_mood": 2,
+        "matches": 1
+      },
+      "preference": {
+        "ndcg10": 0.0,
+        "artists": 8,
+        "known_mood": 2,
+        "matches": 1
+      },
+      "diverse": {
+        "ndcg10": 0.0,
+        "artists": 8,
+        "known_mood": 2,
+        "matches": 1
+      }
+    },
+    {
+      "id": "ESPEW5n2Ky7G",
+      "mood": "relaxing",
+      "before": {
+        "ndcg10": 0.0,
+        "artists": 8,
+        "known_mood": 2,
+        "matches": 1
+      },
+      "preference": {
+        "ndcg10": 0.0,
+        "artists": 8,
+        "known_mood": 2,
+        "matches": 1
+      },
+      "diverse": {
+        "ndcg10": 0.0,
+        "artists": 8,
+        "known_mood": 2,
+        "matches": 1
+      }
+    },
+    {
+      "id": "ESPEW5n2Ky7G",
+      "mood": "energetic",
+      "before": {
+        "ndcg10": 0.0,
+        "artists": 8,
+        "known_mood": 2,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.0,
+        "artists": 8,
+        "known_mood": 2,
+        "matches": 0
+      },
+      "diverse": {
+        "ndcg10": 0.0,
+        "artists": 8,
+        "known_mood": 2,
+        "matches": 0
+      }
+    },
+    {
+      "id": "Ec1ayGDRiGSt",
+      "mood": "none",
+      "before": {
+        "ndcg10": 0.0,
+        "artists": 7,
+        "known_mood": 0,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.0,
+        "artists": 7,
+        "known_mood": 0,
+        "matches": 0
+      },
+      "diverse": {
+        "ndcg10": 0.0,
+        "artists": 7,
+        "known_mood": 0,
+        "matches": 0
+      }
+    },
+    {
+      "id": "Ec1ayGDRiGSt",
+      "mood": "sad",
+      "before": {
+        "ndcg10": 0.0,
+        "artists": 7,
+        "known_mood": 0,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.0,
+        "artists": 7,
+        "known_mood": 0,
+        "matches": 0
+      },
+      "diverse": {
+        "ndcg10": 0.0,
+        "artists": 7,
+        "known_mood": 0,
+        "matches": 0
+      }
+    },
+    {
+      "id": "Ec1ayGDRiGSt",
+      "mood": "relaxing",
+      "before": {
+        "ndcg10": 0.0,
+        "artists": 7,
+        "known_mood": 0,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.0,
+        "artists": 7,
+        "known_mood": 0,
+        "matches": 0
+      },
+      "diverse": {
+        "ndcg10": 0.0,
+        "artists": 7,
+        "known_mood": 0,
+        "matches": 0
+      }
+    },
+    {
+      "id": "Ec1ayGDRiGSt",
+      "mood": "energetic",
+      "before": {
+        "ndcg10": 0.0,
+        "artists": 7,
+        "known_mood": 0,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.0,
+        "artists": 7,
+        "known_mood": 0,
+        "matches": 0
+      },
+      "diverse": {
+        "ndcg10": 0.0,
+        "artists": 7,
+        "known_mood": 0,
+        "matches": 0
+      }
+    },
+    {
+      "id": "LxouuoAQwMZs",
+      "mood": "none",
+      "before": {
+        "ndcg10": 0.0,
+        "artists": 5,
+        "known_mood": 0,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.0,
+        "artists": 5,
+        "known_mood": 0,
+        "matches": 0
+      },
+      "diverse": {
+        "ndcg10": 0.0,
+        "artists": 8,
+        "known_mood": 3,
+        "matches": 0
+      }
+    },
+    {
+      "id": "LxouuoAQwMZs",
+      "mood": "sad",
+      "before": {
+        "ndcg10": 0.0,
+        "artists": 5,
+        "known_mood": 0,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.0,
+        "artists": 5,
+        "known_mood": 1,
+        "matches": 1
+      },
+      "diverse": {
+        "ndcg10": 0.0,
+        "artists": 8,
+        "known_mood": 3,
+        "matches": 1
+      }
+    },
+    {
+      "id": "LxouuoAQwMZs",
+      "mood": "relaxing",
+      "before": {
+        "ndcg10": 0.0,
+        "artists": 5,
+        "known_mood": 0,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.0,
+        "artists": 5,
+        "known_mood": 2,
+        "matches": 2
+      },
+      "diverse": {
+        "ndcg10": 0.0,
+        "artists": 8,
+        "known_mood": 3,
+        "matches": 2
+      }
+    },
+    {
+      "id": "LxouuoAQwMZs",
+      "mood": "energetic",
+      "before": {
+        "ndcg10": 0.0,
+        "artists": 5,
+        "known_mood": 0,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.0,
+        "artists": 4,
+        "known_mood": 1,
+        "matches": 1
+      },
+      "diverse": {
+        "ndcg10": 0.0,
+        "artists": 8,
+        "known_mood": 4,
+        "matches": 1
+      }
+    },
+    {
+      "id": "RV4Iu2n0JqY4",
+      "mood": "none",
+      "before": {
+        "ndcg10": 0.0,
+        "artists": 8,
+        "known_mood": 3,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.0,
+        "artists": 8,
+        "known_mood": 3,
+        "matches": 0
+      },
+      "diverse": {
+        "ndcg10": 0.0,
+        "artists": 8,
+        "known_mood": 3,
+        "matches": 0
+      }
+    },
+    {
+      "id": "RV4Iu2n0JqY4",
+      "mood": "sad",
+      "before": {
+        "ndcg10": 0.0,
+        "artists": 8,
+        "known_mood": 3,
+        "matches": 1
+      },
+      "preference": {
+        "ndcg10": 0.0,
+        "artists": 8,
+        "known_mood": 3,
+        "matches": 1
+      },
+      "diverse": {
+        "ndcg10": 0.0,
+        "artists": 8,
+        "known_mood": 3,
+        "matches": 1
+      }
+    },
+    {
+      "id": "RV4Iu2n0JqY4",
+      "mood": "relaxing",
+      "before": {
+        "ndcg10": 0.0,
+        "artists": 8,
+        "known_mood": 3,
+        "matches": 2
+      },
+      "preference": {
+        "ndcg10": 0.0,
+        "artists": 9,
+        "known_mood": 5,
+        "matches": 4
+      },
+      "diverse": {
+        "ndcg10": 0.0,
+        "artists": 9,
+        "known_mood": 5,
+        "matches": 4
+      }
+    },
+    {
+      "id": "RV4Iu2n0JqY4",
+      "mood": "energetic",
+      "before": {
+        "ndcg10": 0.0,
+        "artists": 8,
+        "known_mood": 3,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.0,
+        "artists": 8,
+        "known_mood": 3,
+        "matches": 0
+      },
+      "diverse": {
+        "ndcg10": 0.0,
+        "artists": 8,
+        "known_mood": 3,
+        "matches": 0
+      }
+    },
+    {
+      "id": "T0wOCzFYwHmH",
+      "mood": "none",
+      "before": {
+        "ndcg10": 0.44988737637276544,
+        "artists": 2,
+        "known_mood": 3,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.44988737637276544,
+        "artists": 2,
+        "known_mood": 3,
+        "matches": 0
+      },
+      "diverse": {
+        "ndcg10": 0.38113435412202,
+        "artists": 4,
+        "known_mood": 3,
+        "matches": 0
+      }
+    },
+    {
+      "id": "T0wOCzFYwHmH",
+      "mood": "sad",
+      "before": {
+        "ndcg10": 0.44988737637276544,
+        "artists": 2,
+        "known_mood": 3,
+        "matches": 1
+      },
+      "preference": {
+        "ndcg10": 0.23758350840568812,
+        "artists": 3,
+        "known_mood": 4,
+        "matches": 3
+      },
+      "diverse": {
+        "ndcg10": 0.23944085680261515,
+        "artists": 4,
+        "known_mood": 3,
+        "matches": 3
+      }
+    },
+    {
+      "id": "T0wOCzFYwHmH",
+      "mood": "relaxing",
+      "before": {
+        "ndcg10": 0.44988737637276544,
+        "artists": 2,
+        "known_mood": 3,
+        "matches": 2
+      },
+      "preference": {
+        "ndcg10": 0.39170347105873193,
+        "artists": 2,
+        "known_mood": 3,
+        "matches": 2
+      },
+      "diverse": {
+        "ndcg10": 0.3436966913921454,
+        "artists": 4,
+        "known_mood": 5,
+        "matches": 2
+      }
+    },
+    {
+      "id": "T0wOCzFYwHmH",
+      "mood": "energetic",
+      "before": {
+        "ndcg10": 0.44988737637276544,
+        "artists": 2,
+        "known_mood": 3,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.44988737637276544,
+        "artists": 2,
+        "known_mood": 3,
+        "matches": 0
+      },
+      "diverse": {
+        "ndcg10": 0.38113435412202,
+        "artists": 4,
+        "known_mood": 3,
+        "matches": 0
+      }
+    },
+    {
+      "id": "V2VkCQYHw2qF",
+      "mood": "none",
+      "before": {
+        "ndcg10": 0.4995550369640121,
+        "artists": 3,
+        "known_mood": 5,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.4995550369640121,
+        "artists": 3,
+        "known_mood": 5,
+        "matches": 0
+      },
+      "diverse": {
+        "ndcg10": 0.28162497265977743,
+        "artists": 6,
+        "known_mood": 5,
+        "matches": 0
+      }
+    },
+    {
+      "id": "V2VkCQYHw2qF",
+      "mood": "sad",
+      "before": {
+        "ndcg10": 0.4995550369640121,
+        "artists": 3,
+        "known_mood": 5,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.4995550369640121,
+        "artists": 3,
+        "known_mood": 5,
+        "matches": 0
+      },
+      "diverse": {
+        "ndcg10": 0.28162497265977743,
+        "artists": 6,
+        "known_mood": 5,
+        "matches": 0
+      }
+    },
+    {
+      "id": "V2VkCQYHw2qF",
+      "mood": "relaxing",
+      "before": {
+        "ndcg10": 0.4995550369640121,
+        "artists": 3,
+        "known_mood": 5,
+        "matches": 5
+      },
+      "preference": {
+        "ndcg10": 0.369484983503801,
+        "artists": 4,
+        "known_mood": 7,
+        "matches": 7
+      },
+      "diverse": {
+        "ndcg10": 0.1909208661789347,
+        "artists": 6,
+        "known_mood": 8,
+        "matches": 7
+      }
+    },
+    {
+      "id": "V2VkCQYHw2qF",
+      "mood": "energetic",
+      "before": {
+        "ndcg10": 0.4995550369640121,
+        "artists": 3,
+        "known_mood": 5,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.45063594666231255,
+        "artists": 3,
+        "known_mood": 5,
+        "matches": 1
+      },
+      "diverse": {
+        "ndcg10": 0.24738635904833423,
+        "artists": 6,
+        "known_mood": 5,
+        "matches": 1
+      }
+    },
+    {
+      "id": "WV4pUcgMaPXf",
+      "mood": "none",
+      "before": {
+        "ndcg10": 0.0,
+        "artists": 6,
+        "known_mood": 1,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.0,
+        "artists": 6,
+        "known_mood": 1,
+        "matches": 0
+      },
+      "diverse": {
+        "ndcg10": 0.0,
+        "artists": 6,
+        "known_mood": 1,
+        "matches": 0
+      }
+    },
+    {
+      "id": "WV4pUcgMaPXf",
+      "mood": "sad",
+      "before": {
+        "ndcg10": 0.0,
+        "artists": 6,
+        "known_mood": 1,
+        "matches": 1
+      },
+      "preference": {
+        "ndcg10": 0.0,
+        "artists": 6,
+        "known_mood": 1,
+        "matches": 1
+      },
+      "diverse": {
+        "ndcg10": 0.0,
+        "artists": 6,
+        "known_mood": 1,
+        "matches": 1
+      }
+    },
+    {
+      "id": "WV4pUcgMaPXf",
+      "mood": "relaxing",
+      "before": {
+        "ndcg10": 0.0,
+        "artists": 6,
+        "known_mood": 1,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.0,
+        "artists": 6,
+        "known_mood": 1,
+        "matches": 0
+      },
+      "diverse": {
+        "ndcg10": 0.0,
+        "artists": 6,
+        "known_mood": 1,
+        "matches": 0
+      }
+    },
+    {
+      "id": "WV4pUcgMaPXf",
+      "mood": "energetic",
+      "before": {
+        "ndcg10": 0.0,
+        "artists": 6,
+        "known_mood": 1,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.0,
+        "artists": 6,
+        "known_mood": 1,
+        "matches": 0
+      },
+      "diverse": {
+        "ndcg10": 0.0,
+        "artists": 6,
+        "known_mood": 1,
+        "matches": 0
+      }
+    },
+    {
+      "id": "cHSO4XC56cyT",
+      "mood": "none",
+      "before": {
+        "ndcg10": 0.09478836436955078,
+        "artists": 5,
+        "known_mood": 1,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.09478836436955078,
+        "artists": 5,
+        "known_mood": 1,
+        "matches": 0
+      },
+      "diverse": {
+        "ndcg10": 0.09478836436955078,
+        "artists": 7,
+        "known_mood": 3,
+        "matches": 0
+      }
+    },
+    {
+      "id": "cHSO4XC56cyT",
+      "mood": "sad",
+      "before": {
+        "ndcg10": 0.09478836436955078,
+        "artists": 5,
+        "known_mood": 1,
+        "matches": 1
+      },
+      "preference": {
+        "ndcg10": 0.07336392209936005,
+        "artists": 4,
+        "known_mood": 4,
+        "matches": 4
+      },
+      "diverse": {
+        "ndcg10": 0.07336392209936005,
+        "artists": 7,
+        "known_mood": 4,
+        "matches": 4
+      }
+    },
+    {
+      "id": "cHSO4XC56cyT",
+      "mood": "relaxing",
+      "before": {
+        "ndcg10": 0.09478836436955078,
+        "artists": 5,
+        "known_mood": 1,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.08514311764162098,
+        "artists": 6,
+        "known_mood": 2,
+        "matches": 1
+      },
+      "diverse": {
+        "ndcg10": 0.08514311764162098,
+        "artists": 7,
+        "known_mood": 3,
+        "matches": 1
+      }
+    },
+    {
+      "id": "cHSO4XC56cyT",
+      "mood": "energetic",
+      "before": {
+        "ndcg10": 0.09478836436955078,
+        "artists": 5,
+        "known_mood": 1,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.09478836436955078,
+        "artists": 5,
+        "known_mood": 1,
+        "matches": 0
+      },
+      "diverse": {
+        "ndcg10": 0.09478836436955078,
+        "artists": 7,
+        "known_mood": 3,
+        "matches": 0
+      }
+    },
+    {
+      "id": "fszDmFGiekwg",
+      "mood": "none",
+      "before": {
+        "ndcg10": 0.0,
+        "artists": 5,
+        "known_mood": 4,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.0,
+        "artists": 5,
+        "known_mood": 4,
+        "matches": 0
+      },
+      "diverse": {
+        "ndcg10": 0.0,
+        "artists": 5,
+        "known_mood": 4,
+        "matches": 0
+      }
+    },
+    {
+      "id": "fszDmFGiekwg",
+      "mood": "sad",
+      "before": {
+        "ndcg10": 0.0,
+        "artists": 5,
+        "known_mood": 4,
+        "matches": 1
+      },
+      "preference": {
+        "ndcg10": 0.0,
+        "artists": 5,
+        "known_mood": 4,
+        "matches": 1
+      },
+      "diverse": {
+        "ndcg10": 0.0,
+        "artists": 5,
+        "known_mood": 4,
+        "matches": 1
+      }
+    },
+    {
+      "id": "fszDmFGiekwg",
+      "mood": "relaxing",
+      "before": {
+        "ndcg10": 0.0,
+        "artists": 5,
+        "known_mood": 4,
+        "matches": 3
+      },
+      "preference": {
+        "ndcg10": 0.0,
+        "artists": 5,
+        "known_mood": 4,
+        "matches": 3
+      },
+      "diverse": {
+        "ndcg10": 0.0,
+        "artists": 5,
+        "known_mood": 4,
+        "matches": 3
+      }
+    },
+    {
+      "id": "fszDmFGiekwg",
+      "mood": "energetic",
+      "before": {
+        "ndcg10": 0.0,
+        "artists": 5,
+        "known_mood": 4,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.0,
+        "artists": 5,
+        "known_mood": 4,
+        "matches": 0
+      },
+      "diverse": {
+        "ndcg10": 0.0,
+        "artists": 5,
+        "known_mood": 4,
+        "matches": 0
+      }
+    },
+    {
+      "id": "j7yq2sgfG2Ds",
+      "mood": "none",
+      "before": {
+        "ndcg10": 0.0,
+        "artists": 4,
+        "known_mood": 2,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.0,
+        "artists": 4,
+        "known_mood": 2,
+        "matches": 0
+      },
+      "diverse": {
+        "ndcg10": 0.0,
+        "artists": 5,
+        "known_mood": 3,
+        "matches": 0
+      }
+    },
+    {
+      "id": "j7yq2sgfG2Ds",
+      "mood": "sad",
+      "before": {
+        "ndcg10": 0.0,
+        "artists": 4,
+        "known_mood": 2,
+        "matches": 2
+      },
+      "preference": {
+        "ndcg10": 0.0,
+        "artists": 4,
+        "known_mood": 3,
+        "matches": 3
+      },
+      "diverse": {
+        "ndcg10": 0.0,
+        "artists": 5,
+        "known_mood": 3,
+        "matches": 3
+      }
+    },
+    {
+      "id": "j7yq2sgfG2Ds",
+      "mood": "relaxing",
+      "before": {
+        "ndcg10": 0.0,
+        "artists": 4,
+        "known_mood": 2,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.0,
+        "artists": 5,
+        "known_mood": 3,
+        "matches": 1
+      },
+      "diverse": {
+        "ndcg10": 0.0,
+        "artists": 5,
+        "known_mood": 4,
+        "matches": 1
+      }
+    },
+    {
+      "id": "j7yq2sgfG2Ds",
+      "mood": "energetic",
+      "before": {
+        "ndcg10": 0.0,
+        "artists": 4,
+        "known_mood": 2,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.0,
+        "artists": 4,
+        "known_mood": 2,
+        "matches": 0
+      },
+      "diverse": {
+        "ndcg10": 0.0,
+        "artists": 5,
+        "known_mood": 3,
+        "matches": 0
+      }
+    },
+    {
+      "id": "kFxZPD3yawC0",
+      "mood": "none",
+      "before": {
+        "ndcg10": 0.07336392209936005,
+        "artists": 2,
+        "known_mood": 2,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.07336392209936005,
+        "artists": 2,
+        "known_mood": 2,
+        "matches": 0
+      },
+      "diverse": {
+        "ndcg10": 0.0,
+        "artists": 6,
+        "known_mood": 4,
+        "matches": 0
+      }
+    },
+    {
+      "id": "kFxZPD3yawC0",
+      "mood": "sad",
+      "before": {
+        "ndcg10": 0.07336392209936005,
+        "artists": 2,
+        "known_mood": 2,
+        "matches": 2
+      },
+      "preference": {
+        "ndcg10": 0.06625422345438903,
+        "artists": 4,
+        "known_mood": 4,
+        "matches": 4
+      },
+      "diverse": {
+        "ndcg10": 0.0,
+        "artists": 6,
+        "known_mood": 4,
+        "matches": 4
+      }
+    },
+    {
+      "id": "kFxZPD3yawC0",
+      "mood": "relaxing",
+      "before": {
+        "ndcg10": 0.07336392209936005,
+        "artists": 2,
+        "known_mood": 2,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.07336392209936005,
+        "artists": 2,
+        "known_mood": 2,
+        "matches": 0
+      },
+      "diverse": {
+        "ndcg10": 0.0,
+        "artists": 6,
+        "known_mood": 4,
+        "matches": 0
+      }
+    },
+    {
+      "id": "kFxZPD3yawC0",
+      "mood": "energetic",
+      "before": {
+        "ndcg10": 0.07336392209936005,
+        "artists": 2,
+        "known_mood": 2,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.07336392209936005,
+        "artists": 2,
+        "known_mood": 2,
+        "matches": 0
+      },
+      "diverse": {
+        "ndcg10": 0.0,
+        "artists": 6,
+        "known_mood": 4,
+        "matches": 0
+      }
+    },
+    {
+      "id": "mP4sPG1B1nZe",
+      "mood": "none",
+      "before": {
+        "ndcg10": 0.0,
+        "artists": 2,
+        "known_mood": 3,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.0,
+        "artists": 2,
+        "known_mood": 3,
+        "matches": 0
+      },
+      "diverse": {
+        "ndcg10": 0.0,
+        "artists": 6,
+        "known_mood": 3,
+        "matches": 0
+      }
+    },
+    {
+      "id": "mP4sPG1B1nZe",
+      "mood": "sad",
+      "before": {
+        "ndcg10": 0.0,
+        "artists": 2,
+        "known_mood": 3,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.0,
+        "artists": 3,
+        "known_mood": 4,
+        "matches": 1
+      },
+      "diverse": {
+        "ndcg10": 0.0,
+        "artists": 6,
+        "known_mood": 3,
+        "matches": 1
+      }
+    },
+    {
+      "id": "mP4sPG1B1nZe",
+      "mood": "relaxing",
+      "before": {
+        "ndcg10": 0.0,
+        "artists": 2,
+        "known_mood": 3,
+        "matches": 3
+      },
+      "preference": {
+        "ndcg10": 0.0,
+        "artists": 4,
+        "known_mood": 5,
+        "matches": 5
+      },
+      "diverse": {
+        "ndcg10": 0.0,
+        "artists": 6,
+        "known_mood": 6,
+        "matches": 5
+      }
+    },
+    {
+      "id": "mP4sPG1B1nZe",
+      "mood": "energetic",
+      "before": {
+        "ndcg10": 0.0,
+        "artists": 2,
+        "known_mood": 3,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.0,
+        "artists": 2,
+        "known_mood": 3,
+        "matches": 0
+      },
+      "diverse": {
+        "ndcg10": 0.0,
+        "artists": 6,
+        "known_mood": 3,
+        "matches": 0
+      }
+    },
+    {
+      "id": "n5KUdyTMTHCy",
+      "mood": "none",
+      "before": {
+        "ndcg10": 0.0,
+        "artists": 9,
+        "known_mood": 7,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.0,
+        "artists": 9,
+        "known_mood": 7,
+        "matches": 0
+      },
+      "diverse": {
+        "ndcg10": 0.0,
+        "artists": 9,
+        "known_mood": 7,
+        "matches": 0
+      }
+    },
+    {
+      "id": "n5KUdyTMTHCy",
+      "mood": "sad",
+      "before": {
+        "ndcg10": 0.0,
+        "artists": 9,
+        "known_mood": 7,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.0,
+        "artists": 9,
+        "known_mood": 7,
+        "matches": 0
+      },
+      "diverse": {
+        "ndcg10": 0.0,
+        "artists": 9,
+        "known_mood": 7,
+        "matches": 0
+      }
+    },
+    {
+      "id": "n5KUdyTMTHCy",
+      "mood": "relaxing",
+      "before": {
+        "ndcg10": 0.0,
+        "artists": 9,
+        "known_mood": 7,
+        "matches": 7
+      },
+      "preference": {
+        "ndcg10": 0.0,
+        "artists": 10,
+        "known_mood": 10,
+        "matches": 10
+      },
+      "diverse": {
+        "ndcg10": 0.0,
+        "artists": 10,
+        "known_mood": 10,
+        "matches": 10
+      }
+    },
+    {
+      "id": "n5KUdyTMTHCy",
+      "mood": "energetic",
+      "before": {
+        "ndcg10": 0.0,
+        "artists": 9,
+        "known_mood": 7,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.0,
+        "artists": 9,
+        "known_mood": 7,
+        "matches": 0
+      },
+      "diverse": {
+        "ndcg10": 0.0,
+        "artists": 9,
+        "known_mood": 7,
+        "matches": 0
+      }
+    },
+    {
+      "id": "nrvIZfkoJlOO",
+      "mood": "none",
+      "before": {
+        "ndcg10": 0.0,
+        "artists": 10,
+        "known_mood": 2,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.0,
+        "artists": 10,
+        "known_mood": 2,
+        "matches": 0
+      },
+      "diverse": {
+        "ndcg10": 0.0,
+        "artists": 10,
+        "known_mood": 2,
+        "matches": 0
+      }
+    },
+    {
+      "id": "nrvIZfkoJlOO",
+      "mood": "sad",
+      "before": {
+        "ndcg10": 0.0,
+        "artists": 10,
+        "known_mood": 2,
+        "matches": 1
+      },
+      "preference": {
+        "ndcg10": 0.0,
+        "artists": 9,
+        "known_mood": 3,
+        "matches": 2
+      },
+      "diverse": {
+        "ndcg10": 0.0,
+        "artists": 9,
+        "known_mood": 3,
+        "matches": 2
+      }
+    },
+    {
+      "id": "nrvIZfkoJlOO",
+      "mood": "relaxing",
+      "before": {
+        "ndcg10": 0.0,
+        "artists": 10,
+        "known_mood": 2,
+        "matches": 1
+      },
+      "preference": {
+        "ndcg10": 0.0,
+        "artists": 10,
+        "known_mood": 2,
+        "matches": 1
+      },
+      "diverse": {
+        "ndcg10": 0.0,
+        "artists": 10,
+        "known_mood": 2,
+        "matches": 1
+      }
+    },
+    {
+      "id": "nrvIZfkoJlOO",
+      "mood": "energetic",
+      "before": {
+        "ndcg10": 0.0,
+        "artists": 10,
+        "known_mood": 2,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.0,
+        "artists": 10,
+        "known_mood": 2,
+        "matches": 0
+      },
+      "diverse": {
+        "ndcg10": 0.0,
+        "artists": 10,
+        "known_mood": 2,
+        "matches": 0
+      }
+    },
+    {
+      "id": "oE5RS3p8jPc8",
+      "mood": "none",
+      "before": {
+        "ndcg10": 0.0,
+        "artists": 6,
+        "known_mood": 2,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.0,
+        "artists": 6,
+        "known_mood": 2,
+        "matches": 0
+      },
+      "diverse": {
+        "ndcg10": 0.0,
+        "artists": 7,
+        "known_mood": 2,
+        "matches": 0
+      }
+    },
+    {
+      "id": "oE5RS3p8jPc8",
+      "mood": "sad",
+      "before": {
+        "ndcg10": 0.0,
+        "artists": 6,
+        "known_mood": 2,
+        "matches": 2
+      },
+      "preference": {
+        "ndcg10": 0.0,
+        "artists": 7,
+        "known_mood": 3,
+        "matches": 3
+      },
+      "diverse": {
+        "ndcg10": 0.0,
+        "artists": 7,
+        "known_mood": 3,
+        "matches": 3
+      }
+    },
+    {
+      "id": "oE5RS3p8jPc8",
+      "mood": "relaxing",
+      "before": {
+        "ndcg10": 0.0,
+        "artists": 6,
+        "known_mood": 2,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.0,
+        "artists": 6,
+        "known_mood": 2,
+        "matches": 0
+      },
+      "diverse": {
+        "ndcg10": 0.0,
+        "artists": 7,
+        "known_mood": 2,
+        "matches": 0
+      }
+    },
+    {
+      "id": "oE5RS3p8jPc8",
+      "mood": "energetic",
+      "before": {
+        "ndcg10": 0.0,
+        "artists": 6,
+        "known_mood": 2,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.0,
+        "artists": 6,
+        "known_mood": 2,
+        "matches": 0
+      },
+      "diverse": {
+        "ndcg10": 0.0,
+        "artists": 7,
+        "known_mood": 2,
+        "matches": 0
+      }
+    },
+    {
+      "id": "r2pDk6PWaqIv",
+      "mood": "none",
+      "before": {
+        "ndcg10": 1.0,
+        "artists": 1,
+        "known_mood": 0,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 1.0,
+        "artists": 1,
+        "known_mood": 0,
+        "matches": 0
+      },
+      "diverse": {
+        "ndcg10": 1.0,
+        "artists": 4,
+        "known_mood": 0,
+        "matches": 0
+      }
+    },
+    {
+      "id": "r2pDk6PWaqIv",
+      "mood": "sad",
+      "before": {
+        "ndcg10": 1.0,
+        "artists": 1,
+        "known_mood": 0,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 1.0,
+        "artists": 1,
+        "known_mood": 0,
+        "matches": 0
+      },
+      "diverse": {
+        "ndcg10": 1.0,
+        "artists": 4,
+        "known_mood": 0,
+        "matches": 0
+      }
+    },
+    {
+      "id": "r2pDk6PWaqIv",
+      "mood": "relaxing",
+      "before": {
+        "ndcg10": 1.0,
+        "artists": 1,
+        "known_mood": 0,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 1.0,
+        "artists": 1,
+        "known_mood": 0,
+        "matches": 0
+      },
+      "diverse": {
+        "ndcg10": 1.0,
+        "artists": 4,
+        "known_mood": 0,
+        "matches": 0
+      }
+    },
+    {
+      "id": "r2pDk6PWaqIv",
+      "mood": "energetic",
+      "before": {
+        "ndcg10": 1.0,
+        "artists": 1,
+        "known_mood": 0,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 1.0,
+        "artists": 1,
+        "known_mood": 0,
+        "matches": 0
+      },
+      "diverse": {
+        "ndcg10": 1.0,
+        "artists": 4,
+        "known_mood": 0,
+        "matches": 0
+      }
+    },
+    {
+      "id": "rOAs77LFimBo",
+      "mood": "none",
+      "before": {
+        "ndcg10": 0.0,
+        "artists": 2,
+        "known_mood": 4,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.0,
+        "artists": 2,
+        "known_mood": 4,
+        "matches": 0
+      },
+      "diverse": {
+        "ndcg10": 0.0,
+        "artists": 3,
+        "known_mood": 5,
+        "matches": 0
+      }
+    },
+    {
+      "id": "rOAs77LFimBo",
+      "mood": "sad",
+      "before": {
+        "ndcg10": 0.0,
+        "artists": 2,
+        "known_mood": 4,
+        "matches": 4
+      },
+      "preference": {
+        "ndcg10": 0.0,
+        "artists": 2,
+        "known_mood": 5,
+        "matches": 5
+      },
+      "diverse": {
+        "ndcg10": 0.0,
+        "artists": 2,
+        "known_mood": 6,
+        "matches": 5
+      }
+    },
+    {
+      "id": "rOAs77LFimBo",
+      "mood": "relaxing",
+      "before": {
+        "ndcg10": 0.0,
+        "artists": 2,
+        "known_mood": 4,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.0,
+        "artists": 3,
+        "known_mood": 7,
+        "matches": 3
+      },
+      "diverse": {
+        "ndcg10": 0.0,
+        "artists": 3,
+        "known_mood": 7,
+        "matches": 3
+      }
+    },
+    {
+      "id": "rOAs77LFimBo",
+      "mood": "energetic",
+      "before": {
+        "ndcg10": 0.0,
+        "artists": 2,
+        "known_mood": 4,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.0,
+        "artists": 2,
+        "known_mood": 4,
+        "matches": 0
+      },
+      "diverse": {
+        "ndcg10": 0.0,
+        "artists": 3,
+        "known_mood": 5,
+        "matches": 0
+      }
+    },
+    {
+      "id": "rfDGO18BGECZ",
+      "mood": "none",
+      "before": {
+        "ndcg10": 0.0,
+        "artists": 2,
+        "known_mood": 0,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.0,
+        "artists": 2,
+        "known_mood": 0,
+        "matches": 0
+      },
+      "diverse": {
+        "ndcg10": 0.0,
+        "artists": 4,
+        "known_mood": 0,
+        "matches": 0
+      }
+    },
+    {
+      "id": "rfDGO18BGECZ",
+      "mood": "sad",
+      "before": {
+        "ndcg10": 0.0,
+        "artists": 2,
+        "known_mood": 0,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.0,
+        "artists": 2,
+        "known_mood": 0,
+        "matches": 0
+      },
+      "diverse": {
+        "ndcg10": 0.0,
+        "artists": 4,
+        "known_mood": 0,
+        "matches": 0
+      }
+    },
+    {
+      "id": "rfDGO18BGECZ",
+      "mood": "relaxing",
+      "before": {
+        "ndcg10": 0.0,
+        "artists": 2,
+        "known_mood": 0,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.0,
+        "artists": 2,
+        "known_mood": 0,
+        "matches": 0
+      },
+      "diverse": {
+        "ndcg10": 0.0,
+        "artists": 4,
+        "known_mood": 0,
+        "matches": 0
+      }
+    },
+    {
+      "id": "rfDGO18BGECZ",
+      "mood": "energetic",
+      "before": {
+        "ndcg10": 0.0,
+        "artists": 2,
+        "known_mood": 0,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.0,
+        "artists": 2,
+        "known_mood": 0,
+        "matches": 0
+      },
+      "diverse": {
+        "ndcg10": 0.0,
+        "artists": 4,
+        "known_mood": 0,
+        "matches": 0
+      }
+    },
+    {
+      "id": "ztmDYOq1c6TG",
+      "mood": "none",
+      "before": {
+        "ndcg10": 0.0,
+        "artists": 1,
+        "known_mood": 0,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.0,
+        "artists": 1,
+        "known_mood": 0,
+        "matches": 0
+      },
+      "diverse": {
+        "ndcg10": 0.0,
+        "artists": 1,
+        "known_mood": 0,
+        "matches": 0
+      }
+    },
+    {
+      "id": "ztmDYOq1c6TG",
+      "mood": "sad",
+      "before": {
+        "ndcg10": 0.0,
+        "artists": 1,
+        "known_mood": 0,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.0,
+        "artists": 1,
+        "known_mood": 0,
+        "matches": 0
+      },
+      "diverse": {
+        "ndcg10": 0.0,
+        "artists": 1,
+        "known_mood": 0,
+        "matches": 0
+      }
+    },
+    {
+      "id": "ztmDYOq1c6TG",
+      "mood": "relaxing",
+      "before": {
+        "ndcg10": 0.0,
+        "artists": 1,
+        "known_mood": 0,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.0,
+        "artists": 1,
+        "known_mood": 0,
+        "matches": 0
+      },
+      "diverse": {
+        "ndcg10": 0.0,
+        "artists": 1,
+        "known_mood": 0,
+        "matches": 0
+      }
+    },
+    {
+      "id": "ztmDYOq1c6TG",
+      "mood": "energetic",
+      "before": {
+        "ndcg10": 0.0,
+        "artists": 1,
+        "known_mood": 0,
+        "matches": 0
+      },
+      "preference": {
+        "ndcg10": 0.0,
+        "artists": 1,
+        "known_mood": 0,
+        "matches": 0
+      },
+      "diverse": {
+        "ndcg10": 0.0,
+        "artists": 1,
+        "known_mood": 0,
+        "matches": 0
+      }
+    }
+  ],
+  "summary": {
+    "none": {
+      "before": {
+        "ndcg10": 0.1338428747642037,
+        "artists": 4.814814814814815,
+        "known_mood": 2.0,
+        "matches": 0.0
+      },
+      "preference": {
+        "ndcg10": 0.1338428747642037,
+        "artists": 4.814814814814815,
+        "known_mood": 2.0,
+        "matches": 0.0
+      },
+      "diverse": {
+        "ndcg10": 0.11491448117597611,
+        "artists": 6.296296296296297,
+        "known_mood": 2.2962962962962963,
+        "matches": 0.0
+      },
+      "diverse_minus_before_ndcg": {
+        "mean": -0.018928393588227604,
+        "ci95": [
+          -0.040562150001634115,
+          -0.0025464082315090897
+        ],
+        "wins": 0,
+        "ties": 23,
+        "losses": 4
+      }
+    },
+    "sad": {
+      "before": {
+        "ndcg10": 0.1338428747642037,
+        "artists": 4.814814814814815,
+        "known_mood": 2.0,
+        "matches": 0.8518518518518519
+      },
+      "preference": {
+        "ndcg10": 0.1287100618385772,
+        "artists": 4.925925925925926,
+        "known_mood": 2.5185185185185186,
+        "matches": 1.4444444444444444
+      },
+      "diverse": {
+        "ndcg10": 0.11223526976380399,
+        "artists": 6.222222222222222,
+        "known_mood": 2.5925925925925926,
+        "matches": 1.4444444444444444
+      },
+      "diverse_minus_before_ndcg": {
+        "mean": -0.021607605000399717,
+        "ci95": [
+          -0.046905725122853195,
+          -0.0016660321476802712
+        ],
+        "wins": 1,
+        "ties": 21,
+        "losses": 5
+      }
+    },
+    "relaxing": {
+      "before": {
+        "ndcg10": 0.1338428747642037,
+        "artists": 4.814814814814815,
+        "known_mood": 2.0,
+        "matches": 1.1111111111111112
+      },
+      "preference": {
+        "ndcg10": 0.12071901491681898,
+        "artists": 5.111111111111111,
+        "known_mood": 2.740740740740741,
+        "matches": 1.8888888888888888
+      },
+      "diverse": {
+        "ndcg10": 0.10279429860191745,
+        "artists": 6.37037037037037,
+        "known_mood": 3.037037037037037,
+        "matches": 1.8888888888888888
+      },
+      "diverse_minus_before_ndcg": {
+        "mean": -0.031048576162286238,
+        "ci95": [
+          -0.0624516640695824,
+          -0.005827928813010335
+        ],
+        "wins": 1,
+        "ties": 20,
+        "losses": 6
+      }
+    },
+    "energetic": {
+      "before": {
+        "ndcg10": 0.1338428747642037,
+        "artists": 4.814814814814815,
+        "known_mood": 2.0,
+        "matches": 0.037037037037037035
+      },
+      "preference": {
+        "ndcg10": 0.12902256318175093,
+        "artists": 4.777777777777778,
+        "known_mood": 2.037037037037037,
+        "matches": 0.1111111111111111
+      },
+      "diverse": {
+        "ndcg10": 0.1106378909524217,
+        "artists": 6.296296296296297,
+        "known_mood": 2.3333333333333335,
+        "matches": 0.1111111111111111
+      },
+      "diverse_minus_before_ndcg": {
+        "mean": -0.023204983811782005,
+        "ci95": [
+          -0.04714869610882922,
+          -0.005263590531485388
+        ],
+        "wins": 0,
+        "ties": 22,
+        "losses": 5
+      }
+    }
+  }
+}

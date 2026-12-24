@@ -1,0 +1,818 @@
+[
+  {
+    "id": "0bswIwixQ01r",
+    "mapped": 1,
+    "max_jaccard": 0.3333333333333333,
+    "status": "too_few"
+  },
+  {
+    "id": "10",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "1daEqwSZP4sM",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "2",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "20",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "27fc38Q1WrK2",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "3",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "30cnd58tSXdI",
+    "mapped": 7,
+    "max_jaccard": 0.10526315789473684,
+    "status": "accepted"
+  },
+  {
+    "id": "3KjWYYq2eWth",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "4",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "42wVi4gz6Xe6",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "4RfnCEd6Ay8O",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "4ts7zupj41gF",
+    "mapped": 1,
+    "max_jaccard": 0.125,
+    "status": "too_few"
+  },
+  {
+    "id": "5g6ffe6R0W31",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "5sFZoJ36J50T",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "5t9FWmCb6fUF",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "6",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "6AajulvkddLe",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "6YNubBWhzAQO",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "6YXW167THVkt",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "6aH2L8LCNbA0",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "7",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "7JvKQhwtpihJ",
+    "mapped": 6,
+    "max_jaccard": 0.07692307692307693,
+    "status": "accepted"
+  },
+  {
+    "id": "7MnbLavcghMM",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "7kndFN4eFeIk",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "8",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "80gTNlfxyqM8",
+    "mapped": 1,
+    "max_jaccard": 0.038461538461538464,
+    "status": "too_few"
+  },
+  {
+    "id": "8qTLc9Bpq8va",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "9",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "9tHLmK0X6X3P",
+    "mapped": 1,
+    "max_jaccard": 0.023255813953488372,
+    "status": "too_few"
+  },
+  {
+    "id": "9tXnKyuzY4Wf",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "9y9VAP4ys9lZ",
+    "mapped": 3,
+    "max_jaccard": 0.2,
+    "status": "too_few"
+  },
+  {
+    "id": "AjSnzU5MVAiu",
+    "mapped": 3,
+    "max_jaccard": 0.25,
+    "status": "too_few"
+  },
+  {
+    "id": "Aw2k1Pn0Nnk8",
+    "mapped": 1,
+    "max_jaccard": 0.1,
+    "status": "too_few"
+  },
+  {
+    "id": "B7mbsQWW2n5i",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "CPfnX1nFrsE1",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "Cp9JqwkpeeI9",
+    "mapped": 1,
+    "max_jaccard": 0.2,
+    "status": "too_few"
+  },
+  {
+    "id": "Cs6xs4zr5rIb",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "DEclvrCg4YnL",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "DXtcNjmZiyUo",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "EEN4CXZ6DvsK",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "FygGrkQZap4M",
+    "mapped": 1,
+    "max_jaccard": 0.07142857142857142,
+    "status": "too_few"
+  },
+  {
+    "id": "FzvmbIBXpo7n",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "G3NomlUMVZ1Y",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "GJPVBHHoQaIr",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "GovXdT5GmaR5",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "HGkmu1AdGoMv",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "HgsXW1K4jMQs",
+    "mapped": 2,
+    "max_jaccard": 0.25,
+    "status": "too_few"
+  },
+  {
+    "id": "I5YIt6V4Femy",
+    "mapped": 5,
+    "max_jaccard": 0.125,
+    "status": "accepted"
+  },
+  {
+    "id": "IwGyrwlN8AmK",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "JKQhglwUGQcu",
+    "mapped": 8,
+    "max_jaccard": 0.09090909090909091,
+    "status": "accepted"
+  },
+  {
+    "id": "KJRpjuxFhnnC",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "L7J7lnx2An10",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "LgofwEPg2fgJ",
+    "mapped": 2,
+    "max_jaccard": 0.05,
+    "status": "too_few"
+  },
+  {
+    "id": "M5oQUrypvR93",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "Mcbyj74hgQRy",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "O2xHy2WxJP78",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "P1VFV683mu1y",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "PFHzpFuJFTtg",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "PfFL7bytYsJr",
+    "mapped": 3,
+    "max_jaccard": 0.1111111111111111,
+    "status": "too_few"
+  },
+  {
+    "id": "PgsFlE7oq6D8",
+    "mapped": 2,
+    "max_jaccard": 0.0625,
+    "status": "too_few"
+  },
+  {
+    "id": "Pm5eJh9R9hEc",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "PxaWOavdcbJy",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "QY50KqvqGOlv",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "R76NrsClp3o2",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "RB9hJFc7t4RM",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "RDytFH1g5j2u",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "RM1VRhEMsvYN",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "SF8aUWb3VfBS",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "TDSMAL1lI8F6",
+    "mapped": 1,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "TF7ugFolcCV3",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "TZbJaXtSUyoK",
+    "mapped": 1,
+    "max_jaccard": 0.034482758620689655,
+    "status": "too_few"
+  },
+  {
+    "id": "UQsE3AAL5kgB",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "VGaKRwFF2JmE",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "Vs3yWsNEya8l",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "WTCH219lePSp",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "XTzNvF64vmoO",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "XrDxzAIB5cyu",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "YSd1BaV4ZUSJ",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "YUOiRb8i1Ej1",
+    "mapped": 2,
+    "max_jaccard": 0.10526315789473684,
+    "status": "too_few"
+  },
+  {
+    "id": "YUpF1d1XTVLW",
+    "mapped": 2,
+    "max_jaccard": 0.05263157894736842,
+    "status": "too_few"
+  },
+  {
+    "id": "Yj88OrzXfjWN",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "ZMlpvXcH3D4B",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "a2ohu7bWtNvg",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "aIJLXTSNBta2",
+    "mapped": 4,
+    "max_jaccard": 0.1,
+    "status": "accepted"
+  },
+  {
+    "id": "adtFu309QhjH",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "anUBebh5c7jL",
+    "mapped": 1,
+    "max_jaccard": 0.06666666666666667,
+    "status": "too_few"
+  },
+  {
+    "id": "bBXUlFjeBqEo",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "bIeUjnaHN9A6",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "c7vHKZbf0peO",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "cDFnrv2kVpFu",
+    "mapped": 24,
+    "max_jaccard": 0.6774193548387096,
+    "status": "accepted"
+  },
+  {
+    "id": "cE9X1QOPsyCd",
+    "mapped": 7,
+    "max_jaccard": 1.0,
+    "status": "near_duplicate"
+  },
+  {
+    "id": "cbiprydFFiyl",
+    "mapped": 1,
+    "max_jaccard": 0.025,
+    "status": "too_few"
+  },
+  {
+    "id": "cogZw8Q4wyEe",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "eRGg047xAaEB",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "fBJTSovh2ZRY",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "fWeEwTXIJGIR",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "gaOlHAcnZJkm",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "gkJpZtJRmID7",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "hrfCjd1XjX4l",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "hvlBwUdHfYbE",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "ibPxJxjukghH",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "ijk2iWbzpfQm",
+    "mapped": 4,
+    "max_jaccard": 0.07692307692307693,
+    "status": "accepted"
+  },
+  {
+    "id": "ilDkv00QHK15",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "ioOYyEpsG7M1",
+    "mapped": 7,
+    "max_jaccard": 0.07692307692307693,
+    "status": "accepted"
+  },
+  {
+    "id": "j6kPSAsCycTQ",
+    "mapped": 4,
+    "max_jaccard": 0.13333333333333333,
+    "status": "accepted"
+  },
+  {
+    "id": "jr8Iu67cunhL",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "jsgtIiGrvORO",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "kJAxbwnMuodV",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "kOK0gpjKT1G2",
+    "mapped": 1,
+    "max_jaccard": 0.024390243902439025,
+    "status": "too_few"
+  },
+  {
+    "id": "ker2oBGCN6gG",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "m3liaiy6vVsF",
+    "mapped": 35,
+    "max_jaccard": 0.16666666666666666,
+    "status": "accepted"
+  },
+  {
+    "id": "mTJJIdUYC97E",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "n4mA7bkeFpSD",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "ndkNtAyh57nt",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "nxO0DuMVPalP",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "o2kFD5rpFZvE",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "ogFYzGBSROWL",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "ohyfKHTkASeQ",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "p9m4heA4MZDc",
+    "mapped": 1,
+    "max_jaccard": 0.041666666666666664,
+    "status": "too_few"
+  },
+  {
+    "id": "pScWErzxNnx3",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "qm0fLjeLxPkb",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "qukGoIRNn2v6",
+    "mapped": 1,
+    "max_jaccard": 0.05,
+    "status": "too_few"
+  },
+  {
+    "id": "rnfySRWQfBCi",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "rqh5jwVpaE12",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "sROOEG4PPEGS",
+    "mapped": 1,
+    "max_jaccard": 0.02040816326530612,
+    "status": "too_few"
+  },
+  {
+    "id": "u43dcWBNSRLI",
+    "mapped": 2,
+    "max_jaccard": 0.0625,
+    "status": "too_few"
+  },
+  {
+    "id": "uKMSRtpTNcbl",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "uLGbvhMZw3DR",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "uTQE3gENeQuB",
+    "mapped": 4,
+    "max_jaccard": 0.025,
+    "status": "accepted"
+  },
+  {
+    "id": "uevNfFY5Ayda",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "utrkBt2mQNch",
+    "mapped": 2,
+    "max_jaccard": 0.25,
+    "status": "too_few"
+  },
+  {
+    "id": "vnvHqoOoyH67",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "wvqQD6Tvh5Qc",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "x1qNMJ2ZAJ3B",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  },
+  {
+    "id": "yfiDW6YPWplO",
+    "mapped": 0,
+    "max_jaccard": 0.0,
+    "status": "too_few"
+  }
+]

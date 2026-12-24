@@ -1,0 +1,141 @@
+{
+  "rows": 28665,
+  "dims": 1024,
+  "mask": 28665,
+  "nonfinite_rows": 0,
+  "zero": 0,
+  "norm_range": [
+    0.9999988675117493,
+    1.000001072883606
+  ],
+  "nonunit": 0,
+  "unique": 28495,
+  "duplicate_groups": 163,
+  "rows_in_groups": 333,
+  "groups_different_title_or_artist": 0,
+  "pairs": {
+    "n": 50000,
+    "pearson": 0.7315296852087112,
+    "spearman": 0.7012575528706929
+  },
+  "mood_details": [
+    {
+      "label": "buồn",
+      "playlist": "10dFBCPIJLEY",
+      "n": 30,
+      "emotion": -2.5484959284464518e-05,
+      "summary": 0.004209800561269125
+    },
+    {
+      "label": "thư giãn",
+      "playlist": "oleZddkmhT8w",
+      "n": 54,
+      "emotion": 0.001170742290991324,
+      "summary": -0.007145241454795555
+    },
+    {
+      "label": "buồn",
+      "playlist": "ZXj76t7ucDKW",
+      "n": 20,
+      "emotion": -0.002514582872390747,
+      "summary": 0.002942581474781036
+    },
+    {
+      "label": "thư giãn",
+      "playlist": "vyPY3Ami0Xga",
+      "n": 62,
+      "emotion": -0.001700189805799915,
+      "summary": -0.013419406067940497
+    },
+    {
+      "label": "thư giãn",
+      "playlist": "nsChcHfF6fZ9",
+      "n": 29,
+      "emotion": -0.0009278202879017797,
+      "summary": -0.002515363282170789
+    },
+    {
+      "label": "thư giãn",
+      "playlist": "fS9cuXO7PiIT",
+      "n": 30,
+      "emotion": -0.0008525848388671875,
+      "summary": -0.0073744455973307295
+    },
+    {
+      "label": "buồn",
+      "playlist": "sNeaGMoe3GI4",
+      "n": 28,
+      "emotion": 0.002207468662943159,
+      "summary": 0.0058411189488002235
+    },
+    {
+      "label": "vui",
+      "playlist": "5JbGHQBNqhm6",
+      "n": 30,
+      "emotion": 0.0010361671447753906,
+      "summary": 0.006556075811386108
+    },
+    {
+      "label": "thư giãn",
+      "playlist": "ba5i1kOz6XvW",
+      "n": 29,
+      "emotion": 0.001029857273759513,
+      "summary": -0.0030074633401015708
+    },
+    {
+      "label": "thư giãn",
+      "playlist": "Z3nXw1ZGnx8m",
+      "n": 27,
+      "emotion": 0.0048744722648903175,
+      "summary": 0.0002450302795127586
+    },
+    {
+      "label": "buồn",
+      "playlist": "zrykMqOfjwtD",
+      "n": 33,
+      "emotion": 0.004756026195757317,
+      "summary": 0.0043532902544195
+    },
+    {
+      "label": "thư giãn",
+      "playlist": "kZCXeRxnllX",
+      "n": 65,
+      "emotion": 0.0025256872177124023,
+      "summary": -0.004415378203758827
+    },
+    {
+      "label": "vui",
+      "playlist": "7FSRNeJH0u3t",
+      "n": 67,
+      "emotion": 0.0035814989858598853,
+      "summary": 0.0058926797624844224
+    }
+  ],
+  "weak_mood_gap": {
+    "emotion": 0.0011662505594188628,
+    "summary": -0.0006028246810342151
+  },
+  "val_queries": 341,
+  "val_means": {
+    "emotion": [
+      0.342406765943021,
+      0.46474766055942757
+    ],
+    "summary": [
+      0.35390290620418496,
+      0.4540632555026488
+    ],
+    "joint": [
+      0.36024381812643413,
+      0.4751025119078007
+    ],
+    "active": [
+      0.35944159747274534,
+      0.4753480813636905
+    ],
+    "overlap": [
+      0.5686217008797656,
+      0.4926979472140767
+    ]
+  }
+}

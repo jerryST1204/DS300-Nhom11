@@ -1,0 +1,79 @@
+{
+  "playlist_support": {
+    "buồn": 35,
+    "hoài niệm": 3,
+    "năng động": 5,
+    "thư giãn": 41,
+    "vui": 1
+  },
+  "classes": {
+    "buồn": 923,
+    "hoài niệm": 57,
+    "năng động": 140,
+    "thư giãn": 1044
+  },
+  "evaluated": 2164,
+  "excluded": 0,
+  "source": "weak_mood from train playlist titles, not human ratings",
+  "method": "Highest mean cosine per class, excluding same playlist or shared artist, require all classes",
+  "Song Text Embedding": {
+    "confusion": [
+      [
+        119,
+        600,
+        33,
+        171
+      ],
+      [
+        2,
+        54,
+        1,
+        0
+      ],
+      [
+        6,
+        109,
+        6,
+        19
+      ],
+      [
+        67,
+        544,
+        69,
+        364
+      ]
+    ],
+    "balanced_accuracy": 0.3669529945896859,
+    "accuracy": 0.25092421441774493
+  },
+  "Summary": {
+    "confusion": [
+      [
+        152,
+        305,
+        39,
+        427
+      ],
+      [
+        3,
+        52,
+        1,
+        1
+      ],
+      [
+        11,
+        44,
+        4,
+        81
+      ],
+      [
+        94,
+        223,
+        39,
+        688
+      ]
+    ],
+    "balanced_accuracy": 0.4411340879439854,
+    "accuracy": 0.41404805914972276
+  }
+}

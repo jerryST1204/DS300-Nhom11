@@ -1,0 +1,111 @@
+{
+  "n": 1,
+  "fallbacks": {},
+  "no_target_in_pool": 1,
+  "rerank_p50_p95_ms": [
+    22026.0,
+    22026.0
+  ],
+  "M6": {
+    "ndcg10": 0.0,
+    "recall10": 0.0,
+    "hit10": 0.0,
+    "unique_artists": 8.0
+  },
+  "M7": {
+    "ndcg10": 0.0,
+    "recall10": 0.0,
+    "hit10": 0.0,
+    "unique_artists": 8.0
+  },
+  "M8": {
+    "ndcg10": 0.0,
+    "recall10": 0.0,
+    "hit10": 0.0,
+    "unique_artists": 10.0
+  },
+  "M7_minus_M6": {
+    "ndcg10": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "wins": 0,
+      "ties": 1,
+      "losses": 0
+    },
+    "recall10": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "wins": 0,
+      "ties": 1,
+      "losses": 0
+    },
+    "hit10": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "wins": 0,
+      "ties": 1,
+      "losses": 0
+    },
+    "unique_artists": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "wins": 0,
+      "ties": 1,
+      "losses": 0
+    }
+  },
+  "M8_minus_M7": {
+    "ndcg10": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "wins": 0,
+      "ties": 1,
+      "losses": 0
+    },
+    "recall10": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "wins": 0,
+      "ties": 1,
+      "losses": 0
+    },
+    "hit10": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "wins": 0,
+      "ties": 1,
+      "losses": 0
+    },
+    "unique_artists": {
+      "mean": 2.0,
+      "ci95": [
+        2.0,
+        2.0
+      ],
+      "wins": 1,
+      "ties": 0,
+      "losses": 0
+    }
+  }
+}
